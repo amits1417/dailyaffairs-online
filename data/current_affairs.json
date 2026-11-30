@@ -1,5 +1,7 @@
 {
   "dates": [
+    "2026-11-29",
+    "2026-11-28",
     "2026-11-27",
     "2026-11-26",
     "2026-11-25",
@@ -70802,157 +70804,601 @@
       }
     },
     {
-      "id": "2026-11-22-1",
-      "date": "2026-11-22",
+      "id": "2026-11-29-1",
+      "date": "2026-11-29",
       "qno": 1,
-      "answer": "A",
-      "category": "Sports",
-      "en": {
-        "question": "Who was elected to the International Shooting Sport Federation (ISSF) Athletes Committee for the 2026–2030 term?",
-        "options": {
-          "A": "Manu Bhaker",
-          "B": "Sift Kaur Samra",
-          "C": "Anjum Moudgil",
-          "D": "Elavenil Valarivan"
-        },
-        "explanation": "Manu Bhaker, India's double Olympic medallist in shooting, was elected to the International Shooting Sport Federation (ISSF) Athletes Committee for the 2026–2030 term. Her four-year appointment provides her with an opportunity to represent athletes in global shooting sports administration. Her priorities include retaining the men's 25m Rapid Fire Pistol event in the Olympic programme, increasing prize money at ISSF World Cups and introducing clearer competition rules. She will also advocate stronger support for emerging shooters worldwide. Manu Bhaker created history at the Paris 2024 Olympics by becoming the first Indian athlete in the post-independence era to win two medals in a single Olympic edition."
-      },
-      "hi": {
-        "question": "2026-2030 कार्यकाल के लिए अंतर्राष्ट्रीय शूटिंग स्पोर्ट फेडरेशन (आईएसएसएफ) एथलीट समिति के लिए किसे चुना गया?",
-        "options": {
-          "A": "मनु भाकर",
-          "B": "सिफ्त कौर समरा",
-          "C": "अंजुम मौदगिल",
-          "D": "एलावेनिल वलारिवान"
-        },
-        "explanation": "मनु भाकर, भारत's double Olympic medallist में shooting, था elected को  अंतर्राष्ट्रीय Shooting Sport Federation (ISSF) Athletes Committee के लिए  2026–2030 term. Her four-साल appointment provides her के साथ एक opportunity को represent athletes में वैश्विक shooting sports administration. Her priorities include retaining  men's 25 मीटर रैपिड फायर पिस्टल स्पर्धा ओलंपिक कार्यक्रम में, ISSF विश्व कप में पुरस्कार राशि में वृद्धि और स्पष्ट प्रतियोगिता नियमों की शुरुआत। वह दुनिया भर में उभरते निशानेबाजों के लिए मजबूत समर्थन की भी वकालत करेंगी। मनु भाकर ने पेरिस 2024 ओलंपिक में एक ही ओलंपिक संस्करण में दो पदक जीतने वाले स्वतंत्रता के बाद के पहले भारतीय एथलीट बनकर इतिहास रच दिया।"
-      },
-      "gu": {
-        "question": "2026-2030 ટર્મ માટે ઇન્ટરનેશનલ શૂટિંગ સ્પોર્ટ ફેડરેશન (ISSF) એથ્લેટ્સ કમિટીમાં કોણ ચૂંટાયા?",
-        "options": {
-          "A": "મનુ ભાકર",
-          "B": "કૌર સમરાને ચાળીને",
-          "C": "અંજુમ મુદગીલ",
-          "D": "ઈલાવેનિલ વાલારિવાન"
-        },
-        "explanation": "મનુ ભાકર, ભારત's double Olympic medallist માં shooting, હતું elected ને  આંતરરાષ્ટ્રીય Shooting Sport Federation (ISSF) Athletes Committee માટે  2026–2030 term. Her four-વર્ષ appointment provides her સાથે એક opportunity ને represent athletes માં વૈશ્વિક shooting sports administration. Her priorities include retaining  men'ની 25મી રેપિડ ફાયર પિસ્તોલ સ્પર્ધા ઓલિમ્પિક કાર્યક્રમમાં, ISSF વર્લ્ડ કપમાં ઈનામી રકમમાં વધારો અને સ્પર્ધાના સ્પષ્ટ નિયમો રજૂ કર્યા. તે વિશ્વભરમાં ઉભરતા શૂટર્સ માટે મજબૂત સમર્થનની પણ હિમાયત કરશે. મનુ ભાકરે પેરિસ 2024 ઓલિમ્પિકમાં એક જ ઓલિમ્પિક એડિશનમાં બે મેડલ જીતનાર સ્વતંત્રતા પછીના યુગમાં પ્રથમ ભારતીય એથ્લેટ બનીને ઈતિહાસ રચ્યો હતો."
-      }
-    },
-    {
-      "id": "2026-11-22-2",
-      "date": "2026-11-22",
-      "qno": 2,
-      "answer": "C",
-      "category": "Sports",
-      "en": {
-        "question": "Which Indian organisation became the first to win the World Sailing 11th Hour Racing Impact Award in 2026?",
-        "options": {
-          "A": "Indian Sailing Federation",
-          "B": "Royal Madras Yacht Club",
-          "C": "Yacht Club of Hyderabad",
-          "D": "Mumbai Yacht Club"
-        },
-        "explanation": "Yacht Club of Hyderabad (YCH) became the first Indian organisation to receive the prestigious World Sailing 11th Hour Racing Impact Award on November 18, 2026, in Qingdao, China. The award recognizes initiatives that contribute to World Sailing's Sustainability Agenda 2030. The club's flagship programme, Project Naavika, focuses on training girls from marginalised backgrounds and preparing them for international competitions such as the Asian Games and World Championships. Founded in 2009 by Suheim Sheikh, the club has also helped 32 sailors join the Indian Navy and Indian Army. It has won 332 national medals and 29 international medals."
-      },
-      "hi": {
-        "question": "कौन सा भारतीय संगठन 2026 में वर्ल्ड सेलिंग 11वें आवर रेसिंग इम्पैक्ट अवार्ड जीतने वाला पहला संगठन बना?",
-        "options": {
-          "A": "भारतीय नौकायन संघ",
-          "B": "रॉयल मद्रास यॉट क्लब",
-          "C": "हैदराबाद का यॉट क्लब",
-          "D": "मुंबई यॉट क्लब"
-        },
-        "explanation": "यॉट क्लब ऑफ हैदराबाद (YCH) 18 नवंबर, 2026 को क़िंगदाओ, चीन में प्रतिष्ठित वर्ल्ड सेलिंग 11वें ऑवर रेसिंग इम्पैक्ट अवार्ड प्राप्त करने वाला पहला भारतीय संगठन बन गया। यह पुरस्कार उन पहलों को मान्यता देता है जो वर्ल्ड सेलिंग's Sustainability Agenda 2030.  club' के प्रमुख कार्यक्रम, प्रोजेक्ट नाविका में योगदान करते हैं, जो हाशिए की पृष्ठभूमि से लड़कियों को प्रशिक्षण देने और उन्हें एशियाई खेलों और विश्व चैंपियनशिप जैसी अंतरराष्ट्रीय प्रतियोगिताओं के लिए तैयार करने पर केंद्रित है। 2009 में सुहेम शेख द्वारा स्थापित, क्लब ने 32 नाविकों को भारतीय नौसेना और भारतीय सेना में शामिल होने में भी मदद की है। इसने 332 राष्ट्रीय पदक और 29 अंतर्राष्ट्रीय पदक जीते हैं।"
-      },
-      "gu": {
-        "question": "કઈ ભારતીય સંસ્થા 2026 માં વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ જીતનાર પ્રથમ બની હતી?",
-        "options": {
-          "A": "ભારતીય સેલિંગ ફેડરેશન",
-          "B": "રોયલ મદ્રાસ યાટ ક્લબ",
-          "C": "હૈદરાબાદની યાટ ક્લબ",
-          "D": "મુંબઈ યાટ ક્લબ"
-        },
-        "explanation": "યાટ ક્લબ ઓફ હૈદરાબાદ (YCH) 18 નવેમ્બર, 2026ના રોજ ચીનના કિંગદાઓ ખાતે પ્રતિષ્ઠિત વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ મેળવનાર પ્રથમ ભારતીય સંસ્થા બની. આ એવોર્ડ વર્લ્ડ સેઇલિંગ's Sustainability Agenda 2030.  club' ના ફ્લેગશિપ પ્રોગ્રામ પ્રોજેક્ટ નાવિકામાં યોગદાન આપતી પહેલોને માન્યતા આપે છે, જે હાંસિયામાં ધકેલાઈ ગયેલી પશ્ચાદભૂની છોકરીઓને તાલીમ આપવા અને તેમને એશિયન ગેમ્સ અને વર્લ્ડ ચેમ્પિયનશિપ જેવી આંતરરાષ્ટ્રીય સ્પર્ધાઓ માટે તૈયાર કરવા પર ધ્યાન કેન્દ્રિત કરે છે. સુહેમ શેખ દ્વારા 2009 માં સ્થપાયેલ, ક્લબએ 32 ખલાસીઓને ભારતીય નૌકાદળ અને ભારતીય સેનામાં જોડાવામાં પણ મદદ કરી છે. તેણે 332 રાષ્ટ્રીય મેડલ અને 29 આંતરરાષ્ટ્રીય મેડલ જીત્યા છે."
-      }
-    },
-    {
-      "id": "2026-11-22-3",
-      "date": "2026-11-22",
-      "qno": 3,
-      "answer": "B",
-      "category": "Defence",
-      "en": {
-        "question": "Which organisation signed a Memorandum of Understanding with Central Sanskrit University to provide structured Yoga learning and certification for Agniveervayu personnel?",
-        "options": {
-          "A": "Indian Army",
-          "B": "Indian Air Force",
-          "C": "Indian Navy",
-          "D": "Indian Coast Guard"
-        },
-        "explanation": "The Indian Air Force (IAF) signed a Memorandum of Understanding (MoU) with Central Sanskrit University on November 19, 2026, to provide structured Yoga learning and formal certification opportunities for Agniveervayu personnel. The agreement aims to promote capacity building and skill enhancement through collaboration with higher education institutions. The MoU was signed at Air Headquarters in New Delhi. The IAF was established on October 8, 1932, and is headquartered in New Delhi. The President of India serves as the Supreme Commander of the Indian Air Force."
-      },
-      "hi": {
-        "question": "अग्निवीरवायु कर्मियों के लिए संरचित योग शिक्षा और प्रमाणन प्रदान करने के लिए किस संगठन ने केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
-        "options": {
-          "A": "भारतीय सेना",
-          "B": "भारतीय वायु सेना",
-          "C": "भारतीय नौसेना",
-          "D": "भारतीय तट रक्षक"
-        },
-        "explanation": "भारतीय वायु सेना (आईएएफ) ने अग्निवीरवायु कर्मियों के लिए संरचित योग सीखने और औपचारिक प्रमाणन अवसर प्रदान करने के लिए 19 नवंबर, 2026 को केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। समझौते का उद्देश्य उच्च शिक्षा संस्थानों के साथ सहयोग के माध्यम से क्षमता निर्माण और कौशल वृद्धि को बढ़ावा देना है। नई दिल्ली में वायु सेना मुख्यालय में समझौता ज्ञापन पर हस्ताक्षर किए गए। IAF की स्थापना 8 अक्टूबर, 1932 को हुई थी और इसका मुख्यालय नई दिल्ली में है। भारत के राष्ट्रपति भारतीय वायु सेना के सर्वोच्च कमांडर के रूप में कार्य करते हैं।"
-      },
-      "gu": {
-        "question": "અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શિક્ષણ અને પ્રમાણપત્ર પ્રદાન કરવા માટે કઈ સંસ્થાએ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે સમજૂતી કરાર પર હસ્તાક્ષર કર્યા?",
-        "options": {
-          "A": "ભારતીય સેના",
-          "B": "ભારતીય વાયુસેના",
-          "C": "ભારતીય નૌકાદળ",
-          "D": "ભારતીય કોસ્ટ ગાર્ડ"
-        },
-        "explanation": "ભારતીય વાયુસેના (IAF) એ 19 નવેમ્બર, 2026 ના રોજ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શીખવાની અને ઔપચારિક પ્રમાણપત્રની તકો પૂરી પાડવા માટે એક સમજૂતી કરાર (એમઓયુ) પર હસ્તાક્ષર કર્યા. કરારનો હેતુ ઉચ્ચ શિક્ષણ સંસ્થાઓ સાથે સહયોગ દ્વારા ક્ષમતા નિર્માણ અને કૌશલ્ય વૃદ્ધિને પ્રોત્સાહન આપવાનો છે. નવી દિલ્હીમાં એર હેડક્વાર્ટર ખાતે એમઓયુ પર હસ્તાક્ષર કરવામાં આવ્યા હતા. IAF ની સ્થાપના 8 ઓક્ટોબર, 1932ના રોજ કરવામાં આવી હતી અને તેનું મુખ્ય મથક નવી દિલ્હીમાં છે. ભારતના રાષ્ટ્રપતિ ભારતીય વાયુસેનાના સર્વોચ્ચ કમાન્ડર તરીકે સેવા આપે છે."
-      }
-    },
-    {
-      "id": "2026-11-22-4",
-      "date": "2026-11-22",
-      "qno": 4,
       "answer": "A",
       "category": "State",
       "en": {
-        "question": "Which state signed Shareholders' Agreements worth ₹1,011 crore for the transformation of four Industrial Training Institute (ITI) clusters under the PM-SETU scheme?",
+        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
         "options": {
-          "A": "Telangana",
-          "B": "Andhra Pradesh",
-          "C": "Karnataka",
-          "D": "Maharashtra"
+          "A": "Uttarakhand",
+          "B": "Himachal Pradesh",
+          "C": "Uttar Pradesh",
+          "D": "Haryana"
         },
-        "explanation": "Telangana signed Shareholders' Agreements (SHAs) worth ₹1,011 crore for the transformation of four Industrial Training Institute (ITI) clusters under the PM-SETU scheme. The Ministry of Skill Development and Entrepreneurship (MSDE) signed these agreements with industry partners on November 19, 2026. The four clusters are Old City, Sangareddy, Medchal and Patancheru. The initiative aims to modernise ITI infrastructure, upgrade laboratories with industry-relevant equipment and improve vocational training. It also focuses on aligning training curricula with industry requirements to enhance employment opportunities and strengthen skill development in the state."
+        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
       },
       "hi": {
-        "question": "किस राज्य ने PM-SETU योजना के तहत चार औद्योगिक प्रशिक्षण संस्थान (ITI) समूहों के परिवर्तन के लिए ₹1,011 करोड़ के शेयरधारक समझौतों पर हस्ताक्षर किए?",
+        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
         "options": {
-          "A": "तेलंगाना",
-          "B": "आंध्र प्रदेश",
-          "C": "कर्नाटक",
-          "D": "महाराष्ट्र"
+          "A": "उत्तराखंड",
+          "B": "हिमाचल प्रदेश",
+          "C": "उत्तर प्रदेश",
+          "D": "हरियाणा"
         },
-        "explanation": "तेलंगाना ने PM-SETU योजना के तहत चार औद्योगिक प्रशिक्षण संस्थान (ITI) समूहों के परिवर्तन के लिए ₹1,011 करोड़ के शेयरधारक समझौतों (SHAs) पर हस्ताक्षर किए। कौशल विकास और उद्यमिता मंत्रालय (एमएसडीई) ने 19 नवंबर, 2026 को उद्योग भागीदारों के साथ इन समझौतों पर हस्ताक्षर किए। चार क्लस्टर ओल्ड सिटी, संगारेड्डी, मेडचल और पाटनचेरु हैं। इस पहल का उद्देश्य आईटीआई बुनियादी ढांचे का आधुनिकीकरण करना, उद्योग-प्रासंगिक उपकरणों के साथ प्रयोगशालाओं को उन्नत करना और व्यावसायिक प्रशिक्षण में सुधार करना है। यह राज्य में रोजगार के अवसरों को बढ़ाने और कौशल विकास को मजबूत करने के लिए उद्योग की आवश्यकताओं के साथ प्रशिक्षण पाठ्यक्रम को संरेखित करने पर भी ध्यान केंद्रित करता है।"
+        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
       },
       "gu": {
-        "question": "કયા રાજ્યે PM-SETU યોજના હેઠળ ચાર ઔદ્યોગિક તાલીમ સંસ્થા (ITI) ક્લસ્ટરના પરિવર્તન માટે ₹1,011 કરોડના શેરધારકોના કરાર પર હસ્તાક્ષર કર્યા?",
+        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
         "options": {
-          "A": "તેલંગાણા",
-          "B": "આંધ્ર પ્રદેશ",
-          "C": "કર્ણાટક",
-          "D": "મહારાષ્ટ્ર"
+          "A": "ઉત્તરાખંડ",
+          "B": "હિમાચલ પ્રદેશ",
+          "C": "ઉત્તર પ્રદેશ",
+          "D": "હરિયાણા"
         },
-        "explanation": "તેલંગાણાએ PM-SETU યોજના હેઠળ ચાર ઔદ્યોગિક તાલીમ સંસ્થા (ITI) ક્લસ્ટરના પરિવર્તન માટે ₹1,011 કરોડના શેરધારકોના કરારો (SHAs) પર હસ્તાક્ષર કર્યા. કૌશલ્ય વિકાસ અને સાહસિકતા મંત્રાલય (MSDE) એ 19 નવેમ્બર, 2026 ના રોજ ઉદ્યોગ ભાગીદારો સાથે આ કરારો પર હસ્તાક્ષર કર્યા હતા. ચાર ક્લસ્ટર ઓલ્ડ સિટી, સંગારેડ્ડી, મેડચલ અને પટંચેરુ છે. પહેલનો ઉદ્દેશ ITI ઈન્ફ્રાસ્ટ્રક્ચરને આધુનિક બનાવવા, ઉદ્યોગ-સંબંધિત સાધનો સાથે પ્રયોગશાળાઓને અપગ્રેડ કરવાનો અને વ્યાવસાયિક તાલીમમાં સુધારો કરવાનો છે. તે રાજ્યમાં રોજગારીની તકો વધારવા અને કૌશલ્ય વિકાસને મજબૂત કરવા ઉદ્યોગની જરૂરિયાતો સાથે તાલીમ અભ્યાસક્રમને સંરેખિત કરવા પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
       }
     },
     {
-      "id": "2026-11-22-5",
-      "date": "2026-11-22",
+      "id": "2026-11-29-2",
+      "date": "2026-11-29",
+      "qno": 2,
+      "answer": "C",
+      "category": "National",
+      "en": {
+        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
+        "options": {
+          "A": "IIT Madras",
+          "B": "IIT Bombay",
+          "C": "IIT Kanpur",
+          "D": "IIT Delhi"
+        },
+        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
+      },
+      "hi": {
+        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
+        "options": {
+          "A": "आईआईटी मद्रास",
+          "B": "आईआईटी बॉम्बे",
+          "C": "आईआईटी कानपुर",
+          "D": "आईआईटी दिल्ली"
+        },
+        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
+      },
+      "gu": {
+        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
+        "options": {
+          "A": "IIT મદ્રાસ",
+          "B": "IIT બોમ્બે",
+          "C": "IIT કાનપુર",
+          "D": "IIT દિલ્હી"
+        },
+        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
+      }
+    },
+    {
+      "id": "2026-11-29-3",
+      "date": "2026-11-29",
+      "qno": 3,
+      "answer": "D",
+      "category": "Technology",
+      "en": {
+        "question": "Which Indian organisation launched Patram 1.5, an indigenous vision-language AI model designed to process handwritten documents and blurry scans?",
+        "options": {
+          "A": "Sarvam AI",
+          "B": "Digital India Corporation",
+          "C": "NITI Aayog",
+          "D": "BharatGen"
+        },
+        "explanation": "BharatGen launched Patram 1.5 on November 26, 2026, as an indigenous vision-language Artificial Intelligence (AI) model designed to read messy handwritten documents and blurry scanned images. It features a 7-billion-parameter open-weight architecture and supports a context window of up to 32K tokens. Its advanced OCR 3.0 technology combines image reading and reasoning to process stamps, signatures, handwritten notes, tables and forms. The model can extract information into structured formats such as JSON, Markdown, HTML and plain text. BharatGen is an Indian not-for-profit AI company established in October 2024 and supported by the Department of Science and Technology (DST) and the IndiaAI Mission."
+      },
+      "hi": {
+        "question": "किस भारतीय संगठन ने हस्तलिखित दस्तावेज़ों और धुंधले स्कैन को संसाधित करने के लिए डिज़ाइन किया गया एक स्वदेशी दृष्टि-भाषा AI मॉडल पैट्रम 1.5 लॉन्च किया?",
+        "options": {
+          "A": "सर्वम ए.आई",
+          "B": "डिजिटल इंडिया कॉर्पोरेशन",
+          "C": "नीति आयोग",
+          "D": "भारतजेन"
+        },
+        "explanation": "भारतजेन ने 26 नवंबर, 2026 को पैट्रम 1.5 को एक स्वदेशी दृष्टि-भाषा आर्टिफिशियल इंटेलिजेंस (एआई) मॉडल के रूप में लॉन्च किया, जिसे गंदे हस्तलिखित दस्तावेजों और धुंधली स्कैन की गई छवियों को पढ़ने के लिए डिज़ाइन किया गया है। इसमें 7-बिलियन-पैरामीटर ओपन-वेट आर्किटेक्चर है और 32K टोकन तक की संदर्भ विंडो का समर्थन करता है। इसकी उन्नत OCR 3.0 तकनीक टिकटों, हस्ताक्षरों, हस्तलिखित नोट्स, तालिकाओं और प्रपत्रों को संसाधित करने के लिए छवि पढ़ने और तर्क को जोड़ती है। मॉडल JSON, मार्कडाउन, HTML और सादे पाठ जैसे संरचित प्रारूपों में जानकारी निकाल सकता है। भारतजेन अक्टूबर 2024 में स्थापित एक भारतीय गैर-लाभकारी एआई कंपनी है और विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) और इंडियाएआई मिशन द्वारा समर्थित है।"
+      },
+      "gu": {
+        "question": "કઈ ભારતીય સંસ્થાએ હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન પર પ્રક્રિયા કરવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા AI મોડેલ, Patram 1.5 લોન્ચ કર્યું?",
+        "options": {
+          "A": "સર્વમ એ.આઈ",
+          "B": "ડિજિટલ ઈન્ડિયા કોર્પોરેશન",
+          "C": "નીતિ આયોગ",
+          "D": "ભારતજન"
+        },
+        "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
+      }
+    },
+    {
+      "id": "2026-11-29-4",
+      "date": "2026-11-29",
+      "qno": 4,
+      "answer": "B",
+      "category": "Technology",
+      "en": {
+        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
+        "options": {
+          "A": "Razorpay",
+          "B": "Cashfree Payments",
+          "C": "Paytm",
+          "D": "PhonePe"
+        },
+        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
+      },
+      "hi": {
+        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
+        "options": {
+          "A": "रेज़रपे",
+          "B": "कैशफ्री भुगतान",
+          "C": "पेटीएम",
+          "D": "फोनपे"
+        },
+        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
+      },
+      "gu": {
+        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
+        "options": {
+          "A": "રેઝરપે",
+          "B": "કેશફ્રી ચૂકવણીઓ",
+          "C": "પેટીએમ",
+          "D": "ફોનપે"
+        },
+        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
+      }
+    },
+    {
+      "id": "2026-11-29-5",
+      "date": "2026-11-29",
       "qno": 5,
+      "answer": "B",
+      "category": "Important Days",
+      "en": {
+        "question": "When is International Jaguar Day observed annually to promote awareness about jaguar conservation?",
+        "options": {
+          "A": "November 27",
+          "B": "November 29",
+          "C": "December 3",
+          "D": "October 29"
+        },
+        "explanation": "International Jaguar Day is observed every year on November 29 to raise awareness about the conservation of the jaguar (Panthera onca), the largest wild cat in the Americas. The day was established in 2018 as part of an international conservation initiative involving jaguar-range countries and conservation organisations. The date was designated under the Jaguar 2030 Conservation Roadmap for the Americas, launched at the 14th Conference of the Parties to the Convention on Biological Diversity in Egypt. The observance promotes international cooperation, habitat protection, wildlife corridors and efforts to reduce human-jaguar conflict."
+      },
+      "hi": {
+        "question": "जगुआर संरक्षण के बारे में जागरूकता को बढ़ावा देने के लिए प्रतिवर्ष अंतर्राष्ट्रीय जगुआर दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "27 नवंबर",
+          "B": "29 नवंबर",
+          "C": "3 दिसंबर",
+          "D": "29 अक्टूबर"
+        },
+        "explanation": "अमेरिका की सबसे बड़ी जंगली बिल्ली जगुआर (पेंथेरा ओंका) के संरक्षण के बारे में जागरूकता बढ़ाने के लिए हर साल 29 नवंबर को अंतर्राष्ट्रीय जगुआर दिवस मनाया जाता है। इस दिन की स्थापना 2018 में जगुआर-रेंज देशों और संरक्षण संगठनों को शामिल एक अंतरराष्ट्रीय संरक्षण पहल के हिस्से के रूप में की गई थी। यह तारीख अमेरिका के लिए जगुआर 2030 संरक्षण रोडमैप के तहत निर्दिष्ट की गई थी, जिसे मिस्र में जैविक विविधता पर कन्वेंशन के पक्षकारों के 14वें सम्मेलन में लॉन्च किया गया था। यह आयोजन अंतर्राष्ट्रीय सहयोग, आवास संरक्षण, वन्यजीव गलियारों और मानव-जगुआर संघर्ष को कम करने के प्रयासों को बढ़ावा देता है।"
+      },
+      "gu": {
+        "question": "જગુઆર સંરક્ષણ અંગે જાગૃતિ લાવવા માટે દર વર્ષે આંતરરાષ્ટ્રીય જગુઆર દિવસ ક્યારે ઉજવવામાં આવે છે?",
+        "options": {
+          "A": "27 નવેમ્બર",
+          "B": "29 નવેમ્બર",
+          "C": "3 ડિસેમ્બર",
+          "D": "ઓક્ટોબર 29"
+        },
+        "explanation": "અમેરિકાની સૌથી મોટી જંગલી બિલાડી જગુઆર (પેન્થેરા ઓન્કા) ના સંરક્ષણ અંગે જાગૃતિ લાવવા દર વર્ષે 29 નવેમ્બરે આંતરરાષ્ટ્રીય જગુઆર દિવસ મનાવવામાં આવે છે. જગુઆર-શ્રેણીના દેશો અને સંરક્ષણ સંસ્થાઓને સામેલ કરતી આંતરરાષ્ટ્રીય સંરક્ષણ પહેલના ભાગરૂપે 2018માં આ દિવસની સ્થાપના કરવામાં આવી હતી. આ તારીખ અમેરિકા માટે જગુઆર 2030 સંરક્ષણ રોડમેપ હેઠળ નિયુક્ત કરવામાં આવી હતી, જે ઇજિપ્તમાં જૈવિક વિવિધતા પરના સંમેલનમાં પક્ષકારોની 14મી કોન્ફરન્સમાં શરૂ કરવામાં આવી હતી. આ પાલન આંતરરાષ્ટ્રીય સહકાર, વસવાટ સંરક્ષણ, વન્યજીવન કોરિડોર અને માનવ-જગુઆર સંઘર્ષ ઘટાડવાના પ્રયાસોને પ્રોત્સાહન આપે છે."
+      }
+    },
+    {
+      "id": "2026-11-29-6",
+      "date": "2026-11-29",
+      "qno": 6,
+      "answer": "A",
+      "category": "Science",
+      "en": {
+        "question": "At which institution was India's first dedicated Human Metabolic Chamber Facility inaugurated?",
+        "options": {
+          "A": "CMC Vellore",
+          "B": "AIIMS New Delhi",
+          "C": "Tata Memorial Hospital",
+          "D": "JIPMER Puducherry"
+        },
+        "explanation": "India's first dedicated Human Metabolic Chamber Facility was inaugurated at Christian Medical College (CMC), Vellore, on November 23, 2026, by Union Health Secretary Punya Salila Srivastava. The facility was jointly established by the Tata Institute of Fundamental Research (TIFR) and CMC Vellore to advance research on metabolic disorders. It functions as a room-sized calorimeter that measures oxygen consumption and carbon dioxide production to calculate an individual's total energy expenditure over 24 hours or longer. It also helps researchers understand how the human body uses fats and carbohydrates during meals, physical activity and sleep. The facility is expected to support research into obesity, diabetes and other metabolic conditions."
+      },
+      "hi": {
+        "question": "भारत की पहली समर्पित मानव मेटाबोलिक चैंबर सुविधा का उद्घाटन किस संस्थान में किया गया?",
+        "options": {
+          "A": "सीएमसी वेल्लोर",
+          "B": "एम्स नई दिल्ली",
+          "C": "टाटा मेमोरियल हॉस्पिटल",
+          "D": "JIPMER पुडुचेरी"
+        },
+        "explanation": "भारत's पहला dedicated Human Metabolic Chamber Facility था inaugurated पर Christian Medical College (CMC), Vellore, पर November 23, 2026, द्वारा Union Health Secretary Punya Salila Srivastava.  facility था jointly established द्वारा  Tata Institute का Fundamental Research (TIFR) और CMC Vellore को advance research पर metabolic disorders. It functions as एक room-sized calorimeter वह measures oxygen consumption और carbon dioxide production को calculate एक individual' का कुल ऊर्जा व्यय 24 घंटे या उससे अधिक। यह शोधकर्ताओं को यह समझने में भी मदद करता है कि मानव शरीर भोजन, शारीरिक गतिविधि और नींद के दौरान वसा और कार्बोहाइड्रेट का उपयोग कैसे करता है। इस सुविधा से मोटापा, मधुमेह और अन्य चयापचय स्थितियों पर अनुसंधान में सहायता मिलने की उम्मीद है।"
+      },
+      "gu": {
+        "question": "ભારતની પ્રથમ સમર્પિત હ્યુમન મેટાબોલિક ચેમ્બર ફેસિલિટીનું ઉદ્ઘાટન કઈ સંસ્થામાં કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "સીએમસી વેલ્લોર",
+          "B": "એઈમ્સ નવી દિલ્હી",
+          "C": "ટાટા મેમોરિયલ હોસ્પિટલ",
+          "D": "JIPMER પુડુચેરી"
+        },
+        "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
+      }
+    },
+    {
+      "id": "2026-11-28-1",
+      "date": "2026-11-28",
+      "qno": 1,
+      "answer": "D",
+      "category": "National",
+      "en": {
+        "question": "Which city government has made Aadhaar authentication mandatory for beneficiaries of the Lakhpati Bitiya Scheme?",
+        "options": {
+          "A": "Mumbai",
+          "B": "Chennai",
+          "C": "Kolkata",
+          "D": "New Delhi"
+        },
+        "explanation": "The Delhi Government has made Aadhaar authentication mandatory for beneficiaries of the Lakhpati Bitiya Scheme through a notification issued on November 19, 2026, by the Women and Child Development Department. The scheme aims to improve the socio-economic condition of girl children by promoting education and providing long-term financial security. It offers financial assistance at different stages, including birth, school admissions and graduation. The amount is invested in the name of the girl child, and the accumulated amount with returns is paid upon maturity. Alternative identity documents are also permitted for girls awaiting Aadhaar generation."
+      },
+      "hi": {
+        "question": "किस शहर की सरकार ने लखपति बिटिया योजना के लाभार्थियों के लिए आधार प्रमाणीकरण अनिवार्य कर दिया है?",
+        "options": {
+          "A": "मुंबई",
+          "B": "चेन्नई",
+          "C": "कोलकाता",
+          "D": "नई दिल्ली"
+        },
+        "explanation": "दिल्ली सरकार ने महिला एवं बाल विकास विभाग द्वारा 19 नवंबर, 2026 को जारी एक अधिसूचना के माध्यम से लखपति बिटिया योजना के लाभार्थियों के लिए आधार प्रमाणीकरण अनिवार्य कर दिया है। इस योजना का उद्देश्य शिक्षा को बढ़ावा देकर और दीर्घकालिक वित्तीय सुरक्षा प्रदान करके बालिकाओं की सामाजिक-आर्थिक स्थिति में सुधार करना है। यह जन्म, स्कूल प्रवेश और स्नातक सहित विभिन्न चरणों में वित्तीय सहायता प्रदान करता है। राशि को बालिका के नाम पर निवेश किया जाता है, और रिटर्न के साथ संचित राशि का भुगतान परिपक्वता पर किया जाता है। आधार बनने की प्रतीक्षा कर रही लड़कियों के लिए वैकल्पिक पहचान दस्तावेजों की भी अनुमति है।"
+      },
+      "gu": {
+        "question": "કયા શહેરની સરકારે લખપતિ બિટિયા યોજનાના લાભાર્થીઓ માટે આધાર પ્રમાણીકરણ ફરજિયાત બનાવ્યું છે?",
+        "options": {
+          "A": "મુંબઈ",
+          "B": "ચેન્નાઈ",
+          "C": "કોલકાતા",
+          "D": "નવી દિલ્હી"
+        },
+        "explanation": "દિલ્હી સરકારે મહિલા અને બાળ વિકાસ વિભાગ દ્વારા 19 નવેમ્બર, 2026 ના રોજ જારી કરાયેલી સૂચના દ્વારા લખપતિ બિટિયા યોજનાના લાભાર્થીઓ માટે આધાર પ્રમાણીકરણ ફરજિયાત બનાવ્યું છે. આ યોજનાનો ઉદ્દેશ્ય શિક્ષણને પ્રોત્સાહન આપીને અને લાંબા ગાળાની નાણાકીય સુરક્ષા પૂરી પાડીને કન્યા બાળકોની સામાજિક-આર્થિક સ્થિતિમાં સુધારો કરવાનો છે. તે જન્મ, શાળા પ્રવેશ અને સ્નાતક સહિત વિવિધ તબક્કામાં નાણાકીય સહાય આપે છે. રકમનું રોકાણ છોકરીના નામે કરવામાં આવે છે, અને વળતર સાથે સંચિત રકમ પાકતી મુદત પર ચૂકવવામાં આવે છે. આધાર જનરેશનની રાહ જોઈ રહેલી છોકરીઓ માટે વૈકલ્પિક ઓળખ દસ્તાવેજોની પણ પરવાનગી છે."
+      }
+    },
+    {
+      "id": "2026-11-28-2",
+      "date": "2026-11-28",
+      "qno": 2,
+      "answer": "A",
+      "category": "Important Days",
+      "en": {
+        "question": "When is Red Planet Day observed annually to commemorate the launch of NASA’s Mariner 4 spacecraft?",
+        "options": {
+          "A": "November 28",
+          "B": "December 5",
+          "C": "July 14",
+          "D": "September 24"
+        },
+        "explanation": "Red Planet Day is observed annually on November 28 to commemorate the launch of NASA’s Mariner 4 spacecraft in 1964. Mariner 4 was the first spacecraft to successfully conduct a close flyby of Mars and transmit close-up photographs of another planet to Earth. It was launched from Cape Canaveral, Florida, USA. The spacecraft reached its closest approach to Mars on July 14, 1965, after travelling for approximately 228 days. Its photographs revealed a heavily cratered and barren Martian surface, significantly improving scientific understanding of the planet and paving the way for future Mars exploration missions."
+      },
+      "hi": {
+        "question": "नासा के मेरिनर 4 अंतरिक्ष यान के प्रक्षेपण के उपलक्ष्य में प्रतिवर्ष लाल ग्रह दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "28 नवंबर",
+          "B": "5 दिसंबर",
+          "C": "14 जुलाई",
+          "D": "24 सितंबर"
+        },
+        "explanation": "1964 में नासा के मेरिनर 4 अंतरिक्ष यान के प्रक्षेपण की याद में हर साल 28 नवंबर को लाल ग्रह दिवस मनाया जाता है। मेरिनर 4 पहला अंतरिक्ष यान था जिसने सफलतापूर्वक मंगल ग्रह की करीबी उड़ान भरी और दूसरे ग्रह की क्लोज़-अप तस्वीरें पृथ्वी पर भेजीं। इसे अमेरिका के फ्लोरिडा के केप कैनावेरल से लॉन्च किया गया था। लगभग 228 दिनों की यात्रा के बाद, अंतरिक्ष यान 14 जुलाई, 1965 को मंगल ग्रह के सबसे करीब पहुंच गया। इसकी तस्वीरों से भारी गड्ढे वाली और बंजर मंगल ग्रह की सतह का पता चला, जिससे ग्रह की वैज्ञानिक समझ में काफी सुधार हुआ और भविष्य के मंगल अन्वेषण मिशनों के लिए मार्ग प्रशस्त हुआ।"
+      },
+      "gu": {
+        "question": "નાસાના મરીનર 4 અવકાશયાનના પ્રક્ષેપણની યાદમાં દર વર્ષે રેડ પ્લેનેટ ડે ક્યારે મનાવવામાં આવે છે?",
+        "options": {
+          "A": "28 નવેમ્બર",
+          "B": "5 ડિસેમ્બર",
+          "C": "જુલાઈ 14",
+          "D": "24 સપ્ટેમ્બર"
+        },
+        "explanation": "1964માં નાસાના મરીનર 4 અવકાશયાનના પ્રક્ષેપણની સ્મૃતિમાં દર વર્ષે 28 નવેમ્બરના રોજ રેડ પ્લેનેટ ડે મનાવવામાં આવે છે. મરીનર 4 એ પ્રથમ અવકાશયાન હતું જેણે મંગળની નજીકથી ફ્લાયબાય સફળતાપૂર્વક હાથ ધર્યું હતું અને પૃથ્વી પર અન્ય ગ્રહના નજીકના ફોટોગ્રાફ્સ પ્રસારિત કર્યા હતા. તે કેપ કેનાવેરલ, ફ્લોરિડા, યુએસએથી લોન્ચ કરવામાં આવ્યું હતું. આ અવકાશયાન લગભગ 228 દિવસની મુસાફરી કર્યા પછી 14 જુલાઈ, 1965ના રોજ મંગળની સૌથી નજીક પહોંચ્યું હતું. તેના ફોટોગ્રાફ્સે ભારે ક્રેટેડ અને ઉજ્જડ મંગળની સપાટી જાહેર કરી, જે ગ્રહની વૈજ્ઞાનિક સમજમાં નોંધપાત્ર સુધારો કરે છે અને ભાવિ મંગળ સંશોધન મિશન માટે માર્ગ મોકળો કરે છે."
+      }
+    },
+    {
+      "id": "2026-11-28-3",
+      "date": "2026-11-28",
+      "qno": 3,
+      "answer": "A",
+      "category": "National",
+      "en": {
+        "question": "In which city was the first Swayamsiddha National Conference 2026 on women's empowerment inaugurated by Vice-President C. P. Radhakrishnan?",
+        "options": {
+          "A": "Nagpur",
+          "B": "Pune",
+          "C": "Mumbai",
+          "D": "Nashik"
+        },
+        "explanation": "The first Swayamsiddha National Conference 2026 on women's empowerment was inaugurated by Vice-President Shri C. P. Radhakrishnan on November 25, 2026, in Nagpur, Maharashtra. The conference was hosted by the Swayamsiddha Centre of Rashtrasant Tukadoji Maharaj Nagpur University. Its theme was “VIJAYA – A Journey of Empowerment through Education”, focusing on the transition from women's development to women-led development. During the event, the official Swayamsiddha logo was unveiled, and two compendiums were released. The conference also introduced the Maharashtra–VIJAYA Framework to promote sustained institutional action for women's empowerment in higher education."
+      },
+      "hi": {
+        "question": "उपराष्ट्रपति सी. पी. राधाकृष्णन द्वारा महिला सशक्तिकरण पर पहला स्वयंसिद्ध राष्ट्रीय सम्मेलन 2026 का उद्घाटन किस शहर में किया गया था?",
+        "options": {
+          "A": "नागपुर",
+          "B": "पुणे",
+          "C": "मुंबई",
+          "D": "नासिक"
+        },
+        "explanation": "महिला's empowerment था inaugurated द्वारा Vice-राष्ट्रपति Shri C. P. Radhakrishnan पर November 25, 2026, में Nagpur, Maharashtra.  conference था मेजबान द्वारा  Swayamsiddha Centre का Rashtrasant Tukadoji Maharaj Nagpur University. Its theme था “VIJAYA – एक Journey का Empowerment के माध्यम से Education”, focusing पर  transition से women's विकास से महिला नेतृत्व वाले विकास पर पहला स्वयंसिद्ध राष्ट्रीय सम्मेलन 2026। कार्यक्रम के दौरान, आधिकारिक स्वयंसिद्ध लोगो का अनावरण किया गया, और दो सार-संग्रह जारी किए गए। सम्मेलन ने उच्च शिक्षा में महिला सशक्तिकरण के लिए निरंतर संस्थागत कार्रवाई को बढ़ावा देने के लिए महाराष्ट्र-विजय फ्रेमवर्क भी पेश किया।"
+      },
+      "gu": {
+        "question": "ઉપરાષ્ટ્રપતિ સી.પી. રાધાકૃષ્ણન દ્વારા મહિલા સશક્તિકરણ પર પ્રથમ સ્વયંસિદ્ધ રાષ્ટ્રીય પરિષદ 2026નું ઉદ્ઘાટન કયા શહેરમાં થયું હતું?",
+        "options": {
+          "A": "નાગપુર",
+          "B": "પુણે",
+          "C": "મુંબઈ",
+          "D": "નાસિક"
+        },
+        "explanation": "પ્રથમ સ્વયમસિદ્ધ રાષ્ટ્રીય પરિષદ 2026 મહિલા's empowerment હતું inaugurated દ્વારા Vice-રાષ્ટ્રપતિ Shri C. P. Radhakrishnan પર November 25, 2026, માં Nagpur, Maharashtra.  conference હતું યજમાની દ્વારા  Swayamsiddha Centre નું Rashtrasant Tukadoji Maharaj Nagpur University. Its theme હતું “VIJAYA – એક Journey નું Empowerment દ્વારા Education”, focusing પર  transition થી women' ના વિકાસ માટે મહિલા આગેવાની વિકાસ પર. ઇવેન્ટ દરમિયાન, સત્તાવાર સ્વયંસિદ્ધ લોગોનું અનાવરણ કરવામાં આવ્યું હતું, અને બે સંકલન બહાર પાડવામાં આવ્યા હતા. કોન્ફરન્સે ઉચ્ચ શિક્ષણમાં મહિલા સશક્તિકરણ માટે સતત સંસ્થાકીય પગલાંને પ્રોત્સાહન આપવા મહારાષ્ટ્ર-વિજય ફ્રેમવર્ક પણ રજૂ કર્યું હતું."
+      }
+    },
+    {
+      "id": "2026-11-28-4",
+      "date": "2026-11-28",
+      "qno": 4,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "Which Indian Navy warship was delivered as the seventh and final frigate under Project 17A?",
+        "options": {
+          "A": "INS Nilgiri",
+          "B": "INS Vindhyagiri",
+          "C": "INS Himgiri",
+          "D": "INS Udaygiri"
+        },
+        "explanation": "Vindhyagiri (Yard 3024) is the seventh and final Nilgiri-class stealth frigate built under the Indian Navy’s Project 17A. It was delivered to the Indian Navy by Garden Reach Shipbuilders and Engineers Limited (GRSE), Kolkata, on November 27, 2026. The delivery marked the completion of all seven advanced stealth frigates under the project. Vindhyagiri incorporates modern weapons, sensors, automation and stealth technologies to strengthen India's maritime defence capabilities. The project also highlights India's indigenous shipbuilding capabilities, with approximately 75% indigenisation and participation from more than 200 Micro, Small and Medium Enterprises (MSMEs)."
+      },
+      "hi": {
+        "question": "भारतीय नौसेना के किस युद्धपोत को प्रोजेक्ट 17A के तहत सातवें और अंतिम युद्धपोत के रूप में वितरित किया गया था?",
+        "options": {
+          "A": "आईएनएस नीलगिरि",
+          "B": "आईएनएस विंध्यगिरि",
+          "C": "आईएनएस हिमगिरी",
+          "D": "आईएनएस उदयगिरि"
+        },
+        "explanation": "विंध्यगिरि (यार्ड 3024) भारतीय नौसेना के प्रोजेक्ट 17ए के तहत निर्मित सातवां और अंतिम नीलगिरि श्रेणी का स्टील्थ फ्रिगेट है। इसे 27 नवंबर, 2026 को गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स लिमिटेड (जीआरएसई), कोलकाता द्वारा भारतीय नौसेना को वितरित किया गया था। इस डिलीवरी ने परियोजना के तहत सभी सात उन्नत स्टील्थ फ्रिगेट्स के पूरा होने को चिह्नित किया। विंध्यगिरि में भारत_ENG_THEME_TOKEN_0__ की स्वदेशी जहाज निर्माण क्षमताओं को मजबूत करने के लिए आधुनिक हथियार, सेंसर, स्वचालन और स्टील्थ प्रौद्योगिकियों को शामिल किया गया है, जिसमें लगभग 75% स्वदेशीकरण और 200 से अधिक सूक्ष्म, लघु और मध्यम उद्यमों (एमएसएमई) की भागीदारी है।"
+      },
+      "gu": {
+        "question": "કયા ભારતીય નૌકાદળના યુદ્ધ જહાજને પ્રોજેક્ટ 17A હેઠળ સાતમા અને અંતિમ ફ્રિગેટ તરીકે પહોંચાડવામાં આવ્યું હતું?",
+        "options": {
+          "A": "INS નીલગીરી",
+          "B": "INS વિંધ્યાગીરી",
+          "C": "INS હિમગીરી",
+          "D": "INS ઉદયગીરી"
+        },
+        "explanation": "વિંધ્યાગીરી (યાર્ડ 3024) એ ભારતીય નૌકાદળના પ્રોજેક્ટ 17A હેઠળ બાંધવામાં આવેલ સાતમું અને અંતિમ નીલગીરી-વર્ગનું સ્ટીલ્થ ફ્રિગેટ છે. તે 27 નવેમ્બર, 2026ના રોજ ગાર્ડન રીચ શિપબિલ્ડર્સ એન્ડ એન્જિનિયર્સ લિમિટેડ (GRSE), કોલકાતા દ્વારા ભારતીય નૌકાદળને પહોંચાડવામાં આવ્યું હતું. આ ડિલિવરી પ્રોજેક્ટ હેઠળના તમામ સાત અદ્યતન સ્ટીલ્થ ફ્રિગેટ્સની પૂર્ણતા દર્શાવે છે. વિંધ્યગિરીએ ભારત's maritime defence capabilities.  પરિયોજના પણ highlights India'ની સ્વદેશી જહાજ નિર્માણ ક્ષમતાઓને મજબૂત કરવા માટે આધુનિક શસ્ત્રો, સેન્સર્સ, ઓટોમેશન અને સ્ટીલ્થ ટેક્નોલોજીનો સમાવેશ કર્યો છે, જેમાં અંદાજે 75% સ્વદેશીકરણ અને 200 થી વધુ માઇક્રો, સ્મોલ અને મિડિયમ એમએસએમઇ એન્ટરપ્રાઇઝની ભાગીદારી છે."
+      }
+    },
+    {
+      "id": "2026-11-28-5",
+      "date": "2026-11-28",
+      "qno": 5,
+      "answer": "D",
+      "category": "Technology",
+      "en": {
+        "question": "Which portal was launched along with the SAMAVESH portal by Union Minister Dr Virendra Kumar to reduce documentation, improve administrative efficiency and promote ease of doing business?",
+        "options": {
+          "A": "BHASHINI",
+          "B": "PM-AJAY",
+          "C": "Samajik Sahayak",
+          "D": "e-Anudan"
+        },
+        "explanation": "The e-Anudan portal was launched by Union Minister Dr. Virendra Kumar on November 26, 2026, in New Delhi, along with the SAMAVESH portal. It is designed to reduce documentation, improve administrative efficiency and promote ease of doing business in the delivery of social welfare services. Both portals facilitate the implementation of welfare schemes such as SMILE and SHRESHTA, along with initiatives for senior citizens and drug de-addiction programmes. The platform also integrates Samajik Sahayak, an AI-powered chatbot that provides assistance in more than 22 regional languages, making government services more accessible and convenient for beneficiaries."
+      },
+      "hi": {
+        "question": "दस्तावेज़ीकरण को कम करने, प्रशासनिक दक्षता में सुधार और व्यापार करने में आसानी को बढ़ावा देने के लिए केंद्रीय मंत्री डॉ वीरेंद्र कुमार द्वारा SAMAवेश पोर्टल के साथ कौन सा पोर्टल लॉन्च किया गया था?",
+        "options": {
+          "A": "भसहिनी",
+          "B": "पीएम-अजय",
+          "C": "सामाजिक सहायक",
+          "D": "ई-अनुदान"
+        },
+        "explanation": "ई-अनुदान पोर्टल को केंद्रीय मंत्री डॉ. वीरेंद्र कुमार ने 26 नवंबर, 2026 को नई दिल्ली में SAMAVESH पोर्टल के साथ लॉन्च किया था। इसे दस्तावेज़ीकरण को कम करने, प्रशासनिक दक्षता में सुधार करने और सामाजिक कल्याण सेवाओं के वितरण में व्यवसाय करने में आसानी को बढ़ावा देने के लिए डिज़ाइन किया गया है। दोनों पोर्टल वरिष्ठ नागरिकों और नशा मुक्ति कार्यक्रमों के लिए पहल के साथ-साथ स्माइल और श्रेष्ठ जैसी कल्याणकारी योजनाओं के कार्यान्वयन की सुविधा प्रदान करते हैं। प्लेटफ़ॉर्म सामाजिक सहायक को भी एकीकृत करता है, जो एक एआई-संचालित चैटबॉट है जो 22 से अधिक क्षेत्रीय भाषाओं में सहायता प्रदान करता है, जिससे लाभार्थियों के लिए सरकारी सेवाएं अधिक सुलभ और सुविधाजनक हो जाती हैं।"
+      },
+      "gu": {
+        "question": "દસ્તાવેજીકરણ ઘટાડવા, વહીવટી કાર્યક્ષમતા સુધારવા અને વ્યવસાય કરવાની સરળતાને પ્રોત્સાહન આપવા માટે કેન્દ્રીય મંત્રી ડૉ. વીરેન્દ્ર કુમાર દ્વારા સામાવેશ પોર્ટલ સાથે કયું પોર્ટલ શરૂ કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "ભાશિની",
+          "B": "પીએમ-અજય",
+          "C": "સામાજિક સહાયક",
+          "D": "ઇ-અનુદાન"
+        },
+        "explanation": "ઈ-અનુદાન પોર્ટલ કેન્દ્રીય મંત્રી ડૉ. વીરેન્દ્ર કુમાર દ્વારા 26 નવેમ્બર, 2026ના રોજ નવી દિલ્હીમાં, સામાવેશ પોર્ટલ સાથે લોન્ચ કરવામાં આવ્યું હતું. તે દસ્તાવેજીકરણ ઘટાડવા, વહીવટી કાર્યક્ષમતા સુધારવા અને સામાજિક કલ્યાણ સેવાઓના વિતરણમાં વ્યવસાય કરવાની સરળતાને પ્રોત્સાહન આપવા માટે રચાયેલ છે. બંને પોર્ટલ વરિષ્ઠ નાગરિકો માટેની પહેલ અને વ્યસન મુક્તિ કાર્યક્રમોની સાથે SMILE અને SHRESHTA જેવી કલ્યાણકારી યોજનાઓના અમલીકરણની સુવિધા આપે છે. આ પ્લેટફોર્મ સામાજિક સહાયકને પણ એકીકૃત કરે છે, જે AI-સંચાલિત ચેટબોટ છે જે 22 થી વધુ પ્રાદેશિક ભાષાઓમાં સહાય પૂરી પાડે છે, જે લાભાર્થીઓ માટે સરકારી સેવાઓને વધુ સુલભ અને અનુકૂળ બનાવે છે."
+      }
+    },
+    {
+      "id": "2026-11-28-6",
+      "date": "2026-11-28",
+      "qno": 6,
+      "answer": "A",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "Who has been appointed as the Secretary of the Central Vigilance Commission (CVC)?",
+        "options": {
+          "A": "Sandeep Sarkar",
+          "B": "Rajesh Kumar",
+          "C": "Sanjay Malhotra",
+          "D": "Anurag Jain"
+        },
+        "explanation": "Sandeep Sarkar, a 1995-batch Indian Defence Accounts Service (IDAS) officer, has been appointed as the Secretary of the Central Vigilance Commission (CVC). His appointment was approved by the Appointments Committee of the Cabinet (ACC). Before this appointment, he was serving as Additional Secretary and Financial Adviser in the Department of Agricultural Research and Education (DARE), under the Ministry of Agriculture and Farmers Welfare. In his new position, he will hold the rank and pay of Additional Secretary to the Government of India. The CVC is India's apex statutory vigilance institution responsible for promoting integrity and preventing corruption in Central Government organisations."
+      },
+      "hi": {
+        "question": "केंद्रीय सतर्कता आयोग (सीवीसी) के सचिव के रूप में किसे नियुक्त किया गया है?",
+        "options": {
+          "A": "संदीप सरकार",
+          "B": "राजेश कुमार",
+          "C": "संजय मल्होत्रा",
+          "D": "अनुराग जैन"
+        },
+        "explanation": "1995 बैच के भारतीय रक्षा लेखा सेवा (आईडीएएस) अधिकारी संदीप सरकार को केंद्रीय सतर्कता आयोग (सीवीसी) का सचिव नियुक्त किया गया है। उनकी नियुक्ति को कैबिनेट की नियुक्ति समिति (एसीसी) ने मंजूरी दे दी थी। इस नियुक्ति से पहले, वह कृषि और किसान कल्याण मंत्रालय के तहत कृषि अनुसंधान और शिक्षा विभाग (डीएआरई) में अतिरिक्त सचिव और वित्तीय सलाहकार के रूप में कार्यरत थे। अपने नए पद पर, वह भारत सरकार के अतिरिक्त सचिव का पद और वेतन संभालेंगे। सीवीसी भारत की सर्वोच्च वैधानिक सतर्कता संस्था है जो केंद्र सरकार के संगठनों में ईमानदारी को बढ़ावा देने और भ्रष्टाचार को रोकने के लिए जिम्मेदार है।"
+      },
+      "gu": {
+        "question": "સેન્ટ્રલ વિજિલન્સ કમિશન (CVC) ના સચિવ તરીકે કોની નિમણૂક કરવામાં આવી છે?",
+        "options": {
+          "A": "સંદીપ સરકાર",
+          "B": "રાજેશ કુમાર",
+          "C": "સંજય મલ્હોત્રા",
+          "D": "અનુરાગ જૈન"
+        },
+        "explanation": "1995 બેચના ભારતીય સંરક્ષણ એકાઉન્ટ્સ સર્વિસ (IDAS) અધિકારી સંદીપ સરકારને સેન્ટ્રલ વિજિલન્સ કમિશન (CVC)ના સચિવ તરીકે નિયુક્ત કરવામાં આવ્યા છે. તેમની નિમણૂકને કેબિનેટની નિમણૂક સમિતિ (ACC) દ્વારા મંજૂરી આપવામાં આવી હતી. આ નિમણૂક પહેલા, તેઓ કૃષિ અને ખેડૂત કલ્યાણ મંત્રાલય હેઠળના કૃષિ સંશોધન અને શિક્ષણ વિભાગ (DARE)માં અધિક સચિવ અને નાણાકીય સલાહકાર તરીકે સેવા આપતા હતા. તેમના નવા પદ પર, તેઓ ભારત સરકારના અધિક સચિવનો હોદ્દો અને પગાર સંભાળશે. CVC એ ભારતની સર્વોચ્ચ વૈધાનિક તકેદારી સંસ્થા છે જે અખંડિતતાને પ્રોત્સાહન આપવા અને કેન્દ્ર સરકારની સંસ્થાઓમાં ભ્રષ્ટાચારને રોકવા માટે જવાબદાર છે."
+      }
+    },
+    {
+      "id": "2026-11-28-7",
+      "date": "2026-11-28",
+      "qno": 7,
+      "answer": "C",
+      "category": "Sports",
+      "en": {
+        "question": "Who won the silver medal at the Natural Olympia 2026 bodybuilding championship held in Las Vegas, USA?",
+        "options": {
+          "A": "Sangram Chougule",
+          "B": "Amit Sharma",
+          "C": "Shodhan Rai",
+          "D": "Varinder Singh Ghuman"
+        },
+        "explanation": "Shodhan Rai, an Indian natural bodybuilder based in Bengaluru, secured a silver medal at the Natural Olympia 2026 held in Las Vegas, USA, in November 2026. He has represented India in 39 international competitions and is an inductee of the International Natural Bodybuilding Association (INBA) Hall of Fame. Rai has won a total of nine medals at the Natural Olympia, including three silver and six bronze medals. He also won two gold medals at the Iron Man World Natural Bodybuilding World Cup in November 2026. The Government of Karnataka honoured him with the prestigious Ekalavya Award for his sporting achievements."
+      },
+      "hi": {
+        "question": "अमेरिका के लास वेगास में आयोजित नेचुरल ओलंपिया 2026 बॉडीबिल्डिंग चैंपियनशिप में रजत पदक किसने जीता?",
+        "options": {
+          "A": "संग्राम चौगुले",
+          "B": "अमित शर्मा",
+          "C": "शोधन राय",
+          "D": "वरिंदर सिंह घुम्मन"
+        },
+        "explanation": "बेंगलुरु स्थित एक भारतीय नेचुरल बॉडीबिल्डर शोधन राय ने नवंबर 2026 में लास वेगास, अमेरिका में आयोजित नेचुरल ओलंपिया 2026 में रजत पदक हासिल किया। उन्होंने 39 अंतरराष्ट्रीय प्रतियोगिताओं में भारत का प्रतिनिधित्व किया है और इंटरनेशनल नेचुरल बॉडीबिल्डिंग एसोसिएशन (INBA) हॉल ऑफ फेम में शामिल हैं। राय ने नेचुरल ओलंपिया में कुल नौ पदक जीते हैं, जिनमें तीन रजत और छह कांस्य पदक शामिल हैं। उन्होंने नवंबर 2026 में आयरन मैन वर्ल्ड नेचुरल बॉडीबिल्डिंग वर्ल्ड कप में दो स्वर्ण पदक भी जीते। कर्नाटक सरकार ने उनकी खेल उपलब्धियों के लिए उन्हें प्रतिष्ठित एकलव्य पुरस्कार से सम्मानित किया।"
+      },
+      "gu": {
+        "question": "લાસ વેગાસ, યુએસએમાં યોજાયેલી નેચરલ ઓલિમ્પિયા 2026 બોડી બિલ્ડીંગ ચેમ્પિયનશીપમાં કોણે સિલ્વર મેડલ જીત્યો?",
+        "options": {
+          "A": "સંગ્રામ ચૌગુલે",
+          "B": "અમિત શર્મા",
+          "C": "શોધન રાય",
+          "D": "વરિન્દર સિંહ ખુમાણ"
+        },
+        "explanation": "બેંગલુરુમાં સ્થિત ભારતીય કુદરતી બોડીબિલ્ડર શોધન રાય, નવેમ્બર 2026માં યુએસએના લાસ વેગાસમાં આયોજિત નેચરલ ઓલિમ્પિયા 2026માં સિલ્વર મેડલ મેળવ્યો હતો. તેણે 39 આંતરરાષ્ટ્રીય સ્પર્ધાઓમાં ભારતનું પ્રતિનિધિત્વ કર્યું છે અને ઈન્ટરનેશનલ નેચરલ બોડીબિલ્ડિંગ એસોસિએશન (INBA) હોલ ઓફ ફેમમાં સામેલ છે. રાયે નેચરલ ઓલિમ્પિયામાં ત્રણ સિલ્વર અને છ બ્રોન્ઝ મેડલ સહિત કુલ નવ મેડલ જીત્યા છે. તેણે નવેમ્બર 2026માં આયર્ન મૅન વર્લ્ડ નેચરલ બૉડીબિલ્ડિંગ વર્લ્ડ કપમાં પણ બે ગોલ્ડ મેડલ જીત્યા હતા. કર્ણાટક સરકારે તેમની રમતગમતની સિદ્ધિઓ માટે તેમને પ્રતિષ્ઠિત એકલવ્ય પુરસ્કારથી સન્માનિત કર્યા હતા."
+      }
+    },
+    {
+      "id": "2026-11-28-8",
+      "date": "2026-11-28",
+      "qno": 8,
+      "answer": "B",
+      "category": "Business",
+      "en": {
+        "question": "Which company signed an MoU with the Automotive Research Association of India (ARAI) for strategic technical collaboration in the New Energy Vehicles (NEV) sector?",
+        "options": {
+          "A": "Tata Motors",
+          "B": "JSW Motors",
+          "C": "Mahindra & Mahindra",
+          "D": "Ashok Leyland"
+        },
+        "explanation": "JSW Motors signed a Memorandum of Understanding (MoU) with the Automotive Research Association of India (ARAI) on November 25, 2024, to strengthen technical collaboration in the New Energy Vehicles (NEV) sector. The partnership focuses on the joint design, validation and localisation of new energy vehicles suited to Indian operating conditions. Key areas of cooperation include Advanced Driver Assistance Systems (ADAS), battery system engineering, vehicle performance assessment and regulatory certification. ARAI, established in 1966 and headquartered in Pune, Maharashtra, is an autonomous body under the Ministry of Heavy Industries. JSW Motors is the passenger vehicle arm of the JSW Group."
+      },
+      "hi": {
+        "question": "किस कंपनी ने नई ऊर्जा वाहन (एनईवी) क्षेत्र में रणनीतिक तकनीकी सहयोग के लिए ऑटोमोटिव रिसर्च एसोसिएशन ऑफ इंडिया (एआरएआई) के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "options": {
+          "A": "टाटा मोटर्स",
+          "B": "जेएसडब्ल्यू मोटर्स",
+          "C": "महिंद्रा एंड महिंद्रा",
+          "D": "अशोक लीलैंड"
+        },
+        "explanation": "जेएसडब्ल्यू मोटर्स ने नई ऊर्जा वाहन (एनईवी) क्षेत्र में तकनीकी सहयोग को मजबूत करने के लिए 25 नवंबर, 2024 को ऑटोमोटिव रिसर्च एसोसिएशन ऑफ इंडिया (एआरएआई) के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। यह साझेदारी भारतीय परिचालन स्थितियों के अनुकूल नई ऊर्जा वाहनों के संयुक्त डिजाइन, सत्यापन और स्थानीयकरण पर केंद्रित है। सहयोग के प्रमुख क्षेत्रों में उन्नत ड्राइवर सहायता प्रणाली (एडीएएस), बैटरी सिस्टम इंजीनियरिंग, वाहन प्रदर्शन मूल्यांकन और नियामक प्रमाणन शामिल हैं। ARAI, 1966 में स्थापित और मुख्यालय पुणे, महाराष्ट्र में, भारी उद्योग मंत्रालय के तहत एक स्वायत्त निकाय है। JSW मोटर्स, JSW समूह की यात्री वाहन शाखा है।"
+      },
+      "gu": {
+        "question": "કઈ કંપનીએ ઓટોમોટિવ રિસર્ચ એસોસિએશન ઓફ ઈન્ડિયા (ARAI) સાથે ન્યૂ એનર્જી વ્હીકલ્સ (NEV) સેક્ટરમાં વ્યૂહાત્મક ટેકનિકલ સહયોગ માટે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
+        "options": {
+          "A": "ટાટા મોટર્સ",
+          "B": "JSW મોટર્સ",
+          "C": "મહિન્દ્રા એન્ડ મહિન્દ્રા",
+          "D": "અશોક લેલેન્ડ"
+        },
+        "explanation": "JSW મોટર્સે 25 નવેમ્બર, 2024ના રોજ ઓટોમોટિવ રિસર્ચ એસોસિએશન ઓફ ઈન્ડિયા (ARAI) સાથે ન્યૂ એનર્જી વ્હીકલ (NEV) ક્ષેત્રમાં ટેકનિકલ સહયોગને મજબૂત કરવા માટે એક સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. ભાગીદારી ભારતીય ઓપરેટિંગ પરિસ્થિતિઓને અનુરૂપ નવા ઊર્જા વાહનોની સંયુક્ત ડિઝાઇન, માન્યતા અને સ્થાનિકીકરણ પર ધ્યાન કેન્દ્રિત કરે છે. સહકારના મુખ્ય ક્ષેત્રોમાં એડવાન્સ્ડ ડ્રાઈવર આસિસ્ટન્સ સિસ્ટમ્સ (ADAS), બેટરી સિસ્ટમ એન્જિનિયરિંગ, વાહન પ્રદર્શન મૂલ્યાંકન અને નિયમનકારી પ્રમાણપત્રનો સમાવેશ થાય છે. ARAI, 1966 માં સ્થપાયેલ અને પુણે, મહારાષ્ટ્રમાં મુખ્ય મથક છે, તે ભારે ઉદ્યોગ મંત્રાલય હેઠળની એક સ્વાયત્ત સંસ્થા છે. JSW મોટર્સ એ JSW ગ્રુપની પેસેન્જર વાહન શાખા છે."
+      }
+    },
+    {
+      "id": "2026-11-28-9",
+      "date": "2026-11-28",
+      "qno": 9,
+      "answer": "C",
+      "category": "International",
+      "en": {
+        "question": "Which country approved the Decreto Scuola education reform banning face-covering garments such as burqas and niqabs in schools?",
+        "options": {
+          "A": "France",
+          "B": "Belgium",
+          "C": "Italy",
+          "D": "Denmark"
+        },
+        "explanation": "Italy approved the Decreto Scuola education reform in 2026 under Prime Minister Giorgia Meloni’s government. The reform includes a ban on face-covering garments, such as burqas and niqabs, during school activities. It also introduces a 30% cap on international students in first-year classes from the 2027–28 academic year, with certain exceptions for students proficient in Italian or those who attended Italian schools. Additionally, the law allows parents of international students to attend Italian language classes to support their children's educational integration. The Senate approved the reform in November 2026."
+      },
+      "hi": {
+        "question": "किस देश ने स्कूलों में बुर्का और नकाब जैसे चेहरा ढकने वाले कपड़ों पर प्रतिबंध लगाने वाले डिक्रेटो स्कुओला शिक्षा सुधार को मंजूरी दे दी?",
+        "options": {
+          "A": "फ़्रांस",
+          "B": "बेल्जियम",
+          "C": "इटली",
+          "D": "डेनमार्क"
+        },
+        "explanation": "इटली ने प्रधान मंत्री जियोर्जिया मेलोनी की सरकार के तहत 2026 में डिक्रेटो स्कुओला शिक्षा सुधार को मंजूरी दी। सुधार में स्कूल की गतिविधियों के दौरान बुर्का और नकाब जैसे चेहरा ढकने वाले कपड़ों पर प्रतिबंध शामिल है। यह 2027-28 शैक्षणिक वर्ष से प्रथम वर्ष की कक्षाओं में अंतरराष्ट्रीय छात्रों पर 30% की सीमा भी पेश करता है, जिसमें इतालवी में कुशल छात्रों या इतालवी स्कूलों में पढ़ने वाले छात्रों के लिए कुछ अपवाद हैं। इसके अतिरिक्त, कानून अंतरराष्ट्रीय छात्रों के माता-पिता को अपने बच्चों के शैक्षिक एकीकरण का समर्थन करने के लिए इतालवी भाषा कक्षाओं में भाग लेने की अनुमति देता है। सीनेट ने नवंबर 2026 में सुधार को मंजूरी दे दी।"
+      },
+      "gu": {
+        "question": "કયા દેશે શાળાઓમાં બુરખા અને નિકાબ જેવા ચહેરા ઢાંકતા વસ્ત્રો પર પ્રતિબંધ મૂકતા ડેક્રેટો સ્કુલા શિક્ષણ સુધારાને મંજૂરી આપી?",
+        "options": {
+          "A": "ફ્રાન્સ",
+          "B": "બેલ્જિયમ",
+          "C": "ઇટાલી",
+          "D": "ડેનમાર્ક"
+        },
+        "explanation": "ઇટાલીએ વડા પ્રધાન જ્યોર્જિયા મેલોનીની સરકાર હેઠળ 2026 માં ડેક્રેટો સ્કુલા શિક્ષણ સુધારણાને મંજૂરી આપી હતી. આ સુધારામાં શાળાની પ્રવૃત્તિઓ દરમિયાન ચહેરો ઢાંકતા વસ્ત્રો, જેમ કે બુરખા અને નિકાબ પર પ્રતિબંધનો સમાવેશ થાય છે. તે 2027-28 શૈક્ષણિક વર્ષથી પ્રથમ-વર્ષના વર્ગોમાં આંતરરાષ્ટ્રીય વિદ્યાર્થીઓ પર 30% કેપ પણ રજૂ કરે છે, જેમાં ઇટાલિયન ભાષામાં નિપુણ વિદ્યાર્થીઓ અથવા ઇટાલિયન શાળાઓમાં ભણેલા વિદ્યાર્થીઓ માટે અમુક અપવાદો સાથે. વધુમાં, કાયદો આંતરરાષ્ટ્રીય વિદ્યાર્થીઓના માતા-પિતાને તેમના બાળકોના શૈક્ષણિક એકીકરણને સમર્થન આપવા માટે ઇટાલિયન ભાષાના વર્ગોમાં હાજરી આપવા માટે પરવાનગી આપે છે. સેનેટે નવેમ્બર 2026માં સુધારાને મંજૂરી આપી હતી."
+      }
+    },
+    {
+      "id": "2026-11-28-10",
+      "date": "2026-11-28",
+      "qno": 10,
+      "answer": "B",
+      "category": "International",
+      "en": {
+        "question": "With which country has India approved an MoU to strengthen cooperation in the Aviation Maintenance, Repair and Overhaul (MRO) sector?",
+        "options": {
+          "A": "Japan",
+          "B": "Singapore",
+          "C": "Malaysia",
+          "D": "Australia"
+        },
+        "explanation": "India has approved a Memorandum of Understanding (MoU) with Singapore to strengthen cooperation in the Aviation Maintenance, Repair and Overhaul (MRO) sector. The Union Cabinet approved this agreement in November 2026, under the leadership of the Ministry of Civil Aviation. The partnership focuses on developing Aircraft Maintenance Engineer (AME) training, sharing technical expertise, establishing internship and exchange programmes, and promoting industry partnerships. Singapore is recognised as a global hub for aviation maintenance and engineering services. This collaboration aims to strengthen India's domestic MRO infrastructure, reduce dependence on overseas maintenance services and support the Atmanirbhar Bharat initiative."
+      },
+      "hi": {
+        "question": "भारत ने विमानन रखरखाव, मरम्मत और ओवरहाल (एमआरओ) क्षेत्र में सहयोग को मजबूत करने के लिए किस देश के साथ एक समझौता ज्ञापन को मंजूरी दी है?",
+        "options": {
+          "A": "जापान",
+          "B": "सिंगापुर",
+          "C": "मलेशिया",
+          "D": "ऑस्ट्रेलिया"
+        },
+        "explanation": "भारत ने विमानन रखरखाव, मरम्मत और ओवरहाल (एमआरओ) क्षेत्र में सहयोग को मजबूत करने के लिए सिंगापुर के साथ एक समझौता ज्ञापन (एमओयू) को मंजूरी दे दी है। नागरिक उड्डयन मंत्रालय के नेतृत्व में केंद्रीय मंत्रिमंडल ने नवंबर 2026 में इस समझौते को मंजूरी दी थी। साझेदारी विमान रखरखाव इंजीनियर (एएमई) प्रशिक्षण विकसित करने, तकनीकी विशेषज्ञता साझा करने, इंटर्नशिप और विनिमय कार्यक्रम स्थापित करने और उद्योग साझेदारी को बढ़ावा देने पर केंद्रित है। सिंगापुर को विमानन रखरखाव और इंजीनियरिंग सेवाओं के लिए एक वैश्विक केंद्र के रूप में मान्यता प्राप्त है। इस सहयोग का उद्देश्य भारत के घरेलू एमआरओ बुनियादी ढांचे को मजबूत करना, विदेशी रखरखाव सेवाओं पर निर्भरता कम करना और आत्मनिर्भर भारत पहल का समर्थन करना है।"
+      },
+      "gu": {
+        "question": "ઉડ્ડયન જાળવણી, સમારકામ અને ઓવરહોલ (MRO) ક્ષેત્રમાં સહકારને મજબૂત કરવા માટે ભારતે કયા દેશ સાથે એમઓયુને મંજૂરી આપી છે?",
+        "options": {
+          "A": "જાપાન",
+          "B": "સિંગાપોર",
+          "C": "મલેશિયા",
+          "D": "ઓસ્ટ્રેલિયા"
+        },
+        "explanation": "ભારતે ઉડ્ડયન જાળવણી, સમારકામ અને ઓવરહોલ (MRO) ક્ષેત્રમાં સહયોગને મજબૂત કરવા માટે સિંગાપોર સાથે સમજૂતી કરાર (એમઓયુ)ને મંજૂરી આપી છે. કેન્દ્રીય કેબિનેટે નાગરિક ઉડ્ડયન મંત્રાલયના નેતૃત્વ હેઠળ નવેમ્બર 2026માં આ કરારને મંજૂરી આપી હતી. ભાગીદારી એરક્રાફ્ટ મેન્ટેનન્સ એન્જિનિયર (AME) તાલીમ વિકસાવવા, તકનીકી કુશળતા વહેંચવા, ઇન્ટર્નશિપ અને વિનિમય કાર્યક્રમો સ્થાપિત કરવા અને ઉદ્યોગ ભાગીદારીને પ્રોત્સાહન આપવા પર ધ્યાન કેન્દ્રિત કરે છે. સિંગાપોરને ઉડ્ડયન જાળવણી અને એન્જિનિયરિંગ સેવાઓ માટે વૈશ્વિક હબ તરીકે ઓળખવામાં આવે છે. આ સહયોગનો ઉદ્દેશ્ય ભારતના સ્થાનિક MRO ઈન્ફ્રાસ્ટ્રક્ચરને મજબૂત કરવાનો, વિદેશી જાળવણી સેવાઓ પર નિર્ભરતા ઘટાડવા અને આત્મનિર્ભર ભારત પહેલને સમર્થન આપવાનો છે."
+      }
+    },
+    {
+      "id": "2026-11-22-1",
+      "date": "2026-11-22",
+      "qno": 1,
       "answer": "C",
       "category": "Agriculture",
       "en": {
@@ -70987,9 +71433,120 @@
       }
     },
     {
-      "id": "2026-11-22-6",
+      "id": "2026-11-22-2",
       "date": "2026-11-22",
-      "qno": 6,
+      "qno": 2,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "Which organisation signed a Memorandum of Understanding with Central Sanskrit University to provide structured Yoga learning and certification for Agniveervayu personnel?",
+        "options": {
+          "A": "Indian Army",
+          "B": "Indian Air Force",
+          "C": "Indian Navy",
+          "D": "Indian Coast Guard"
+        },
+        "explanation": "The Indian Air Force (IAF) signed a Memorandum of Understanding (MoU) with Central Sanskrit University on November 19, 2026, to provide structured Yoga learning and formal certification opportunities for Agniveervayu personnel. The agreement aims to promote capacity building and skill enhancement through collaboration with higher education institutions. The MoU was signed at Air Headquarters in New Delhi. The IAF was established on October 8, 1932, and is headquartered in New Delhi. The President of India serves as the Supreme Commander of the Indian Air Force."
+      },
+      "hi": {
+        "question": "अग्निवीरवायु कर्मियों के लिए संरचित योग शिक्षा और प्रमाणन प्रदान करने के लिए किस संगठन ने केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "options": {
+          "A": "भारतीय सेना",
+          "B": "भारतीय वायु सेना",
+          "C": "भारतीय नौसेना",
+          "D": "भारतीय तट रक्षक"
+        },
+        "explanation": "भारतीय वायु सेना (आईएएफ) ने अग्निवीरवायु कर्मियों के लिए संरचित योग सीखने और औपचारिक प्रमाणन अवसर प्रदान करने के लिए 19 नवंबर, 2026 को केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। समझौते का उद्देश्य उच्च शिक्षा संस्थानों के साथ सहयोग के माध्यम से क्षमता निर्माण और कौशल वृद्धि को बढ़ावा देना है। नई दिल्ली में वायु सेना मुख्यालय में समझौता ज्ञापन पर हस्ताक्षर किए गए। IAF की स्थापना 8 अक्टूबर, 1932 को हुई थी और इसका मुख्यालय नई दिल्ली में है। भारत के राष्ट्रपति भारतीय वायु सेना के सर्वोच्च कमांडर के रूप में कार्य करते हैं।"
+      },
+      "gu": {
+        "question": "અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શિક્ષણ અને પ્રમાણપત્ર પ્રદાન કરવા માટે કઈ સંસ્થાએ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે સમજૂતી કરાર પર હસ્તાક્ષર કર્યા?",
+        "options": {
+          "A": "ભારતીય સેના",
+          "B": "ભારતીય વાયુસેના",
+          "C": "ભારતીય નૌકાદળ",
+          "D": "ભારતીય કોસ્ટ ગાર્ડ"
+        },
+        "explanation": "ભારતીય વાયુસેના (IAF) એ 19 નવેમ્બર, 2026 ના રોજ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શીખવાની અને ઔપચારિક પ્રમાણપત્રની તકો પૂરી પાડવા માટે એક સમજૂતી કરાર (એમઓયુ) પર હસ્તાક્ષર કર્યા. કરારનો હેતુ ઉચ્ચ શિક્ષણ સંસ્થાઓ સાથે સહયોગ દ્વારા ક્ષમતા નિર્માણ અને કૌશલ્ય વૃદ્ધિને પ્રોત્સાહન આપવાનો છે. નવી દિલ્હીમાં એર હેડક્વાર્ટર ખાતે એમઓયુ પર હસ્તાક્ષર કરવામાં આવ્યા હતા. IAF ની સ્થાપના 8 ઓક્ટોબર, 1932ના રોજ કરવામાં આવી હતી અને તેનું મુખ્ય મથક નવી દિલ્હીમાં છે. ભારતના રાષ્ટ્રપતિ ભારતીય વાયુસેનાના સર્વોચ્ચ કમાન્ડર તરીકે સેવા આપે છે."
+      }
+    },
+    {
+      "id": "2026-11-22-3",
+      "date": "2026-11-22",
+      "qno": 3,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "Which state signed Shareholders' Agreements worth ₹1,011 crore for the transformation of four Industrial Training Institute (ITI) clusters under the PM-SETU scheme?",
+        "options": {
+          "A": "Telangana",
+          "B": "Andhra Pradesh",
+          "C": "Karnataka",
+          "D": "Maharashtra"
+        },
+        "explanation": "Telangana signed Shareholders' Agreements (SHAs) worth ₹1,011 crore for the transformation of four Industrial Training Institute (ITI) clusters under the PM-SETU scheme. The Ministry of Skill Development and Entrepreneurship (MSDE) signed these agreements with industry partners on November 19, 2026. The four clusters are Old City, Sangareddy, Medchal and Patancheru. The initiative aims to modernise ITI infrastructure, upgrade laboratories with industry-relevant equipment and improve vocational training. It also focuses on aligning training curricula with industry requirements to enhance employment opportunities and strengthen skill development in the state."
+      },
+      "hi": {
+        "question": "किस राज्य ने PM-SETU योजना के तहत चार औद्योगिक प्रशिक्षण संस्थान (ITI) समूहों के परिवर्तन के लिए ₹1,011 करोड़ के शेयरधारक समझौतों पर हस्ताक्षर किए?",
+        "options": {
+          "A": "तेलंगाना",
+          "B": "आंध्र प्रदेश",
+          "C": "कर्नाटक",
+          "D": "महाराष्ट्र"
+        },
+        "explanation": "तेलंगाना ने PM-SETU योजना के तहत चार औद्योगिक प्रशिक्षण संस्थान (ITI) समूहों के परिवर्तन के लिए ₹1,011 करोड़ के शेयरधारक समझौतों (SHAs) पर हस्ताक्षर किए। कौशल विकास और उद्यमिता मंत्रालय (एमएसडीई) ने 19 नवंबर, 2026 को उद्योग भागीदारों के साथ इन समझौतों पर हस्ताक्षर किए। चार क्लस्टर ओल्ड सिटी, संगारेड्डी, मेडचल और पाटनचेरु हैं। इस पहल का उद्देश्य आईटीआई बुनियादी ढांचे का आधुनिकीकरण करना, उद्योग-प्रासंगिक उपकरणों के साथ प्रयोगशालाओं को उन्नत करना और व्यावसायिक प्रशिक्षण में सुधार करना है। यह राज्य में रोजगार के अवसरों को बढ़ाने और कौशल विकास को मजबूत करने के लिए उद्योग की आवश्यकताओं के साथ प्रशिक्षण पाठ्यक्रम को संरेखित करने पर भी ध्यान केंद्रित करता है।"
+      },
+      "gu": {
+        "question": "કયા રાજ્યે PM-SETU યોજના હેઠળ ચાર ઔદ્યોગિક તાલીમ સંસ્થા (ITI) ક્લસ્ટરના પરિવર્તન માટે ₹1,011 કરોડના શેરધારકોના કરાર પર હસ્તાક્ષર કર્યા?",
+        "options": {
+          "A": "તેલંગાણા",
+          "B": "આંધ્ર પ્રદેશ",
+          "C": "કર્ણાટક",
+          "D": "મહારાષ્ટ્ર"
+        },
+        "explanation": "તેલંગાણાએ PM-SETU યોજના હેઠળ ચાર ઔદ્યોગિક તાલીમ સંસ્થા (ITI) ક્લસ્ટરના પરિવર્તન માટે ₹1,011 કરોડના શેરધારકોના કરારો (SHAs) પર હસ્તાક્ષર કર્યા. કૌશલ્ય વિકાસ અને સાહસિકતા મંત્રાલય (MSDE) એ 19 નવેમ્બર, 2026 ના રોજ ઉદ્યોગ ભાગીદારો સાથે આ કરારો પર હસ્તાક્ષર કર્યા હતા. ચાર ક્લસ્ટર ઓલ્ડ સિટી, સંગારેડ્ડી, મેડચલ અને પટંચેરુ છે. પહેલનો ઉદ્દેશ ITI ઈન્ફ્રાસ્ટ્રક્ચરને આધુનિક બનાવવા, ઉદ્યોગ-સંબંધિત સાધનો સાથે પ્રયોગશાળાઓને અપગ્રેડ કરવાનો અને વ્યાવસાયિક તાલીમમાં સુધારો કરવાનો છે. તે રાજ્યમાં રોજગારીની તકો વધારવા અને કૌશલ્ય વિકાસને મજબૂત કરવા ઉદ્યોગની જરૂરિયાતો સાથે તાલીમ અભ્યાસક્રમને સંરેખિત કરવા પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-11-22-4",
+      "date": "2026-11-22",
+      "qno": 4,
+      "answer": "B",
+      "category": "Education",
+      "en": {
+        "question": "Which Indian institution emerged as the highest-ranked Indian university in the QS World University Rankings: Sustainability 2027?",
+        "options": {
+          "A": "IIT Bombay",
+          "B": "IIT Delhi",
+          "C": "IIT Kharagpur",
+          "D": "University of Delhi"
+        },
+        "explanation": "IIT Delhi emerged as the highest-ranked Indian institution in the QS World University Rankings: Sustainability 2027, securing the 194th position globally. It improved its ranking by 11 places compared to the previous year. IIT Kharagpur secured the second position among Indian institutions at 224th, followed by the University of Delhi at 237th. The global rankings were released on November 17, 2026. Lund University of Sweden retained the first position worldwide, followed by ETH Zurich and the University of Toronto. The rankings assess universities based on environmental sustainability and social impact indicators, including equality, employability and sustainable research."
+      },
+      "hi": {
+        "question": "QS वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में कौन सा भारतीय संस्थान सर्वोच्च रैंक वाले भारतीय विश्वविद्यालय के रूप में उभरा?",
+        "options": {
+          "A": "आईआईटी बॉम्बे",
+          "B": "आईआईटी दिल्ली",
+          "C": "आईआईटी खड़गपुर",
+          "D": "दिल्ली विश्वविद्यालय"
+        },
+        "explanation": "क्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में आईआईटी दिल्ली सर्वोच्च रैंक वाले भारतीय संस्थान के रूप में उभरा, जिसने विश्व स्तर पर 194वां स्थान हासिल किया। पिछले वर्ष की तुलना में इसने अपनी रैंकिंग में 11 स्थानों का सुधार किया। भारतीय संस्थानों में आईआईटी खड़गपुर ने 224वें स्थान पर दूसरा स्थान हासिल किया, उसके बाद दिल्ली विश्वविद्यालय 237वें स्थान पर रहा। वैश्विक रैंकिंग 17 नवंबर, 2026 को जारी की गई थी। स्वीडन के लुंड विश्वविद्यालय ने दुनिया भर में पहला स्थान बरकरार रखा, उसके बाद ईटीएच ज्यूरिख और टोरंटो विश्वविद्यालय का स्थान रहा। रैंकिंग समानता, रोजगार योग्यता और टिकाऊ अनुसंधान सहित पर्यावरणीय स्थिरता और सामाजिक प्रभाव संकेतकों के आधार पर विश्वविद्यालयों का मूल्यांकन करती है।"
+      },
+      "gu": {
+        "question": "ક્યૂએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં કઈ ભારતીય સંસ્થા સૌથી વધુ ક્રમાંક ધરાવતી ભારતીય યુનિવર્સિટી તરીકે ઉભરી આવી?",
+        "options": {
+          "A": "IIT બોમ્બે",
+          "B": "આઈઆઈટી દિલ્હી",
+          "C": "IIT ખડગપુર",
+          "D": "દિલ્હી યુનિવર્સિટી"
+        },
+        "explanation": "IIT દિલ્હી ક્યુએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં સર્વોચ્ચ ક્રમાંક ધરાવતી ભારતીય સંસ્થા તરીકે ઉભરી, વૈશ્વિક સ્તરે 194મું સ્થાન મેળવ્યું. તેણે પાછલા વર્ષની સરખામણીમાં તેની રેન્કિંગમાં 11 સ્થાનનો સુધારો કર્યો છે. IIT ખડગપુરે ભારતીય સંસ્થાઓમાં 224મું સ્થાન મેળવ્યું છે, ત્યારબાદ દિલ્હી યુનિવર્સિટી 237માં સ્થાને છે. વૈશ્વિક રેન્કિંગ 17 નવેમ્બર, 2026 ના રોજ બહાર પાડવામાં આવ્યું હતું. સ્વીડનની લંડ યુનિવર્સિટીએ વિશ્વભરમાં પ્રથમ સ્થાન જાળવી રાખ્યું છે, ત્યારબાદ ETH ઝ્યુરિચ અને યુનિવર્સિટી ઓફ ટોરોન્ટો છે. રેન્કિંગમાં સમાનતા, રોજગારી અને ટકાઉ સંશોધન સહિત પર્યાવરણીય સ્થિરતા અને સામાજિક અસર સૂચકાંકોના આધારે યુનિવર્સિટીઓનું મૂલ્યાંકન કરવામાં આવે છે."
+      }
+    },
+    {
+      "id": "2026-11-22-5",
+      "date": "2026-11-22",
+      "qno": 5,
       "answer": "D",
       "category": "Defence",
       "en": {
@@ -71024,40 +71581,77 @@
       }
     },
     {
+      "id": "2026-11-22-6",
+      "date": "2026-11-22",
+      "qno": 6,
+      "answer": "A",
+      "category": "Sports",
+      "en": {
+        "question": "Who was elected to the International Shooting Sport Federation (ISSF) Athletes Committee for the 2026–2030 term?",
+        "options": {
+          "A": "Manu Bhaker",
+          "B": "Sift Kaur Samra",
+          "C": "Anjum Moudgil",
+          "D": "Elavenil Valarivan"
+        },
+        "explanation": "Manu Bhaker, India's double Olympic medallist in shooting, was elected to the International Shooting Sport Federation (ISSF) Athletes Committee for the 2026–2030 term. Her four-year appointment provides her with an opportunity to represent athletes in global shooting sports administration. Her priorities include retaining the men's 25m Rapid Fire Pistol event in the Olympic programme, increasing prize money at ISSF World Cups and introducing clearer competition rules. She will also advocate stronger support for emerging shooters worldwide. Manu Bhaker created history at the Paris 2024 Olympics by becoming the first Indian athlete in the post-independence era to win two medals in a single Olympic edition."
+      },
+      "hi": {
+        "question": "2026-2030 कार्यकाल के लिए अंतर्राष्ट्रीय शूटिंग स्पोर्ट फेडरेशन (आईएसएसएफ) एथलीट समिति के लिए किसे चुना गया?",
+        "options": {
+          "A": "मनु भाकर",
+          "B": "सिफ्त कौर समरा",
+          "C": "अंजुम मौदगिल",
+          "D": "एलावेनिल वलारिवान"
+        },
+        "explanation": "मनु भाकर, भारत's double Olympic medallist में shooting, था elected को  अंतर्राष्ट्रीय Shooting Sport Federation (ISSF) Athletes Committee के लिए  2026–2030 term. Her four-साल appointment provides her के साथ एक opportunity को represent athletes में वैश्विक shooting sports administration. Her priorities include retaining  men's 25 मीटर रैपिड फायर पिस्टल स्पर्धा ओलंपिक कार्यक्रम में, ISSF विश्व कप में पुरस्कार राशि में वृद्धि और स्पष्ट प्रतियोगिता नियमों की शुरुआत। वह दुनिया भर में उभरते निशानेबाजों के लिए मजबूत समर्थन की भी वकालत करेंगी। मनु भाकर ने पेरिस 2024 ओलंपिक में एक ही ओलंपिक संस्करण में दो पदक जीतने वाले स्वतंत्रता के बाद के पहले भारतीय एथलीट बनकर इतिहास रच दिया।"
+      },
+      "gu": {
+        "question": "2026-2030 ટર્મ માટે ઇન્ટરનેશનલ શૂટિંગ સ્પોર્ટ ફેડરેશન (ISSF) એથ્લેટ્સ કમિટીમાં કોણ ચૂંટાયા?",
+        "options": {
+          "A": "મનુ ભાકર",
+          "B": "કૌર સમરાને ચાળીને",
+          "C": "અંજુમ મુદગીલ",
+          "D": "ઈલાવેનિલ વાલારિવાન"
+        },
+        "explanation": "મનુ ભાકર, ભારત's double Olympic medallist માં shooting, હતું elected ને  આંતરરાષ્ટ્રીય Shooting Sport Federation (ISSF) Athletes Committee માટે  2026–2030 term. Her four-વર્ષ appointment provides her સાથે એક opportunity ને represent athletes માં વૈશ્વિક shooting sports administration. Her priorities include retaining  men'ની 25મી રેપિડ ફાયર પિસ્તોલ સ્પર્ધા ઓલિમ્પિક કાર્યક્રમમાં, ISSF વર્લ્ડ કપમાં ઈનામી રકમમાં વધારો અને સ્પર્ધાના સ્પષ્ટ નિયમો રજૂ કર્યા. તે વિશ્વભરમાં ઉભરતા શૂટર્સ માટે મજબૂત સમર્થનની પણ હિમાયત કરશે. મનુ ભાકરે પેરિસ 2024 ઓલિમ્પિકમાં એક જ ઓલિમ્પિક એડિશનમાં બે મેડલ જીતનાર સ્વતંત્રતા પછીના યુગમાં પ્રથમ ભારતીય એથ્લેટ બનીને ઈતિહાસ રચ્યો હતો."
+      }
+    },
+    {
       "id": "2026-11-22-7",
       "date": "2026-11-22",
       "qno": 7,
-      "answer": "B",
-      "category": "Education",
+      "answer": "C",
+      "category": "Sports",
       "en": {
-        "question": "Which Indian institution emerged as the highest-ranked Indian university in the QS World University Rankings: Sustainability 2027?",
+        "question": "Which Indian organisation became the first to win the World Sailing 11th Hour Racing Impact Award in 2026?",
         "options": {
-          "A": "IIT Bombay",
-          "B": "IIT Delhi",
-          "C": "IIT Kharagpur",
-          "D": "University of Delhi"
+          "A": "Indian Sailing Federation",
+          "B": "Royal Madras Yacht Club",
+          "C": "Yacht Club of Hyderabad",
+          "D": "Mumbai Yacht Club"
         },
-        "explanation": "IIT Delhi emerged as the highest-ranked Indian institution in the QS World University Rankings: Sustainability 2027, securing the 194th position globally. It improved its ranking by 11 places compared to the previous year. IIT Kharagpur secured the second position among Indian institutions at 224th, followed by the University of Delhi at 237th. The global rankings were released on November 17, 2026. Lund University of Sweden retained the first position worldwide, followed by ETH Zurich and the University of Toronto. The rankings assess universities based on environmental sustainability and social impact indicators, including equality, employability and sustainable research."
+        "explanation": "Yacht Club of Hyderabad (YCH) became the first Indian organisation to receive the prestigious World Sailing 11th Hour Racing Impact Award on November 18, 2026, in Qingdao, China. The award recognizes initiatives that contribute to World Sailing's Sustainability Agenda 2030. The club's flagship programme, Project Naavika, focuses on training girls from marginalised backgrounds and preparing them for international competitions such as the Asian Games and World Championships. Founded in 2009 by Suheim Sheikh, the club has also helped 32 sailors join the Indian Navy and Indian Army. It has won 332 national medals and 29 international medals."
       },
       "hi": {
-        "question": "QS वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में कौन सा भारतीय संस्थान सर्वोच्च रैंक वाले भारतीय विश्वविद्यालय के रूप में उभरा?",
+        "question": "कौन सा भारतीय संगठन 2026 में वर्ल्ड सेलिंग 11वें आवर रेसिंग इम्पैक्ट अवार्ड जीतने वाला पहला संगठन बना?",
         "options": {
-          "A": "आईआईटी बॉम्बे",
-          "B": "आईआईटी दिल्ली",
-          "C": "आईआईटी खड़गपुर",
-          "D": "दिल्ली विश्वविद्यालय"
+          "A": "भारतीय नौकायन संघ",
+          "B": "रॉयल मद्रास यॉट क्लब",
+          "C": "हैदराबाद का यॉट क्लब",
+          "D": "मुंबई यॉट क्लब"
         },
-        "explanation": "क्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में आईआईटी दिल्ली सर्वोच्च रैंक वाले भारतीय संस्थान के रूप में उभरा, जिसने विश्व स्तर पर 194वां स्थान हासिल किया। पिछले वर्ष की तुलना में इसने अपनी रैंकिंग में 11 स्थानों का सुधार किया। भारतीय संस्थानों में आईआईटी खड़गपुर ने 224वें स्थान पर दूसरा स्थान हासिल किया, उसके बाद दिल्ली विश्वविद्यालय 237वें स्थान पर रहा। वैश्विक रैंकिंग 17 नवंबर, 2026 को जारी की गई थी। स्वीडन के लुंड विश्वविद्यालय ने दुनिया भर में पहला स्थान बरकरार रखा, उसके बाद ईटीएच ज्यूरिख और टोरंटो विश्वविद्यालय का स्थान रहा। रैंकिंग समानता, रोजगार योग्यता और टिकाऊ अनुसंधान सहित पर्यावरणीय स्थिरता और सामाजिक प्रभाव संकेतकों के आधार पर विश्वविद्यालयों का मूल्यांकन करती है।"
+        "explanation": "यॉट क्लब ऑफ हैदराबाद (YCH) 18 नवंबर, 2026 को क़िंगदाओ, चीन में प्रतिष्ठित वर्ल्ड सेलिंग 11वें ऑवर रेसिंग इम्पैक्ट अवार्ड प्राप्त करने वाला पहला भारतीय संगठन बन गया। यह पुरस्कार उन पहलों को मान्यता देता है जो वर्ल्ड सेलिंग's Sustainability Agenda 2030.  club' के प्रमुख कार्यक्रम, प्रोजेक्ट नाविका में योगदान करते हैं, जो हाशिए की पृष्ठभूमि से लड़कियों को प्रशिक्षण देने और उन्हें एशियाई खेलों और विश्व चैंपियनशिप जैसी अंतरराष्ट्रीय प्रतियोगिताओं के लिए तैयार करने पर केंद्रित है। 2009 में सुहेम शेख द्वारा स्थापित, क्लब ने 32 नाविकों को भारतीय नौसेना और भारतीय सेना में शामिल होने में भी मदद की है। इसने 332 राष्ट्रीय पदक और 29 अंतर्राष्ट्रीय पदक जीते हैं।"
       },
       "gu": {
-        "question": "ક્યૂએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં કઈ ભારતીય સંસ્થા સૌથી વધુ ક્રમાંક ધરાવતી ભારતીય યુનિવર્સિટી તરીકે ઉભરી આવી?",
+        "question": "કઈ ભારતીય સંસ્થા 2026 માં વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ જીતનાર પ્રથમ બની હતી?",
         "options": {
-          "A": "IIT બોમ્બે",
-          "B": "આઈઆઈટી દિલ્હી",
-          "C": "IIT ખડગપુર",
-          "D": "દિલ્હી યુનિવર્સિટી"
+          "A": "ભારતીય સેલિંગ ફેડરેશન",
+          "B": "રોયલ મદ્રાસ યાટ ક્લબ",
+          "C": "હૈદરાબાદની યાટ ક્લબ",
+          "D": "મુંબઈ યાટ ક્લબ"
         },
-        "explanation": "IIT દિલ્હી ક્યુએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં સર્વોચ્ચ ક્રમાંક ધરાવતી ભારતીય સંસ્થા તરીકે ઉભરી, વૈશ્વિક સ્તરે 194મું સ્થાન મેળવ્યું. તેણે પાછલા વર્ષની સરખામણીમાં તેની રેન્કિંગમાં 11 સ્થાનનો સુધારો કર્યો છે. IIT ખડગપુરે ભારતીય સંસ્થાઓમાં 224મું સ્થાન મેળવ્યું છે, ત્યારબાદ દિલ્હી યુનિવર્સિટી 237માં સ્થાને છે. વૈશ્વિક રેન્કિંગ 17 નવેમ્બર, 2026 ના રોજ બહાર પાડવામાં આવ્યું હતું. સ્વીડનની લંડ યુનિવર્સિટીએ વિશ્વભરમાં પ્રથમ સ્થાન જાળવી રાખ્યું છે, ત્યારબાદ ETH ઝ્યુરિચ અને યુનિવર્સિટી ઓફ ટોરોન્ટો છે. રેન્કિંગમાં સમાનતા, રોજગારી અને ટકાઉ સંશોધન સહિત પર્યાવરણીય સ્થિરતા અને સામાજિક અસર સૂચકાંકોના આધારે યુનિવર્સિટીઓનું મૂલ્યાંકન કરવામાં આવે છે."
+        "explanation": "યાટ ક્લબ ઓફ હૈદરાબાદ (YCH) 18 નવેમ્બર, 2026ના રોજ ચીનના કિંગદાઓ ખાતે પ્રતિષ્ઠિત વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ મેળવનાર પ્રથમ ભારતીય સંસ્થા બની. આ એવોર્ડ વર્લ્ડ સેઇલિંગ's Sustainability Agenda 2030.  club' ના ફ્લેગશિપ પ્રોગ્રામ પ્રોજેક્ટ નાવિકામાં યોગદાન આપતી પહેલોને માન્યતા આપે છે, જે હાંસિયામાં ધકેલાઈ ગયેલી પશ્ચાદભૂની છોકરીઓને તાલીમ આપવા અને તેમને એશિયન ગેમ્સ અને વર્લ્ડ ચેમ્પિયનશિપ જેવી આંતરરાષ્ટ્રીય સ્પર્ધાઓ માટે તૈયાર કરવા પર ધ્યાન કેન્દ્રિત કરે છે. સુહેમ શેખ દ્વારા 2009 માં સ્થપાયેલ, ક્લબએ 32 ખલાસીઓને ભારતીય નૌકાદળ અને ભારતીય સેનામાં જોડાવામાં પણ મદદ કરી છે. તેણે 332 રાષ્ટ્રીય મેડલ અને 29 આંતરરાષ્ટ્રીય મેડલ જીત્યા છે."
       }
     }
   ]
