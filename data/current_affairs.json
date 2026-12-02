@@ -1,5 +1,7 @@
 {
   "dates": [
+    "2026-12-01",
+    "2026-11-30",
     "2026-11-29",
     "2026-11-28",
     "2026-11-27",
@@ -71174,6 +71176,746 @@
       }
     },
     {
+      "id": "2026-12-01-1",
+      "date": "2026-12-01",
+      "qno": 1,
+      "answer": "B",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "Which organisation's pavilion won the Bronze Medal for Excellence in Display at the 45th India International Trade Fair (IITF) 2026?",
+        "options": {
+          "A": "ESIC",
+          "B": "EPFO",
+          "C": "LIC",
+          "D": "NPS"
+        },
+        "explanation": "The Employees' Provident Fund Organisation (EPFO) pavilion received the Bronze Medal for Excellence in Display under the Public Communication and Outreach category at the 45th India International Trade Fair (IITF) 2026. The award was presented on November 29, 2026, at Bharat Mandapam, New Delhi. The pavilion was inaugurated on November 15, 2026, by Union Minister Dr. Mansukh Mandaviya. During the fair, it attracted approximately 32,000 visitors and registered 670 grievances requiring further resolution. EPFO also provided dedicated service desks for pensioners, members and e-services. EPFO is a statutory organisation under the Ministry of Labour and Employment, established in 1952."
+      },
+      "hi": {
+        "question": "45वें भारत अंतर्राष्ट्रीय व्यापार मेले (आईआईटीएफ) 2026 में किस संगठन के मंडप ने प्रदर्शन में उत्कृष्टता के लिए कांस्य पदक जीता?",
+        "options": {
+          "A": "ईएसआईसी",
+          "B": "ईपीएफओ",
+          "C": "एलआईसी",
+          "D": "एनपीएस"
+        },
+        "explanation": "कर्मचारी भविष्य निधि संगठन (ईपीएफओ) मंडप को 45वें भारत अंतर्राष्ट्रीय व्यापार मेले (आईआईटीएफ) 2026 में सार्वजनिक संचार और आउटरीच श्रेणी के तहत प्रदर्शन में उत्कृष्टता के लिए कांस्य पदक प्राप्त हुआ। यह पुरस्कार 29 नवंबर, 2026 को भारत मंडपम, नई दिल्ली में प्रदान किया गया। मंडप का उद्घाटन 15 नवंबर, 2026 को केंद्रीय मंत्री डॉ. मनसुख मंडाविया ने किया था। मेले के दौरान, इसने लगभग 32,000 आगंतुकों को आकर्षित किया और 670 शिकायतें दर्ज कीं जिनके आगे समाधान की आवश्यकता थी। ईपीएफओ ने पेंशनभोगियों, सदस्यों और ई-सेवाओं के लिए समर्पित सेवा डेस्क भी प्रदान किए। ईपीएफओ श्रम और रोजगार मंत्रालय के तहत एक वैधानिक संगठन है, जिसकी स्थापना 1952 में हुई थी।"
+      },
+      "gu": {
+        "question": "45મા ઈન્ડિયા ઈન્ટરનેશનલ ટ્રેડ ફેર (IITF) 2026માં કઈ સંસ્થાના પેવેલિયને પ્રદર્શનમાં શ્રેષ્ઠતા માટે બ્રોન્ઝ મેડલ જીત્યો?",
+        "options": {
+          "A": "ESIC",
+          "B": "EPFO",
+          "C": "એલ.આઈ.સી",
+          "D": "એનપીએસ"
+        },
+        "explanation": "એમ્પ્લોઈઝ પ્રોવિડન્ટ ફંડ ઓર્ગેનાઈઝેશન (EPFO) પેવેલિયનને 45માં ઈન્ડિયા ઈન્ટરનેશનલ ટ્રેડ ફેર (IITF) 2026માં પબ્લિક કોમ્યુનિકેશન અને આઉટરીચ કેટેગરી હેઠળ ડિસ્પ્લેમાં શ્રેષ્ઠતા માટે બ્રોન્ઝ મેડલ મળ્યો હતો. આ પુરસ્કાર 29 નવેમ્બર, 2026ના રોજ નવી દિલ્હીના ભારત મંડપમ ખાતે આપવામાં આવ્યો હતો. આ પેવેલિયનનું ઉદ્ઘાટન 15 નવેમ્બર, 2026ના રોજ કેન્દ્રીય મંત્રી ડૉ. મનસુખ માંડવિયા દ્વારા કરવામાં આવ્યું હતું. મેળા દરમિયાન, તેણે અંદાજે 32,000 મુલાકાતીઓને આકર્ષ્યા હતા અને 670 ફરિયાદો નોંધાઈ હતી જેને વધુ ઉકેલની જરૂર હતી. EPFO એ પેન્શનરો, સભ્યો અને ઈ-સેવાઓ માટે સમર્પિત સેવા ડેસ્ક પણ પ્રદાન કર્યા છે. EPFO એ શ્રમ અને રોજગાર મંત્રાલય હેઠળની એક વૈધાનિક સંસ્થા છે, જેની સ્થાપના 1952માં થઈ હતી."
+      }
+    },
+    {
+      "id": "2026-12-01-2",
+      "date": "2026-12-01",
+      "qno": 2,
+      "answer": "B",
+      "category": "Economy",
+      "en": {
+        "question": "By what percentage did India’s gross GST collections increase year-on-year in November 2026?",
+        "options": {
+          "A": "22.2%",
+          "B": "27.2%",
+          "C": "16.8%",
+          "D": "14.8%"
+        },
+        "explanation": "India’s gross Goods and Services Tax (GST) collections increased by 27.2% year-on-year in November 2026, reaching ₹2.16 lakh crore compared to ₹1.70 lakh crore in November 2025. The provisional figures were released by the government on December 1, 2026. During the same month, gross domestic GST revenue grew by 22.2%, while revenue from imports increased by 40.7%. Net GST revenue after refunds rose by 16.8% to ₹1.78 lakh crore. Additionally, cumulative gross GST collections during April–November of FY 2026–27 reached ₹16.94 lakh crore, registering a growth of 14.8%."
+      },
+      "hi": {
+        "question": "नवंबर 2026 में भारत के सकल जीएसटी संग्रह में साल-दर-साल कितने प्रतिशत की वृद्धि हुई?",
+        "options": {
+          "A": "22.2%",
+          "B": "27.2%",
+          "C": "16.8%",
+          "D": "14.8%"
+        },
+        "explanation": "नवंबर 2026 में भारत का सकल माल और सेवा कर (जीएसटी) संग्रह साल-दर-साल 27.2% बढ़ गया, जो नवंबर 2025 में ₹1.70 लाख करोड़ की तुलना में ₹2.16 लाख करोड़ तक पहुंच गया। सरकार द्वारा अनंतिम आंकड़े 1 दिसंबर, 2026 को जारी किए गए। उसी महीने के दौरान, सकल घरेलू जीएसटी राजस्व में 22.2% की वृद्धि हुई, जबकि आयात से राजस्व में 40.7% की वृद्धि हुई। रिफंड के बाद शुद्ध जीएसटी राजस्व 16.8% बढ़कर ₹1.78 लाख करोड़ हो गया। इसके अतिरिक्त, वित्त वर्ष 2026-27 के अप्रैल-नवंबर के दौरान संचयी सकल जीएसटी संग्रह 14.8% की वृद्धि दर्ज करते हुए ₹16.94 लाख करोड़ तक पहुंच गया।"
+      },
+      "gu": {
+        "question": "નવેમ્બર 2026 માં ભારતના કુલ GST કલેક્શનમાં વાર્ષિક ધોરણે કેટલા ટકાનો વધારો થયો?",
+        "options": {
+          "A": "22.2%",
+          "B": "27.2%",
+          "C": "16.8%",
+          "D": "14.8%"
+        },
+        "explanation": "ભારતનું ગ્રોસ ગુડ્સ એન્ડ સર્વિસ ટેક્સ (GST) કલેક્શન નવેમ્બર 2026માં વાર્ષિક ધોરણે 27.2% વધીને ₹2.16 લાખ કરોડે પહોંચ્યું હતું, જે નવેમ્બર 2025માં ₹1.70 લાખ કરોડ હતું. સરકાર દ્વારા 1 ડિસેમ્બર, 2026ના રોજ કામચલાઉ આંકડાઓ બહાર પાડવામાં આવ્યા હતા. જ્યારે તે જ મહિના દરમિયાન GST આવક, GST 2% દ્વારા સ્થાનિક આવકમાં વધારો થયો હતો. આયાત 40.7% વધી. રિફંડ બાદ GSTની ચોખ્ખી આવક 16.8% વધીને ₹1.78 લાખ કરોડ થઈ છે. વધુમાં, નાણાકીય વર્ષ 2026-27ના એપ્રિલ-નવેમ્બર દરમિયાન કુલ GST કલેક્શન ₹16.94 લાખ કરોડે પહોંચ્યું હતું, જે 14.8% ની વૃદ્ધિ નોંધાવી હતી."
+      }
+    },
+    {
+      "id": "2026-12-01-3",
+      "date": "2026-12-01",
+      "qno": 3,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "Which state’s High Court upheld the Scheduled Tribe status of the Hatti community in the Trans-Giri region?",
+        "options": {
+          "A": "Himachal Pradesh",
+          "B": "Uttarakhand",
+          "C": "Haryana",
+          "D": "Punjab"
+        },
+        "explanation": "The Himachal Pradesh High Court upheld the Scheduled Tribe (ST) status of the Hatti community living in the Trans-Giri (Giripar) region of Sirmaur district. On 28 November 2026, the court dismissed three petitions challenging the community’s ST status and directed the concerned authorities to take necessary consequential steps, including issuing ST certificates to eligible members. The Hatti community had campaigned for ST recognition for several decades. The Constitution (Scheduled Tribes) Order (Third Amendment) Bill, 2022, paved the way for granting this status. The state government issued the notification on 1 January 2024."
+      },
+      "hi": {
+        "question": "किस राज्य के उच्च न्यायालय ने ट्रांस-गिरि क्षेत्र में हट्टी समुदाय की अनुसूचित जनजाति का दर्जा बरकरार रखा?",
+        "options": {
+          "A": "हिमाचल प्रदेश",
+          "B": "उत्तराखंड",
+          "C": "हरियाणा",
+          "D": "पंजाब"
+        },
+        "explanation": "हिमाचल प्रदेश उच्च न्यायालय ने सिरमौर जिले के ट्रांस-गिरि (गिरिपार) क्षेत्र में रहने वाले हट्टी समुदाय की अनुसूचित जनजाति (एसटी) स्थिति को बरकरार रखा। 28 नवंबर 2026 को, अदालत ने समुदाय की एसटी स्थिति को चुनौती देने वाली तीन याचिकाओं को खारिज कर दिया और संबंधित अधिकारियों को पात्र सदस्यों को एसटी प्रमाण पत्र जारी करने सहित आवश्यक परिणामी कदम उठाने का निर्देश दिया। हट्टी समुदाय ने कई दशकों तक एसटी मान्यता के लिए अभियान चलाया था। संविधान (अनुसूचित जनजाति) आदेश (तीसरा संशोधन) विधेयक, 2022 ने यह दर्जा देने का मार्ग प्रशस्त किया। राज्य सरकार ने 1 जनवरी 2024 को अधिसूचना जारी की."
+      },
+      "gu": {
+        "question": "કયા રાજ્યની હાઈકોર્ટે ટ્રાન્સ-ગિરી ક્ષેત્રમાં હાટી સમુદાયના અનુસૂચિત જનજાતિના દરજ્જાને સમર્થન આપ્યું છે?",
+        "options": {
+          "A": "હિમાચલ પ્રદેશ",
+          "B": "ઉત્તરાખંડ",
+          "C": "હરિયાણા",
+          "D": "પંજાબ"
+        },
+        "explanation": "હિમાચલ પ્રદેશ હાઈકોર્ટે સિરમૌર જિલ્લાના ટ્રાન્સ-ગિરી (ગિરીપાર) વિસ્તારમાં રહેતા હટ્ટી સમુદાયના અનુસૂચિત જનજાતિ (ST) દરજ્જાને સમર્થન આપ્યું હતું. 28 નવેમ્બર 2026 ના રોજ, કોર્ટે સમુદાયની ST સ્થિતિને પડકારતી ત્રણ અરજીઓને ફગાવી દીધી હતી અને સંબંધિત સત્તાવાળાઓને લાયક સભ્યોને ST પ્રમાણપત્રો આપવા સહિત જરૂરી પરિણામલક્ષી પગલાં લેવાનો નિર્દેશ આપ્યો હતો. હાટી સમાજે ઘણા દાયકાઓથી એસટીની માન્યતા માટે ઝુંબેશ ચલાવી હતી. બંધારણ (અનુસૂચિત જનજાતિ) ઓર્ડર (ત્રીજો સુધારો) બિલ, 2022, આ દરજ્જો આપવાનો માર્ગ મોકળો કરે છે. રાજ્ય સરકારે 1 જાન્યુઆરી 2024ના રોજ જાહેરનામું બહાર પાડ્યું હતું."
+      }
+    },
+    {
+      "id": "2026-12-01-4",
+      "date": "2026-12-01",
+      "qno": 4,
+      "answer": "C",
+      "category": "International",
+      "en": {
+        "question": "Which four countries were removed from the FATF grey list following the October 2026 Plenary meeting?",
+        "options": {
+          "A": "Angola, Bolivia, Nepal and Vietnam",
+          "B": "Myanmar, Iran, North Korea and Monaco",
+          "C": "Bulgaria, Côte d’Ivoire, Congo and Monaco",
+          "D": "Haiti, Iraq, Kenya and Kuwait"
+        },
+        "explanation": "The Financial Action Task Force (FATF) removed four countries Bulgaria, Côte d’Ivoire, the Democratic Republic of the Congo and Monaco from its grey list following its Plenary meeting held from 28 to 30 October 2026. The grey list, officially known as the List of Jurisdictions under Increased Monitoring, includes countries with strategic deficiencies in combating money laundering and terrorist financing. These four countries were removed after successfully completing their respective action plans and addressing the deficiencies identified by the FATF. Meanwhile, Myanmar remained on the high-risk list, while Iran and North Korea continued to face FATF countermeasure advisories."
+      },
+      "hi": {
+        "question": "अक्टूबर 2026 की पूर्ण बैठक के बाद किन चार देशों को FATF ग्रे सूची से हटा दिया गया?",
+        "options": {
+          "A": "अंगोला, बोलीविया, नेपाल और वियतनाम",
+          "B": "म्यांमार, ईरान, उत्तर कोरिया और मोनाको",
+          "C": "बुल्गारिया, कोटे डी आइवर, कांगो और मोनाको",
+          "D": "हैती, इराक, केन्या और कुवैत"
+        },
+        "explanation": "फाइनेंशियल एक्शन टास्क फोर्स (FATF) ने 28 से 30 अक्टूबर 2026 तक आयोजित अपनी पूर्ण बैठक के बाद चार देशों बुल्गारिया, कोटे डी आइवर, कांगो लोकतांत्रिक गणराज्य और मोनाको को अपनी ग्रे सूची से हटा दिया। ग्रे सूची, जिसे आधिकारिक तौर पर बढ़ी हुई निगरानी के तहत क्षेत्राधिकारों की सूची के रूप में जाना जाता है, में मनी लॉन्ड्रिंग और आतंकवादी वित्तपोषण से निपटने में रणनीतिक कमियों वाले देश शामिल हैं। इन चारों देशों को अपनी-अपनी कार्य योजनाओं को सफलतापूर्वक पूरा करने और एफएटीएफ द्वारा पहचानी गई कमियों को दूर करने के बाद हटा दिया गया था। इस बीच, म्यांमार उच्च जोखिम वाली सूची में बना हुआ है, जबकि ईरान और उत्तर कोरिया को एफएटीएफ की जवाबी कार्रवाई की सलाह का सामना करना पड़ रहा है।"
+      },
+      "gu": {
+        "question": "ઓક્ટોબર 2026ની પૂર્ણ બેઠક બાદ FATF ગ્રે લિસ્ટમાંથી કયા ચાર દેશોને દૂર કરવામાં આવ્યા હતા?",
+        "options": {
+          "A": "અંગોલા, બોલિવિયા, નેપાળ અને વિયેતનામ",
+          "B": "મ્યાનમાર, ઈરાન, ઉત્તર કોરિયા અને મોનાકો",
+          "C": "બલ્ગેરિયા, કોટ ડી આઇવોર, કોંગો અને મોનાકો",
+          "D": "હૈતી, ઈરાક, કેન્યા અને કુવૈત"
+        },
+        "explanation": "ફાયનાન્સિયલ એક્શન ટાસ્ક ફોર્સ (FATF) એ 28 થી 30 ઓક્ટોબર 2026 દરમિયાન યોજાયેલી તેની પૂર્ણ બેઠક બાદ ચાર દેશો બલ્ગેરિયા, કોટ ડી'આઇવૉર, ડેમોક્રેટિક રિપબ્લિક ઑફ કોંગો અને મોનાકોને તેની ગ્રે લિસ્ટમાંથી દૂર કર્યા છે. ગ્રે લિસ્ટ, સત્તાવાર રીતે અધિકારક્ષેત્રોની સૂચિ તરીકે ઓળખાય છે, જેમાં મોનસ્ટ્રેટિક સાથે વધતા દેશોનો સમાવેશ થાય છે. મની લોન્ડરિંગ અને આતંકવાદી ધિરાણ. આ ચાર દેશોને સફળતાપૂર્વક તેમના સંબંધિત કાર્ય યોજનાઓ પૂર્ણ કર્યા પછી અને FATF દ્વારા ઓળખવામાં આવેલી ખામીઓને દૂર કર્યા પછી દૂર કરવામાં આવ્યા હતા. દરમિયાન, મ્યાનમાર ઉચ્ચ જોખમની સૂચિમાં રહ્યું, જ્યારે ઈરાન અને ઉત્તર કોરિયાએ FATF કાઉન્ટરમેઝર સલાહનો સામનો કરવાનું ચાલુ રાખ્યું."
+      }
+    },
+    {
+      "id": "2026-12-01-5",
+      "date": "2026-12-01",
+      "qno": 5,
+      "answer": "C",
+      "category": "Important Days",
+      "en": {
+        "question": "When is Border Security Force (BSF) Raising Day observed every year?",
+        "options": {
+          "A": "November 30",
+          "B": "December 2",
+          "C": "December 1",
+          "D": "December 15"
+        },
+        "explanation": "Border Security Force (BSF) Raising Day is observed every year on December 1 to commemorate the establishment of the force on 1 December 1965. The BSF was established following the India-Pakistan War of 1965 to strengthen the country's border security through a specialised, centrally controlled force. It operates under the Ministry of Home Affairs and is responsible for guarding India's international borders with Pakistan and Bangladesh. Initially, the force was formed with 25 battalions, and K. F. Rustamji was appointed as its first Director General."
+      },
+      "hi": {
+        "question": "सीमा सुरक्षा बल (बीएसएफ) का स्थापना दिवस हर वर्ष कब मनाया जाता है?",
+        "options": {
+          "A": "30 नवंबर",
+          "B": "2 दिसंबर",
+          "C": "1 दिसंबर",
+          "D": "15 दिसंबर"
+        },
+        "explanation": "सीमा सुरक्षा बल (बीएसएफ) का स्थापना दिवस 1 दिसंबर 1965 को बल की स्थापना की याद में हर साल 1 दिसंबर को मनाया जाता है। बीएसएफ की स्थापना 1965 के भारत-पाकिस्तान युद्ध के बाद देश की पाकिस्तान और बांग्लादेश के साथ अंतरराष्ट्रीय सीमाओं को मजबूत करने के लिए की गई थी। प्रारंभ में, बल का गठन 25 बटालियनों के साथ किया गया था, और के.एफ. रुस्तमजी को इसके पहले महानिदेशक के रूप में नियुक्त किया गया था।"
+      },
+      "gu": {
+        "question": "બોર્ડર સિક્યુરિટી ફોર્સ (BSF) દર વર્ષે ક્યારે ઉજવવામાં આવે છે?",
+        "options": {
+          "A": "30 નવેમ્બર",
+          "B": "2 ડિસેમ્બર",
+          "C": "1 ડિસેમ્બર",
+          "D": "15 ડિસેમ્બર"
+        },
+        "explanation": "1 ડિસેમ્બર 1965ના રોજ દળની સ્થાપનાની યાદમાં દર વર્ષે 1 ડિસેમ્બરના રોજ બોર્ડર સિક્યુરિટી ફોર્સ (BSF) રાઇઝિંગ ડે મનાવવામાં આવે છે. BSFની સ્થાપના 1965ના ભારત-પાકિસ્તાન યુદ્ધ બાદ કરવામાં આવી હતી જેથી પાકિસ્તાન અને બાંગ્લાદેશ સાથેની આંતરરાષ્ટ્રીય સરહદોને મજબૂત બનાવવામાં આવે શરૂઆતમાં, દળની રચના 25 બટાલિયન સાથે કરવામાં આવી હતી, અને કે.એફ. રૂસ્તમજીને તેના પ્રથમ મહાનિર્દેશક તરીકે નિયુક્ત કરવામાં આવ્યા હતા."
+      }
+    },
+    {
+      "id": "2026-12-01-6",
+      "date": "2026-12-01",
+      "qno": 6,
+      "answer": "A",
+      "category": "Environment",
+      "en": {
+        "question": "In which city was the nanobubble-based in-situ wastewater treatment plant inaugurated in Defence Colony?",
+        "options": {
+          "A": "New Delhi",
+          "B": "Mumbai",
+          "C": "Chandigarh",
+          "D": "Lucknow"
+        },
+        "explanation": "New Delhi inaugurated a nanobubble-based in-situ wastewater treatment plant in Defence Colony, South Delhi, to treat untreated sewage directly inside an urban drain. The ₹5.3-crore project was developed by IIT Ropar in collaboration with IIT (BHU), with Nano Bubble Tech Private Limited as the implementing agency. The plant uses ultra-fine oxygen nanobubbles to increase dissolved oxygen levels in wastewater, helping beneficial microorganisms break down organic pollutants and reduce foul odour. The project aims to improve water quality before wastewater reaches the Yamuna River. It is also part of Delhi's efforts to adopt innovative and space-efficient urban wastewater management solutions."
+      },
+      "hi": {
+        "question": "डिफेंस कॉलोनी में नैनोबबल-आधारित इन-सीटू अपशिष्ट जल उपचार संयंत्र का उद्घाटन किस शहर में किया गया?",
+        "options": {
+          "A": "नई दिल्ली",
+          "B": "मुंबई",
+          "C": "चंडीगढ़",
+          "D": "लखनऊ"
+        },
+        "explanation": "नई दिल्ली ने शहरी नाले के अंदर सीधे अनुपचारित सीवेज का उपचार करने के लिए डिफेंस कॉलोनी, दक्षिणी दिल्ली में एक नैनोबबल-आधारित इन-सीटू अपशिष्ट जल उपचार संयंत्र का उद्घाटन किया। ₹5.3 करोड़ की परियोजना आईआईटी रोपड़ द्वारा आईआईटी (बीएचयू) के सहयोग से विकसित की गई थी, जिसमें कार्यान्वयन एजेंसी नैनो बबल टेक प्राइवेट लिमिटेड थी। संयंत्र अपशिष्ट जल में घुलनशील ऑक्सीजन के स्तर को बढ़ाने के लिए अल्ट्रा-फाइन ऑक्सीजन नैनोबबल्स का उपयोग करता है, जिससे लाभकारी सूक्ष्मजीवों को कार्बनिक प्रदूषकों को तोड़ने और दुर्गंध को कम करने में मदद मिलती है। परियोजना का लक्ष्य अपशिष्ट जल के यमुना नदी तक पहुंचने से पहले पानी की गुणवत्ता में सुधार करना है। यह नवीन और स्थान-कुशल शहरी अपशिष्ट जल प्रबंधन समाधान अपनाने के दिल्ली के प्रयासों का भी हिस्सा है।"
+      },
+      "gu": {
+        "question": "કયા શહેરમાં ડિફેન્સ કોલોનીમાં નેનોબબલ આધારિત ઇન-સીટુ વેસ્ટ વોટર ટ્રીટમેન્ટ પ્લાન્ટનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "નવી દિલ્હી",
+          "B": "મુંબઈ",
+          "C": "ચંડીગઢ",
+          "D": "લખનૌ"
+        },
+        "explanation": "નવી દિલ્હીએ ડિફેન્સ કોલોની, દક્ષિણ દિલ્હીમાં નેનોબબલ આધારિત ઇન-સીટુ ગંદાપાણીના શુદ્ધિકરણ પ્લાન્ટનું ઉદ્ઘાટન કર્યું, શહેરી ગટરની અંદર સારવાર ન કરાયેલ ગટરને સીધું ટ્રીટ કરવા માટે. ₹5.3-કરોડનો પ્રોજેક્ટ IIT રોપર દ્વારા IIT (BHU) ના સહયોગથી નેનો બબલ ટેક પ્રાઇવેટ લિમિટેડ અમલીકરણ એજન્સી તરીકે વિકસાવવામાં આવ્યો હતો. પ્લાન્ટ ગંદા પાણીમાં ઓગળેલા ઓક્સિજનના સ્તરને વધારવા માટે અલ્ટ્રા-ફાઇન ઓક્સિજન નેનો બબલ્સનો ઉપયોગ કરે છે, ફાયદાકારક સુક્ષ્મસજીવોને કાર્બનિક પ્રદૂષકોને તોડવામાં અને અપ્રિય ગંધ ઘટાડવામાં મદદ કરે છે. આ પ્રોજેક્ટનો ઉદ્દેશ યમુના નદીમાં ગંદુ પાણી પહોંચે તે પહેલા પાણીની ગુણવત્તા સુધારવાનો છે. તે નવીન અને અવકાશ-કાર્યક્ષમ શહેરી ગંદાપાણી વ્યવસ્થાપન ઉકેલો અપનાવવાના દિલ્હીના પ્રયાસોનો પણ એક ભાગ છે."
+      }
+    },
+    {
+      "id": "2026-12-01-7",
+      "date": "2026-12-01",
+      "qno": 7,
+      "answer": "D",
+      "category": "Important Days",
+      "en": {
+        "question": "When is World AIDS Day observed every year?",
+        "options": {
+          "A": "November 30",
+          "B": "December 2",
+          "C": "December 10",
+          "D": "December 1"
+        },
+        "explanation": "World AIDS Day is observed annually on December 1 to raise awareness about HIV/AIDS, support people living with HIV and remember those who have died from AIDS-related illnesses. It provides an opportunity for governments, healthcare organisations, United Nations agencies and communities to strengthen efforts against the HIV epidemic. The day also promotes HIV prevention, testing and treatment while addressing stigma and discrimination. First observed in 1988, World AIDS Day was the first international day dedicated to global health. The 2026 theme is “Ending AIDS Starts with Access”, emphasising equal access to healthcare services, rights, resources and political leadership."
+      },
+      "hi": {
+        "question": "प्रत्येक वर्ष विश्व एड्स दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "30 नवंबर",
+          "B": "2 दिसंबर",
+          "C": "10 दिसंबर",
+          "D": "1 दिसंबर"
+        },
+        "explanation": "एचआईवी/एड्स के बारे में जागरूकता बढ़ाने, एचआईवी से पीड़ित लोगों का समर्थन करने और एड्स से संबंधित बीमारियों से मरने वालों को याद करने के लिए प्रतिवर्ष 1 दिसंबर को विश्व एड्स दिवस मनाया जाता है। यह सरकारों, स्वास्थ्य सेवा संगठनों, संयुक्त राष्ट्र एजेंसियों और समुदायों को एचआईवी महामारी के खिलाफ प्रयासों को मजबूत करने का अवसर प्रदान करता है। यह दिन कलंक और भेदभाव को संबोधित करते हुए एचआईवी की रोकथाम, परीक्षण और उपचार को भी बढ़ावा देता है। पहली बार 1988 में मनाया गया, विश्व एड्स दिवस वैश्विक स्वास्थ्य को समर्पित पहला अंतर्राष्ट्रीय दिवस था। 2026 theme है “Ending AIDS Starts के साथ Access”, स्वास्थ्य सेवाओं, अधिकारों, संसाधनों और राजनीतिक नेतृत्व तक समान पहुंच पर जोर देता है।"
+      },
+      "gu": {
+        "question": "દર વર્ષે વિશ્વ એઇડ્સ દિવસ ક્યારે મનાવવામાં આવે છે?",
+        "options": {
+          "A": "30 નવેમ્બર",
+          "B": "2 ડિસેમ્બર",
+          "C": "10 ડિસેમ્બર",
+          "D": "1 ડિસેમ્બર"
+        },
+        "explanation": "એચઆઇવી/એઇડ્સ વિશે જાગૃતિ લાવવા, એચઆઇવી સાથે જીવતા લોકોને મદદ કરવા અને એઇડ્સ સંબંધિત બિમારીઓથી મૃત્યુ પામેલા લોકોને યાદ કરવા દર વર્ષે 1 ડિસેમ્બરે વિશ્વ એઇડ્સ દિવસ મનાવવામાં આવે છે. તે સરકારો, આરોગ્યસંભાળ સંસ્થાઓ, સંયુક્ત રાષ્ટ્રની એજન્સીઓ અને સમુદાયોને HIV રોગચાળા સામેના પ્રયત્નોને મજબૂત કરવાની તક પૂરી પાડે છે. આ દિવસ કલંક અને ભેદભાવને સંબોધિત કરતી વખતે HIV નિવારણ, પરીક્ષણ અને સારવારને પણ પ્રોત્સાહન આપે છે. 1988 માં પ્રથમ વખત મનાવવામાં આવેલ, વિશ્વ એઇડ્સ દિવસ એ વૈશ્વિક આરોગ્યને સમર્પિત પ્રથમ આંતરરાષ્ટ્રીય દિવસ હતો. 2026 theme છે “Ending AIDS Starts સાથે Access”, આરોગ્યસંભાળ સેવાઓ, અધિકારો, સંસાધનો અને રાજકીય નેતૃત્વની સમાન પહોંચ પર ભાર મૂકે છે."
+      }
+    },
+    {
+      "id": "2026-12-01-8",
+      "date": "2026-12-01",
+      "qno": 8,
+      "answer": "D",
+      "category": "Education",
+      "en": {
+        "question": "Which term was selected as the Oxford Word of the Year 2026 to describe low-quality propaganda produced using generative artificial intelligence?",
+        "options": {
+          "A": "Doomerism",
+          "B": "Microdrama",
+          "C": "Post-literate",
+          "D": "Slopaganda"
+        },
+        "explanation": "Oxford University Press (OUP) selected “Slopaganda” as the Word of the Year 2026, highlighting the growing use of generative artificial intelligence (AI) to create and distribute propaganda online. The term combines two words: “slop”, referring to low-quality or misleading AI-generated content, and “propaganda”, meaning information spread to influence public opinion or promote a particular viewpoint. According to Oxford, the relative frequency of the term increased by more than 1,300% over the previous year. The other shortlisted words were Doomerism, Microdrama and Post-literate. Oxford officially announced the winning word on 1 December 2026."
+      },
+      "hi": {
+        "question": "जनरेटिव आर्टिफिशियल इंटेलिजेंस का उपयोग करके उत्पादित निम्न-गुणवत्ता वाले प्रचार का वर्णन करने के लिए किस शब्द को ऑक्सफोर्ड वर्ड ऑफ द ईयर 2026 के रूप में चुना गया था?",
+        "options": {
+          "A": "डूमरिज्म",
+          "B": "माइक्रोड्रामा",
+          "C": "उत्तर-साक्षर",
+          "D": "स्लोपगंडा"
+        },
+        "explanation": "ऑक्सफोर्ड यूनिवर्सिटी प्रेस (ओयूपी) ने ऑनलाइन प्रचार बनाने और वितरित करने के लिए जनरेटिव आर्टिफिशियल इंटेलिजेंस (एआई) के बढ़ते उपयोग पर प्रकाश डालते हुए \"स्लोपैगंडा\" को वर्ष 2026 का शब्द चुना। यह शब्द दो शब्दों को जोड़ता है: \"ढलान\", निम्न-गुणवत्ता या भ्रामक एआई-जनित सामग्री का संदर्भ देता है, और \"प्रचार\", जिसका अर्थ है जनता की राय को प्रभावित करने या किसी विशेष दृष्टिकोण को बढ़ावा देने के लिए फैलाई गई जानकारी। ऑक्सफ़ोर्ड के अनुसार, शब्द की सापेक्ष आवृत्ति पिछले वर्ष की तुलना में 1,300% से अधिक बढ़ गई। अन्य शॉर्टलिस्ट किए गए शब्द डूमरिज्म, माइक्रोड्रामा और पोस्ट-लिटरेट थे। ऑक्सफोर्ड ने आधिकारिक तौर पर 1 दिसंबर 2026 को विजेता शब्द की घोषणा की।"
+      },
+      "gu": {
+        "question": "જનરેટિવ આર્ટિફિશિયલ ઇન્ટેલિજન્સનો ઉપયોગ કરીને ઉત્પાદિત નિમ્ન-ગુણવત્તાવાળા પ્રચારનું વર્ણન કરવા માટે ઑક્સફર્ડ વર્ડ ઑફ ધ યર 2026 તરીકે કયો શબ્દ પસંદ કરવામાં આવ્યો હતો?",
+        "options": {
+          "A": "પ્રારબ્ધવાદ",
+          "B": "માઇક્રોડ્રામા",
+          "C": "પોસ્ટ-સાક્ષર",
+          "D": "સ્લોપગેન્ડા"
+        },
+        "explanation": "ઓક્સફર્ડ યુનિવર્સિટી પ્રેસ (OUP) એ વર્ષ 2026 ના વર્ડ ઓફ ધ યર તરીકે \"સ્લોપગાંડા\" પસંદ કર્યું, જે ઓનલાઈન પ્રચાર બનાવવા અને વિતરિત કરવા માટે જનરેટિવ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) ના વધતા ઉપયોગને પ્રકાશિત કરે છે. આ શબ્દ બે શબ્દોને જોડે છે: \"સ્લોપ\", હલકી-ગુણવત્તા અથવા ગેરમાર્ગે દોરતી AI-જનરેટેડ સામગ્રીનો ઉલ્લેખ કરે છે, અને \"પ્રચાર\", જેનો અર્થ થાય છે માહિતી જાહેર અભિપ્રાયને પ્રભાવિત કરવા અથવા કોઈ ચોક્કસ દૃષ્ટિકોણને પ્રોત્સાહન આપવા માટે ફેલાવો. ઓક્સફોર્ડના જણાવ્યા અનુસાર, આ શબ્દની સંબંધિત આવર્તન પાછલા વર્ષની સરખામણીમાં 1,300% થી વધુ વધી છે. અન્ય ટૂંકી સૂચિબદ્ધ શબ્દો ડૂમરિઝમ, માઇક્રોડ્રેમા અને પોસ્ટ-લિટરેટ હતા. ઓક્સફોર્ડે 1 ડિસેમ્બર 2026 ના રોજ સત્તાવાર રીતે વિજેતા શબ્દની જાહેરાત કરી."
+      }
+    },
+    {
+      "id": "2026-12-01-9",
+      "date": "2026-12-01",
+      "qno": 9,
+      "answer": "A",
+      "category": "Banking",
+      "en": {
+        "question": "What is the revised per-borrower credit limit that the State Bank of India (SBI) plans to introduce under its MSME Dream digital lending platform by March 2027?",
+        "options": {
+          "A": "Rs 50 Crore",
+          "B": "Rs 25 Crore",
+          "C": "Rs 10 Crore",
+          "D": "Rs 75 Crore"
+        },
+        "explanation": "The State Bank of India (SBI) announced that it would increase the per-borrower credit limit under its MSME Dream digital lending platform from the existing ₹5 crore to ₹50 crore by March 2027. The expansion will be implemented in phases, with the first increase to ₹10 crore scheduled for 30 November 2026. The final limit of ₹50 crore will be available across SBI's entire branch network by the end of the 2026–27 financial year. The platform provides in-principle loan approvals within 30–45 minutes and has sanctioned loans worth ₹2.25 lakh crore since its launch in December 2023."
+      },
+      "hi": {
+        "question": "संशोधित प्रति-उधारकर्ता क्रेडिट सीमा क्या है जिसे भारतीय स्टेट बैंक (एसबीआई) मार्च 2027 तक अपने एमएसएमई ड्रीम डिजिटल ऋण मंच के तहत पेश करने की योजना बना रहा है?",
+        "options": {
+          "A": "50 करोड़ रुपये",
+          "B": "25 करोड़ रुपये",
+          "C": "10 करोड़ रुपये",
+          "D": "75 करोड़ रुपये"
+        },
+        "explanation": "भारतीय स्टेट बैंक (एसबीआई) ने घोषणा की है कि वह मार्च 2027 तक अपने एमएसएमई ड्रीम डिजिटल ऋण मंच के तहत प्रति-उधारकर्ता क्रेडिट सीमा को मौजूदा ₹5 करोड़ से बढ़ाकर ₹50 करोड़ कर देगा। यह प्लेटफ़ॉर्म 30-45 मिनट के भीतर सैद्धांतिक ऋण मंजूरी प्रदान करता है और दिसंबर 2023 में लॉन्च होने के बाद से इसने 2.25 लाख करोड़ रुपये के ऋण स्वीकृत किए हैं।"
+      },
+      "gu": {
+        "question": "સ્ટેટ બેંક ઓફ ઇન્ડિયા (SBI) માર્ચ 2027 સુધીમાં તેના MSME ડ્રીમ ડિજિટલ ધિરાણ પ્લેટફોર્મ હેઠળ રજૂ કરવાની યોજના ધરાવે છે તે ઉધાર લેનાર દીઠ સુધારેલી ક્રેડિટ મર્યાદા શું છે?",
+        "options": {
+          "A": "રૂ. 50 કરોડ",
+          "B": "રૂ. 25 કરોડ",
+          "C": "રૂ. 10 કરોડ",
+          "D": "રૂ. 75 કરોડ"
+        },
+        "explanation": "સ્ટેટ બેંક ઓફ ઈન્ડિયા (SBI) એ જાહેરાત કરી હતી કે તે તેના MSME ડ્રીમ ડિજિટલ લેન્ડિંગ પ્લેટફોર્મ હેઠળ પ્રતિ ઉધાર લેનાર ક્રેડિટ મર્યાદા વર્તમાન ₹5 કરોડથી વધારીને માર્ચ 2027 સુધીમાં ₹50 કરોડ કરશે. વિસ્તરણ તબક્કાવાર અમલમાં આવશે, જેમાં પ્રથમ વધારો 30 નવેમ્બર 2026 ના રોજ સુનિશ્ચિત કરવામાં આવશે. 2026-27 નાણાકીય વર્ષ. પ્લેટફોર્મ 30-45 મિનિટની અંદર સૈદ્ધાંતિક લોન મંજૂરીઓ પ્રદાન કરે છે અને ડિસેમ્બર 2023 માં તેની શરૂઆતથી અત્યાર સુધીમાં ₹2.25 લાખ કરોડની લોન મંજૂર કરવામાં આવી છે."
+      }
+    },
+    {
+      "id": "2026-12-01-10",
+      "date": "2026-12-01",
+      "qno": 10,
+      "answer": "B",
+      "category": "International",
+      "en": {
+        "question": "Which country will host the International Telecommunication Union (ITU) Plenipotentiary Conference in 2030 (PP-30)?",
+        "options": {
+          "A": "Japan",
+          "B": "India",
+          "C": "Qatar",
+          "D": "Switzerland"
+        },
+        "explanation": "India will host the International Telecommunication Union (ITU) Plenipotentiary Conference in 2030 (PP-30), following the formal acceptance of its proposal on 27 November 2026 during the PP-26 session in Doha, Qatar. The ITU Plenipotentiary Conference is the highest policy-making body of the organisation and is held once every four years. It determines the Union's strategic and financial plans and elects its senior leadership. India was also elected to the ITU Council for the 2027–2030 term. India has been an active member of the ITU since 1869 and a continuous member of its Council since 1952."
+      },
+      "hi": {
+        "question": "कौन सा देश 2030 (पीपी-30) में अंतर्राष्ट्रीय दूरसंचार संघ (आईटीयू) पूर्णाधिकारी सम्मेलन की मेजबानी करेगा?",
+        "options": {
+          "A": "जापान",
+          "B": "भारत",
+          "C": "कतर",
+          "D": "स्विट्जरलैंड"
+        },
+        "explanation": "दोहा, कतर में पीपी-26 सत्र के दौरान 27 नवंबर 2026 को इसके प्रस्ताव की औपचारिक स्वीकृति के बाद, भारत 2030 में अंतर्राष्ट्रीय दूरसंचार संघ (आईटीयू) पूर्णाधिकारी सम्मेलन (पीपी-30) की मेजबानी करेगा। आईटीयू पूर्णाधिकारी सम्मेलन संगठन का सर्वोच्च नीति-निर्धारक निकाय है और हर चार साल में एक बार आयोजित किया जाता है। यह संघ की रणनीतिक और वित्तीय योजनाओं को निर्धारित करता है और अपने वरिष्ठ नेतृत्व का चुनाव करता है। भारत को 2027-2030 कार्यकाल के लिए आईटीयू परिषद के लिए भी चुना गया था। भारत 1869 से आईटीयू का सक्रिय सदस्य रहा है और 1952 से इसकी परिषद का निरंतर सदस्य रहा है।"
+      },
+      "gu": {
+        "question": "કયો દેશ 2030 (PP-30) માં ઇન્ટરનેશનલ ટેલિકોમ્યુનિકેશન યુનિયન (ITU) પ્લેનિપોટેન્ટરી કોન્ફરન્સનું આયોજન કરશે?",
+        "options": {
+          "A": "જાપાન",
+          "B": "ભારત",
+          "C": "કતાર",
+          "D": "સ્વિત્ઝર્લેન્ડ"
+        },
+        "explanation": "કતારના દોહામાં PP-26 સત્ર દરમિયાન 27 નવેમ્બર 2026ના રોજ તેની દરખાસ્તની ઔપચારિક સ્વીકૃતિ બાદ ભારત 2030 (PP-30)માં ઈન્ટરનેશનલ ટેલિકોમ્યુનિકેશન યુનિયન (ITU) પ્લેનિપોટેંશરી કોન્ફરન્સનું આયોજન કરશે. ITU પ્લેનિપોટેંશરી કોન્ફરન્સ એ સંસ્થાની સર્વોચ્ચ નીતિ-નિર્માણ સંસ્થા છે અને દર ચાર વર્ષે એકવાર યોજાય છે. તે યુનિયનની વ્યૂહાત્મક અને નાણાકીય યોજનાઓ નક્કી કરે છે અને તેના વરિષ્ઠ નેતૃત્વને પસંદ કરે છે. ભારત 2027-2030 ટર્મ માટે ITU કાઉન્સિલ માટે પણ ચૂંટાયું હતું. ભારત 1869 થી ITU ના સક્રિય સભ્ય છે અને 1952 થી તેની કાઉન્સિલનું સતત સભ્ય છે."
+      }
+    },
+    {
+      "id": "2026-11-30-1",
+      "date": "2026-11-30",
+      "qno": 1,
+      "answer": "C",
+      "category": "Sports",
+      "en": {
+        "question": "Which country won the 2026 Women’s Asian Champions Trophy by defeating China 3–1 in the final?",
+        "options": {
+          "A": "Japan",
+          "B": "Bhutan",
+          "C": "India",
+          "D": "Malaysia"
+        },
+        "explanation": "India won the 2026 Women’s Asian Champions Trophy by defeating China 3–1 in the final held on 28 November 2026 in Madhya Pradesh. This victory secured India's fourth title in the tournament, making it the most successful team in the competition's history. India also completed a hat-trick of consecutive championships. Deepika was the star performer, scoring two goals through penalty corners, while Ishika scored the third goal. China's Yujun Chen scored the opening goal of the match. Following the victory, Hockey India announced a cash reward of ₹3 lakh for each player and ₹1.5 lakh for each support staff member."
+      },
+      "hi": {
+        "question": "किस देश ने फाइनल में चीन को 3-1 से हराकर 2026 महिला एशियाई चैंपियंस ट्रॉफी जीती?",
+        "options": {
+          "A": "जापान",
+          "B": "भूटान",
+          "C": "भारत",
+          "D": "मलेशिया"
+        },
+        "explanation": "भारत ने 28 नवंबर 2026 को मध्य प्रदेश में आयोजित फाइनल में चीन को 3-1 से हराकर 2026 महिला एशियाई चैंपियंस ट्रॉफी जीती। इस जीत ने भारत_ENG_THEME_TOKEN_0__ का इतिहास सुरक्षित कर दिया। भारत ने लगातार चैंपियनशिप की हैट्रिक भी पूरी की. दीपिका स्टार कलाकार रहीं, उन्होंने पेनल्टी कॉर्नर के जरिए दो गोल किए, जबकि इशिका ने तीसरा गोल किया। मैच का पहला गोल चीन के युजुन चेन ने किया। जीत के बाद, हॉकी इंडिया ने प्रत्येक खिलाड़ी के लिए ₹3 लाख और प्रत्येक सहयोगी स्टाफ सदस्य के लिए ₹1.5 लाख के नकद इनाम की घोषणा की।"
+      },
+      "gu": {
+        "question": "કયા દેશે ફાઇનલમાં ચીનને 3-1થી હરાવીને 2026ની મહિલા એશિયન ચેમ્પિયન્સ ટ્રોફી જીતી?",
+        "options": {
+          "A": "જાપાન",
+          "B": "ભુતાન",
+          "C": "ભારત",
+          "D": "મલેશિયા"
+        },
+        "explanation": "ભારતે મધ્યપ્રદેશમાં 28 નવેમ્બર 2026ના રોજ યોજાયેલી ફાઇનલમાં ચીનને 3-1થી હરાવીને 2026ની મહિલા એશિયન ચેમ્પિયન્સ ટ્રોફી જીતી હતી. આ જીતે ભારત's fourth title માં  tournament, making it  સૌથી successful team માં  competition'નો ઇતિહાસ સુરક્ષિત કર્યો. ભારતે સતત ચેમ્પિયનશિપની હેટ્રિક પણ પૂરી કરી હતી. દીપિકા સ્ટાર પર્ફોર્મર હતી, તેણે પેનલ્ટી કોર્નર દ્વારા બે ગોલ કર્યા, જ્યારે ઈશિકાએ ત્રીજો ગોલ કર્યો. ચીનના યુજુન ચેને મેચની શરૂઆતનો ગોલ કર્યો હતો. જીત બાદ, હોકી ઈન્ડિયાએ દરેક ખેલાડીને ₹3 લાખ અને દરેક સપોર્ટ સ્ટાફ સભ્યને ₹1.5 લાખના રોકડ ઈનામની જાહેરાત કરી હતી."
+      }
+    },
+    {
+      "id": "2026-11-30-2",
+      "date": "2026-11-30",
+      "qno": 2,
+      "answer": "D",
+      "category": "National",
+      "en": {
+        "question": "Which district in Uttar Pradesh received the ‘Surakshit’ classification in the latest HIV/AIDS-control assessment conducted by NACO?",
+        "options": {
+          "A": "Lucknow",
+          "B": "Prayagraj",
+          "C": "Kanpur",
+          "D": "Varanasi"
+        },
+        "explanation": "Varanasi secured the top position among six assessed districts of Uttar Pradesh in the latest HIV/AIDS-control assessment conducted under the National AIDS Control Programme (NACP). The National AIDS Control Organisation (NACO) awarded the district the ‘Surakshit’ classification for achieving all three targets under the reported 95-95-99 framework. Previously, Varanasi had received the ‘Saksham’ classification. According to district health officials, 4,105 patients in Varanasi have achieved viral suppression through antiretroviral treatment and regular medical monitoring. This recognition highlights the district's progress in HIV diagnosis, treatment access and effective disease management."
+      },
+      "hi": {
+        "question": "उत्तर प्रदेश के किस जिले को NACO द्वारा आयोजित नवीनतम एचआईवी/एड्स-नियंत्रण मूल्यांकन में 'सुरक्षित' वर्गीकरण प्राप्त हुआ?",
+        "options": {
+          "A": "लखनऊ",
+          "B": "प्रयागराज",
+          "C": "कानपुर",
+          "D": "वाराणसी"
+        },
+        "explanation": "राष्ट्रीय एड्स नियंत्रण कार्यक्रम (एनएसीपी) के तहत आयोजित नवीनतम एचआईवी/एड्स-नियंत्रण मूल्यांकन में वाराणसी ने उत्तर प्रदेश के छह मूल्यांकन जिलों में शीर्ष स्थान हासिल किया। राष्ट्रीय एड्स नियंत्रण संगठन (NACO) ने रिपोर्ट किए गए 95-95-99 ढांचे के तहत सभी तीन लक्ष्यों को प्राप्त करने के लिए जिले को 'सुरक्षित' वर्गीकरण से सम्मानित किया। इससे पहले, वाराणसी को 'सक्षम' वर्गीकरण प्राप्त हुआ था। जिला स्वास्थ्य अधिकारियों के अनुसार, वाराणसी में 4,105 रोगियों ने एंटीरेट्रोवाइरल उपचार और नियमित चिकित्सा निगरानी के माध्यम से वायरल दमन हासिल किया है। यह मान्यता एचआईवी निदान, उपचार पहुंच और प्रभावी रोग प्रबंधन में जिले की प्रगति पर प्रकाश डालती है।"
+      },
+      "gu": {
+        "question": "NACO દ્વારા હાથ ધરવામાં આવેલા નવીનતમ HIV/AIDS-નિયંત્રણ મૂલ્યાંકનમાં ઉત્તર પ્રદેશના કયા જિલ્લાને 'સુરક્ષિત' વર્ગીકરણ પ્રાપ્ત થયું છે?",
+        "options": {
+          "A": "લખનૌ",
+          "B": "પ્રયાગરાજ",
+          "C": "કાનપુર",
+          "D": "વારાણસી"
+        },
+        "explanation": "નેશનલ એઇડ્સ કંટ્રોલ પ્રોગ્રામ (NACP) હેઠળ હાથ ધરવામાં આવેલા નવીનતમ HIV/AIDS-નિયંત્રણ મૂલ્યાંકનમાં વારાણસીએ ઉત્તર પ્રદેશના છ મૂલ્યાંકિત જિલ્લાઓમાં ટોચનું સ્થાન મેળવ્યું છે. નેશનલ એઇડ્સ કંટ્રોલ ઓર્ગેનાઇઝેશન (NACO) એ જિલ્લાને 95-95-99 ફ્રેમવર્ક હેઠળ ત્રણેય લક્ષ્યો હાંસલ કરવા બદલ 'સુરક્ષિત' વર્ગીકરણથી નવાજ્યા. અગાઉ, વારાણસીને 'સક્ષમ' વર્ગીકરણ મળ્યું હતું. જિલ્લા આરોગ્ય અધિકારીઓના જણાવ્યા અનુસાર, વારાણસીમાં 4,105 દર્દીઓએ એન્ટિરેટ્રોવાયરલ સારવાર અને નિયમિત તબીબી દેખરેખ દ્વારા વાઇરલ દમન પ્રાપ્ત કર્યું છે. આ માન્યતા એચઆઈવી નિદાન, સારવારની પહોંચ અને અસરકારક રોગ વ્યવસ્થાપનમાં જિલ્લાની પ્રગતિને પ્રકાશિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-11-30-3",
+      "date": "2026-11-30",
+      "qno": 3,
+      "answer": "A",
+      "category": "Economy",
+      "en": {
+        "question": "What was India's real GDP growth rate in the second quarter (July–September) of FY 2026-27, according to the latest MoSPI estimates?",
+        "options": {
+          "A": "7.9%",
+          "B": "8.1%",
+          "C": "7.8%",
+          "D": "8.5%"
+        },
+        "explanation": "India's real Gross Domestic Product (GDP) grew by 7.9% in the second quarter (July–September) of the financial year 2026-27, according to data released by the Ministry of Statistics and Programme Implementation (MoSPI) on 30 November 2026. Real GDP increased to ₹81.39 lakh crore, compared with ₹75.41 lakh crore in the corresponding quarter of the previous financial year. The growth was mainly supported by strong performance in the manufacturing, construction and services sectors. The secondary sector recorded the highest real GVA growth of 9.6%, followed by the tertiary sector at 8.8%. Nominal GDP registered a growth of 12.5%."
+      },
+      "hi": {
+        "question": "नवीनतम MoSPI अनुमान के अनुसार, वित्त वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) में भारत की वास्तविक जीडीपी वृद्धि दर क्या थी?",
+        "options": {
+          "A": "7.9%",
+          "B": "8.1%",
+          "C": "7.8%",
+          "D": "8.5%"
+        },
+        "explanation": "30 नवंबर 2026 को सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) द्वारा जारी आंकड़ों के अनुसार, वित्तीय वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) में भारत का वास्तविक सकल घरेलू उत्पाद (GDP) 7.9% बढ़ गया। वास्तविक GDP बढ़कर ₹81.39 लाख करोड़ हो गई, जबकि पिछले वित्तीय वर्ष की इसी तिमाही में ₹75.41 लाख करोड़ थी। वृद्धि को मुख्य रूप से विनिर्माण, निर्माण और सेवा क्षेत्रों में मजबूत प्रदर्शन से समर्थन मिला। द्वितीयक क्षेत्र में 9.6% की उच्चतम वास्तविक जीवीए वृद्धि दर्ज की गई, इसके बाद तृतीयक क्षेत्र में 8.8% की वृद्धि दर्ज की गई। नॉमिनल जीडीपी में 12.5% ​​की वृद्धि दर्ज की गई।"
+      },
+      "gu": {
+        "question": "MoSPI ના તાજેતરના અંદાજો અનુસાર, નાણાકીય વર્ષ 2026-27 ના બીજા ક્વાર્ટર (જુલાઈ-સપ્ટેમ્બર)માં ભારતનો વાસ્તવિક GDP વૃદ્ધિ દર કેટલો હતો?",
+        "options": {
+          "A": "7.9%",
+          "B": "8.1%",
+          "C": "7.8%",
+          "D": "8.5%"
+        },
+        "explanation": "30 નવેમ્બર 2026 ના રોજ આંકડા અને કાર્યક્રમ અમલીકરણ મંત્રાલય (MoSPI) દ્વારા બહાર પાડવામાં આવેલા ડેટા અનુસાર, નાણાકીય વર્ષ 2026-27 ના બીજા ત્રિમાસિક ગાળામાં (જુલાઈ-સપ્ટેમ્બર) ભારતનું વાસ્તવિક ગ્રોસ ડોમેસ્ટિક પ્રોડક્ટ (જીડીપી) 7.9% વધ્યું હતું. વાસ્તવિક જીડીપી ₹74 લાખ કરોડની સરખામણીમાં ₹7.4 કરોડથી વધીને ₹53 લાખની થઈ હતી. પાછલા નાણાકીય વર્ષના અનુરૂપ ક્વાર્ટર. વૃદ્ધિને મુખ્યત્વે મેન્યુફેક્ચરિંગ, કન્સ્ટ્રક્શન અને સર્વિસ સેક્ટરમાં મજબૂત કામગીરીને ટેકો મળ્યો હતો. સેકન્ડરી સેક્ટરે 9.6%ની સૌથી વધુ વાસ્તવિક GVA વૃદ્ધિ નોંધાવી છે, ત્યારબાદ ત્રીજા ક્રમે 8.8% છે. નોમિનલ જીડીપી 12.5% ​​ની વૃદ્ધિ નોંધાવી છે."
+      }
+    },
+    {
+      "id": "2026-11-30-4",
+      "date": "2026-11-30",
+      "qno": 4,
+      "answer": "B",
+      "category": "State",
+      "en": {
+        "question": "To which state did the Archaeological Survey of India (ASI) hand over three repatriated bronze idols from the USA and the Netherlands in November 2026?",
+        "options": {
+          "A": "Kerala",
+          "B": "Tamil Nadu",
+          "C": "Karnataka",
+          "D": "Andhra Pradesh"
+        },
+        "explanation": "The Archaeological Survey of India (ASI) handed over three repatriated bronze idols to the Tamil Nadu Police in November 2026. The antiquities were recovered from the USA and the Netherlands as part of India's efforts to restore its cultural heritage. The three idols are Saint Sundarar with Paravai Nachiyar, Saint Kannappa Nayanar and Somaskanda (Shiva and Uma). These bronze sculptures originally belonged to temples in Kallakurichi, Nagapattinam and Thanjavur districts of Tamil Nadu. The handover ceremony was held at Dharohar Bhawan in New Delhi and conducted by ASI Director-General Shri Yadubir Singh Rawat."
+      },
+      "hi": {
+        "question": "नवंबर 2026 में भारतीय पुरातत्व सर्वेक्षण (एएसआई) ने संयुक्त राज्य अमेरिका और नीदरलैंड से वापस लाई गई तीन कांस्य मूर्तियां किस राज्य को सौंपीं?",
+        "options": {
+          "A": "केरल",
+          "B": "तमिलनाडु",
+          "C": "कर्नाटक",
+          "D": "आंध्र प्रदेश"
+        },
+        "explanation": "भारतीय पुरातत्व सर्वेक्षण (एएसआई) ने नवंबर 2026 में तमिलनाडु पुलिस को तीन प्रत्यावर्तित कांस्य मूर्तियां सौंपीं। अपनी सांस्कृतिक विरासत को बहाल करने के भारत के प्रयासों के हिस्से के रूप में पुरावशेषों को संयुक्त राज्य अमेरिका और नीदरलैंड से बरामद किया गया था। तीन मूर्तियाँ संत सुंदरर के साथ परवई नचियार, संत कन्नप्पा नयनार और सोमस्कंद (शिव और उमा) हैं। ये कांस्य मूर्तियां मूल रूप से तमिलनाडु के कल्लाकुरिची, नागपट्टिनम और तंजावुर जिलों के मंदिरों की थीं। हैंडओवर समारोह नई दिल्ली के धरोहर भवन में आयोजित किया गया और एएसआई महानिदेशक श्री यदुबीर सिंह रावत द्वारा संचालित किया गया।"
+      },
+      "gu": {
+        "question": "ભારતીય પુરાતત્વ સર્વેક્ષણ (ASI) એ નવેમ્બર 2026 માં યુએસએ અને નેધરલેન્ડ્સમાંથી ત્રણ સ્વદેશી કાંસાની મૂર્તિઓ કયા રાજ્યને સોંપી?",
+        "options": {
+          "A": "કેરળ",
+          "B": "તમિલનાડુ",
+          "C": "કર્ણાટક",
+          "D": "આંધ્ર પ્રદેશ"
+        },
+        "explanation": "ભારતીય પુરાતત્વ સર્વેક્ષણ (ASI) એ નવેમ્બર 2026 માં તમિલનાડુ પોલીસને ત્રણ દેશી કાંસાની મૂર્તિઓ સોંપી હતી. તેના સાંસ્કૃતિક વારસાને પુનઃસ્થાપિત કરવાના ભારતના પ્રયાસોના ભાગરૂપે યુએસએ અને નેધરલેન્ડ્સમાંથી પ્રાચીન વસ્તુઓ મળી આવી હતી. ત્રણ મૂર્તિઓ છે સંત સુંદરાર સાથે પરાવાઈ નાચિયાર, સંત કન્નપ્પા નયનાર અને સોમસ્કંદ (શિવ અને ઉમા). આ કાંસ્ય શિલ્પો મૂળ તમિલનાડુના કલ્લાકુરિચી, નાગાપટ્ટિનમ અને તંજાવુર જિલ્લાના મંદિરોની છે. નવી દિલ્હીમાં ધરોહર ભવનમાં સોંપણી સમારોહ યોજાયો હતો અને ASI ડાયરેક્ટર-જનરલ શ્રી યદુબીર સિંહ રાવતે આયોજિત કર્યો હતો."
+      }
+    },
+    {
+      "id": "2026-11-30-5",
+      "date": "2026-11-30",
+      "qno": 5,
+      "answer": "A",
+      "category": "Miscellaneous",
+      "en": {
+        "question": "Who won the Silver Peacock Award for Best Actor (Male) at the 57th International Film Festival of India (IFFI) 2026?",
+        "options": {
+          "A": "Rishab Shetty",
+          "B": "Volker Schlöndorff",
+          "C": "Lorenzo Ferro",
+          "D": "Tiago Guedes"
+        },
+        "explanation": "Rishab Shetty received the Silver Peacock Award for Best Actor (Male) at the 57th International Film Festival of India (IFFI) 2026. He was honoured for his outstanding performance in the Kannada film Kantara: A Legend – Chapter 1, which was released in 2025. The film was also given a Special Mention by the International Jury in recognition of its technical excellence, powerful music and distinctive storytelling. Rishab Shetty is an Indian actor and filmmaker who directed and played the lead role in the film. The 57th edition of IFFI was held in Goa from 20 to 28 November 2026."
+      },
+      "hi": {
+        "question": "57वें भारतीय अंतर्राष्ट्रीय फिल्म महोत्सव (आईएफएफआई) 2026 में सर्वश्रेष्ठ अभिनेता (पुरुष) के लिए सिल्वर पीकॉक पुरस्कार किसने जीता?",
+        "options": {
+          "A": "ऋषभ शेट्टी",
+          "B": "वोल्कर श्लॉन्डोर्फ",
+          "C": "लोरेंजो फेरो",
+          "D": "टियागो गुएडेस"
+        },
+        "explanation": "ऋषभ शेट्टी को 57वें भारत अंतर्राष्ट्रीय फिल्म महोत्सव (आईएफएफआई) 2026 में सर्वश्रेष्ठ अभिनेता (पुरुष) के लिए सिल्वर पीकॉक पुरस्कार मिला। उन्हें कन्नड़ फिल्म कंतारा: ए लीजेंड - चैप्टर 1 में उनके उत्कृष्ट प्रदर्शन के लिए सम्मानित किया गया, जो 2025 में रिलीज़ हुई थी। फिल्म को इसकी तकनीकी उत्कृष्टता, शक्तिशाली संगीत और विशिष्ट कहानी कहने की मान्यता में अंतर्राष्ट्रीय जूरी द्वारा एक विशेष उल्लेख भी दिया गया था। ऋषभ शेट्टी एक भारतीय अभिनेता और फिल्म निर्माता हैं जिन्होंने फिल्म का निर्देशन और मुख्य भूमिका निभाई है। IFFI का 57वां संस्करण 20 से 28 नवंबर 2026 तक गोवा में आयोजित किया गया था।"
+      },
+      "gu": {
+        "question": "57માં ઈન્ટરનેશનલ ફિલ્મ ફેસ્ટિવલ ઓફ ઈન્ડિયા (IFFI) 2026માં શ્રેષ્ઠ અભિનેતા (પુરુષ) માટે સિલ્વર પીકોક એવોર્ડ કોણે જીત્યો?",
+        "options": {
+          "A": "રિષભ શેટ્ટી",
+          "B": "વોલ્કર શ્લોનડોર્ફ",
+          "C": "લોરેન્ઝો ફેરો",
+          "D": "ટિયાગો ગુડેસ"
+        },
+        "explanation": "રિષભ શેટ્ટીને 57માં ઈન્ટરનેશનલ ફિલ્મ ફેસ્ટિવલ ઑફ ઈન્ડિયા (IFFI) 2026માં સર્વશ્રેષ્ઠ અભિનેતા (પુરુષ) માટે સિલ્વર પીકોક પુરસ્કાર મળ્યો હતો. 2025માં રિલીઝ થયેલી કન્નડ ફિલ્મ કંટારા: અ લિજેન્ડ – ચેપ્ટર 1માં તેમના ઉત્કૃષ્ટ અભિનય માટે તેમને સન્માનિત કરવામાં આવ્યા હતા. આ ફિલ્મને તેના ટેકનિકલ સ્પેશિયલ મ્યુઝિક અને ઇન્ટરનેશનલ મ્યુઝિકમાં સ્પેશિયલ રિલિઝેશન પણ આપવામાં આવ્યું હતું. વિશિષ્ટ વાર્તા કહેવાની. રિષભ શેટ્ટી એક ભારતીય અભિનેતા અને ફિલ્મ નિર્માતા છે જેમણે ફિલ્મનું દિગ્દર્શન કર્યું હતું અને મુખ્ય ભૂમિકા ભજવી હતી. IFFI ની 57મી આવૃત્તિ 20 થી 28 નવેમ્બર 2026 દરમિયાન ગોવામાં યોજાઈ હતી."
+      }
+    },
+    {
+      "id": "2026-11-30-6",
+      "date": "2026-11-30",
+      "qno": 6,
+      "answer": "B",
+      "category": "Science",
+      "en": {
+        "question": "Which company secured the manufacturing licence for a proprietary radiation-free breast cancer screening device on 27 November 2026?",
+        "options": {
+          "A": "Tata Medical and Diagnostics",
+          "B": "Lord’s Mark Industries Limited",
+          "C": "Siemens Healthineers",
+          "D": "Medtronic India"
+        },
+        "explanation": "Lord’s Mark Industries Limited secured a manufacturing licence for its proprietary radiation-free breast cancer screening device on 27 November 2026. The device, branded as the LordsMed breast cancer screening kit, received approval under Form MD-5 of the Medical Devices Rules, 2017, and was classified as a Class B medical device. It uses a wearable system equipped with 28–36 thermal sensors to identify biophysical abnormalities by measuring breast surface temperature patterns. The device is non-invasive and does not use radiation. The company plans to launch the screening service commercially in January 2027 through Lord’s Path Labs, with a proposed cost of under ₹700 per test."
+      },
+      "hi": {
+        "question": "27 नवंबर 2026 को किस कंपनी ने मालिकाना विकिरण-मुक्त स्तन कैंसर स्क्रीनिंग उपकरण के लिए विनिर्माण लाइसेंस प्राप्त किया?",
+        "options": {
+          "A": "टाटा मेडिकल एंड डायग्नोस्टिक्स",
+          "B": "लॉर्ड्स मार्क इंडस्ट्रीज लिमिटेड",
+          "C": "सीमेंस हेल्थिनियर्स",
+          "D": "मेडट्रॉनिक इंडिया"
+        },
+        "explanation": "लॉर्ड्स मार्क इंडस्ट्रीज लिमिटेड ने 27 नवंबर 2026 को अपने मालिकाना विकिरण-मुक्त स्तन कैंसर स्क्रीनिंग डिवाइस के लिए एक विनिर्माण लाइसेंस प्राप्त किया। लॉर्ड्समेड स्तन कैंसर स्क्रीनिंग किट के रूप में ब्रांडेड डिवाइस को मेडिकल डिवाइस नियम, 2017 के फॉर्म एमडी -5 के तहत मंजूरी मिली और इसे क्लास बी मेडिकल डिवाइस के रूप में वर्गीकृत किया गया। यह स्तन की सतह के तापमान पैटर्न को मापकर बायोफिजिकल असामान्यताओं की पहचान करने के लिए 28-36 थर्मल सेंसर से लैस एक पहनने योग्य प्रणाली का उपयोग करता है। यह उपकरण गैर-आक्रामक है और विकिरण का उपयोग नहीं करता है। कंपनी जनवरी 2027 में लॉर्ड्स पाथ लैब्स के माध्यम से व्यावसायिक रूप से स्क्रीनिंग सेवा शुरू करने की योजना बना रही है, जिसकी प्रस्तावित लागत ₹700 प्रति परीक्षण से कम होगी।"
+      },
+      "gu": {
+        "question": "કઈ કંપનીએ 27 નવેમ્બર 2026 ના રોજ માલિકીના રેડિયેશન-મુક્ત સ્તન કેન્સર સ્ક્રીનીંગ ઉપકરણ માટે ઉત્પાદન લાઇસન્સ મેળવ્યું?",
+        "options": {
+          "A": "ટાટા મેડિકલ એન્ડ ડાયગ્નોસ્ટિક્સ",
+          "B": "લોર્ડ્સ માર્ક ઇન્ડસ્ટ્રીઝ લિમિટેડ",
+          "C": "સિમેન્સ હેલ્થિનર્સ",
+          "D": "મેડટ્રોનિક ઇન્ડિયા"
+        },
+        "explanation": "લોર્ડ્સ માર્ક ઇન્ડસ્ટ્રીઝ લિમિટેડે 27 નવેમ્બર 2026 ના રોજ તેના માલિકીના રેડિયેશન-મુક્ત સ્તન કેન્સર સ્ક્રીનીંગ ઉપકરણ માટે ઉત્પાદન લાયસન્સ મેળવ્યું હતું. લોર્ડ્સમેડ સ્તન કેન્સર સ્ક્રીનીંગ કીટ તરીકે બ્રાન્ડેડ આ ઉપકરણને મેડિકલ ડિવાઇસીસ રૂલ્સ, 2017 ના ફોર્મ MD-5 હેઠળ મંજૂરી મળી હતી, અને તબીબી ઉપકરણ તરીકે વર્ગીકૃત કરવામાં આવ્યું હતું. તે સ્તનની સપાટીના તાપમાનની પેટર્નને માપીને બાયોફિઝિકલ અસાધારણતાને ઓળખવા માટે 28-36 થર્મલ સેન્સરથી સજ્જ પહેરી શકાય તેવી સિસ્ટમનો ઉપયોગ કરે છે. ઉપકરણ બિન-આક્રમક છે અને રેડિયેશનનો ઉપયોગ કરતું નથી. કંપની લોર્ડ્સ પાથ લેબ્સ દ્વારા જાન્યુઆરી 2027માં વ્યાપારી ધોરણે સ્ક્રીનિંગ સેવા શરૂ કરવાની યોજના ધરાવે છે, જેની કિંમત પ્રતિ ટેસ્ટ ₹700થી ઓછી છે."
+      }
+    },
+    {
+      "id": "2026-11-30-7",
+      "date": "2026-11-30",
+      "qno": 7,
+      "answer": "C",
+      "category": "Business",
+      "en": {
+        "question": "Which cryptocurrency exchange platform received in-principle approval from the Gelephu Central Bank to establish its regulated Asia hub in Bhutan?",
+        "options": {
+          "A": "Coinbase",
+          "B": "Kraken",
+          "C": "Binance",
+          "D": "Bybit"
+        },
+        "explanation": "Binance received in-principle approval from the Gelephu Central Bank (GCB) on 28 November 2026 to establish a regulated Asia hub and digital-asset operations in Bhutan. The proposed hub will be located in Gelephu Mindfulness City (GMC), a Special Administrative Region in southern Bhutan. The initiative aims to develop a regional centre of excellence for digital assets, strengthen blockchain compliance and operations, and provide technical training to local talent. The approval is subject to fulfilling specific regulatory conditions before full licensing. Binance is a global blockchain-powered financial platform serving more than 300 million users across over 100 countries."
+      },
+      "hi": {
+        "question": "किस क्रिप्टोकरेंसी एक्सचेंज प्लेटफॉर्म को भूटान में अपना विनियमित एशिया हब स्थापित करने के लिए गेलेफू सेंट्रल बैंक से सैद्धांतिक मंजूरी मिली?",
+        "options": {
+          "A": "कॉइनबेस",
+          "B": "क्रैकन",
+          "C": "बिनेंस",
+          "D": "बायबिट"
+        },
+        "explanation": "बिनेंस को भूटान में एक विनियमित एशिया हब और डिजिटल-एसेट संचालन स्थापित करने के लिए 28 नवंबर 2026 को गेलेफू सेंट्रल बैंक (जीसीबी) से सैद्धांतिक मंजूरी मिली। प्रस्तावित केंद्र गेलेफू माइंडफुलनेस सिटी (जीएमसी) में स्थित होगा, जो दक्षिणी भूटान में एक विशेष प्रशासनिक क्षेत्र है। इस पहल का उद्देश्य डिजिटल संपत्तियों के लिए उत्कृष्टता का एक क्षेत्रीय केंद्र विकसित करना, ब्लॉकचेन अनुपालन और संचालन को मजबूत करना और स्थानीय प्रतिभाओं को तकनीकी प्रशिक्षण प्रदान करना है। अनुमोदन पूर्ण लाइसेंसिंग से पहले विशिष्ट नियामक शर्तों को पूरा करने के अधीन है। बिनेंस एक वैश्विक ब्लॉकचेन-संचालित वित्तीय मंच है जो 100 से अधिक देशों में 300 मिलियन से अधिक उपयोगकर्ताओं को सेवा प्रदान करता है।"
+      },
+      "gu": {
+        "question": "કયા ક્રિપ્ટોકરન્સી એક્સચેન્જ પ્લેટફોર્મને ભૂટાનમાં તેનું નિયમન કરેલ એશિયા હબ સ્થાપિત કરવા માટે ગેલેફુ સેન્ટ્રલ બેંક તરફથી સૈદ્ધાંતિક મંજૂરી મળી?",
+        "options": {
+          "A": "Coinbase",
+          "B": "ક્રેકેન",
+          "C": "બિનન્સ",
+          "D": "બાયબિટ"
+        },
+        "explanation": "Binance ને 28 નવેમ્બર 2026 ના રોજ Gelefu સેન્ટ્રલ બેંક (GCB) તરફથી ભૂટાનમાં એક નિયમનિત એશિયા હબ અને ડિજિટલ-એસેટ કામગીરીની સ્થાપના કરવા માટે સૈદ્ધાંતિક મંજૂરી મળી. પ્રસ્તાવિત હબ ગેલેફુ માઇન્ડફુલનેસ સિટી (GMC) માં સ્થિત હશે, જે દક્ષિણ ભૂટાનમાં એક વિશેષ વહીવટી ક્ષેત્ર છે. પહેલનો હેતુ ડિજિટલ અસ્કયામતો માટે પ્રાદેશિક શ્રેષ્ઠતા કેન્દ્ર વિકસાવવાનો, બ્લોકચેન અનુપાલન અને કામગીરીને મજબૂત કરવાનો અને સ્થાનિક પ્રતિભાઓને ટેકનિકલ તાલીમ આપવાનો છે. સંપૂર્ણ લાઇસન્સિંગ પહેલાં મંજૂરી ચોક્કસ નિયમનકારી શરતોને પૂર્ણ કરવાને આધીન છે. Binance એ વૈશ્વિક બ્લોકચેન સંચાલિત નાણાકીય પ્લેટફોર્મ છે જે 100 થી વધુ દેશોમાં 300 મિલિયન કરતાં વધુ વપરાશકર્તાઓને સેવા આપે છે."
+      }
+    },
+    {
+      "id": "2026-11-30-8",
+      "date": "2026-11-30",
+      "qno": 8,
+      "answer": "D",
+      "category": "International",
+      "en": {
+        "question": "Which country partnered with India through the Bundesverband WindEnergie (BWE) to promote wind turbine repowering under an MoU signed on 30 November 2026?",
+        "options": {
+          "A": "France",
+          "B": "Denmark",
+          "C": "Netherlands",
+          "D": "Germany"
+        },
+        "explanation": "Germany partnered with India through the Bundesverband WindEnergie (BWE) by signing a Memorandum of Understanding (MoU) with the Indian Wind Turbine Manufacturers Association (IWTMA) on 30 November 2026. The agreement aims to promote wind turbine repowering in India through bilateral knowledge exchange and technical cooperation. The initiative focuses on replacing ageing first-generation wind turbines with modern, higher-capacity and more efficient machines. It also covers policy development, regulatory frameworks and the technical and financial assessment of repowering projects. The collaboration aims to increase renewable energy generation while making better use of existing land and electricity grid infrastructure."
+      },
+      "hi": {
+        "question": "30 नवंबर 2026 को हस्ताक्षरित एक समझौता ज्ञापन के तहत पवन टरबाइन रीपॉवरिंग को बढ़ावा देने के लिए किस देश ने बुंडेसवरबैंड विंडएनर्जी (बीडब्ल्यूई) के माध्यम से भारत के साथ भागीदारी की?",
+        "options": {
+          "A": "फ़्रांस",
+          "B": "डेनमार्क",
+          "C": "नीदरलैंड",
+          "D": "जर्मनी"
+        },
+        "explanation": "जर्मनी ने 30 नवंबर 2026 को इंडियन विंड टर्बाइन मैन्युफैक्चरर्स एसोसिएशन (IWTMA) के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर करके बुंडेसवरबैंड विंडएनर्जी (BWE) के माध्यम से भारत के साथ भागीदारी की। समझौते का उद्देश्य द्विपक्षीय ज्ञान विनिमय और तकनीकी सहयोग के माध्यम से भारत में पवन टरबाइन पुनर्शक्ति को बढ़ावा देना है। यह पहल पुराने हो रहे पहली पीढ़ी के पवन टर्बाइनों को आधुनिक, उच्च क्षमता और अधिक कुशल मशीनों से बदलने पर केंद्रित है। इसमें नीति विकास, नियामक ढांचे और पुन: सशक्त परियोजनाओं के तकनीकी और वित्तीय मूल्यांकन को भी शामिल किया गया है। सहयोग का उद्देश्य मौजूदा भूमि और बिजली ग्रिड बुनियादी ढांचे का बेहतर उपयोग करते हुए नवीकरणीय ऊर्जा उत्पादन को बढ़ाना है।"
+      },
+      "gu": {
+        "question": "30 નવેમ્બર 2026ના રોજ હસ્તાક્ષર કરાયેલા એમઓયુ હેઠળ વિન્ડ ટર્બાઇન રિપાવરિંગને પ્રોત્સાહિત કરવા માટે કયા દેશે Bundesverband WindEnergie (BWE) દ્વારા ભારત સાથે ભાગીદારી કરી?",
+        "options": {
+          "A": "ફ્રાન્સ",
+          "B": "ડેનમાર્ક",
+          "C": "નેધરલેન્ડ",
+          "D": "જર્મની"
+        },
+        "explanation": "જર્મનીએ 30 નવેમ્બર 2026ના રોજ ઈન્ડિયન વિન્ડ ટર્બાઈન મેન્યુફેક્ચરર્સ એસોસિએશન (IWTMA) સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કરીને Bundesverband WindEnergie (BWE) દ્વારા ભારત સાથે ભાગીદારી કરી. આ કરારનો ઉદ્દેશ્ય દ્વિપક્ષીય જ્ઞાનના આદાનપ્રદાન અને ટેકનિકલ સહયોગ દ્વારા ભારતમાં વિન્ડ ટર્બાઈન રિપાવરિંગને પ્રોત્સાહન આપવાનો છે. આ પહેલ વૃદ્ધ પ્રથમ પેઢીના વિન્ડ ટર્બાઈન્સને આધુનિક, ઉચ્ચ-ક્ષમતા અને વધુ કાર્યક્ષમ મશીનો સાથે બદલવા પર ધ્યાન કેન્દ્રિત કરે છે. તે નીતિ વિકાસ, નિયમનકારી માળખાં અને પુનઃશક્તિકરણ પ્રોજેક્ટ્સના તકનીકી અને નાણાકીય મૂલ્યાંકનને પણ આવરી લે છે. સહયોગનો હેતુ હાલની જમીન અને વીજળી ગ્રીડ ઈન્ફ્રાસ્ટ્રક્ચરનો બહેતર ઉપયોગ કરીને નવીનીકરણીય ઉર્જા ઉત્પાદનમાં વધારો કરવાનો છે."
+      }
+    },
+    {
+      "id": "2026-11-30-9",
+      "date": "2026-11-30",
+      "qno": 9,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "In which state did the Software Technology Parks of India (STPI) inaugurate its 75th centre on 27 November 2026?",
+        "options": {
+          "A": "Uttar Pradesh",
+          "B": "Madhya Pradesh",
+          "C": "Bihar",
+          "D": "Rajasthan"
+        },
+        "explanation": "The Software Technology Parks of India (STPI) inaugurated its 75th centre in Bareilly, Uttar Pradesh, on 27 November 2026. The centre was developed with an approximate investment of ₹18.25 crore on a 2-acre land parcel. It aims to strengthen the regional IT and startup ecosystem, particularly in the Rohilkhand region, covering Pilibhit, Shahjahanpur and Badaun. Out of the 75 STPI centres established across India, 67 are located in Tier-II and Tier-III cities. STPI was established in 1991 to promote software exports and functions under the Ministry of Electronics and Information Technology (MeitY)."
+      },
+      "hi": {
+        "question": "27 नवंबर 2026 को सॉफ्टवेयर टेक्नोलॉजी पार्क ऑफ इंडिया (STPI) ने किस राज्य में अपने 75वें केंद्र का उद्घाटन किया?",
+        "options": {
+          "A": "उत्तर प्रदेश",
+          "B": "मध्य प्रदेश",
+          "C": "बिहार",
+          "D": "राजस्थान"
+        },
+        "explanation": "सॉफ्टवेयर टेक्नोलॉजी पार्क ऑफ इंडिया (एसटीपीआई) ने 27 नवंबर 2026 को बरेली, उत्तर प्रदेश में अपने 75वें केंद्र का उद्घाटन किया। केंद्र को 2 एकड़ भूमि पार्सल पर ₹18.25 करोड़ के अनुमानित निवेश के साथ विकसित किया गया था। इसका उद्देश्य क्षेत्रीय आईटी और स्टार्टअप पारिस्थितिकी तंत्र को मजबूत करना है, विशेष रूप से रोहिलखंड क्षेत्र में, जिसमें पीलीभीत, शाहजहाँपुर और बदायूँ शामिल हैं। भारत भर में स्थापित 75 एसटीपीआई केंद्रों में से 67 टियर-II और टियर-III शहरों में स्थित हैं। STPI की स्थापना 1991 में इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के तहत सॉफ्टवेयर निर्यात और कार्यों को बढ़ावा देने के लिए की गई थी।"
+      },
+      "gu": {
+        "question": "27 નવેમ્બર 2026 ના રોજ સોફ્ટવેર ટેકનોલોજી પાર્ક્સ ઓફ ઈન્ડિયા (STPI) એ કયા રાજ્યમાં તેના 75મા કેન્દ્રનું ઉદ્ઘાટન કર્યું?",
+        "options": {
+          "A": "ઉત્તર પ્રદેશ",
+          "B": "મધ્યપ્રદેશ",
+          "C": "બિહાર",
+          "D": "રાજસ્થાન"
+        },
+        "explanation": "સોફ્ટવેર ટેક્નોલોજી પાર્ક્સ ઓફ ઈન્ડિયા (STPI) એ 27 નવેમ્બર 2026 ના રોજ ઉત્તર પ્રદેશના બરેલીમાં તેના 75મા કેન્દ્રનું ઉદ્ઘાટન કર્યું. આ કેન્દ્ર 2 એકર જમીનના પાર્સલ પર ₹18.25 કરોડના અંદાજિત રોકાણ સાથે વિકસાવવામાં આવ્યું હતું. તેનો ઉદ્દેશ્ય પ્રાદેશિક IT અને સ્ટાર્ટઅપ ઇકોસિસ્ટમને મજબૂત કરવાનો છે, ખાસ કરીને રોહિલખંડ પ્રદેશમાં, જેમાં પીલીભીત, શાહજહાંપુર અને બદાઉનનો સમાવેશ થાય છે. સમગ્ર ભારતમાં સ્થપાયેલા 75 STPI કેન્દ્રોમાંથી, 67 ટાયર-II અને ટાયર-III શહેરોમાં સ્થિત છે. STPI ની સ્થાપના 1991 માં ઇલેક્ટ્રોનિક્સ અને ઇન્ફોર્મેશન ટેક્નોલોજી મંત્રાલય (MeitY) હેઠળ સોફ્ટવેર નિકાસ અને કાર્યોને પ્રોત્સાહન આપવા માટે કરવામાં આવી હતી."
+      }
+    },
+    {
+      "id": "2026-11-30-10",
+      "date": "2026-11-30",
+      "qno": 10,
+      "answer": "B",
+      "category": "Sports",
+      "en": {
+        "question": "Which country won its fourth consecutive Davis Cup title in 2026 by defeating Spain in the final?",
+        "options": {
+          "A": "France",
+          "B": "Italy",
+          "C": "United States",
+          "D": "Australia"
+        },
+        "explanation": "Italy won its fourth consecutive Davis Cup title in 2026 by defeating Spain 2–1 in the final held at BolognaFiere in Bologna on 29 November 2026. This victory marked Italy's fifth overall Davis Cup championship. Lorenzo Musetti played a crucial role in the victory by winning his singles match against Rafael Jodar and the deciding doubles match alongside Andrea Vavassori. Italy also extended its unbeaten streak to 17 consecutive ties since September 2023. With this achievement, Italy became the first nation since the United States to win four consecutive Davis Cup titles."
+      },
+      "hi": {
+        "question": "किस देश ने 2026 में फाइनल में स्पेन को हराकर अपना लगातार चौथा डेविस कप खिताब जीता?",
+        "options": {
+          "A": "फ़्रांस",
+          "B": "इटली",
+          "C": "संयुक्त राज्य अमेरिका",
+          "D": "ऑस्ट्रेलिया"
+        },
+        "explanation": "इटली ने 29 नवंबर 2026 को बोलोग्ना के बोलोग्नाफायर में आयोजित फाइनल में स्पेन को 2-1 से हराकर 2026 में अपना लगातार चौथा डेविस कप खिताब जीता। इस जीत ने इटली की पांचवीं समग्र डेविस कप चैंपियनशिप को चिह्नित किया। लोरेंजो मुसेटी ने राफेल जोदार के खिलाफ अपना एकल मैच और एंड्रिया वावसोरी के साथ निर्णायक युगल मैच जीतकर जीत में महत्वपूर्ण भूमिका निभाई। इटली ने सितंबर 2023 से लगातार 17 मुकाबलों में अपनी अजेय लय को भी बढ़ाया। इस उपलब्धि के साथ, इटली संयुक्त राज्य अमेरिका के बाद लगातार चार डेविस कप खिताब जीतने वाला पहला देश बन गया।"
+      },
+      "gu": {
+        "question": "કયા દેશે ફાઇનલમાં સ્પેનને હરાવીને 2026માં સતત ચોથું ડેવિસ કપ ટાઇટલ જીત્યું?",
+        "options": {
+          "A": "ફ્રાન્સ",
+          "B": "ઇટાલી",
+          "C": "યુનાઇટેડ સ્ટેટ્સ",
+          "D": "ઓસ્ટ્રેલિયા"
+        },
+        "explanation": "ઇટાલીએ 29 નવેમ્બર 2026ના રોજ બોલોગ્નામાં બોલોગ્નાફાયર ખાતે યોજાયેલી ફાઇનલમાં સ્પેનને 2-1થી હરાવીને 2026માં સતત ચોથું ડેવિસ કપ ટાઇટલ જીત્યું હતું. આ વિજય ઇટાલીની પાંચમી એકંદર ડેવિસ કપ ચેમ્પિયનશિપ તરીકે ચિહ્નિત થયો હતો. લોરેન્ઝો મુસેટ્ટીએ રાફેલ જોડાર સામેની તેની સિંગલ્સ મેચ અને એન્ડ્રીયા વાવસોરીની સાથે નિર્ણાયક ડબલ્સ મેચ જીતીને વિજયમાં મહત્વની ભૂમિકા ભજવી હતી. ઇટાલીએ પણ સપ્ટેમ્બર 2023 થી સતત 17 ટાઈ સુધી તેની અજેયતાનો સિલસિલો લંબાવ્યો. આ સિદ્ધિ સાથે, ઇટાલી સતત ચાર ડેવિસ કપ ટાઇટલ જીતનાર યુનાઇટેડ સ્ટેટ્સ પછીનું પ્રથમ રાષ્ટ્ર બન્યું."
+      }
+    },
+    {
       "id": "2026-11-29-1",
       "date": "2026-11-29",
       "qno": 1,
@@ -71251,43 +71993,6 @@
       "id": "2026-11-29-3",
       "date": "2026-11-29",
       "qno": 3,
-      "answer": "B",
-      "category": "Technology",
-      "en": {
-        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
-        "options": {
-          "A": "Razorpay",
-          "B": "Cashfree Payments",
-          "C": "Paytm",
-          "D": "PhonePe"
-        },
-        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
-      },
-      "hi": {
-        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
-        "options": {
-          "A": "रेज़रपे",
-          "B": "कैशफ्री भुगतान",
-          "C": "पेटीएम",
-          "D": "फोनपे"
-        },
-        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
-      },
-      "gu": {
-        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
-        "options": {
-          "A": "રેઝરપે",
-          "B": "કેશફ્રી ચૂકવણીઓ",
-          "C": "પેટીએમ",
-          "D": "ફોનપે"
-        },
-        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
-      }
-    },
-    {
-      "id": "2026-11-29-4",
-      "date": "2026-11-29",
-      "qno": 4,
       "answer": "A",
       "category": "Science",
       "en": {
@@ -71319,6 +72024,43 @@
           "D": "JIPMER પુડુચેરી"
         },
         "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
+      }
+    },
+    {
+      "id": "2026-11-29-4",
+      "date": "2026-11-29",
+      "qno": 4,
+      "answer": "D",
+      "category": "Technology",
+      "en": {
+        "question": "Which Indian organisation launched Patram 1.5, an indigenous vision-language AI model designed to process handwritten documents and blurry scans?",
+        "options": {
+          "A": "Sarvam AI",
+          "B": "Digital India Corporation",
+          "C": "NITI Aayog",
+          "D": "BharatGen"
+        },
+        "explanation": "BharatGen launched Patram 1.5 on November 26, 2026, as an indigenous vision-language Artificial Intelligence (AI) model designed to read messy handwritten documents and blurry scanned images. It features a 7-billion-parameter open-weight architecture and supports a context window of up to 32K tokens. Its advanced OCR 3.0 technology combines image reading and reasoning to process stamps, signatures, handwritten notes, tables and forms. The model can extract information into structured formats such as JSON, Markdown, HTML and plain text. BharatGen is an Indian not-for-profit AI company established in October 2024 and supported by the Department of Science and Technology (DST) and the IndiaAI Mission."
+      },
+      "hi": {
+        "question": "किस भारतीय संगठन ने हस्तलिखित दस्तावेज़ों और धुंधले स्कैन को संसाधित करने के लिए डिज़ाइन किया गया एक स्वदेशी दृष्टि-भाषा AI मॉडल पैट्रम 1.5 लॉन्च किया?",
+        "options": {
+          "A": "सर्वम ए.आई",
+          "B": "डिजिटल इंडिया कॉर्पोरेशन",
+          "C": "नीति आयोग",
+          "D": "भारतजेन"
+        },
+        "explanation": "भारतजेन ने 26 नवंबर, 2026 को पैट्रम 1.5 को एक स्वदेशी दृष्टि-भाषा आर्टिफिशियल इंटेलिजेंस (एआई) मॉडल के रूप में लॉन्च किया, जिसे गंदे हस्तलिखित दस्तावेजों और धुंधली स्कैन की गई छवियों को पढ़ने के लिए डिज़ाइन किया गया है। इसमें 7-बिलियन-पैरामीटर ओपन-वेट आर्किटेक्चर है और 32K टोकन तक की संदर्भ विंडो का समर्थन करता है। इसकी उन्नत OCR 3.0 तकनीक टिकटों, हस्ताक्षरों, हस्तलिखित नोट्स, तालिकाओं और प्रपत्रों को संसाधित करने के लिए छवि पढ़ने और तर्क को जोड़ती है। मॉडल JSON, मार्कडाउन, HTML और सादे पाठ जैसे संरचित प्रारूपों में जानकारी निकाल सकता है। भारतजेन अक्टूबर 2024 में स्थापित एक भारतीय गैर-लाभकारी एआई कंपनी है और विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) और इंडियाएआई मिशन द्वारा समर्थित है।"
+      },
+      "gu": {
+        "question": "કઈ ભારતીય સંસ્થાએ હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન પર પ્રક્રિયા કરવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા AI મોડેલ, Patram 1.5 લોન્ચ કર્યું?",
+        "options": {
+          "A": "સર્વમ એ.આઈ",
+          "B": "ડિજિટલ ઈન્ડિયા કોર્પોરેશન",
+          "C": "નીતિ આયોગ",
+          "D": "ભારતજન"
+        },
+        "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
       }
     },
     {
@@ -71362,228 +72104,43 @@
       "id": "2026-11-29-6",
       "date": "2026-11-29",
       "qno": 6,
-      "answer": "D",
+      "answer": "B",
       "category": "Technology",
       "en": {
-        "question": "Which Indian organisation launched Patram 1.5, an indigenous vision-language AI model designed to process handwritten documents and blurry scans?",
+        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
         "options": {
-          "A": "Sarvam AI",
-          "B": "Digital India Corporation",
-          "C": "NITI Aayog",
-          "D": "BharatGen"
+          "A": "Razorpay",
+          "B": "Cashfree Payments",
+          "C": "Paytm",
+          "D": "PhonePe"
         },
-        "explanation": "BharatGen launched Patram 1.5 on November 26, 2026, as an indigenous vision-language Artificial Intelligence (AI) model designed to read messy handwritten documents and blurry scanned images. It features a 7-billion-parameter open-weight architecture and supports a context window of up to 32K tokens. Its advanced OCR 3.0 technology combines image reading and reasoning to process stamps, signatures, handwritten notes, tables and forms. The model can extract information into structured formats such as JSON, Markdown, HTML and plain text. BharatGen is an Indian not-for-profit AI company established in October 2024 and supported by the Department of Science and Technology (DST) and the IndiaAI Mission."
+        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
       },
       "hi": {
-        "question": "किस भारतीय संगठन ने हस्तलिखित दस्तावेज़ों और धुंधले स्कैन को संसाधित करने के लिए डिज़ाइन किया गया एक स्वदेशी दृष्टि-भाषा AI मॉडल पैट्रम 1.5 लॉन्च किया?",
+        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
         "options": {
-          "A": "सर्वम ए.आई",
-          "B": "डिजिटल इंडिया कॉर्पोरेशन",
-          "C": "नीति आयोग",
-          "D": "भारतजेन"
+          "A": "रेज़रपे",
+          "B": "कैशफ्री भुगतान",
+          "C": "पेटीएम",
+          "D": "फोनपे"
         },
-        "explanation": "भारतजेन ने 26 नवंबर, 2026 को पैट्रम 1.5 को एक स्वदेशी दृष्टि-भाषा आर्टिफिशियल इंटेलिजेंस (एआई) मॉडल के रूप में लॉन्च किया, जिसे गंदे हस्तलिखित दस्तावेजों और धुंधली स्कैन की गई छवियों को पढ़ने के लिए डिज़ाइन किया गया है। इसमें 7-बिलियन-पैरामीटर ओपन-वेट आर्किटेक्चर है और 32K टोकन तक की संदर्भ विंडो का समर्थन करता है। इसकी उन्नत OCR 3.0 तकनीक टिकटों, हस्ताक्षरों, हस्तलिखित नोट्स, तालिकाओं और प्रपत्रों को संसाधित करने के लिए छवि पढ़ने और तर्क को जोड़ती है। मॉडल JSON, मार्कडाउन, HTML और सादे पाठ जैसे संरचित प्रारूपों में जानकारी निकाल सकता है। भारतजेन अक्टूबर 2024 में स्थापित एक भारतीय गैर-लाभकारी एआई कंपनी है और विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) और इंडियाएआई मिशन द्वारा समर्थित है।"
+        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
       },
       "gu": {
-        "question": "કઈ ભારતીય સંસ્થાએ હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન પર પ્રક્રિયા કરવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા AI મોડેલ, Patram 1.5 લોન્ચ કર્યું?",
+        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
         "options": {
-          "A": "સર્વમ એ.આઈ",
-          "B": "ડિજિટલ ઈન્ડિયા કોર્પોરેશન",
-          "C": "નીતિ આયોગ",
-          "D": "ભારતજન"
+          "A": "રેઝરપે",
+          "B": "કેશફ્રી ચૂકવણીઓ",
+          "C": "પેટીએમ",
+          "D": "ફોનપે"
         },
-        "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
+        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
       }
     },
     {
       "id": "2026-11-22-1",
       "date": "2026-11-22",
       "qno": 1,
-      "answer": "B",
-      "category": "Education",
-      "en": {
-        "question": "Which Indian institution emerged as the highest-ranked Indian university in the QS World University Rankings: Sustainability 2027?",
-        "options": {
-          "A": "IIT Bombay",
-          "B": "IIT Delhi",
-          "C": "IIT Kharagpur",
-          "D": "University of Delhi"
-        },
-        "explanation": "IIT Delhi emerged as the highest-ranked Indian institution in the QS World University Rankings: Sustainability 2027, securing the 194th position globally. It improved its ranking by 11 places compared to the previous year. IIT Kharagpur secured the second position among Indian institutions at 224th, followed by the University of Delhi at 237th. The global rankings were released on November 17, 2026. Lund University of Sweden retained the first position worldwide, followed by ETH Zurich and the University of Toronto. The rankings assess universities based on environmental sustainability and social impact indicators, including equality, employability and sustainable research."
-      },
-      "hi": {
-        "question": "QS वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में कौन सा भारतीय संस्थान सर्वोच्च रैंक वाले भारतीय विश्वविद्यालय के रूप में उभरा?",
-        "options": {
-          "A": "आईआईटी बॉम्बे",
-          "B": "आईआईटी दिल्ली",
-          "C": "आईआईटी खड़गपुर",
-          "D": "दिल्ली विश्वविद्यालय"
-        },
-        "explanation": "क्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में आईआईटी दिल्ली सर्वोच्च रैंक वाले भारतीय संस्थान के रूप में उभरा, जिसने विश्व स्तर पर 194वां स्थान हासिल किया। पिछले वर्ष की तुलना में इसने अपनी रैंकिंग में 11 स्थानों का सुधार किया। भारतीय संस्थानों में आईआईटी खड़गपुर ने 224वें स्थान पर दूसरा स्थान हासिल किया, उसके बाद दिल्ली विश्वविद्यालय 237वें स्थान पर रहा। वैश्विक रैंकिंग 17 नवंबर, 2026 को जारी की गई थी। स्वीडन के लुंड विश्वविद्यालय ने दुनिया भर में पहला स्थान बरकरार रखा, उसके बाद ईटीएच ज्यूरिख और टोरंटो विश्वविद्यालय का स्थान रहा। रैंकिंग समानता, रोजगार योग्यता और टिकाऊ अनुसंधान सहित पर्यावरणीय स्थिरता और सामाजिक प्रभाव संकेतकों के आधार पर विश्वविद्यालयों का मूल्यांकन करती है।"
-      },
-      "gu": {
-        "question": "ક્યૂએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં કઈ ભારતીય સંસ્થા સૌથી વધુ ક્રમાંક ધરાવતી ભારતીય યુનિવર્સિટી તરીકે ઉભરી આવી?",
-        "options": {
-          "A": "IIT બોમ્બે",
-          "B": "આઈઆઈટી દિલ્હી",
-          "C": "IIT ખડગપુર",
-          "D": "દિલ્હી યુનિવર્સિટી"
-        },
-        "explanation": "IIT દિલ્હી ક્યુએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં સર્વોચ્ચ ક્રમાંક ધરાવતી ભારતીય સંસ્થા તરીકે ઉભરી, વૈશ્વિક સ્તરે 194મું સ્થાન મેળવ્યું. તેણે પાછલા વર્ષની સરખામણીમાં તેની રેન્કિંગમાં 11 સ્થાનનો સુધારો કર્યો છે. IIT ખડગપુરે ભારતીય સંસ્થાઓમાં 224મું સ્થાન મેળવ્યું છે, ત્યારબાદ દિલ્હી યુનિવર્સિટી 237માં સ્થાને છે. વૈશ્વિક રેન્કિંગ 17 નવેમ્બર, 2026 ના રોજ બહાર પાડવામાં આવ્યું હતું. સ્વીડનની લંડ યુનિવર્સિટીએ વિશ્વભરમાં પ્રથમ સ્થાન જાળવી રાખ્યું છે, ત્યારબાદ ETH ઝ્યુરિચ અને યુનિવર્સિટી ઓફ ટોરોન્ટો છે. રેન્કિંગમાં સમાનતા, રોજગારી અને ટકાઉ સંશોધન સહિત પર્યાવરણીય સ્થિરતા અને સામાજિક અસર સૂચકાંકોના આધારે યુનિવર્સિટીઓનું મૂલ્યાંકન કરવામાં આવે છે."
-      }
-    },
-    {
-      "id": "2026-11-22-2",
-      "date": "2026-11-22",
-      "qno": 2,
-      "answer": "A",
-      "category": "Sports",
-      "en": {
-        "question": "Who was elected to the International Shooting Sport Federation (ISSF) Athletes Committee for the 2026–2030 term?",
-        "options": {
-          "A": "Manu Bhaker",
-          "B": "Sift Kaur Samra",
-          "C": "Anjum Moudgil",
-          "D": "Elavenil Valarivan"
-        },
-        "explanation": "Manu Bhaker, India's double Olympic medallist in shooting, was elected to the International Shooting Sport Federation (ISSF) Athletes Committee for the 2026–2030 term. Her four-year appointment provides her with an opportunity to represent athletes in global shooting sports administration. Her priorities include retaining the men's 25m Rapid Fire Pistol event in the Olympic programme, increasing prize money at ISSF World Cups and introducing clearer competition rules. She will also advocate stronger support for emerging shooters worldwide. Manu Bhaker created history at the Paris 2024 Olympics by becoming the first Indian athlete in the post-independence era to win two medals in a single Olympic edition."
-      },
-      "hi": {
-        "question": "2026-2030 कार्यकाल के लिए अंतर्राष्ट्रीय शूटिंग स्पोर्ट फेडरेशन (आईएसएसएफ) एथलीट समिति के लिए किसे चुना गया?",
-        "options": {
-          "A": "मनु भाकर",
-          "B": "सिफ्त कौर समरा",
-          "C": "अंजुम मौदगिल",
-          "D": "एलावेनिल वलारिवान"
-        },
-        "explanation": "मनु भाकर, भारत's double Olympic medallist में shooting, था elected को  अंतर्राष्ट्रीय Shooting Sport Federation (ISSF) Athletes Committee के लिए  2026–2030 term. Her four-साल appointment provides her के साथ एक opportunity को represent athletes में वैश्विक shooting sports administration. Her priorities include retaining  men's 25 मीटर रैपिड फायर पिस्टल स्पर्धा ओलंपिक कार्यक्रम में, ISSF विश्व कप में पुरस्कार राशि में वृद्धि और स्पष्ट प्रतियोगिता नियमों की शुरुआत। वह दुनिया भर में उभरते निशानेबाजों के लिए मजबूत समर्थन की भी वकालत करेंगी। मनु भाकर ने पेरिस 2024 ओलंपिक में एक ही ओलंपिक संस्करण में दो पदक जीतने वाले स्वतंत्रता के बाद के पहले भारतीय एथलीट बनकर इतिहास रच दिया।"
-      },
-      "gu": {
-        "question": "2026-2030 ટર્મ માટે ઇન્ટરનેશનલ શૂટિંગ સ્પોર્ટ ફેડરેશન (ISSF) એથ્લેટ્સ કમિટીમાં કોણ ચૂંટાયા?",
-        "options": {
-          "A": "મનુ ભાકર",
-          "B": "કૌર સમરાને ચાળીને",
-          "C": "અંજુમ મુદગીલ",
-          "D": "ઈલાવેનિલ વાલારિવાન"
-        },
-        "explanation": "મનુ ભાકર, ભારત's double Olympic medallist માં shooting, હતું elected ને  આંતરરાષ્ટ્રીય Shooting Sport Federation (ISSF) Athletes Committee માટે  2026–2030 term. Her four-વર્ષ appointment provides her સાથે એક opportunity ને represent athletes માં વૈશ્વિક shooting sports administration. Her priorities include retaining  men'ની 25મી રેપિડ ફાયર પિસ્તોલ સ્પર્ધા ઓલિમ્પિક કાર્યક્રમમાં, ISSF વર્લ્ડ કપમાં ઈનામી રકમમાં વધારો અને સ્પર્ધાના સ્પષ્ટ નિયમો રજૂ કર્યા. તે વિશ્વભરમાં ઉભરતા શૂટર્સ માટે મજબૂત સમર્થનની પણ હિમાયત કરશે. મનુ ભાકરે પેરિસ 2024 ઓલિમ્પિકમાં એક જ ઓલિમ્પિક એડિશનમાં બે મેડલ જીતનાર સ્વતંત્રતા પછીના યુગમાં પ્રથમ ભારતીય એથ્લેટ બનીને ઈતિહાસ રચ્યો હતો."
-      }
-    },
-    {
-      "id": "2026-11-22-3",
-      "date": "2026-11-22",
-      "qno": 3,
-      "answer": "A",
-      "category": "State",
-      "en": {
-        "question": "Which state signed Shareholders' Agreements worth ₹1,011 crore for the transformation of four Industrial Training Institute (ITI) clusters under the PM-SETU scheme?",
-        "options": {
-          "A": "Telangana",
-          "B": "Andhra Pradesh",
-          "C": "Karnataka",
-          "D": "Maharashtra"
-        },
-        "explanation": "Telangana signed Shareholders' Agreements (SHAs) worth ₹1,011 crore for the transformation of four Industrial Training Institute (ITI) clusters under the PM-SETU scheme. The Ministry of Skill Development and Entrepreneurship (MSDE) signed these agreements with industry partners on November 19, 2026. The four clusters are Old City, Sangareddy, Medchal and Patancheru. The initiative aims to modernise ITI infrastructure, upgrade laboratories with industry-relevant equipment and improve vocational training. It also focuses on aligning training curricula with industry requirements to enhance employment opportunities and strengthen skill development in the state."
-      },
-      "hi": {
-        "question": "किस राज्य ने PM-SETU योजना के तहत चार औद्योगिक प्रशिक्षण संस्थान (ITI) समूहों के परिवर्तन के लिए ₹1,011 करोड़ के शेयरधारक समझौतों पर हस्ताक्षर किए?",
-        "options": {
-          "A": "तेलंगाना",
-          "B": "आंध्र प्रदेश",
-          "C": "कर्नाटक",
-          "D": "महाराष्ट्र"
-        },
-        "explanation": "तेलंगाना ने PM-SETU योजना के तहत चार औद्योगिक प्रशिक्षण संस्थान (ITI) समूहों के परिवर्तन के लिए ₹1,011 करोड़ के शेयरधारक समझौतों (SHAs) पर हस्ताक्षर किए। कौशल विकास और उद्यमिता मंत्रालय (एमएसडीई) ने 19 नवंबर, 2026 को उद्योग भागीदारों के साथ इन समझौतों पर हस्ताक्षर किए। चार क्लस्टर ओल्ड सिटी, संगारेड्डी, मेडचल और पाटनचेरु हैं। इस पहल का उद्देश्य आईटीआई बुनियादी ढांचे का आधुनिकीकरण करना, उद्योग-प्रासंगिक उपकरणों के साथ प्रयोगशालाओं को उन्नत करना और व्यावसायिक प्रशिक्षण में सुधार करना है। यह राज्य में रोजगार के अवसरों को बढ़ाने और कौशल विकास को मजबूत करने के लिए उद्योग की आवश्यकताओं के साथ प्रशिक्षण पाठ्यक्रम को संरेखित करने पर भी ध्यान केंद्रित करता है।"
-      },
-      "gu": {
-        "question": "કયા રાજ્યે PM-SETU યોજના હેઠળ ચાર ઔદ્યોગિક તાલીમ સંસ્થા (ITI) ક્લસ્ટરના પરિવર્તન માટે ₹1,011 કરોડના શેરધારકોના કરાર પર હસ્તાક્ષર કર્યા?",
-        "options": {
-          "A": "તેલંગાણા",
-          "B": "આંધ્ર પ્રદેશ",
-          "C": "કર્ણાટક",
-          "D": "મહારાષ્ટ્ર"
-        },
-        "explanation": "તેલંગાણાએ PM-SETU યોજના હેઠળ ચાર ઔદ્યોગિક તાલીમ સંસ્થા (ITI) ક્લસ્ટરના પરિવર્તન માટે ₹1,011 કરોડના શેરધારકોના કરારો (SHAs) પર હસ્તાક્ષર કર્યા. કૌશલ્ય વિકાસ અને સાહસિકતા મંત્રાલય (MSDE) એ 19 નવેમ્બર, 2026 ના રોજ ઉદ્યોગ ભાગીદારો સાથે આ કરારો પર હસ્તાક્ષર કર્યા હતા. ચાર ક્લસ્ટર ઓલ્ડ સિટી, સંગારેડ્ડી, મેડચલ અને પટંચેરુ છે. પહેલનો ઉદ્દેશ ITI ઈન્ફ્રાસ્ટ્રક્ચરને આધુનિક બનાવવા, ઉદ્યોગ-સંબંધિત સાધનો સાથે પ્રયોગશાળાઓને અપગ્રેડ કરવાનો અને વ્યાવસાયિક તાલીમમાં સુધારો કરવાનો છે. તે રાજ્યમાં રોજગારીની તકો વધારવા અને કૌશલ્ય વિકાસને મજબૂત કરવા ઉદ્યોગની જરૂરિયાતો સાથે તાલીમ અભ્યાસક્રમને સંરેખિત કરવા પર પણ ધ્યાન કેન્દ્રિત કરે છે."
-      }
-    },
-    {
-      "id": "2026-11-22-4",
-      "date": "2026-11-22",
-      "qno": 4,
-      "answer": "C",
-      "category": "Sports",
-      "en": {
-        "question": "Which Indian organisation became the first to win the World Sailing 11th Hour Racing Impact Award in 2026?",
-        "options": {
-          "A": "Indian Sailing Federation",
-          "B": "Royal Madras Yacht Club",
-          "C": "Yacht Club of Hyderabad",
-          "D": "Mumbai Yacht Club"
-        },
-        "explanation": "Yacht Club of Hyderabad (YCH) became the first Indian organisation to receive the prestigious World Sailing 11th Hour Racing Impact Award on November 18, 2026, in Qingdao, China. The award recognizes initiatives that contribute to World Sailing's Sustainability Agenda 2030. The club's flagship programme, Project Naavika, focuses on training girls from marginalised backgrounds and preparing them for international competitions such as the Asian Games and World Championships. Founded in 2009 by Suheim Sheikh, the club has also helped 32 sailors join the Indian Navy and Indian Army. It has won 332 national medals and 29 international medals."
-      },
-      "hi": {
-        "question": "कौन सा भारतीय संगठन 2026 में वर्ल्ड सेलिंग 11वें आवर रेसिंग इम्पैक्ट अवार्ड जीतने वाला पहला संगठन बना?",
-        "options": {
-          "A": "भारतीय नौकायन संघ",
-          "B": "रॉयल मद्रास यॉट क्लब",
-          "C": "हैदराबाद का यॉट क्लब",
-          "D": "मुंबई यॉट क्लब"
-        },
-        "explanation": "यॉट क्लब ऑफ हैदराबाद (YCH) 18 नवंबर, 2026 को क़िंगदाओ, चीन में प्रतिष्ठित वर्ल्ड सेलिंग 11वें ऑवर रेसिंग इम्पैक्ट अवार्ड प्राप्त करने वाला पहला भारतीय संगठन बन गया। यह पुरस्कार उन पहलों को मान्यता देता है जो वर्ल्ड सेलिंग's Sustainability Agenda 2030.  club' के प्रमुख कार्यक्रम, प्रोजेक्ट नाविका में योगदान करते हैं, जो हाशिए की पृष्ठभूमि से लड़कियों को प्रशिक्षण देने और उन्हें एशियाई खेलों और विश्व चैंपियनशिप जैसी अंतरराष्ट्रीय प्रतियोगिताओं के लिए तैयार करने पर केंद्रित है। 2009 में सुहेम शेख द्वारा स्थापित, क्लब ने 32 नाविकों को भारतीय नौसेना और भारतीय सेना में शामिल होने में भी मदद की है। इसने 332 राष्ट्रीय पदक और 29 अंतर्राष्ट्रीय पदक जीते हैं।"
-      },
-      "gu": {
-        "question": "કઈ ભારતીય સંસ્થા 2026 માં વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ જીતનાર પ્રથમ બની હતી?",
-        "options": {
-          "A": "ભારતીય સેલિંગ ફેડરેશન",
-          "B": "રોયલ મદ્રાસ યાટ ક્લબ",
-          "C": "હૈદરાબાદની યાટ ક્લબ",
-          "D": "મુંબઈ યાટ ક્લબ"
-        },
-        "explanation": "યાટ ક્લબ ઓફ હૈદરાબાદ (YCH) 18 નવેમ્બર, 2026ના રોજ ચીનના કિંગદાઓ ખાતે પ્રતિષ્ઠિત વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ મેળવનાર પ્રથમ ભારતીય સંસ્થા બની. આ એવોર્ડ વર્લ્ડ સેઇલિંગ's Sustainability Agenda 2030.  club' ના ફ્લેગશિપ પ્રોગ્રામ પ્રોજેક્ટ નાવિકામાં યોગદાન આપતી પહેલોને માન્યતા આપે છે, જે હાંસિયામાં ધકેલાઈ ગયેલી પશ્ચાદભૂની છોકરીઓને તાલીમ આપવા અને તેમને એશિયન ગેમ્સ અને વર્લ્ડ ચેમ્પિયનશિપ જેવી આંતરરાષ્ટ્રીય સ્પર્ધાઓ માટે તૈયાર કરવા પર ધ્યાન કેન્દ્રિત કરે છે. સુહેમ શેખ દ્વારા 2009 માં સ્થપાયેલ, ક્લબએ 32 ખલાસીઓને ભારતીય નૌકાદળ અને ભારતીય સેનામાં જોડાવામાં પણ મદદ કરી છે. તેણે 332 રાષ્ટ્રીય મેડલ અને 29 આંતરરાષ્ટ્રીય મેડલ જીત્યા છે."
-      }
-    },
-    {
-      "id": "2026-11-22-5",
-      "date": "2026-11-22",
-      "qno": 5,
-      "answer": "C",
-      "category": "Agriculture",
-      "en": {
-        "question": "In which city was the 14th Indian Fisheries and Aquaculture Forum (14IFAF) held?",
-        "options": {
-          "A": "Hyderabad",
-          "B": "Chennai",
-          "C": "Bhubaneswar",
-          "D": "Kolkata"
-        },
-        "explanation": "Bhubaneswar, Odisha, hosted the 14th Indian Fisheries and Aquaculture Forum (14IFAF) at the ICAR-Central Institute of Freshwater Aquaculture (CIFA) from November 18 to 20, 2026. The three-day conference was organised under the theme \"Transforming Aquaculture and Fisheries: Bridging Science and Society\". More than 1,000 delegates from India and six other countries participated in the event. Key discussions focused on artificial intelligence, genome editing, precision aquaculture, genetic improvement and sustainable fisheries management. The forum aimed to strengthen scientific research, technological innovation and sustainable development in India's fisheries and aquaculture sectors."
-      },
-      "hi": {
-        "question": "14वां भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) किस शहर में आयोजित किया गया था?",
-        "options": {
-          "A": "हैदराबाद",
-          "B": "चेन्नई",
-          "C": "भुवनेश्वर",
-          "D": "कोलकाता"
-        },
-        "explanation": "भुवनेश्वर, ओडिशा ने 18 से 20 नवंबर, 2026 तक आईसीएआर-सेंट्रल इंस्टीट्यूट ऑफ फ्रेशवाटर एक्वाकल्चर (CIFA) में 14वें भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) की मेजबानी की। तीन दिवसीय सम्मेलन theme \"Transforming Aquaculture और Fisheries: Bridging Science और Society\" के तहत आयोजित किया गया था। इस आयोजन में भारत और छह अन्य देशों के 1,000 से अधिक प्रतिनिधियों ने भाग लिया। मुख्य चर्चाएँ कृत्रिम बुद्धिमत्ता, जीनोम संपादन, सटीक जलीय कृषि, आनुवंशिक सुधार और टिकाऊ मत्स्य पालन प्रबंधन पर केंद्रित थीं। इस मंच का उद्देश्य भारत के मत्स्य पालन और जलीय कृषि क्षेत्रों में वैज्ञानिक अनुसंधान, तकनीकी नवाचार और सतत विकास को मजबूत करना है।"
-      },
-      "gu": {
-        "question": "14મી ભારતીય ફિશરીઝ એન્ડ એક્વાકલ્ચર ફોરમ (14IFAF) કયા શહેરમાં યોજાઈ હતી?",
-        "options": {
-          "A": "હૈદરાબાદ",
-          "B": "ચેન્નાઈ",
-          "C": "ભુવનેશ્વર",
-          "D": "કોલકાતા"
-        },
-        "explanation": "ભુવનેશ્વર, ઓડિશાએ 18 થી 20 નવેમ્બર, 2026 દરમિયાન ICAR-સેન્ટ્રલ ઇન્સ્ટિટ્યૂટ ઑફ ફ્રેશવોટર એક્વાકલ્ચર (CIFA) ખાતે 14મી ભારતીય મત્સ્યઉદ્યોગ અને એક્વાકલ્ચર ફોરમ (14IFAF) નું આયોજન કર્યું હતું. __ENG_THEME_TOKEN__000 હેઠળ ત્રણ દિવસીય કોન્ફરન્સનું આયોજન કરવામાં આવ્યું હતું. આ કાર્યક્રમમાં ભારત અને અન્ય છ દેશોના 1,000 થી વધુ પ્રતિનિધિઓએ ભાગ લીધો હતો. આર્ટિફિશિયલ ઇન્ટેલિજન્સ, જીનોમ એડિટિંગ, પ્રિસિઝન એક્વાકલ્ચર, આનુવંશિક સુધારણા અને ટકાઉ મત્સ્યઉદ્યોગ વ્યવસ્થાપન પર મુખ્ય ચર્ચાઓ કેન્દ્રિત હતી. આ ફોરમનો ઉદ્દેશ્ય ભારતના મત્સ્યોદ્યોગ અને જળચરઉછેર ક્ષેત્રોમાં વૈજ્ઞાનિક સંશોધન, તકનીકી નવીનતા અને ટકાઉ વિકાસને મજબૂત કરવાનો છે."
-      }
-    },
-    {
-      "id": "2026-11-22-6",
-      "date": "2026-11-22",
-      "qno": 6,
       "answer": "B",
       "category": "Defence",
       "en": {
@@ -71618,9 +72175,83 @@
       }
     },
     {
-      "id": "2026-11-22-7",
+      "id": "2026-11-22-2",
       "date": "2026-11-22",
-      "qno": 7,
+      "qno": 2,
+      "answer": "B",
+      "category": "Education",
+      "en": {
+        "question": "Which Indian institution emerged as the highest-ranked Indian university in the QS World University Rankings: Sustainability 2027?",
+        "options": {
+          "A": "IIT Bombay",
+          "B": "IIT Delhi",
+          "C": "IIT Kharagpur",
+          "D": "University of Delhi"
+        },
+        "explanation": "IIT Delhi emerged as the highest-ranked Indian institution in the QS World University Rankings: Sustainability 2027, securing the 194th position globally. It improved its ranking by 11 places compared to the previous year. IIT Kharagpur secured the second position among Indian institutions at 224th, followed by the University of Delhi at 237th. The global rankings were released on November 17, 2026. Lund University of Sweden retained the first position worldwide, followed by ETH Zurich and the University of Toronto. The rankings assess universities based on environmental sustainability and social impact indicators, including equality, employability and sustainable research."
+      },
+      "hi": {
+        "question": "QS वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में कौन सा भारतीय संस्थान सर्वोच्च रैंक वाले भारतीय विश्वविद्यालय के रूप में उभरा?",
+        "options": {
+          "A": "आईआईटी बॉम्बे",
+          "B": "आईआईटी दिल्ली",
+          "C": "आईआईटी खड़गपुर",
+          "D": "दिल्ली विश्वविद्यालय"
+        },
+        "explanation": "क्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में आईआईटी दिल्ली सर्वोच्च रैंक वाले भारतीय संस्थान के रूप में उभरा, जिसने विश्व स्तर पर 194वां स्थान हासिल किया। पिछले वर्ष की तुलना में इसने अपनी रैंकिंग में 11 स्थानों का सुधार किया। भारतीय संस्थानों में आईआईटी खड़गपुर ने 224वें स्थान पर दूसरा स्थान हासिल किया, उसके बाद दिल्ली विश्वविद्यालय 237वें स्थान पर रहा। वैश्विक रैंकिंग 17 नवंबर, 2026 को जारी की गई थी। स्वीडन के लुंड विश्वविद्यालय ने दुनिया भर में पहला स्थान बरकरार रखा, उसके बाद ईटीएच ज्यूरिख और टोरंटो विश्वविद्यालय का स्थान रहा। रैंकिंग समानता, रोजगार योग्यता और टिकाऊ अनुसंधान सहित पर्यावरणीय स्थिरता और सामाजिक प्रभाव संकेतकों के आधार पर विश्वविद्यालयों का मूल्यांकन करती है।"
+      },
+      "gu": {
+        "question": "ક્યૂએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં કઈ ભારતીય સંસ્થા સૌથી વધુ ક્રમાંક ધરાવતી ભારતીય યુનિવર્સિટી તરીકે ઉભરી આવી?",
+        "options": {
+          "A": "IIT બોમ્બે",
+          "B": "આઈઆઈટી દિલ્હી",
+          "C": "IIT ખડગપુર",
+          "D": "દિલ્હી યુનિવર્સિટી"
+        },
+        "explanation": "IIT દિલ્હી ક્યુએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં સર્વોચ્ચ ક્રમાંક ધરાવતી ભારતીય સંસ્થા તરીકે ઉભરી, વૈશ્વિક સ્તરે 194મું સ્થાન મેળવ્યું. તેણે પાછલા વર્ષની સરખામણીમાં તેની રેન્કિંગમાં 11 સ્થાનનો સુધારો કર્યો છે. IIT ખડગપુરે ભારતીય સંસ્થાઓમાં 224મું સ્થાન મેળવ્યું છે, ત્યારબાદ દિલ્હી યુનિવર્સિટી 237માં સ્થાને છે. વૈશ્વિક રેન્કિંગ 17 નવેમ્બર, 2026 ના રોજ બહાર પાડવામાં આવ્યું હતું. સ્વીડનની લંડ યુનિવર્સિટીએ વિશ્વભરમાં પ્રથમ સ્થાન જાળવી રાખ્યું છે, ત્યારબાદ ETH ઝ્યુરિચ અને યુનિવર્સિટી ઓફ ટોરોન્ટો છે. રેન્કિંગમાં સમાનતા, રોજગારી અને ટકાઉ સંશોધન સહિત પર્યાવરણીય સ્થિરતા અને સામાજિક અસર સૂચકાંકોના આધારે યુનિવર્સિટીઓનું મૂલ્યાંકન કરવામાં આવે છે."
+      }
+    },
+    {
+      "id": "2026-11-22-3",
+      "date": "2026-11-22",
+      "qno": 3,
+      "answer": "C",
+      "category": "Agriculture",
+      "en": {
+        "question": "In which city was the 14th Indian Fisheries and Aquaculture Forum (14IFAF) held?",
+        "options": {
+          "A": "Hyderabad",
+          "B": "Chennai",
+          "C": "Bhubaneswar",
+          "D": "Kolkata"
+        },
+        "explanation": "Bhubaneswar, Odisha, hosted the 14th Indian Fisheries and Aquaculture Forum (14IFAF) at the ICAR-Central Institute of Freshwater Aquaculture (CIFA) from November 18 to 20, 2026. The three-day conference was organised under the theme \"Transforming Aquaculture and Fisheries: Bridging Science and Society\". More than 1,000 delegates from India and six other countries participated in the event. Key discussions focused on artificial intelligence, genome editing, precision aquaculture, genetic improvement and sustainable fisheries management. The forum aimed to strengthen scientific research, technological innovation and sustainable development in India's fisheries and aquaculture sectors."
+      },
+      "hi": {
+        "question": "14वां भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) किस शहर में आयोजित किया गया था?",
+        "options": {
+          "A": "हैदराबाद",
+          "B": "चेन्नई",
+          "C": "भुवनेश्वर",
+          "D": "कोलकाता"
+        },
+        "explanation": "भुवनेश्वर, ओडिशा ने 18 से 20 नवंबर, 2026 तक आईसीएआर-सेंट्रल इंस्टीट्यूट ऑफ फ्रेशवाटर एक्वाकल्चर (CIFA) में 14वें भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) की मेजबानी की। तीन दिवसीय सम्मेलन theme \"Transforming Aquaculture और Fisheries: Bridging Science और Society\" के तहत आयोजित किया गया था। इस आयोजन में भारत और छह अन्य देशों के 1,000 से अधिक प्रतिनिधियों ने भाग लिया। मुख्य चर्चाएँ कृत्रिम बुद्धिमत्ता, जीनोम संपादन, सटीक जलीय कृषि, आनुवंशिक सुधार और टिकाऊ मत्स्य पालन प्रबंधन पर केंद्रित थीं। इस मंच का उद्देश्य भारत के मत्स्य पालन और जलीय कृषि क्षेत्रों में वैज्ञानिक अनुसंधान, तकनीकी नवाचार और सतत विकास को मजबूत करना है।"
+      },
+      "gu": {
+        "question": "14મી ભારતીય ફિશરીઝ એન્ડ એક્વાકલ્ચર ફોરમ (14IFAF) કયા શહેરમાં યોજાઈ હતી?",
+        "options": {
+          "A": "હૈદરાબાદ",
+          "B": "ચેન્નાઈ",
+          "C": "ભુવનેશ્વર",
+          "D": "કોલકાતા"
+        },
+        "explanation": "ભુવનેશ્વર, ઓડિશાએ 18 થી 20 નવેમ્બર, 2026 દરમિયાન ICAR-સેન્ટ્રલ ઇન્સ્ટિટ્યૂટ ઑફ ફ્રેશવોટર એક્વાકલ્ચર (CIFA) ખાતે 14મી ભારતીય મત્સ્યઉદ્યોગ અને એક્વાકલ્ચર ફોરમ (14IFAF) નું આયોજન કર્યું હતું. __ENG_THEME_TOKEN__000 હેઠળ ત્રણ દિવસીય કોન્ફરન્સનું આયોજન કરવામાં આવ્યું હતું. આ કાર્યક્રમમાં ભારત અને અન્ય છ દેશોના 1,000 થી વધુ પ્રતિનિધિઓએ ભાગ લીધો હતો. આર્ટિફિશિયલ ઇન્ટેલિજન્સ, જીનોમ એડિટિંગ, પ્રિસિઝન એક્વાકલ્ચર, આનુવંશિક સુધારણા અને ટકાઉ મત્સ્યઉદ્યોગ વ્યવસ્થાપન પર મુખ્ય ચર્ચાઓ કેન્દ્રિત હતી. આ ફોરમનો ઉદ્દેશ્ય ભારતના મત્સ્યોદ્યોગ અને જળચરઉછેર ક્ષેત્રોમાં વૈજ્ઞાનિક સંશોધન, તકનીકી નવીનતા અને ટકાઉ વિકાસને મજબૂત કરવાનો છે."
+      }
+    },
+    {
+      "id": "2026-11-22-4",
+      "date": "2026-11-22",
+      "qno": 4,
       "answer": "D",
       "category": "Defence",
       "en": {
@@ -71652,6 +72283,117 @@
           "D": "ઈઝરાયેલ"
         },
         "explanation": "ઇઝરાયેલે તેની સંરક્ષણ કંપની, રાફેલ એડવાન્સ્ડ ડિફેન્સ સિસ્ટમ્સ દ્વારા 20 નવેમ્બર, 2026 ના રોજ સુપર ICE લાંબા અંતરની ક્રુઝ મિસાઇલનું અનાવરણ કર્યું હતું. મિસાઇલ 1,000-પાઉન્ડ (454 kg) MK83-સુસંગત વૉરહેડથી સજ્જ છે, જે અગાઉના CEBREAKER મિસાઇલના વૉરહેડ કરતાં ચાર ગણી ભારે છે. તે ચોકસાઇ લક્ષ્યીકરણ માટે સ્વાયત્ત નેવિગેશન અને ઇલેક્ટ્રો-ઓપ્ટિકલ ઇમેજ-મેચિંગ ટેક્નોલોજી દર્શાવે છે. મિસાઈલ ઓછી ઉંચાઈ પર ઉડી શકે છે, ભૂપ્રદેશને અનુસરી શકે છે અને તમામ હવામાન પરિસ્થિતિઓમાં કામ કરી શકે છે. તેને એરક્રાફ્ટ, નૌકાદળના જહાજો અને જમીન-આધારિત પ્લેટફોર્મ પરથી લોન્ચ કરી શકાય છે, જે તેને ઉચ્ચ મૂલ્યના વ્યૂહાત્મક લક્ષ્યો પર પ્રહાર કરવા માટે બહુમુખી શસ્ત્ર બનાવે છે."
+      }
+    },
+    {
+      "id": "2026-11-22-5",
+      "date": "2026-11-22",
+      "qno": 5,
+      "answer": "A",
+      "category": "Sports",
+      "en": {
+        "question": "Who was elected to the International Shooting Sport Federation (ISSF) Athletes Committee for the 2026–2030 term?",
+        "options": {
+          "A": "Manu Bhaker",
+          "B": "Sift Kaur Samra",
+          "C": "Anjum Moudgil",
+          "D": "Elavenil Valarivan"
+        },
+        "explanation": "Manu Bhaker, India's double Olympic medallist in shooting, was elected to the International Shooting Sport Federation (ISSF) Athletes Committee for the 2026–2030 term. Her four-year appointment provides her with an opportunity to represent athletes in global shooting sports administration. Her priorities include retaining the men's 25m Rapid Fire Pistol event in the Olympic programme, increasing prize money at ISSF World Cups and introducing clearer competition rules. She will also advocate stronger support for emerging shooters worldwide. Manu Bhaker created history at the Paris 2024 Olympics by becoming the first Indian athlete in the post-independence era to win two medals in a single Olympic edition."
+      },
+      "hi": {
+        "question": "2026-2030 कार्यकाल के लिए अंतर्राष्ट्रीय शूटिंग स्पोर्ट फेडरेशन (आईएसएसएफ) एथलीट समिति के लिए किसे चुना गया?",
+        "options": {
+          "A": "मनु भाकर",
+          "B": "सिफ्त कौर समरा",
+          "C": "अंजुम मौदगिल",
+          "D": "एलावेनिल वलारिवान"
+        },
+        "explanation": "मनु भाकर, भारत's double Olympic medallist में shooting, था elected को  अंतर्राष्ट्रीय Shooting Sport Federation (ISSF) Athletes Committee के लिए  2026–2030 term. Her four-साल appointment provides her के साथ एक opportunity को represent athletes में वैश्विक shooting sports administration. Her priorities include retaining  men's 25 मीटर रैपिड फायर पिस्टल स्पर्धा ओलंपिक कार्यक्रम में, ISSF विश्व कप में पुरस्कार राशि में वृद्धि और स्पष्ट प्रतियोगिता नियमों की शुरुआत। वह दुनिया भर में उभरते निशानेबाजों के लिए मजबूत समर्थन की भी वकालत करेंगी। मनु भाकर ने पेरिस 2024 ओलंपिक में एक ही ओलंपिक संस्करण में दो पदक जीतने वाले स्वतंत्रता के बाद के पहले भारतीय एथलीट बनकर इतिहास रच दिया।"
+      },
+      "gu": {
+        "question": "2026-2030 ટર્મ માટે ઇન્ટરનેશનલ શૂટિંગ સ્પોર્ટ ફેડરેશન (ISSF) એથ્લેટ્સ કમિટીમાં કોણ ચૂંટાયા?",
+        "options": {
+          "A": "મનુ ભાકર",
+          "B": "કૌર સમરાને ચાળીને",
+          "C": "અંજુમ મુદગીલ",
+          "D": "ઈલાવેનિલ વાલારિવાન"
+        },
+        "explanation": "મનુ ભાકર, ભારત's double Olympic medallist માં shooting, હતું elected ને  આંતરરાષ્ટ્રીય Shooting Sport Federation (ISSF) Athletes Committee માટે  2026–2030 term. Her four-વર્ષ appointment provides her સાથે એક opportunity ને represent athletes માં વૈશ્વિક shooting sports administration. Her priorities include retaining  men'ની 25મી રેપિડ ફાયર પિસ્તોલ સ્પર્ધા ઓલિમ્પિક કાર્યક્રમમાં, ISSF વર્લ્ડ કપમાં ઈનામી રકમમાં વધારો અને સ્પર્ધાના સ્પષ્ટ નિયમો રજૂ કર્યા. તે વિશ્વભરમાં ઉભરતા શૂટર્સ માટે મજબૂત સમર્થનની પણ હિમાયત કરશે. મનુ ભાકરે પેરિસ 2024 ઓલિમ્પિકમાં એક જ ઓલિમ્પિક એડિશનમાં બે મેડલ જીતનાર સ્વતંત્રતા પછીના યુગમાં પ્રથમ ભારતીય એથ્લેટ બનીને ઈતિહાસ રચ્યો હતો."
+      }
+    },
+    {
+      "id": "2026-11-22-6",
+      "date": "2026-11-22",
+      "qno": 6,
+      "answer": "C",
+      "category": "Sports",
+      "en": {
+        "question": "Which Indian organisation became the first to win the World Sailing 11th Hour Racing Impact Award in 2026?",
+        "options": {
+          "A": "Indian Sailing Federation",
+          "B": "Royal Madras Yacht Club",
+          "C": "Yacht Club of Hyderabad",
+          "D": "Mumbai Yacht Club"
+        },
+        "explanation": "Yacht Club of Hyderabad (YCH) became the first Indian organisation to receive the prestigious World Sailing 11th Hour Racing Impact Award on November 18, 2026, in Qingdao, China. The award recognizes initiatives that contribute to World Sailing's Sustainability Agenda 2030. The club's flagship programme, Project Naavika, focuses on training girls from marginalised backgrounds and preparing them for international competitions such as the Asian Games and World Championships. Founded in 2009 by Suheim Sheikh, the club has also helped 32 sailors join the Indian Navy and Indian Army. It has won 332 national medals and 29 international medals."
+      },
+      "hi": {
+        "question": "कौन सा भारतीय संगठन 2026 में वर्ल्ड सेलिंग 11वें आवर रेसिंग इम्पैक्ट अवार्ड जीतने वाला पहला संगठन बना?",
+        "options": {
+          "A": "भारतीय नौकायन संघ",
+          "B": "रॉयल मद्रास यॉट क्लब",
+          "C": "हैदराबाद का यॉट क्लब",
+          "D": "मुंबई यॉट क्लब"
+        },
+        "explanation": "यॉट क्लब ऑफ हैदराबाद (YCH) 18 नवंबर, 2026 को क़िंगदाओ, चीन में प्रतिष्ठित वर्ल्ड सेलिंग 11वें ऑवर रेसिंग इम्पैक्ट अवार्ड प्राप्त करने वाला पहला भारतीय संगठन बन गया। यह पुरस्कार उन पहलों को मान्यता देता है जो वर्ल्ड सेलिंग's Sustainability Agenda 2030.  club' के प्रमुख कार्यक्रम, प्रोजेक्ट नाविका में योगदान करते हैं, जो हाशिए की पृष्ठभूमि से लड़कियों को प्रशिक्षण देने और उन्हें एशियाई खेलों और विश्व चैंपियनशिप जैसी अंतरराष्ट्रीय प्रतियोगिताओं के लिए तैयार करने पर केंद्रित है। 2009 में सुहेम शेख द्वारा स्थापित, क्लब ने 32 नाविकों को भारतीय नौसेना और भारतीय सेना में शामिल होने में भी मदद की है। इसने 332 राष्ट्रीय पदक और 29 अंतर्राष्ट्रीय पदक जीते हैं।"
+      },
+      "gu": {
+        "question": "કઈ ભારતીય સંસ્થા 2026 માં વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ જીતનાર પ્રથમ બની હતી?",
+        "options": {
+          "A": "ભારતીય સેલિંગ ફેડરેશન",
+          "B": "રોયલ મદ્રાસ યાટ ક્લબ",
+          "C": "હૈદરાબાદની યાટ ક્લબ",
+          "D": "મુંબઈ યાટ ક્લબ"
+        },
+        "explanation": "યાટ ક્લબ ઓફ હૈદરાબાદ (YCH) 18 નવેમ્બર, 2026ના રોજ ચીનના કિંગદાઓ ખાતે પ્રતિષ્ઠિત વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ મેળવનાર પ્રથમ ભારતીય સંસ્થા બની. આ એવોર્ડ વર્લ્ડ સેઇલિંગ's Sustainability Agenda 2030.  club' ના ફ્લેગશિપ પ્રોગ્રામ પ્રોજેક્ટ નાવિકામાં યોગદાન આપતી પહેલોને માન્યતા આપે છે, જે હાંસિયામાં ધકેલાઈ ગયેલી પશ્ચાદભૂની છોકરીઓને તાલીમ આપવા અને તેમને એશિયન ગેમ્સ અને વર્લ્ડ ચેમ્પિયનશિપ જેવી આંતરરાષ્ટ્રીય સ્પર્ધાઓ માટે તૈયાર કરવા પર ધ્યાન કેન્દ્રિત કરે છે. સુહેમ શેખ દ્વારા 2009 માં સ્થપાયેલ, ક્લબએ 32 ખલાસીઓને ભારતીય નૌકાદળ અને ભારતીય સેનામાં જોડાવામાં પણ મદદ કરી છે. તેણે 332 રાષ્ટ્રીય મેડલ અને 29 આંતરરાષ્ટ્રીય મેડલ જીત્યા છે."
+      }
+    },
+    {
+      "id": "2026-11-22-7",
+      "date": "2026-11-22",
+      "qno": 7,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "Which state signed Shareholders' Agreements worth ₹1,011 crore for the transformation of four Industrial Training Institute (ITI) clusters under the PM-SETU scheme?",
+        "options": {
+          "A": "Telangana",
+          "B": "Andhra Pradesh",
+          "C": "Karnataka",
+          "D": "Maharashtra"
+        },
+        "explanation": "Telangana signed Shareholders' Agreements (SHAs) worth ₹1,011 crore for the transformation of four Industrial Training Institute (ITI) clusters under the PM-SETU scheme. The Ministry of Skill Development and Entrepreneurship (MSDE) signed these agreements with industry partners on November 19, 2026. The four clusters are Old City, Sangareddy, Medchal and Patancheru. The initiative aims to modernise ITI infrastructure, upgrade laboratories with industry-relevant equipment and improve vocational training. It also focuses on aligning training curricula with industry requirements to enhance employment opportunities and strengthen skill development in the state."
+      },
+      "hi": {
+        "question": "किस राज्य ने PM-SETU योजना के तहत चार औद्योगिक प्रशिक्षण संस्थान (ITI) समूहों के परिवर्तन के लिए ₹1,011 करोड़ के शेयरधारक समझौतों पर हस्ताक्षर किए?",
+        "options": {
+          "A": "तेलंगाना",
+          "B": "आंध्र प्रदेश",
+          "C": "कर्नाटक",
+          "D": "महाराष्ट्र"
+        },
+        "explanation": "तेलंगाना ने PM-SETU योजना के तहत चार औद्योगिक प्रशिक्षण संस्थान (ITI) समूहों के परिवर्तन के लिए ₹1,011 करोड़ के शेयरधारक समझौतों (SHAs) पर हस्ताक्षर किए। कौशल विकास और उद्यमिता मंत्रालय (एमएसडीई) ने 19 नवंबर, 2026 को उद्योग भागीदारों के साथ इन समझौतों पर हस्ताक्षर किए। चार क्लस्टर ओल्ड सिटी, संगारेड्डी, मेडचल और पाटनचेरु हैं। इस पहल का उद्देश्य आईटीआई बुनियादी ढांचे का आधुनिकीकरण करना, उद्योग-प्रासंगिक उपकरणों के साथ प्रयोगशालाओं को उन्नत करना और व्यावसायिक प्रशिक्षण में सुधार करना है। यह राज्य में रोजगार के अवसरों को बढ़ाने और कौशल विकास को मजबूत करने के लिए उद्योग की आवश्यकताओं के साथ प्रशिक्षण पाठ्यक्रम को संरेखित करने पर भी ध्यान केंद्रित करता है।"
+      },
+      "gu": {
+        "question": "કયા રાજ્યે PM-SETU યોજના હેઠળ ચાર ઔદ્યોગિક તાલીમ સંસ્થા (ITI) ક્લસ્ટરના પરિવર્તન માટે ₹1,011 કરોડના શેરધારકોના કરાર પર હસ્તાક્ષર કર્યા?",
+        "options": {
+          "A": "તેલંગાણા",
+          "B": "આંધ્ર પ્રદેશ",
+          "C": "કર્ણાટક",
+          "D": "મહારાષ્ટ્ર"
+        },
+        "explanation": "તેલંગાણાએ PM-SETU યોજના હેઠળ ચાર ઔદ્યોગિક તાલીમ સંસ્થા (ITI) ક્લસ્ટરના પરિવર્તન માટે ₹1,011 કરોડના શેરધારકોના કરારો (SHAs) પર હસ્તાક્ષર કર્યા. કૌશલ્ય વિકાસ અને સાહસિકતા મંત્રાલય (MSDE) એ 19 નવેમ્બર, 2026 ના રોજ ઉદ્યોગ ભાગીદારો સાથે આ કરારો પર હસ્તાક્ષર કર્યા હતા. ચાર ક્લસ્ટર ઓલ્ડ સિટી, સંગારેડ્ડી, મેડચલ અને પટંચેરુ છે. પહેલનો ઉદ્દેશ ITI ઈન્ફ્રાસ્ટ્રક્ચરને આધુનિક બનાવવા, ઉદ્યોગ-સંબંધિત સાધનો સાથે પ્રયોગશાળાઓને અપગ્રેડ કરવાનો અને વ્યાવસાયિક તાલીમમાં સુધારો કરવાનો છે. તે રાજ્યમાં રોજગારીની તકો વધારવા અને કૌશલ્ય વિકાસને મજબૂત કરવા ઉદ્યોગની જરૂરિયાતો સાથે તાલીમ અભ્યાસક્રમને સંરેખિત કરવા પર પણ ધ્યાન કેન્દ્રિત કરે છે."
       }
     }
   ]
