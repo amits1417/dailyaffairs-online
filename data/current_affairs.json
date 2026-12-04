@@ -1,5 +1,7 @@
 {
   "dates": [
+    "2026-12-03",
+    "2026-12-02",
     "2026-12-01",
     "2026-11-30",
     "2026-11-29",
@@ -71916,6 +71918,746 @@
       }
     },
     {
+      "id": "2026-12-03-1",
+      "date": "2026-12-03",
+      "qno": 1,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "Which state launched the Chief Minister’s Elderly Health Insurance Scheme, also known as Muthalamaicharin Muthiyor Kaappittu Thittam?",
+        "options": {
+          "A": "Tamil Nadu",
+          "B": "Kerala",
+          "C": "Karnataka",
+          "D": "Andhra Pradesh"
+        },
+        "explanation": "Tamil Nadu launched the Chief Minister’s Elderly Health Insurance Scheme, officially known as Muthalamaicharin Muthiyor Kaappittu Thittam, on 1 December 2026. The initiative aims to provide cashless inpatient medical treatment to residents aged 70 years and above, without any income ceiling. It is expected to benefit nearly 38 lakh senior citizens across the state. The scheme covers 2,054 specialised medical procedures through 2,168 empanelled government and private hospitals. It is implemented using the existing Chief Minister’s Comprehensive Health Insurance Scheme and Ayushman Bharat–Pradhan Mantri Jan Arogya Yojana framework."
+      },
+      "hi": {
+        "question": "किस राज्य ने मुख्यमंत्री बुजुर्ग स्वास्थ्य बीमा योजना शुरू की, जिसे मुथलामाइचारिन मुथियोर काप्पिट्टू थिट्टम ​​के नाम से भी जाना जाता है?",
+        "options": {
+          "A": "तमिलनाडु",
+          "B": "केरल",
+          "C": "कर्नाटक",
+          "D": "आंध्र प्रदेश"
+        },
+        "explanation": "तमिलनाडु ने 1 दिसंबर 2026 को मुख्यमंत्री बुजुर्ग स्वास्थ्य बीमा योजना शुरू की, जिसे आधिकारिक तौर पर मुथलामाइचारिन मुथियोर काप्पिट्टू थिट्टम ​​के नाम से जाना जाता है। इस पहल का उद्देश्य 70 वर्ष और उससे अधिक आयु के निवासियों को बिना किसी आय सीमा के कैशलेस इनपेशेंट चिकित्सा उपचार प्रदान करना है। इससे राज्य भर में लगभग 38 लाख वरिष्ठ नागरिकों को लाभ होने की उम्मीद है। यह योजना 2,168 सूचीबद्ध सरकारी और निजी अस्पतालों के माध्यम से 2,054 विशेष चिकित्सा प्रक्रियाओं को कवर करती है। इसे मौजूदा मुख्यमंत्री व्यापक स्वास्थ्य बीमा योजना और आयुष्मान भारत-प्रधानमंत्री जन आरोग्य योजना ढांचे का उपयोग करके लागू किया गया है।"
+      },
+      "gu": {
+        "question": "કયા રાજ્યે મુખ્યમંત્રી વૃદ્ધ આરોગ્ય વીમા યોજના શરૂ કરી, જેને મુથલામૈચરિન મુથિયોર કપિટ્ટુ થિટ્ટમ તરીકે પણ ઓળખવામાં આવે છે?",
+        "options": {
+          "A": "તમિલનાડુ",
+          "B": "કેરળ",
+          "C": "કર્ણાટક",
+          "D": "આંધ્ર પ્રદેશ"
+        },
+        "explanation": "તમિલનાડુએ 1 ડિસેમ્બર 2026ના રોજ મુથલામૈચરિન મુથિયોર કપિટ્ટુ થિટ્ટમ તરીકે સત્તાવાર રીતે જાણીતી મુખ્ય પ્રધાનની વૃદ્ધ આરોગ્ય વીમા યોજના શરૂ કરી. આ પહેલનો ઉદ્દેશ 70 વર્ષ અને તેથી વધુ વયના રહેવાસીઓને કોઈપણ આવકની મર્યાદા વિના કેશલેસ ઇનપેશન્ટ તબીબી સારવાર પૂરી પાડવાનો છે. તેનાથી સમગ્ર રાજ્યમાં લગભગ 38 લાખ વરિષ્ઠ નાગરિકોને લાભ થવાની અપેક્ષા છે. આ યોજના 2,168 એમ્પેનલ્ડ સરકારી અને ખાનગી હોસ્પિટલો દ્વારા 2,054 વિશિષ્ટ તબીબી પ્રક્રિયાઓને આવરી લે છે. હાલની મુખ્યમંત્રી વ્યાપક આરોગ્ય વીમા યોજના અને આયુષ્માન ભારત-પ્રધાનમંત્રી જન આરોગ્ય યોજના માળખાનો ઉપયોગ કરીને તેનો અમલ કરવામાં આવે છે."
+      }
+    },
+    {
+      "id": "2026-12-03-2",
+      "date": "2026-12-03",
+      "qno": 2,
+      "answer": "D",
+      "category": "National",
+      "en": {
+        "question": "Which Constitutional Amendment Bill, 2026, proposes to increase the maximum strength of the Lok Sabha to 850 members and facilitate 33% reservation for women?",
+        "options": {
+          "A": "130th Amendment",
+          "B": "131st Amendment",
+          "C": "133rd Amendment",
+          "D": "132nd Amendment"
+        },
+        "explanation": "The Constitution (132nd Amendment) Bill, 2026, proposes to increase the maximum strength of the Lok Sabha from 550 to 850 members and facilitate 33% reservation for women in legislative bodies. The proposed expansion includes up to 815 seats for States and 35 seats for Union Territories. It also provides for a 50% increase in the legislative seats of States and Union Territories. The Bill was part of a special parliamentary session considering three legislative proposals related to delimitation and women's reservation. It aims to establish a constitutional framework for expanding legislative representation and implementing the proposed delimitation changes."
+      },
+      "hi": {
+        "question": "कौन सा संवैधानिक संशोधन विधेयक, 2026 लोकसभा की अधिकतम शक्ति को 850 सदस्यों तक बढ़ाने और महिलाओं के लिए 33% आरक्षण की सुविधा प्रदान करने का प्रस्ताव करता है?",
+        "options": {
+          "A": "130वां संशोधन",
+          "B": "131वाँ संशोधन",
+          "C": "133वां संशोधन",
+          "D": "132वां संशोधन"
+        },
+        "explanation": "संविधान (132वां संशोधन) विधेयक, 2026 में लोकसभा की अधिकतम संख्या 550 से बढ़ाकर 850 करने और विधायी निकायों में महिलाओं के लिए 33% आरक्षण की सुविधा का प्रस्ताव है। प्रस्तावित विस्तार में राज्यों के लिए 815 सीटें और केंद्र शासित प्रदेशों के लिए 35 सीटें शामिल हैं। यह राज्यों और केंद्र शासित प्रदेशों की विधायी सीटों में 50% की वृद्धि का भी प्रावधान करता है। यह विधेयक परिसीमन और महिला आरक्षण से संबंधित तीन विधायी प्रस्तावों पर विचार करने वाले विशेष संसदीय सत्र का हिस्सा था। इसका उद्देश्य विधायी प्रतिनिधित्व का विस्तार करने और प्रस्तावित परिसीमन परिवर्तनों को लागू करने के लिए एक संवैधानिक ढांचा स्थापित करना है।"
+      },
+      "gu": {
+        "question": "કયું બંધારણીય સુધારો વિધેયક, 2026, લોકસભાની મહત્તમ સંખ્યા 850 સભ્યો સુધી વધારવા અને મહિલાઓ માટે 33% અનામતની સુવિધા આપવાનો પ્રસ્તાવ આપે છે?",
+        "options": {
+          "A": "130મો સુધારો",
+          "B": "131મો સુધારો",
+          "C": "133મો સુધારો",
+          "D": "132મો સુધારો"
+        },
+        "explanation": "બંધારણ (132મો સુધારો) વિધેયક, 2026, લોકસભાની મહત્તમ સંખ્યા 550 થી વધારીને 850 કરવાનો પ્રસ્તાવ મૂકે છે અને વિધાયક સંસ્થાઓમાં મહિલાઓ માટે 33% અનામતની સુવિધા આપે છે. સૂચિત વિસ્તરણમાં રાજ્યો માટે 815 બેઠકો અને કેન્દ્રશાસિત પ્રદેશો માટે 35 બેઠકોનો સમાવેશ થાય છે. તે રાજ્યો અને કેન્દ્રશાસિત પ્રદેશોની વિધાનસભા બેઠકોમાં 50% વધારાની પણ જોગવાઈ કરે છે. આ ખરડો સીમાંકન અને મહિલા આરક્ષણ સંબંધિત ત્રણ કાયદાકીય દરખાસ્તોને ધ્યાનમાં લેતા વિશેષ સંસદીય સત્રનો ભાગ હતો. તે કાયદાકીય પ્રતિનિધિત્વને વિસ્તૃત કરવા અને સૂચિત સીમાંકન ફેરફારોને અમલમાં મૂકવા માટે બંધારણીય માળખું સ્થાપિત કરવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-03-3",
+      "date": "2026-12-03",
+      "qno": 3,
+      "answer": "B",
+      "category": "Places",
+      "en": {
+        "question": "Which island region of India will host the first ASEAN–India Conference on Maritime Adventure Tourism and Cultural Relations in December 2026?",
+        "options": {
+          "A": "Lakshadweep",
+          "B": "Andaman",
+          "C": "Goa",
+          "D": "Puducherry"
+        },
+        "explanation": "The Andaman and Nicobar Islands will host the first ASEAN–India Conference on Maritime Adventure Tourism and Cultural Relations on December 3 and 4, 2026, at Swaraj Dweep, formerly known as Havelock Island. The conference aims to strengthen maritime cooperation, promote sustainable marine tourism and deepen cultural relations between India and ASEAN member countries. Representatives from eight ASEAN countries are expected to participate. The event will be organised under the theme \"One Epic, Many Stories\" and will highlight shared cultural traditions, including the influence of the Ramayana across Southeast Asia. It is also connected with India's Act East Policy and ASEAN–India Maritime Cooperation Year 2026."
+      },
+      "hi": {
+        "question": "भारत का कौन सा द्वीप क्षेत्र दिसंबर 2026 में समुद्री साहसिक पर्यटन और सांस्कृतिक संबंधों पर पहले आसियान-भारत सम्मेलन की मेजबानी करेगा?",
+        "options": {
+          "A": "लक्षद्वीप",
+          "B": "अंडमान",
+          "C": "गोवा",
+          "D": "पुडुचेरी"
+        },
+        "explanation": "अंडमान और निकोबार द्वीप समूह 3 और 4 दिसंबर, 2026 को स्वराज द्वीप, जिसे पहले हैवलॉक द्वीप के नाम से जाना जाता था, में समुद्री साहसिक पर्यटन और सांस्कृतिक संबंधों पर पहले आसियान-भारत सम्मेलन की मेजबानी करेगा। सम्मेलन का उद्देश्य समुद्री सहयोग को मजबूत करना, स्थायी समुद्री पर्यटन को बढ़ावा देना और भारत और आसियान सदस्य देशों के बीच सांस्कृतिक संबंधों को गहरा करना है। आठ आसियान देशों के प्रतिनिधियों के भाग लेने की उम्मीद है। यह कार्यक्रम theme \"One Epic, कई कहानियां\" और होगा highlight shared cultural traditions, including  influence का  Ramayana across Southeast Asia. It है भी connected के साथ India's एक्ट ईस्ट पॉलिसी और आसियान-भारत समुद्री सहयोग वर्ष 2026 के तहत आयोजित किया जाएगा।"
+      },
+      "gu": {
+        "question": "ભારતનો કયો ટાપુ પ્રદેશ ડિસેમ્બર 2026માં મેરીટાઇમ એડવેન્ચર ટુરિઝમ અને સાંસ્કૃતિક સંબંધો પર પ્રથમ આસિયાન-ભારત કોન્ફરન્સનું આયોજન કરશે?",
+        "options": {
+          "A": "લક્ષદ્વીપ",
+          "B": "આંદામાન",
+          "C": "ગોવા",
+          "D": "પુડુચેરી"
+        },
+        "explanation": "આંદામાન અને નિકોબાર ટાપુઓ 3 અને 4 ડિસેમ્બર, 2026ના રોજ મેરીટાઇમ એડવેન્ચર ટુરિઝમ એન્ડ કલ્ચરલ રિલેશન્સ પર પ્રથમ ASEAN-ભારત કોન્ફરન્સનું આયોજન કરશે, સ્વરાજ દ્વીપ ખાતે, જે અગાઉ હેવલોક આઇલેન્ડ તરીકે ઓળખાતું હતું. કોન્ફરન્સનો ઉદ્દેશ્ય દરિયાઈ સહયોગને મજબૂત કરવાનો, ટકાઉ દરિયાઈ પ્રવાસનને પ્રોત્સાહન આપવાનો અને ભારત અને આસિયાન સભ્ય દેશો વચ્ચે સાંસ્કૃતિક સંબંધોને ગાઢ બનાવવાનો છે. આઠ ASEAN દેશોના પ્રતિનિધિઓ ભાગ લે તેવી અપેક્ષા છે. ઇવેન્ટનું આયોજન theme \"One Epic, ઘણી વાર્તાઓ\" અને થશે highlight shared cultural traditions, including  influence નું  Ramayana across Southeast Asia. It છે પણ connected સાથે India's એક્ટ ઇસ્ટ પોલિસી અને ASEAN-ભારત મેરીટાઇમ કોઓપરેશન વર્ષ 2026 હેઠળ કરવામાં આવશે."
+      }
+    },
+    {
+      "id": "2026-12-03-4",
+      "date": "2026-12-03",
+      "qno": 4,
+      "answer": "B",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "Who has become the first Indian to be appointed Foreign Secretary of the Royal Society of the United Kingdom?",
+        "options": {
+          "A": "Raghunath Mashelkar",
+          "B": "Krishnaswamy VijayRaghavan",
+          "C": "Venki Ramakrishnan",
+          "D": "K. Sivan"
+        },
+        "explanation": "Professor Krishnaswamy VijayRaghavan, an Indian geneticist and developmental biologist, has become the first Indian to be appointed Foreign Secretary of the Royal Society of the United Kingdom. He is also the first person to hold this position while based outside the UK, with his office based in Bengaluru, India. His research focuses on genetics and developmental biology, particularly the development of the nervous system and muscles using fruit flies (Drosophila). He previously served as India's Principal Scientific Adviser from April 2018 to April 2022. He received the Padma Shri in 2013 for his contributions to science and engineering."
+      },
+      "hi": {
+        "question": "यूनाइटेड किंगडम की रॉयल सोसाइटी के विदेश सचिव नियुक्त होने वाले पहले भारतीय कौन बन गए हैं?",
+        "options": {
+          "A": "-रघुनाथ माशेलकर",
+          "B": "कृष्णास्वामी विजयराघवन",
+          "C": "वेंकी रामकृष्णन",
+          "D": "के सिवन"
+        },
+        "explanation": "प्रोफेसर कृष्णास्वामी विजयराघवन, एक भारतीय आनुवंशिकीविद् और विकासात्मक जीवविज्ञानी, यूनाइटेड किंगडम की रॉयल सोसाइटी के विदेश सचिव नियुक्त होने वाले पहले भारतीय बन गए हैं। वह यूके के बाहर इस पद पर रहने वाले पहले व्यक्ति हैं, जिनका कार्यालय बेंगलुरु, भारत में स्थित है। उनका शोध आनुवांशिकी और विकासात्मक जीव विज्ञान पर केंद्रित है, विशेष रूप से फल मक्खियों (ड्रोसोफिला) का उपयोग करके तंत्रिका तंत्र और मांसपेशियों के विकास पर। उन्होंने पहले अप्रैल 2018 से अप्रैल 2022 तक भारत के प्रधान वैज्ञानिक सलाहकार के रूप में कार्य किया। विज्ञान और इंजीनियरिंग में उनके योगदान के लिए उन्हें 2013 में पद्म श्री प्राप्त हुआ।"
+      },
+      "gu": {
+        "question": "યુનાઇટેડ કિંગડમની રોયલ સોસાયટીના વિદેશ સચિવ તરીકે નિયુક્ત થનાર પ્રથમ ભારતીય કોણ બન્યા છે?",
+        "options": {
+          "A": "રઘુનાથ માશેલકર",
+          "B": "કૃષ્ણસ્વામી વિજય રાઘવન",
+          "C": "વેંકી રામકૃષ્ણન",
+          "D": "કે. સિવાન"
+        },
+        "explanation": "પ્રોફેસર કૃષ્ણસ્વામી વિજય રાઘવન, એક ભારતીય આનુવંશિક અને વિકાસલક્ષી જીવવિજ્ઞાની, યુનાઇટેડ કિંગડમની રોયલ સોસાયટીના વિદેશ સચિવ તરીકે નિયુક્ત થનારા પ્રથમ ભારતીય બન્યા છે. બેંગલુરુ, ભારતમાં સ્થિત તેમની ઓફિસ સાથે યુ.કે.ની બહાર રહેતાં તેઓ આ પદ સંભાળનાર પ્રથમ વ્યક્તિ પણ છે. તેમનું સંશોધન જીનેટિક્સ અને વિકાસલક્ષી જીવવિજ્ઞાન પર ધ્યાન કેન્દ્રિત કરે છે, ખાસ કરીને ફળની માખીઓ (ડ્રોસોફિલા) નો ઉપયોગ કરીને નર્વસ સિસ્ટમ અને સ્નાયુઓના વિકાસ પર. તેમણે અગાઉ એપ્રિલ 2018 થી એપ્રિલ 2022 સુધી ભારતના મુખ્ય વૈજ્ઞાનિક સલાહકાર તરીકે સેવા આપી હતી. વિજ્ઞાન અને એન્જિનિયરિંગમાં તેમના યોગદાન માટે તેમને 2013 માં પદ્મશ્રી મળ્યો હતો."
+      }
+    },
+    {
+      "id": "2026-12-03-5",
+      "date": "2026-12-03",
+      "qno": 5,
+      "answer": "A",
+      "category": "Important Days",
+      "en": {
+        "question": "When is the International Day of Persons with Disabilities observed annually?",
+        "options": {
+          "A": "December 3",
+          "B": "December 1",
+          "C": "December 5",
+          "D": "December 10"
+        },
+        "explanation": "The International Day of Persons with Disabilities (IDPD) is observed annually on December 3, following a proclamation by the United Nations General Assembly in 1992 through Resolution 47/3. The day aims to promote awareness of disability-related issues and encourage the inclusion of persons with disabilities in political, social, economic and cultural life. The 2026 observance marks the 20th anniversary of the adoption of the Convention on the Rights of Persons with Disabilities (CRPD). The theme for 2026 is \"The CRPD at 20: Building on Progress, Advancing the Future.\" It emphasises accessibility, equal opportunities, dignity and the protection of disability rights."
+      },
+      "hi": {
+        "question": "विकलांग व्यक्तियों का अंतर्राष्ट्रीय दिवस प्रतिवर्ष कब मनाया जाता है?",
+        "options": {
+          "A": "3 दिसंबर",
+          "B": "1 दिसंबर",
+          "C": "5 दिसंबर",
+          "D": "10 दिसंबर"
+        },
+        "explanation": "1992 में संयुक्त राष्ट्र महासभा द्वारा संकल्प 47/3 के माध्यम से एक उद्घोषणा के बाद, विकलांग व्यक्तियों का अंतर्राष्ट्रीय दिवस (आईडीपीडी) प्रतिवर्ष 3 दिसंबर को मनाया जाता है। इस दिन का उद्देश्य विकलांगता से संबंधित मुद्दों के बारे में जागरूकता को बढ़ावा देना और विकलांग व्यक्तियों को राजनीतिक, सामाजिक, आर्थिक और सांस्कृतिक जीवन में शामिल करने के लिए प्रोत्साहित करना है। 2026 का उत्सव विकलांग व्यक्तियों के अधिकारों पर कन्वेंशन (सीआरपीडी) को अपनाने की 20वीं वर्षगांठ का प्रतीक है। theme के लिए 2026 है \"20 पर सीआरपीडी: प्रगति पर निर्माण, भविष्य को आगे बढ़ाना।\" यह पहुंच, समान अवसर, गरिमा और विकलांगता अधिकारों की सुरक्षा पर जोर देता है।"
+      },
+      "gu": {
+        "question": "દર વર્ષે વિકલાંગ વ્યક્તિઓનો આંતરરાષ્ટ્રીય દિવસ ક્યારે મનાવવામાં આવે છે?",
+        "options": {
+          "A": "3 ડિસેમ્બર",
+          "B": "1 ડિસેમ્બર",
+          "C": "5 ડિસેમ્બર",
+          "D": "10 ડિસેમ્બર"
+        },
+        "explanation": "1992માં યુનાઇટેડ નેશન્સ જનરલ એસેમ્બલી દ્વારા ઠરાવ 47/3 દ્વારા કરાયેલી ઘોષણાને પગલે, વિકલાંગ વ્યક્તિઓનો આંતરરાષ્ટ્રીય દિવસ (IDPD) દર વર્ષે 3 ડિસેમ્બરે ઉજવવામાં આવે છે. આ દિવસનો ઉદ્દેશ વિકલાંગતા-સંબંધિત મુદ્દાઓની જાગૃતિને પ્રોત્સાહન આપવાનો અને રાજકીય, સામાજિક, આર્થિક અને સાંસ્કૃતિક જીવનમાં વિકલાંગ વ્યક્તિઓના સમાવેશને પ્રોત્સાહિત કરવાનો છે. 2026 નું પાલન અપંગ વ્યક્તિઓના અધિકારો (CRPD) પરના કન્વેન્શનને અપનાવવાની 20મી વર્ષગાંઠને ચિહ્નિત કરે છે. theme માટે 2026 છે \" CRPD પર 20: બિલ્ડીંગ ઓન પ્રોગ્રેસ, એડવાન્સિંગ ધ ફ્યુચર.\" તે સુલભતા, સમાન તકો, ગૌરવ અને અપંગતાના અધિકારોના રક્ષણ પર ભાર મૂકે છે."
+      }
+    },
+    {
+      "id": "2026-12-03-6",
+      "date": "2026-12-03",
+      "qno": 6,
+      "answer": "D",
+      "category": "Business",
+      "en": {
+        "question": "Which Indian airline signed a strategic codeshare agreement with KM Malta Airlines on November 27, 2026?",
+        "options": {
+          "A": "IndiGo",
+          "B": "Vistara",
+          "C": "SpiceJet",
+          "D": "Air India"
+        },
+        "explanation": "Air India signed a strategic codeshare agreement with KM Malta Airlines on November 27, 2026, to improve connectivity between India and Malta. The agreement upgraded their existing interline partnership to a full codeshare arrangement, allowing Air India to sell seats on KM Malta Airlines flights under its own \"AI\" code. Passengers can benefit from single-ticket bookings and through-check-in services to Malta through six European gateways, including London, Paris, Amsterdam, Rome and Zurich, starting December 1, 2026. The partnership aims to provide smoother international travel and expand Air India's European connectivity."
+      },
+      "hi": {
+        "question": "27 नवंबर, 2026 को किस भारतीय एयरलाइन ने केएम माल्टा एयरलाइंस के साथ रणनीतिक कोडशेयर समझौते पर हस्ताक्षर किए?",
+        "options": {
+          "A": "इंडिगो",
+          "B": "विस्तारा",
+          "C": "स्पाइसजेट",
+          "D": "एयर इंडिया"
+        },
+        "explanation": "एयर इंडिया ने भारत और माल्टा के बीच कनेक्टिविटी में सुधार के लिए 27 नवंबर, 2026 को केएम माल्टा एयरलाइंस के साथ एक रणनीतिक कोडशेयर समझौते पर हस्ताक्षर किए। समझौते ने उनकी मौजूदा इंटरलाइन साझेदारी को पूर्ण कोडशेयर व्यवस्था में उन्नत कर दिया, जिससे एयर इंडिया को अपनी \"AI\" code. Passengers सकता है benefit से single-ticket bookings और के माध्यम से-check-में services को Malta के माध्यम से six European gateways, including London, Paris, Amsterdam, Rome और Zurich, starting December 1, 2026.  partnership aims को provide smoother अंतर्राष्ट्रीय travel और expand Air India's यूरोपीय कनेक्टिविटी के तहत केएम माल्टा एयरलाइंस की उड़ानों पर सीटें बेचने की अनुमति मिल गई।"
+      },
+      "gu": {
+        "question": "કઈ ભારતીય એરલાઈને KM માલ્ટા એરલાઈન્સ સાથે 27 નવેમ્બર, 2026ના રોજ વ્યૂહાત્મક કોડશેર કરાર પર હસ્તાક્ષર કર્યા હતા?",
+        "options": {
+          "A": "ઈન્ડિગો",
+          "B": "વિસ્તારા",
+          "C": "સ્પાઇસજેટ",
+          "D": "એર ઈન્ડિયા"
+        },
+        "explanation": "ભારત અને માલ્ટા વચ્ચે કનેક્ટિવિટી સુધારવા માટે એર ઈન્ડિયાએ નવેમ્બર 27, 2026ના રોજ KM માલ્ટા એરલાઈન્સ સાથે વ્યૂહાત્મક કોડશેર કરાર પર હસ્તાક્ષર કર્યા હતા. કરારે તેમની હાલની ઇન્ટરલાઇન ભાગીદારીને સંપૂર્ણ કોડશેર વ્યવસ્થામાં અપગ્રેડ કરી, એર ઇન્ડિયાને તેની પોતાની \"AI\" code. Passengers શકે છે benefit થી single-ticket bookings અને દ્વારા-check-માં services ને Malta દ્વારા six European gateways, including London, Paris, Amsterdam, Rome અને Zurich, starting December 1, 2026.  partnership aims ને provide smoother આંતરરાષ્ટ્રીય travel અને expand Air India's યુરોપિયન કનેક્ટિવિટી હેઠળ KM માલ્ટા એરલાઇન્સની ફ્લાઇટ્સ પર સીટો વેચવાની મંજૂરી આપી."
+      }
+    },
+    {
+      "id": "2026-12-03-7",
+      "date": "2026-12-03",
+      "qno": 7,
+      "answer": "C",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "Who was appointed as the new Chief Executive Officer (CEO) of Flipkart by Walmart in December 2026?",
+        "options": {
+          "A": "Kalyan Krishnamurthy",
+          "B": "Balaji Thiagarajan",
+          "C": "Rohit Bhagat",
+          "D": "Sameer Nigam"
+        },
+        "explanation": "Rohit Bhagat, a former senior executive at BlackRock, was appointed as the new Chief Executive Officer (CEO) of Flipkart by Walmart in December 2026. He will succeed Kalyan Krishnamurthy, who is stepping down after leading the company for nearly a decade. Bhagat previously served as the Asia-Pacific Chairman of BlackRock and as an independent director on Flipkart's board. He graduated in Mechanical Engineering from the Indian Institute of Technology (IIT), Delhi, and pursued management studies at the Kellogg School of Management, Northwestern University. He is expected to assume charge in late February 2027."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में वॉलमार्ट द्वारा फ्लिपकार्ट के नए मुख्य कार्यकारी अधिकारी (सीईओ) के रूप में किसे नियुक्त किया गया?",
+        "options": {
+          "A": "कल्याण कृष्णमूर्ति",
+          "B": "बालाजी त्यागराजन",
+          "C": "रोहित भगत",
+          "D": "समीर निगम"
+        },
+        "explanation": "ब्लैकरॉक के पूर्व वरिष्ठ कार्यकारी रोहित भगत को दिसंबर 2026 में वॉलमार्ट द्वारा फ्लिपकार्ट के नए मुख्य कार्यकारी अधिकारी (सीईओ) के रूप में नियुक्त किया गया था। वह कल्याण कृष्णमूर्ति का स्थान लेंगे, जो लगभग एक दशक तक कंपनी का नेतृत्व करने के बाद पद छोड़ रहे हैं। भगत ने पहले ब्लैकरॉक के एशिया-प्रशांत अध्यक्ष और फ्लिपकार्ट के बोर्ड में एक स्वतंत्र निदेशक के रूप में कार्य किया था। उन्होंने भारतीय प्रौद्योगिकी संस्थान (आईआईटी), दिल्ली से मैकेनिकल इंजीनियरिंग में स्नातक की उपाधि प्राप्त की और नॉर्थवेस्टर्न यूनिवर्सिटी के केलॉग स्कूल ऑफ मैनेजमेंट से प्रबंधन की पढ़ाई की। उनके फरवरी 2027 के अंत में कार्यभार संभालने की उम्मीद है।"
+      },
+      "gu": {
+        "question": "ડિસેમ્બર 2026 માં વોલમાર્ટ દ્વારા ફ્લિપકાર્ટના નવા મુખ્ય કાર્યકારી અધિકારી (CEO) તરીકે કોની નિમણૂક કરવામાં આવી હતી?",
+        "options": {
+          "A": "કલ્યાણ કૃષ્ણમૂર્તિ",
+          "B": "બાલાજી થિયાગરાજન",
+          "C": "રોહિત ભગત",
+          "D": "સમીર નિગમ"
+        },
+        "explanation": "બ્લેકરોકના ભૂતપૂર્વ સિનિયર એક્ઝિક્યુટિવ રોહિત ભગતને ડિસેમ્બર 2026માં વૉલમાર્ટ દ્વારા ફ્લિપકાર્ટના નવા ચીફ એક્ઝિક્યુટિવ ઑફિસર (CEO) તરીકે નિયુક્ત કરવામાં આવ્યા હતા. તેઓ કલ્યાણ કૃષ્ણમૂર્તિનું સ્થાન લેશે, જેઓ લગભગ એક દાયકા સુધી કંપનીનું નેતૃત્વ કર્યા પછી રાજીનામું આપી રહ્યા છે. ભગત અગાઉ બ્લેકરોકના એશિયા-પેસિફિક ચેરમેન તરીકે અને ફ્લિપકાર્ટના બોર્ડમાં સ્વતંત્ર ડિરેક્ટર તરીકે સેવા આપી હતી. તેમણે ઇન્ડિયન ઇન્સ્ટિટ્યૂટ ઑફ ટેક્નોલોજી (IIT), દિલ્હીમાંથી મિકેનિકલ એન્જિનિયરિંગમાં સ્નાતક થયા અને કેલોગ સ્કૂલ ઑફ મેનેજમેન્ટ, નોર્થવેસ્ટર્ન યુનિવર્સિટીમાં મેનેજમેન્ટનો અભ્યાસ કર્યો. તેઓ ફેબ્રુઆરી 2027 ના અંતમાં ચાર્જ સંભાળે તેવી અપેક્ષા છે."
+      }
+    },
+    {
+      "id": "2026-12-03-8",
+      "date": "2026-12-03",
+      "qno": 8,
+      "answer": "A",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "Who has been appointed as the Secretary of the Central Vigilance Commission (CVC) on December 1, 2026?",
+        "options": {
+          "A": "Sandeep Sarkar",
+          "B": "Rajesh Kumar",
+          "C": "Anil Kumar",
+          "D": "Sanjay Malhotra"
+        },
+        "explanation": "Sandeep Sarkar has been appointed as the Secretary of the Central Vigilance Commission (CVC), following approval by the Appointments Committee of the Cabinet (ACC) on December 1, 2026. He is a 1995-batch officer of the Indian Defence Accounts Service (IDAS) and has been assigned the rank and pay of Additional Secretary to the Government of India. The CVC is responsible for overseeing vigilance administration, preventing corruption and promoting integrity in Central Government organisations. It was established on February 11, 1964, based on the recommendations of the K. Santhanam Committee, and received statutory status in 2003."
+      },
+      "hi": {
+        "question": "1 दिसंबर, 2026 को केंद्रीय सतर्कता आयोग (CVC) के सचिव के रूप में किसे नियुक्त किया गया है?",
+        "options": {
+          "A": "संदीप सरकार",
+          "B": "राजेश कुमार",
+          "C": "अनिल कुमार",
+          "D": "संजय मल्होत्रा"
+        },
+        "explanation": "1 दिसंबर, 2026 को कैबिनेट की नियुक्ति समिति (एसीसी) की मंजूरी के बाद, संदीप सरकार को केंद्रीय सतर्कता आयोग (सीवीसी) के सचिव के रूप में नियुक्त किया गया है। वह भारतीय रक्षा लेखा सेवा (आईडीएएस) के 1995-बैच के अधिकारी हैं और उन्हें भारत सरकार के अतिरिक्त सचिव का पद और वेतन सौंपा गया है। सीवीसी सतर्कता प्रशासन की देखरेख, भ्रष्टाचार को रोकने और केंद्र सरकार के संगठनों में अखंडता को बढ़ावा देने के लिए जिम्मेदार है। इसकी स्थापना 11 फरवरी, 1964 को के. संथानम समिति की सिफारिशों के आधार पर की गई थी और 2003 में इसे वैधानिक दर्जा प्राप्त हुआ।"
+      },
+      "gu": {
+        "question": "1 ડિસેમ્બર, 2026 ના રોજ સેન્ટ્રલ વિજિલન્સ કમિશન (CVC) ના સચિવ તરીકે કોની નિમણૂક કરવામાં આવી છે?",
+        "options": {
+          "A": "સંદીપ સરકાર",
+          "B": "રાજેશ કુમાર",
+          "C": "અનિલ કુમાર",
+          "D": "સંજય મલ્હોત્રા"
+        },
+        "explanation": "1 ડિસેમ્બર, 2026 ના રોજ કેબિનેટની નિમણૂક સમિતિ (એસીસી) દ્વારા મંજુરી મળ્યા બાદ સંદીપ સરકારને સેન્ટ્રલ વિજિલન્સ કમિશન (CVC) ના સચિવ તરીકે નિયુક્ત કરવામાં આવ્યા છે. તેઓ ભારતીય સંરક્ષણ એકાઉન્ટ્સ સર્વિસ (IDAS) ના 1995-બેચના અધિકારી છે અને તેમને ભારત સરકારના અધિક સચિવનો રેન્ક અને પગાર સોંપવામાં આવ્યો છે. CVC તકેદારી વહીવટની દેખરેખ રાખવા, ભ્રષ્ટાચાર અટકાવવા અને કેન્દ્ર સરકારની સંસ્થાઓમાં અખંડિતતાને પ્રોત્સાહન આપવા માટે જવાબદાર છે. કે. સંથાનમ સમિતિની ભલામણોના આધારે તેની સ્થાપના 11 ફેબ્રુઆરી, 1964ના રોજ કરવામાં આવી હતી અને તેને 2003માં વૈધાનિક દરજ્જો મળ્યો હતો."
+      }
+    },
+    {
+      "id": "2026-12-03-9",
+      "date": "2026-12-03",
+      "qno": 9,
+      "answer": "B",
+      "category": "Important Days",
+      "en": {
+        "question": "On which date is World Computer Literacy Day observed globally every year?",
+        "options": {
+          "A": "December 1",
+          "B": "December 2",
+          "C": "December 5",
+          "D": "December 10"
+        },
+        "explanation": "World Computer Literacy Day is observed globally on December 2 every year to promote digital skills, encourage computer education and bridge the digital divide. The day was first launched on December 2, 2001, by the National Institute of Information Technology (NIIT) to mark its 20th anniversary. In India, several initiatives have been introduced to improve digital literacy, including the National Digital Literacy Mission (NDLM), also known as Digital Saksharta Abhiyan (DISHA), and the Pradhan Mantri Gramin Digital Saksharta Abhiyan (PMGDISHA). These programmes aim to equip people, particularly in rural areas, with essential digital knowledge and computer skills."
+      },
+      "hi": {
+        "question": "विश्व कंप्यूटर साक्षरता दिवस हर साल विश्व स्तर पर किस तारीख को मनाया जाता है?",
+        "options": {
+          "A": "1 दिसंबर",
+          "B": "2 दिसंबर",
+          "C": "5 दिसंबर",
+          "D": "10 दिसंबर"
+        },
+        "explanation": "डिजिटल कौशल को बढ़ावा देने, कंप्यूटर शिक्षा को प्रोत्साहित करने और डिजिटल विभाजन को पाटने के लिए हर साल 2 दिसंबर को विश्व कंप्यूटर साक्षरता दिवस मनाया जाता है। इस दिन की शुरुआत पहली बार 2 दिसंबर 2001 को राष्ट्रीय सूचना प्रौद्योगिकी संस्थान (NIIT) द्वारा अपनी 20वीं वर्षगांठ के अवसर पर की गई थी। भारत में, डिजिटल साक्षरता में सुधार के लिए कई पहल शुरू की गई हैं, जिनमें राष्ट्रीय डिजिटल साक्षरता मिशन (एनडीएलएम), जिसे डिजिटल साक्षरता अभियान (दिशा) और प्रधान मंत्री ग्रामीण डिजिटल साक्षरता अभियान (पीएमजीदिशा) भी कहा जाता है। इन कार्यक्रमों का उद्देश्य लोगों को, विशेष रूप से ग्रामीण क्षेत्रों में, आवश्यक डिजिटल ज्ञान और कंप्यूटर कौशल से लैस करना है।"
+      },
+      "gu": {
+        "question": "વિશ્વભરમાં દર વર્ષે કઈ તારીખે વિશ્વ કમ્પ્યુટર સાક્ષરતા દિવસ મનાવવામાં આવે છે?",
+        "options": {
+          "A": "1 ડિસેમ્બર",
+          "B": "2 ડિસેમ્બર",
+          "C": "5 ડિસેમ્બર",
+          "D": "10 ડિસેમ્બર"
+        },
+        "explanation": "ડિજિટલ કૌશલ્યોને પ્રોત્સાહન આપવા, કોમ્પ્યુટર શિક્ષણને પ્રોત્સાહિત કરવા અને ડિજિટલ વિભાજનને દૂર કરવા માટે દર વર્ષે 2 ડિસેમ્બરે વિશ્વ કમ્પ્યુટર સાક્ષરતા દિવસ વૈશ્વિક સ્તરે મનાવવામાં આવે છે. નેશનલ ઇન્સ્ટિટ્યૂટ ઑફ ઇન્ફર્મેશન ટેક્નોલોજી (NIIT) દ્વારા તેની 20મી વર્ષગાંઠ નિમિત્તે 2 ડિસેમ્બર, 2001ના રોજ આ દિવસની શરૂઆત કરવામાં આવી હતી. ભારતમાં, રાષ્ટ્રીય ડિજિટલ સાક્ષરતા મિશન (NDLM), જેને ડિજિટલ સાક્ષરતા અભિયાન (DISHA) તરીકે પણ ઓળખવામાં આવે છે, અને પ્રધાનમંત્રી ગ્રામીણ ડિજિટલ સાક્ષરતા અભિયાન (PMGDISHA) સહિત ડિજિટલ સાક્ષરતા સુધારવા માટે ઘણી પહેલો રજૂ કરવામાં આવી છે. આ કાર્યક્રમોનો હેતુ લોકોને, ખાસ કરીને ગ્રામીણ વિસ્તારોમાં, આવશ્યક ડિજિટલ જ્ઞાન અને કમ્પ્યુટર કૌશલ્યોથી સજ્જ કરવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-03-10",
+      "date": "2026-12-03",
+      "qno": 10,
+      "answer": "C",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "Who has been selected for the 21st Asia Democracy and Human Rights Award 2026?",
+        "options": {
+          "A": "Tenzin Dorjee",
+          "B": "Lobsang Sangay",
+          "C": "Dr Gyal Lo",
+          "D": "Penpa Tsering"
+        },
+        "explanation": "Dr Gyal Lo, a Tibetan educational sociologist and human rights defender, has been selected for the 21st Asia Democracy and Human Rights Award 2026, presented by the Taiwan Foundation for Democracy (TFD). He is being recognised for his decades-long efforts to protect the educational and cultural rights of Tibetan children. His research focuses on the residential boarding school system in Tibet and its impact on children's language, family connections, religious beliefs and cultural identity. The award ceremony will be held on 10 December 2026, coinciding with International Human Rights Day. He will receive a commemorative trophy and a grant of US$100,000."
+      },
+      "hi": {
+        "question": "21वें एशिया लोकतंत्र और मानवाधिकार पुरस्कार 2026 के लिए किसे चुना गया है?",
+        "options": {
+          "A": "तेनज़िन दोरजी",
+          "B": "लोबसंग सांगय",
+          "C": "डॉ. ग्याल लो",
+          "D": "पेंपा त्सेरिंग"
+        },
+        "explanation": "तिब्बती शैक्षिक समाजशास्त्री और मानवाधिकार रक्षक डॉ. ग्याल लो को ताइवान फाउंडेशन फॉर डेमोक्रेसी (टीएफडी) द्वारा प्रस्तुत 21वें एशिया लोकतंत्र और मानवाधिकार पुरस्कार 2026 के लिए चुना गया है। उन्हें तिब्बती बच्चों के शैक्षिक और सांस्कृतिक अधिकारों की रक्षा के लिए उनके दशकों लंबे प्रयासों के लिए पहचाना जा रहा है। उनका शोध तिब्बत में आवासीय बोर्डिंग स्कूल प्रणाली और बच्चों की भाषा, पारिवारिक संबंधों, धार्मिक विश्वासों और सांस्कृतिक पहचान पर इसके प्रभाव पर केंद्रित है। पुरस्कार समारोह 10 दिसंबर 2026 को अंतर्राष्ट्रीय मानवाधिकार दिवस के अवसर पर आयोजित किया जाएगा। उन्हें एक स्मारक ट्रॉफी और 100,000 अमेरिकी डॉलर का अनुदान मिलेगा।"
+      },
+      "gu": {
+        "question": "21મા એશિયા ડેમોક્રેસી એન્ડ હ્યુમન રાઈટ્સ એવોર્ડ 2026 માટે કોની પસંદગી કરવામાં આવી છે?",
+        "options": {
+          "A": "તેનઝીન દોરજી",
+          "B": "લોબસંગ સંગે",
+          "C": "ડૉ ગ્યાલ લો",
+          "D": "પેનપા ત્સેરિંગ"
+        },
+        "explanation": "તાઈવાન ફાઉન્ડેશન ફોર ડેમોક્રેસી (TFD) દ્વારા પ્રસ્તુત 21મા એશિયા ડેમોક્રેસી એન્ડ હ્યુમન રાઈટ્સ એવોર્ડ 2026 માટે તિબેટીયન શૈક્ષણિક સમાજશાસ્ત્રી અને માનવાધિકાર રક્ષક ડૉ ગ્યાલ લોની પસંદગી કરવામાં આવી છે. તિબેટીયન બાળકોના શૈક્ષણિક અને સાંસ્કૃતિક અધિકારોના રક્ષણ માટે તેમના દાયકાઓથી ચાલતા પ્રયાસો માટે તેમને ઓળખવામાં આવે છે. તેમનું સંશોધન તિબેટમાં રહેણાંક બોર્ડિંગ સ્કૂલ સિસ્ટમ અને બાળકોની ભાષા, કૌટુંબિક જોડાણો, ધાર્મિક માન્યતાઓ અને સાંસ્કૃતિક ઓળખ પર તેની અસર પર ધ્યાન કેન્દ્રિત કરે છે. એવોર્ડ સમારોહ 10 ડિસેમ્બર 2026 ના રોજ આંતરરાષ્ટ્રીય માનવ અધિકાર દિવસ સાથે યોજાશે. તેને સ્મારક ટ્રોફી અને US$100,000 નું અનુદાન પ્રાપ્ત થશે."
+      }
+    },
+    {
+      "id": "2026-12-02-1",
+      "date": "2026-12-02",
+      "qno": 1,
+      "answer": "C",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "Who was appointed as the new Chairman of the Defence Research and Development Organisation (DRDO) on December 1, 2026?",
+        "options": {
+          "A": "Samir V Kamat",
+          "B": "Rajesh Kumar Singh",
+          "C": "Jagannath Nayak",
+          "D": "G. Satheesh Reddy"
+        },
+        "explanation": "Jagannath Nayak was appointed as the new Chairman of the Defence Research and Development Organisation (DRDO) on December 1, 2026, following approval from the Appointments Committee of the Cabinet (ACC). Before his appointment, he served as the Director General of Missiles and Strategic Systems in Hyderabad. He succeeded Samir V Kamat, whose extended tenure ended in May 2026. Following Kamat's departure, Defence Secretary Rajesh Kumar Singh had been handling the additional responsibility of the organisation. DRDO is India's principal agency for developing indigenous defence technologies and strengthening the capabilities of the Indian Armed Forces."
+      },
+      "hi": {
+        "question": "1 दिसंबर, 2026 को रक्षा अनुसंधान और विकास संगठन (DRDO) के नए अध्यक्ष के रूप में किसे नियुक्त किया गया?",
+        "options": {
+          "A": "समीर वी कामत",
+          "B": "राजेश कुमार सिंह",
+          "C": "-जगन्नाथ नायक",
+          "D": "जी.सतीश रेड्डी"
+        },
+        "explanation": "कैबिनेट की नियुक्ति समिति (एसीसी) की मंजूरी के बाद, 1 दिसंबर, 2026 को जगन्नाथ नायक को रक्षा अनुसंधान और विकास संगठन (डीआरडीओ) के नए अध्यक्ष के रूप में नियुक्त किया गया था। अपनी नियुक्ति से पहले, उन्होंने हैदराबाद में मिसाइल और सामरिक प्रणालियों के महानिदेशक के रूप में कार्य किया। उन्होंने समीर वी कामत का स्थान लिया, जिनका विस्तारित कार्यकाल मई 2026 में समाप्त हो गया। स्वदेशी रक्षा प्रौद्योगिकियों को विकसित करने और भारतीय सशस्त्र बलों की क्षमताओं को मजबूत करने के लिए कामत's departure, Defence Secretary Rajesh Kumar Singh के पास था been handling  additional responsibility का  संगठन. DRDO है India' की प्रमुख एजेंसी का अनुसरण किया गया।"
+      },
+      "gu": {
+        "question": "1 ડિસેમ્બર, 2026 ના રોજ સંરક્ષણ સંશોધન અને વિકાસ સંગઠન (DRDO) ના નવા અધ્યક્ષ તરીકે કોની નિમણૂક કરવામાં આવી હતી?",
+        "options": {
+          "A": "સમીર વી કામત",
+          "B": "રાજેશ કુમાર સિંહ",
+          "C": "જગન્નાથ નાયક",
+          "D": "જી. સતીશ રેડ્ડી"
+        },
+        "explanation": "જગન્નાથ નાયકને કેબિનેટની નિમણૂક સમિતિ (ACC)ની મંજૂરી બાદ 1 ડિસેમ્બર, 2026ના રોજ સંરક્ષણ સંશોધન અને વિકાસ સંગઠન (DRDO)ના નવા અધ્યક્ષ તરીકે નિયુક્ત કરવામાં આવ્યા હતા. તેમની નિમણૂક પહેલા, તેમણે હૈદરાબાદમાં મિસાઇલ્સ અને વ્યૂહાત્મક પ્રણાલીઓના મહાનિર્દેશક તરીકે સેવા આપી હતી. તેઓ સમીર વી કામતના અનુગામી બન્યા, જેમનો વિસ્તૃત કાર્યકાળ મે 2026 માં સમાપ્ત થયો. કામત's departure, Defence Secretary Rajesh Kumar Singh હતું been handling  additional responsibility નું  સંગઠન. DRDO છે India'ની સ્વદેશી સંરક્ષણ તકનીકો વિકસાવવા અને ભારતીય સશસ્ત્ર દળોની ક્ષમતાઓને મજબૂત કરવા માટેની મુખ્ય એજન્સીને અનુસરીને."
+      }
+    },
+    {
+      "id": "2026-12-02-2",
+      "date": "2026-12-02",
+      "qno": 2,
+      "answer": "B",
+      "category": "National",
+      "en": {
+        "question": "What is the revised annual family income eligibility limit under the Dr Ambedkar Medical Aid Scheme for Scheduled Caste (SC) and Scheduled Tribe (ST) patients?",
+        "options": {
+          "A": "₹3 Lakh",
+          "B": "₹5 Lakh",
+          "C": "₹7 Lakh",
+          "D": "₹10 Lakh"
+        },
+        "explanation": "The Ministry of Social Justice and Empowerment revised the Dr Ambedkar Medical Aid Scheme on June 2, 2026, increasing the annual family income eligibility limit to ₹5 lakh for individuals belonging to Scheduled Castes (SCs) and Scheduled Tribes (STs). The scheme provides financial assistance for various serious medical treatments, including kidney transplantation, cancer treatment, brain surgery and heart surgery. The maximum assistance varies depending on the type of treatment, with up to ₹3.50 lakh provided for kidney surgery, dialysis and organ transplantation. The financial assistance is transferred directly to eligible hospitals through RTGS, NEFT or Demand Draft."
+      },
+      "hi": {
+        "question": "अनुसूचित जाति (एससी) और अनुसूचित जनजाति (एसटी) के रोगियों के लिए डॉ. अंबेडकर चिकित्सा सहायता योजना के तहत संशोधित वार्षिक पारिवारिक आय पात्रता सीमा क्या है?",
+        "options": {
+          "A": "₹3 लाख",
+          "B": "₹5 लाख",
+          "C": "₹7 लाख",
+          "D": "₹10 लाख"
+        },
+        "explanation": "सामाजिक न्याय और अधिकारिता मंत्रालय ने 2 जून, 2026 को डॉ. अंबेडकर चिकित्सा सहायता योजना को संशोधित किया, जिससे अनुसूचित जाति (एससी) और अनुसूचित जनजाति (एसटी) से संबंधित व्यक्तियों के लिए वार्षिक पारिवारिक आय पात्रता सीमा ₹5 लाख तक बढ़ गई। यह योजना किडनी प्रत्यारोपण, कैंसर उपचार, मस्तिष्क सर्जरी और हृदय सर्जरी सहित विभिन्न गंभीर चिकित्सा उपचारों के लिए वित्तीय सहायता प्रदान करती है। अधिकतम सहायता उपचार के प्रकार के आधार पर अलग-अलग होती है, जिसमें किडनी सर्जरी, डायलिसिस और अंग प्रत्यारोपण के लिए ₹3.50 लाख तक की सहायता प्रदान की जाती है। वित्तीय सहायता आरटीजीएस, एनईएफटी या डिमांड ड्राफ्ट के माध्यम से सीधे पात्र अस्पतालों को हस्तांतरित की जाती है।"
+      },
+      "gu": {
+        "question": "અનુસૂચિત જાતિ (SC) અને અનુસૂચિત જનજાતિ (ST) દર્દીઓ માટે ડૉ. આંબેડકર તબીબી સહાય યોજના હેઠળ સંશોધિત વાર્ષિક કુટુંબ આવક પાત્રતા મર્યાદા કેટલી છે?",
+        "options": {
+          "A": "₹3 લાખ",
+          "B": "₹5 લાખ",
+          "C": "₹7 લાખ",
+          "D": "₹10 લાખ"
+        },
+        "explanation": "સામાજિક ન્યાય અને સશક્તિકરણ મંત્રાલયે 2 જૂન, 2026ના રોજ ડૉ. આંબેડકર મેડિકલ સહાય યોજનામાં સુધારો કર્યો, જેમાં અનુસૂચિત જાતિ (SC) અને અનુસૂચિત જનજાતિ (ST) ની વ્યક્તિઓ માટે વાર્ષિક કુટુંબ આવકની પાત્રતા મર્યાદા વધારીને ₹5 લાખ કરી. આ યોજના કિડની ટ્રાન્સપ્લાન્ટેશન, કેન્સરની સારવાર, મગજની સર્જરી અને હૃદયની સર્જરી સહિત વિવિધ ગંભીર તબીબી સારવાર માટે નાણાકીય સહાય પૂરી પાડે છે. કિડનીની સર્જરી, ડાયાલિસિસ અને અંગ પ્રત્યારોપણ માટે ₹3.50 લાખ સુધીની ઉપલબ્ધતા સાથે મહત્તમ સહાય સારવારના પ્રકારને આધારે બદલાય છે. નાણાકીય સહાય RTGS, NEFT અથવા ડિમાન્ડ ડ્રાફ્ટ દ્વારા યોગ્ય હોસ્પિટલોને સીધી ટ્રાન્સફર કરવામાં આવે છે."
+      }
+    },
+    {
+      "id": "2026-12-02-3",
+      "date": "2026-12-02",
+      "qno": 3,
+      "answer": "B",
+      "category": "State",
+      "en": {
+        "question": "In which state has Bharat Petroleum Corporation Limited (BPCL) approved an investment of ₹1.27 lakh crore to establish an integrated greenfield refinery and petrochemical complex?",
+        "options": {
+          "A": "Tamil Nadu",
+          "B": "Andhra Pradesh",
+          "C": "Odisha",
+          "D": "Karnataka"
+        },
+        "explanation": "Bharat Petroleum Corporation Limited (BPCL) has approved an investment of ₹1,26,656 crore to establish an integrated greenfield refinery and petrochemical complex at Ramayapatnam in Andhra Pradesh. Approved on November 28, 2026, the project will include a refinery with a capacity of 9 million tonnes per annum (MMTPA) and a 1.5 MMTPA mixed-feed ethylene cracker. The integrated complex will have a total throughput capacity of 10.5 MMTPA, with commercial operations targeted to begin in July 2032. The project aims to strengthen India's petrochemical industry, reduce dependence on imports and address the transportation fuel deficit."
+      },
+      "hi": {
+        "question": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड (BPCL) ने किस राज्य में एकीकृत ग्रीनफील्ड रिफाइनरी और पेट्रोकेमिकल कॉम्प्लेक्स स्थापित करने के लिए ₹1.27 लाख करोड़ के निवेश को मंजूरी दी है?",
+        "options": {
+          "A": "तमिलनाडु",
+          "B": "आंध्र प्रदेश",
+          "C": "ओडिशा",
+          "D": "कर्नाटक"
+        },
+        "explanation": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड (बीपीसीएल) ने आंध्र प्रदेश के रामायपट्टनम में एक एकीकृत ग्रीनफील्ड रिफाइनरी और पेट्रोकेमिकल कॉम्प्लेक्स स्थापित करने के लिए ₹1,26,656 करोड़ के निवेश को मंजूरी दे दी है। 28 नवंबर, 2026 को स्वीकृत इस परियोजना में 9 मिलियन टन प्रति वर्ष (एमएमटीपीए) की क्षमता वाली एक रिफाइनरी और 1.5 एमएमटीपीए मिश्रित-फ़ीड एथिलीन क्रैकर शामिल होंगे। एकीकृत परिसर की कुल थ्रूपुट क्षमता 10.5 एमएमटीपीए होगी, जिसका वाणिज्यिक संचालन जुलाई 2032 में शुरू करने का लक्ष्य है। परियोजना का लक्ष्य भारत के पेट्रोकेमिकल उद्योग को मजबूत करना, आयात पर निर्भरता कम करना और परिवहन ईंधन घाटे को संबोधित करना है।"
+      },
+      "gu": {
+        "question": "ભારત પેટ્રોલિયમ કોર્પોરેશન લિમિટેડ (BPCL) એ કયા રાજ્યમાં સંકલિત ગ્રીનફિલ્ડ રિફાઇનરી અને પેટ્રોકેમિકલ સંકુલની સ્થાપના માટે ₹1.27 લાખ કરોડના રોકાણને મંજૂરી આપી છે?",
+        "options": {
+          "A": "તમિલનાડુ",
+          "B": "આંધ્ર પ્રદેશ",
+          "C": "ઓડિશા",
+          "D": "કર્ણાટક"
+        },
+        "explanation": "ભારત પેટ્રોલિયમ કોર્પોરેશન લિમિટેડ (BPCL) એ આંધ્ર પ્રદેશમાં રામાયપટ્ટનમ ખાતે સંકલિત ગ્રીનફિલ્ડ રિફાઇનરી અને પેટ્રોકેમિકલ સંકુલની સ્થાપના કરવા માટે ₹1,26,656 કરોડના રોકાણને મંજૂરી આપી છે. 28 નવેમ્બર, 2026ના રોજ મંજૂર થયેલ, આ પ્રોજેક્ટમાં વાર્ષિક 9 મિલિયન ટન (MMTPA)ની ક્ષમતા ધરાવતી રિફાઇનરી અને 1.5 MMTPA મિશ્રિત-ફીડ ઇથિલિન ક્રેકરનો સમાવેશ થશે. સંકલિત સંકુલની કુલ થ્રુપુટ ક્ષમતા 10.5 MMTPA હશે, જેમાં વ્યાપારી કામગીરી જુલાઈ 2032 માં શરૂ થવાનું લક્ષ્ય છે. આ પ્રોજેક્ટનો ઉદ્દેશ્ય ભારતના પેટ્રોકેમિકલ ઉદ્યોગને મજબૂત કરવાનો, આયાત પર નિર્ભરતા ઘટાડવા અને પરિવહન ઇંધણની ખાધને સંબોધવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-02-4",
+      "date": "2026-12-02",
+      "qno": 4,
+      "answer": "D",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "Who has been appointed as the new Chief Secretary of Meghalaya, effective December 1, 2026?",
+        "options": {
+          "A": "Shakil P Ahammed",
+          "B": "Rajesh Kumar",
+          "C": "Pawan Kumar",
+          "D": "Sampath Kumar"
+        },
+        "explanation": "Sampath Kumar, a 1997-batch Indian Administrative Service (IAS) officer of the Assam-Meghalaya cadre, has been appointed as the new Chief Secretary of Meghalaya. He is scheduled to assume charge on December 1, 2026, succeeding Shakil P Ahammed, who retires from the position on November 30, 2026. Along with his responsibilities as Chief Secretary, Sampath Kumar will also serve as the State Vigilance Commissioner. Previously, he held important administrative positions, including Development Commissioner of Meghalaya and Chief Executive Officer of the Meghalaya Basin Development Agency. The Chief Secretary is the administrative head of a state's government machinery."
+      },
+      "hi": {
+        "question": "1 दिसंबर, 2026 से प्रभावी मेघालय के नए मुख्य सचिव के रूप में किसे नियुक्त किया गया है?",
+        "options": {
+          "A": "शकील पी अहमद",
+          "B": "राजेश कुमार",
+          "C": "पवन कुमार",
+          "D": "संपत कुमार"
+        },
+        "explanation": "असम-मेघालय कैडर के 1997 बैच के भारतीय प्रशासनिक सेवा (आईएएस) अधिकारी संपत कुमार को मेघालय का नया मुख्य सचिव नियुक्त किया गया है। वह 1 दिसंबर, 2026 को पदभार ग्रहण करने वाले हैं, शकील पी अहमद का स्थान लेंगे, जो 30 नवंबर, 2026 को पद से सेवानिवृत्त होंगे। मुख्य सचिव के रूप में अपनी जिम्मेदारियों के साथ, संपत कुमार राज्य सतर्कता आयुक्त के रूप में भी काम करेंगे। इससे पहले, वह मेघालय के विकास आयुक्त और मेघालय बेसिन विकास एजेंसी के मुख्य कार्यकारी अधिकारी सहित महत्वपूर्ण प्रशासनिक पदों पर रहे। मुख्य सचिव राज्य की सरकारी मशीनरी का प्रशासनिक प्रमुख होता है।"
+      },
+      "gu": {
+        "question": "મેઘાલયના નવા મુખ્ય સચિવ તરીકે 1 ડિસેમ્બર, 2026 થી કોની નિમણૂક કરવામાં આવી છે?",
+        "options": {
+          "A": "શકીલ પી અહમદ",
+          "B": "રાજેશ કુમાર",
+          "C": "પવન કુમાર",
+          "D": "સંપત કુમાર"
+        },
+        "explanation": "આસામ-મેઘાલય કેડરના 1997-બેચના ભારતીય વહીવટી સેવા (IAS) અધિકારી સંપત કુમારને મેઘાલયના નવા મુખ્ય સચિવ તરીકે નિયુક્ત કરવામાં આવ્યા છે. તેઓ 30 નવેમ્બર, 2026 ના રોજ પદ પરથી નિવૃત્ત થતા શકીલ પી અહમદના સ્થાને 1 ડિસેમ્બર, 2026 ના રોજ ચાર્જ સંભાળવાના છે. મુખ્ય સચિવ તરીકેની તેમની જવાબદારીઓ સાથે, સંપત કુમાર રાજ્ય તકેદારી કમિશનર તરીકે પણ સેવા આપશે. અગાઉ, તેઓ મેઘાલયના વિકાસ કમિશનર અને મેઘાલય બેસિન વિકાસ એજન્સીના મુખ્ય કાર્યકારી અધિકારી સહિત મહત્વપૂર્ણ વહીવટી હોદ્દા પર હતા. મુખ્ય સચિવ રાજ્યના સરકારી તંત્રના વહીવટી વડા છે."
+      }
+    },
+    {
+      "id": "2026-12-02-5",
+      "date": "2026-12-02",
+      "qno": 5,
+      "answer": "A",
+      "category": "Economy",
+      "en": {
+        "question": "What was India's current account deficit (CAD) in the second quarter (July–September) of FY 2026–27, according to the Reserve Bank of India?",
+        "options": {
+          "A": "$19.2 Billion",
+          "B": "$18.8 Billion",
+          "C": "$25.4 Billion",
+          "D": "$22.6 Billion"
+        },
+        "explanation": "India's current account deficit (CAD) stood at $19.2 billion, equivalent to 2% of GDP, during the second quarter (July–September) of the financial year 2026–27, according to data released by the Reserve Bank of India (RBI). During the corresponding quarter of FY 2025–26, the deficit was $18.8 billion, representing 2.1% of GDP. The merchandise trade deficit during Q2 FY27 was $88.6 billion, while net services receipts increased to $53.9 billion. Higher primary income outgo, which reached $21.7 billion, was another important factor influencing India's current account position."
+      },
+      "hi": {
+        "question": "भारतीय रिज़र्व बैंक के अनुसार, वित्त वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) में भारत का चालू खाता घाटा (CAD) क्या था?",
+        "options": {
+          "A": "$19.2 बिलियन",
+          "B": "$18.8 बिलियन",
+          "C": "$25.4 बिलियन",
+          "D": "$22.6 बिलियन"
+        },
+        "explanation": "भारत's current account deficit (CAD) stood पर $19.2 billion, equivalent को 2% का GDP, के दौरान  second quarter (July–September) का  financial साल 2026–27, according को data released द्वारा  Reserve बैंक का India (RBI). के दौरान  corresponding quarter का FY 2025–26,  deficit था $18.8 billion, representing 2.1% का GDP.  merchandise trade deficit के दौरान Q2 FY27 था $88.6 billion, while net services receipts increased को $53.9 billion. Higher primary income outgo, कौन सा reached $21.7 billion, था another महत्वपूर्ण factor influencing India' की चालू खाता स्थिति।"
+      },
+      "gu": {
+        "question": "ભારતીય રિઝર્વ બેંકના જણાવ્યા અનુસાર નાણાકીય વર્ષ 2026-27 ના બીજા ક્વાર્ટર (જુલાઈ-સપ્ટેમ્બર)માં ભારતની ચાલુ ખાતાની ખાધ (CAD) કેટલી હતી?",
+        "options": {
+          "A": "$19.2 બિલિયન",
+          "B": "$18.8 બિલિયન",
+          "C": "$25.4 બિલિયન",
+          "D": "$22.6 બિલિયન"
+        },
+        "explanation": "ભારત's current account deficit (CAD) stood પર $19.2 billion, equivalent ને 2% નું GDP, દરમિયાન  second quarter (July–September) નું  financial વર્ષ 2026–27, according ને data released દ્વારા  Reserve બેંક નું India (RBI). દરમિયાન  corresponding quarter નું FY 2025–26,  deficit હતું $18.8 billion, representing 2.1% નું GDP.  merchandise trade deficit દરમિયાન Q2 FY27 હતું $88.6 billion, while net services receipts increased ને $53.9 billion. Higher primary income outgo, કયું reached $21.7 billion, હતું another મહત્વપૂર્ણ factor influencing India'ની વર્તમાન ખાતાની સ્થિતિ."
+      }
+    },
+    {
+      "id": "2026-12-02-6",
+      "date": "2026-12-02",
+      "qno": 6,
+      "answer": "B",
+      "category": "Economy",
+      "en": {
+        "question": "What GDP growth rate does BlackRock Investment Institute project for India in 2027?",
+        "options": {
+          "A": "6.5%",
+          "B": "7%",
+          "C": "7.5%",
+          "D": "8%"
+        },
+        "explanation": "The BlackRock Investment Institute (BII), in its 2027 Global Outlook, projects that India's GDP growth will moderate to approximately 7% in 2027, compared with nearly 8% in 2026. The expected slowdown is mainly attributed to fading policy support and rising inflation. Despite this moderation, BlackRock maintains a positive long-term outlook for the Indian economy and equity markets. Factors such as increasing domestic investment, artificial intelligence adoption, expanding data centre infrastructure and potential foreign capital inflows are expected to support India's economic prospects. BlackRock is a US-based global investment management company headquartered in New York City."
+      },
+      "hi": {
+        "question": "ब्लैकरॉक इन्वेस्टमेंट इंस्टीट्यूट ने 2027 में भारत के लिए किस जीडीपी विकास दर का अनुमान लगाया है?",
+        "options": {
+          "A": "6.5%",
+          "B": "7%",
+          "C": "7.5%",
+          "D": "8%"
+        },
+        "explanation": "ब्लैकरॉक इन्वेस्टमेंट इंस्टीट्यूट (बीआईआई) ने अपने 2027 ग्लोबल आउटलुक में भारत की आर्थिक संभावनाओं का अनुमान लगाया है। ब्लैकरॉक एक यूएस-आधारित वैश्विक निवेश प्रबंधन कंपनी है जिसका मुख्यालय न्यूयॉर्क शहर में है।"
+      },
+      "gu": {
+        "question": "બ્લેકરોક ઇન્વેસ્ટમેન્ટ ઇન્સ્ટિટ્યૂટ 2027માં ભારત માટે કેટલો જીડીપી વૃદ્ધિ દર પ્રોજેક્ટ કરે છે?",
+        "options": {
+          "A": "6.5%",
+          "B": "7%",
+          "C": "7.5%",
+          "D": "8%"
+        },
+        "explanation": "બ્લેકરોક ઇન્વેસ્ટમેન્ટ ઇન્સ્ટિટ્યૂટ (BII), તેના 2027 ગ્લોબલ આઉટલુકમાં, પ્રોજેક્ટ કરે છે કે ભારત's GDP growth થશે moderate ને approximately 7% માં 2027, compared સાથે nearly 8% માં 2026.  expected slowdown છે mainly attributed ને fading policy support અને rising inflation. Despite આ moderation, BlackRock maintains એક positive long-term outlook માટે  Indian economy અને equity markets. Factors such as increasing domestic investment, artificial intelligence adoption, expanding data centre infrastructure અને potential foreign capital inflows છે expected ને support India'ની આર્થિક સંભાવનાઓ. બ્લેકરોક એ યુએસ સ્થિત વૈશ્વિક રોકાણ વ્યવસ્થાપન કંપની છે જેનું મુખ્ય મથક ન્યુ યોર્ક સિટીમાં છે."
+      }
+    },
+    {
+      "id": "2026-12-02-7",
+      "date": "2026-12-02",
+      "qno": 7,
+      "answer": "C",
+      "category": "International",
+      "en": {
+        "question": "With which country did India adopt a comprehensive five-year joint action plan for 2027–2031 to strengthen cooperation in defence, trade and emerging technologies?",
+        "options": {
+          "A": "Sweden",
+          "B": "Norway",
+          "C": "Denmark",
+          "D": "Finland"
+        },
+        "explanation": "India and Denmark adopted a comprehensive five-year Joint Action Plan for the period 2027–2031 on November 28, 2026, to strengthen bilateral cooperation in defence, trade and emerging technologies. The plan covers areas such as artificial intelligence, quantum computing, cybersecurity, space and Arctic affairs. Both countries also finalised five Memoranda of Understanding (MoUs) covering skill development, sustainable water management, financial services, education and cultural exchanges. Denmark also reiterated its support for the early conclusion of the India-European Union Free Trade Agreement. The India-Denmark Green Strategic Partnership was established in September 2020, focusing on renewable energy, green technologies and climate action."
+      },
+      "hi": {
+        "question": "भारत ने रक्षा, व्यापार और उभरती प्रौद्योगिकियों में सहयोग को मजबूत करने के लिए किस देश के साथ 2027-2031 के लिए एक व्यापक पांच-वर्षीय संयुक्त कार्य योजना अपनाई?",
+        "options": {
+          "A": "स्वीडन",
+          "B": "नॉर्वे",
+          "C": "डेनमार्क",
+          "D": "फ़िनलैंड"
+        },
+        "explanation": "भारत और डेनमार्क ने रक्षा, व्यापार और उभरती प्रौद्योगिकियों में द्विपक्षीय सहयोग को मजबूत करने के लिए 28 नवंबर, 2026 को 2027-2031 की अवधि के लिए एक व्यापक पांच-वर्षीय संयुक्त कार्य योजना को अपनाया। योजना में कृत्रिम बुद्धिमत्ता, क्वांटम कंप्यूटिंग, साइबर सुरक्षा, अंतरिक्ष और आर्कटिक मामले जैसे क्षेत्र शामिल हैं। दोनों देशों ने कौशल विकास, टिकाऊ जल प्रबंधन, वित्तीय सेवाओं, शिक्षा और सांस्कृतिक आदान-प्रदान को शामिल करते हुए पांच समझौता ज्ञापनों (एमओयू) को भी अंतिम रूप दिया। डेनमार्क ने भारत-यूरोपीय संघ मुक्त व्यापार समझौते के शीघ्र समापन के लिए भी अपना समर्थन दोहराया। भारत-डेनमार्क हरित रणनीतिक साझेदारी सितंबर 2020 में स्थापित की गई थी, जो नवीकरणीय ऊर्जा, हरित प्रौद्योगिकियों और जलवायु कार्रवाई पर केंद्रित थी।"
+      },
+      "gu": {
+        "question": "સંરક્ષણ, વેપાર અને ઉભરતી તકનીકોમાં સહકારને મજબૂત કરવા માટે ભારતે કયા દેશ સાથે 2027-2031 માટે એક વ્યાપક પાંચ-વર્ષીય સંયુક્ત કાર્ય યોજના અપનાવી?",
+        "options": {
+          "A": "સ્વીડન",
+          "B": "નોર્વે",
+          "C": "ડેનમાર્ક",
+          "D": "ફિનલેન્ડ"
+        },
+        "explanation": "ભારત અને ડેનમાર્કે 28 નવેમ્બર, 2026 ના રોજ 2027-2031 સમયગાળા માટે એક વ્યાપક પાંચ-વર્ષીય સંયુક્ત કાર્ય યોજના અપનાવી હતી, જેમાં સંરક્ષણ, વેપાર અને ઉભરતી તકનીકોમાં દ્વિપક્ષીય સહયોગને મજબૂત બનાવવામાં આવ્યો હતો. આ યોજના આર્ટિફિશિયલ ઈન્ટેલિજન્સ, ક્વોન્ટમ કમ્પ્યુટિંગ, સાયબર સિક્યુરિટી, સ્પેસ અને આર્ક્ટિક બાબતો જેવા ક્ષેત્રોને આવરી લે છે. બંને દેશોએ કૌશલ્ય વિકાસ, ટકાઉ જળ વ્યવસ્થાપન, નાણાકીય સેવાઓ, શિક્ષણ અને સાંસ્કૃતિક વિનિમયને આવરી લેતા પાંચ સમજૂતી કરાર (એમઓયુ) ને પણ અંતિમ સ્વરૂપ આપ્યું હતું. ડેનમાર્કે પણ ભારત-યુરોપિયન યુનિયન મુક્ત વેપાર કરારના વહેલા નિષ્કર્ષ માટે તેના સમર્થનનો પુનરોચ્ચાર કર્યો હતો. ભારત-ડેનમાર્ક ગ્રીન વ્યૂહાત્મક ભાગીદારીની સ્થાપના સપ્ટેમ્બર 2020માં કરવામાં આવી હતી, જેમાં રિન્યુએબલ એનર્જી, ગ્રીન ટેક્નોલોજી અને ક્લાઈમેટ એક્શન પર ધ્યાન કેન્દ્રિત કરવામાં આવ્યું હતું."
+      }
+    },
+    {
+      "id": "2026-12-02-8",
+      "date": "2026-12-02",
+      "qno": 8,
+      "answer": "A",
+      "category": "Banking",
+      "en": {
+        "question": "Which Indian bank signed a preliminary agreement with Deutsche Bank in November 2026 to structure and finance corporate mergers and acquisitions?",
+        "options": {
+          "A": "Punjab National Bank",
+          "B": "State Bank of India",
+          "C": "Bank of Baroda",
+          "D": "Canara Bank"
+        },
+        "explanation": "Punjab National Bank (PNB) signed a preliminary agreement with Germany-based Deutsche Bank in November 2026 to collaborate on financing corporate mergers and acquisitions (M&As) in India. Under this partnership, funding of up to 75% of the total deal value will be permitted for both listed and unlisted companies. The agreement aims to support the strategic expansion and business growth of Indian companies. This partnership follows Reserve Bank of India (RBI) reforms allowing domestic lenders to provide acquisition financing. PNB was established in 1894 in Lahore by Lala Lajpat Rai and is headquartered in New Delhi. It is recognised as India's first swadeshi bank."
+      },
+      "hi": {
+        "question": "किस भारतीय बैंक ने कॉर्पोरेट विलय और अधिग्रहण की संरचना और वित्तपोषण के लिए नवंबर 2026 में डॉयचे बैंक के साथ प्रारंभिक समझौते पर हस्ताक्षर किए?",
+        "options": {
+          "A": "पंजाब नेशनल बैंक",
+          "B": "भारतीय स्टेट बैंक",
+          "C": "बैंक ऑफ बड़ौदा",
+          "D": "केनरा बैंक"
+        },
+        "explanation": "पंजाब नेशनल बैंक (पीएनबी) ने भारत में कॉर्पोरेट विलय और अधिग्रहण (एम एंड ए) के वित्तपोषण पर सहयोग के लिए नवंबर 2026 में जर्मनी स्थित ड्यूश बैंक के साथ एक प्रारंभिक समझौते पर हस्ताक्षर किए। इस साझेदारी के तहत, सूचीबद्ध और गैर-सूचीबद्ध दोनों कंपनियों के लिए कुल सौदे के मूल्य का 75% तक की फंडिंग की अनुमति होगी। समझौते का उद्देश्य भारतीय कंपनियों के रणनीतिक विस्तार और व्यापार वृद्धि का समर्थन करना है। यह साझेदारी भारतीय रिजर्व बैंक (आरबीआई) के सुधारों का अनुसरण करती है, जो घरेलू ऋणदाताओं को अधिग्रहण वित्तपोषण प्रदान करने की अनुमति देती है। पीएनबी की स्थापना 1894 में लाला लाजपत राय द्वारा लाहौर में की गई थी और इसका मुख्यालय नई दिल्ली में है। इसे भारत के पहले स्वदेशी बैंक के रूप में मान्यता प्राप्त है।"
+      },
+      "gu": {
+        "question": "કઈ ભારતીય બેંકે નવેમ્બર 2026માં કોર્પોરેટ મર્જર અને એક્વિઝિશનને સ્ટ્રક્ચર અને ફાઇનાન્સ કરવા માટે ડોઇશ બેંક સાથે પ્રારંભિક કરાર પર હસ્તાક્ષર કર્યા હતા?",
+        "options": {
+          "A": "પંજાબ નેશનલ બેંક",
+          "B": "સ્ટેટ બેંક ઓફ ઈન્ડિયા",
+          "C": "બેંક ઓફ બરોડા",
+          "D": "કેનેરા બેંક"
+        },
+        "explanation": "પંજાબ નેશનલ બેંક (PNB) એ ભારતમાં કોર્પોરેટ મર્જર અને એક્વિઝિશન (M&As) ના ધિરાણ માટે સહયોગ કરવા નવેમ્બર 2026 માં જર્મની સ્થિત ડોઇશ બેંક સાથે પ્રારંભિક કરાર પર હસ્તાક્ષર કર્યા હતા. આ ભાગીદારી હેઠળ, લિસ્ટેડ અને અનલિસ્ટેડ બંને કંપનીઓ માટે કુલ ડીલ મૂલ્યના 75% સુધીના ભંડોળની મંજૂરી આપવામાં આવશે. આ કરારનો ઉદ્દેશ્ય ભારતીય કંપનીઓના વ્યૂહાત્મક વિસ્તરણ અને બિઝનેસ વૃદ્ધિને ટેકો આપવાનો છે. આ ભાગીદારી ભારતીય રિઝર્વ બેંક (RBI) ના સુધારાને અનુસરે છે જે સ્થાનિક ધિરાણકર્તાઓને એક્વિઝિશન ધિરાણ પૂરું પાડવાની મંજૂરી આપે છે. PNB ની સ્થાપના લાલા લજપત રાય દ્વારા 1894 માં લાહોરમાં કરવામાં આવી હતી અને તેનું મુખ્ય મથક નવી દિલ્હીમાં છે. તે ભારતની પ્રથમ સ્વદેશી બેંક તરીકે ઓળખાય છે."
+      }
+    },
+    {
+      "id": "2026-12-02-9",
+      "date": "2026-12-02",
+      "qno": 9,
+      "answer": "A",
+      "category": "Persons",
+      "en": {
+        "question": "Who was the legendary American investor known as the \"Oracle of Omaha\"?",
+        "options": {
+          "A": "Warren Buffett",
+          "B": "Charlie Munger",
+          "C": "Benjamin Graham",
+          "D": "Bill Gates"
+        },
+        "explanation": "Warren Edward Buffett was a renowned American investor, businessman and philanthropist, widely known as the \"Oracle of Omaha\". He was one of the world's most successful investors and led Berkshire Hathaway for several decades. Buffett became famous for his value-investing strategy, which involved identifying financially strong companies trading below their intrinsic value and holding them for the long term. He transformed Berkshire Hathaway from a struggling textile manufacturer into a multinational conglomerate valued at over $1 trillion. His disciplined investment approach, simple financial advice and significant charitable contributions made him one of the most influential figures in the global business world."
+      },
+      "hi": {
+        "question": "\"Oracle का Omaha\" के नाम से प्रसिद्ध प्रसिद्ध अमेरिकी निवेशक कौन थे?",
+        "options": {
+          "A": "वॉरेन बफेट",
+          "B": "चार्ली मुंगेर",
+          "C": "बेंजामिन ग्राहम",
+          "D": "बिल गेट्स"
+        },
+        "explanation": "वॉरेन एडवर्ड बफेट एक प्रसिद्ध अमेरिकी निवेशक, व्यवसायी और परोपकारी व्यक्ति थे, जिन्हें व्यापक रूप से \"Oracle का Omaha\" के नाम से जाना जाता है। वह दुनिया के सबसे सफल निवेशकों में से एक थे और उन्होंने कई दशकों तक बर्कशायर हैथवे का नेतृत्व किया। बफेट अपनी मूल्य-निवेश रणनीति के लिए प्रसिद्ध हो गए, जिसमें उनके आंतरिक मूल्य से नीचे व्यापार करने वाली वित्तीय रूप से मजबूत कंपनियों की पहचान करना और उन्हें लंबी अवधि के लिए रखना शामिल था। उन्होंने बर्कशायर हैथवे को एक संघर्षरत कपड़ा निर्माता से 1 ट्रिलियन डॉलर से अधिक मूल्य वाले बहुराष्ट्रीय समूह में बदल दिया। उनके अनुशासित निवेश दृष्टिकोण, सरल वित्तीय सलाह और महत्वपूर्ण धर्मार्थ योगदान ने उन्हें वैश्विक व्यापार जगत में सबसे प्रभावशाली शख्सियतों में से एक बना दिया।"
+      },
+      "gu": {
+        "question": "\"Oracle નું Omaha\" તરીકે ઓળખાતા સુપ્રસિદ્ધ અમેરિકન રોકાણકાર કોણ હતા?",
+        "options": {
+          "A": "વોરેન બફેટ",
+          "B": "ચાર્લી મુંગેર",
+          "C": "બેન્જામિન ગ્રેહામ",
+          "D": "બિલ ગેટ્સ"
+        },
+        "explanation": "વોરન એડવર્ડ બફેટ એક પ્રખ્યાત અમેરિકન રોકાણકાર, ઉદ્યોગપતિ અને પરોપકારી હતા, જે વ્યાપકપણે \"Oracle નું Omaha\" તરીકે જાણીતા હતા. તેઓ વિશ્વના સૌથી સફળ રોકાણકારોમાંના એક હતા અને કેટલાક દાયકાઓ સુધી બર્કશાયર હેથવેનું નેતૃત્વ કર્યું હતું. બફેટ તેમની મૂલ્ય-રોકાણની વ્યૂહરચના માટે પ્રસિદ્ધ બન્યા હતા, જેમાં નાણાકીય રીતે મજબૂત કંપનીઓને તેમના આંતરિક મૂલ્યથી નીચે ટ્રેડિંગની ઓળખ કરવી અને તેમને લાંબા ગાળા માટે પકડી રાખવાનો સમાવેશ થાય છે. તેમણે બર્કશાયર હેથવેને સંઘર્ષ કરી રહેલા કાપડ ઉત્પાદકમાંથી $1 ટ્રિલિયનથી વધુ મૂલ્યના બહુરાષ્ટ્રીય સમૂહમાં પરિવર્તિત કર્યું. તેમના શિસ્તબદ્ધ રોકાણ અભિગમ, સરળ નાણાકીય સલાહ અને નોંધપાત્ર સખાવતી યોગદાનને કારણે તેઓ વૈશ્વિક વ્યાપાર વિશ્વમાં સૌથી પ્રભાવશાળી વ્યક્તિઓમાંના એક બન્યા."
+      }
+    },
+    {
+      "id": "2026-12-02-10",
+      "date": "2026-12-02",
+      "qno": 10,
+      "answer": "D",
+      "category": "Economy",
+      "en": {
+        "question": "From which date did the government implement the revised windfall tax rates on diesel and aviation turbine fuel (ATF) exports?",
+        "options": {
+          "A": "November 16",
+          "B": "December 15",
+          "C": "November 30",
+          "D": "December 1"
+        },
+        "explanation": "The Central Government implemented the revised Special Additional Excise Duty (SAED), commonly known as the windfall tax, on diesel and aviation turbine fuel (ATF) exports from December 1, 2026. The diesel export duty was reduced from ₹14 to ₹8 per litre, while the ATF export duty was reduced from ₹12.50 to ₹7.50 per litre. These revised rates were announced by the Ministry of Finance following its fortnightly review of international petroleum prices and are applicable for the next fortnight. The export duty on petrol continues to remain nil. The changes apply only to specified petroleum exports and do not directly affect domestic fuel prices."
+      },
+      "hi": {
+        "question": "सरकार ने डीजल और विमानन टरबाइन ईंधन (एटीएफ) निर्यात पर संशोधित अप्रत्याशित कर दरों को किस तारीख से लागू किया?",
+        "options": {
+          "A": "16 नवंबर",
+          "B": "15 दिसंबर",
+          "C": "30 नवंबर",
+          "D": "1 दिसंबर"
+        },
+        "explanation": "केंद्र सरकार ने 1 दिसंबर, 2026 से डीजल और विमानन टरबाइन ईंधन (एटीएफ) निर्यात पर संशोधित विशेष अतिरिक्त उत्पाद शुल्क (एसएईडी), जिसे आमतौर पर अप्रत्याशित कर के रूप में जाना जाता है, लागू किया। डीजल निर्यात शुल्क ₹14 से घटाकर ₹8 प्रति लीटर कर दिया गया, जबकि एटीएफ निर्यात शुल्क ₹12.50 से घटाकर ₹7.50 प्रति लीटर कर दिया गया। इन संशोधित दरों की घोषणा वित्त मंत्रालय द्वारा अंतरराष्ट्रीय पेट्रोलियम कीमतों की पाक्षिक समीक्षा के बाद की गई थी और ये अगले पखवाड़े के लिए लागू हैं। पेट्रोल पर निर्यात शुल्क शून्य बना हुआ है। परिवर्तन केवल निर्दिष्ट पेट्रोलियम निर्यात पर लागू होते हैं और घरेलू ईंधन की कीमतों को सीधे प्रभावित नहीं करते हैं।"
+      },
+      "gu": {
+        "question": "ડીઝલ અને એવિએશન ટર્બાઇન ફ્યુઅલ (ATF) નિકાસ પર સરકારે સુધારેલા વિન્ડફોલ ટેક્સ દરો કઈ તારીખથી અમલમાં મૂક્યા?",
+        "options": {
+          "A": "નવેમ્બર 16",
+          "B": "15 ડિસેમ્બર",
+          "C": "30 નવેમ્બર",
+          "D": "1 ડિસેમ્બર"
+        },
+        "explanation": "કેન્દ્ર સરકારે 1 ડિસેમ્બર, 2026 થી ડીઝલ અને એવિએશન ટર્બાઇન ઇંધણ (ATF) નિકાસ પર સામાન્ય રીતે વિન્ડફોલ ટેક્સ તરીકે ઓળખાતી સુધારેલી સ્પેશિયલ એડિશનલ એક્સાઇઝ ડ્યુટી (SAED) લાગુ કરી હતી. ડીઝલ નિકાસ ડ્યુટી ₹14 થી ઘટાડીને ₹8 પ્રતિ લિટર કરવામાં આવી હતી, જ્યારે ATF નિકાસ ડ્યૂટી ₹520 થી ₹520 ઘટી હતી. આ સુધારેલા દરો નાણા મંત્રાલય દ્વારા તેની આંતરરાષ્ટ્રીય પેટ્રોલિયમ કિંમતોની પખવાડિયાની સમીક્ષા બાદ જાહેર કરવામાં આવ્યા હતા અને તે આગામી પખવાડિયા માટે લાગુ થશે. પેટ્રોલ પરની નિકાસ ડ્યુટી હજુ પણ શૂન્ય છે. ફેરફારો માત્ર ચોક્કસ પેટ્રોલિયમ નિકાસ પર જ લાગુ પડે છે અને સ્થાનિક ઈંધણના ભાવને સીધી અસર કરતા નથી."
+      }
+    },
+    {
       "id": "2026-11-29-1",
       "date": "2026-11-29",
       "qno": 1,
@@ -71956,80 +72698,6 @@
       "id": "2026-11-29-2",
       "date": "2026-11-29",
       "qno": 2,
-      "answer": "C",
-      "category": "National",
-      "en": {
-        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
-        "options": {
-          "A": "IIT Madras",
-          "B": "IIT Bombay",
-          "C": "IIT Kanpur",
-          "D": "IIT Delhi"
-        },
-        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
-      },
-      "hi": {
-        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
-        "options": {
-          "A": "आईआईटी मद्रास",
-          "B": "आईआईटी बॉम्बे",
-          "C": "आईआईटी कानपुर",
-          "D": "आईआईटी दिल्ली"
-        },
-        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
-      },
-      "gu": {
-        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
-        "options": {
-          "A": "IIT મદ્રાસ",
-          "B": "IIT બોમ્બે",
-          "C": "IIT કાનપુર",
-          "D": "IIT દિલ્હી"
-        },
-        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
-      }
-    },
-    {
-      "id": "2026-11-29-3",
-      "date": "2026-11-29",
-      "qno": 3,
-      "answer": "D",
-      "category": "Technology",
-      "en": {
-        "question": "Which Indian organisation launched Patram 1.5, an indigenous vision-language AI model designed to process handwritten documents and blurry scans?",
-        "options": {
-          "A": "Sarvam AI",
-          "B": "Digital India Corporation",
-          "C": "NITI Aayog",
-          "D": "BharatGen"
-        },
-        "explanation": "BharatGen launched Patram 1.5 on November 26, 2026, as an indigenous vision-language Artificial Intelligence (AI) model designed to read messy handwritten documents and blurry scanned images. It features a 7-billion-parameter open-weight architecture and supports a context window of up to 32K tokens. Its advanced OCR 3.0 technology combines image reading and reasoning to process stamps, signatures, handwritten notes, tables and forms. The model can extract information into structured formats such as JSON, Markdown, HTML and plain text. BharatGen is an Indian not-for-profit AI company established in October 2024 and supported by the Department of Science and Technology (DST) and the IndiaAI Mission."
-      },
-      "hi": {
-        "question": "किस भारतीय संगठन ने हस्तलिखित दस्तावेज़ों और धुंधले स्कैन को संसाधित करने के लिए डिज़ाइन किया गया एक स्वदेशी दृष्टि-भाषा AI मॉडल पैट्रम 1.5 लॉन्च किया?",
-        "options": {
-          "A": "सर्वम ए.आई",
-          "B": "डिजिटल इंडिया कॉर्पोरेशन",
-          "C": "नीति आयोग",
-          "D": "भारतजेन"
-        },
-        "explanation": "भारतजेन ने 26 नवंबर, 2026 को पैट्रम 1.5 को एक स्वदेशी दृष्टि-भाषा आर्टिफिशियल इंटेलिजेंस (एआई) मॉडल के रूप में लॉन्च किया, जिसे गंदे हस्तलिखित दस्तावेजों और धुंधली स्कैन की गई छवियों को पढ़ने के लिए डिज़ाइन किया गया है। इसमें 7-बिलियन-पैरामीटर ओपन-वेट आर्किटेक्चर है और 32K टोकन तक की संदर्भ विंडो का समर्थन करता है। इसकी उन्नत OCR 3.0 तकनीक टिकटों, हस्ताक्षरों, हस्तलिखित नोट्स, तालिकाओं और प्रपत्रों को संसाधित करने के लिए छवि पढ़ने और तर्क को जोड़ती है। मॉडल JSON, मार्कडाउन, HTML और सादे पाठ जैसे संरचित प्रारूपों में जानकारी निकाल सकता है। भारतजेन अक्टूबर 2024 में स्थापित एक भारतीय गैर-लाभकारी एआई कंपनी है और विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) और इंडियाएआई मिशन द्वारा समर्थित है।"
-      },
-      "gu": {
-        "question": "કઈ ભારતીય સંસ્થાએ હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન પર પ્રક્રિયા કરવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા AI મોડેલ, Patram 1.5 લોન્ચ કર્યું?",
-        "options": {
-          "A": "સર્વમ એ.આઈ",
-          "B": "ડિજિટલ ઈન્ડિયા કોર્પોરેશન",
-          "C": "નીતિ આયોગ",
-          "D": "ભારતજન"
-        },
-        "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
-      }
-    },
-    {
-      "id": "2026-11-29-4",
-      "date": "2026-11-29",
-      "qno": 4,
       "answer": "B",
       "category": "Technology",
       "en": {
@@ -72064,9 +72732,9 @@
       }
     },
     {
-      "id": "2026-11-29-5",
+      "id": "2026-11-29-3",
       "date": "2026-11-29",
-      "qno": 5,
+      "qno": 3,
       "answer": "A",
       "category": "State",
       "en": {
@@ -72101,9 +72769,9 @@
       }
     },
     {
-      "id": "2026-11-29-6",
+      "id": "2026-11-29-4",
       "date": "2026-11-29",
-      "qno": 6,
+      "qno": 4,
       "answer": "A",
       "category": "Science",
       "en": {
@@ -72138,46 +72806,83 @@
       }
     },
     {
-      "id": "2026-11-22-1",
-      "date": "2026-11-22",
-      "qno": 1,
-      "answer": "B",
-      "category": "Defence",
+      "id": "2026-11-29-5",
+      "date": "2026-11-29",
+      "qno": 5,
+      "answer": "C",
+      "category": "National",
       "en": {
-        "question": "Which organisation signed a Memorandum of Understanding with Central Sanskrit University to provide structured Yoga learning and certification for Agniveervayu personnel?",
+        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
         "options": {
-          "A": "Indian Army",
-          "B": "Indian Air Force",
-          "C": "Indian Navy",
-          "D": "Indian Coast Guard"
+          "A": "IIT Madras",
+          "B": "IIT Bombay",
+          "C": "IIT Kanpur",
+          "D": "IIT Delhi"
         },
-        "explanation": "The Indian Air Force (IAF) signed a Memorandum of Understanding (MoU) with Central Sanskrit University on November 19, 2026, to provide structured Yoga learning and formal certification opportunities for Agniveervayu personnel. The agreement aims to promote capacity building and skill enhancement through collaboration with higher education institutions. The MoU was signed at Air Headquarters in New Delhi. The IAF was established on October 8, 1932, and is headquartered in New Delhi. The President of India serves as the Supreme Commander of the Indian Air Force."
+        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
       },
       "hi": {
-        "question": "अग्निवीरवायु कर्मियों के लिए संरचित योग शिक्षा और प्रमाणन प्रदान करने के लिए किस संगठन ने केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
         "options": {
-          "A": "भारतीय सेना",
-          "B": "भारतीय वायु सेना",
-          "C": "भारतीय नौसेना",
-          "D": "भारतीय तट रक्षक"
+          "A": "आईआईटी मद्रास",
+          "B": "आईआईटी बॉम्बे",
+          "C": "आईआईटी कानपुर",
+          "D": "आईआईटी दिल्ली"
         },
-        "explanation": "भारतीय वायु सेना (आईएएफ) ने अग्निवीरवायु कर्मियों के लिए संरचित योग सीखने और औपचारिक प्रमाणन अवसर प्रदान करने के लिए 19 नवंबर, 2026 को केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। समझौते का उद्देश्य उच्च शिक्षा संस्थानों के साथ सहयोग के माध्यम से क्षमता निर्माण और कौशल वृद्धि को बढ़ावा देना है। नई दिल्ली में वायु सेना मुख्यालय में समझौता ज्ञापन पर हस्ताक्षर किए गए। IAF की स्थापना 8 अक्टूबर, 1932 को हुई थी और इसका मुख्यालय नई दिल्ली में है। भारत के राष्ट्रपति भारतीय वायु सेना के सर्वोच्च कमांडर के रूप में कार्य करते हैं।"
+        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
       },
       "gu": {
-        "question": "અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શિક્ષણ અને પ્રમાણપત્ર પ્રદાન કરવા માટે કઈ સંસ્થાએ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે સમજૂતી કરાર પર હસ્તાક્ષર કર્યા?",
+        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
         "options": {
-          "A": "ભારતીય સેના",
-          "B": "ભારતીય વાયુસેના",
-          "C": "ભારતીય નૌકાદળ",
-          "D": "ભારતીય કોસ્ટ ગાર્ડ"
+          "A": "IIT મદ્રાસ",
+          "B": "IIT બોમ્બે",
+          "C": "IIT કાનપુર",
+          "D": "IIT દિલ્હી"
         },
-        "explanation": "ભારતીય વાયુસેના (IAF) એ 19 નવેમ્બર, 2026 ના રોજ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શીખવાની અને ઔપચારિક પ્રમાણપત્રની તકો પૂરી પાડવા માટે એક સમજૂતી કરાર (એમઓયુ) પર હસ્તાક્ષર કર્યા. કરારનો હેતુ ઉચ્ચ શિક્ષણ સંસ્થાઓ સાથે સહયોગ દ્વારા ક્ષમતા નિર્માણ અને કૌશલ્ય વૃદ્ધિને પ્રોત્સાહન આપવાનો છે. નવી દિલ્હીમાં એર હેડક્વાર્ટર ખાતે એમઓયુ પર હસ્તાક્ષર કરવામાં આવ્યા હતા. IAF ની સ્થાપના 8 ઓક્ટોબર, 1932ના રોજ કરવામાં આવી હતી અને તેનું મુખ્ય મથક નવી દિલ્હીમાં છે. ભારતના રાષ્ટ્રપતિ ભારતીય વાયુસેનાના સર્વોચ્ચ કમાન્ડર તરીકે સેવા આપે છે."
+        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
       }
     },
     {
-      "id": "2026-11-22-2",
+      "id": "2026-11-29-6",
+      "date": "2026-11-29",
+      "qno": 6,
+      "answer": "D",
+      "category": "Technology",
+      "en": {
+        "question": "Which Indian organisation launched Patram 1.5, an indigenous vision-language AI model designed to process handwritten documents and blurry scans?",
+        "options": {
+          "A": "Sarvam AI",
+          "B": "Digital India Corporation",
+          "C": "NITI Aayog",
+          "D": "BharatGen"
+        },
+        "explanation": "BharatGen launched Patram 1.5 on November 26, 2026, as an indigenous vision-language Artificial Intelligence (AI) model designed to read messy handwritten documents and blurry scanned images. It features a 7-billion-parameter open-weight architecture and supports a context window of up to 32K tokens. Its advanced OCR 3.0 technology combines image reading and reasoning to process stamps, signatures, handwritten notes, tables and forms. The model can extract information into structured formats such as JSON, Markdown, HTML and plain text. BharatGen is an Indian not-for-profit AI company established in October 2024 and supported by the Department of Science and Technology (DST) and the IndiaAI Mission."
+      },
+      "hi": {
+        "question": "किस भारतीय संगठन ने हस्तलिखित दस्तावेज़ों और धुंधले स्कैन को संसाधित करने के लिए डिज़ाइन किया गया एक स्वदेशी दृष्टि-भाषा AI मॉडल पैट्रम 1.5 लॉन्च किया?",
+        "options": {
+          "A": "सर्वम ए.आई",
+          "B": "डिजिटल इंडिया कॉर्पोरेशन",
+          "C": "नीति आयोग",
+          "D": "भारतजेन"
+        },
+        "explanation": "भारतजेन ने 26 नवंबर, 2026 को पैट्रम 1.5 को एक स्वदेशी दृष्टि-भाषा आर्टिफिशियल इंटेलिजेंस (एआई) मॉडल के रूप में लॉन्च किया, जिसे गंदे हस्तलिखित दस्तावेजों और धुंधली स्कैन की गई छवियों को पढ़ने के लिए डिज़ाइन किया गया है। इसमें 7-बिलियन-पैरामीटर ओपन-वेट आर्किटेक्चर है और 32K टोकन तक की संदर्भ विंडो का समर्थन करता है। इसकी उन्नत OCR 3.0 तकनीक टिकटों, हस्ताक्षरों, हस्तलिखित नोट्स, तालिकाओं और प्रपत्रों को संसाधित करने के लिए छवि पढ़ने और तर्क को जोड़ती है। मॉडल JSON, मार्कडाउन, HTML और सादे पाठ जैसे संरचित प्रारूपों में जानकारी निकाल सकता है। भारतजेन अक्टूबर 2024 में स्थापित एक भारतीय गैर-लाभकारी एआई कंपनी है और विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) और इंडियाएआई मिशन द्वारा समर्थित है।"
+      },
+      "gu": {
+        "question": "કઈ ભારતીય સંસ્થાએ હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન પર પ્રક્રિયા કરવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા AI મોડેલ, Patram 1.5 લોન્ચ કર્યું?",
+        "options": {
+          "A": "સર્વમ એ.આઈ",
+          "B": "ડિજિટલ ઈન્ડિયા કોર્પોરેશન",
+          "C": "નીતિ આયોગ",
+          "D": "ભારતજન"
+        },
+        "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
+      }
+    },
+    {
+      "id": "2026-11-22-1",
       "date": "2026-11-22",
-      "qno": 2,
+      "qno": 1,
       "answer": "B",
       "category": "Education",
       "en": {
@@ -72212,46 +72917,9 @@
       }
     },
     {
-      "id": "2026-11-22-3",
+      "id": "2026-11-22-2",
       "date": "2026-11-22",
-      "qno": 3,
-      "answer": "C",
-      "category": "Sports",
-      "en": {
-        "question": "Which Indian organisation became the first to win the World Sailing 11th Hour Racing Impact Award in 2026?",
-        "options": {
-          "A": "Indian Sailing Federation",
-          "B": "Royal Madras Yacht Club",
-          "C": "Yacht Club of Hyderabad",
-          "D": "Mumbai Yacht Club"
-        },
-        "explanation": "Yacht Club of Hyderabad (YCH) became the first Indian organisation to receive the prestigious World Sailing 11th Hour Racing Impact Award on November 18, 2026, in Qingdao, China. The award recognizes initiatives that contribute to World Sailing's Sustainability Agenda 2030. The club's flagship programme, Project Naavika, focuses on training girls from marginalised backgrounds and preparing them for international competitions such as the Asian Games and World Championships. Founded in 2009 by Suheim Sheikh, the club has also helped 32 sailors join the Indian Navy and Indian Army. It has won 332 national medals and 29 international medals."
-      },
-      "hi": {
-        "question": "कौन सा भारतीय संगठन 2026 में वर्ल्ड सेलिंग 11वें आवर रेसिंग इम्पैक्ट अवार्ड जीतने वाला पहला संगठन बना?",
-        "options": {
-          "A": "भारतीय नौकायन संघ",
-          "B": "रॉयल मद्रास यॉट क्लब",
-          "C": "हैदराबाद का यॉट क्लब",
-          "D": "मुंबई यॉट क्लब"
-        },
-        "explanation": "यॉट क्लब ऑफ हैदराबाद (YCH) 18 नवंबर, 2026 को क़िंगदाओ, चीन में प्रतिष्ठित वर्ल्ड सेलिंग 11वें ऑवर रेसिंग इम्पैक्ट अवार्ड प्राप्त करने वाला पहला भारतीय संगठन बन गया। यह पुरस्कार उन पहलों को मान्यता देता है जो वर्ल्ड सेलिंग's Sustainability Agenda 2030.  club' के प्रमुख कार्यक्रम, प्रोजेक्ट नाविका में योगदान करते हैं, जो हाशिए की पृष्ठभूमि से लड़कियों को प्रशिक्षण देने और उन्हें एशियाई खेलों और विश्व चैंपियनशिप जैसी अंतरराष्ट्रीय प्रतियोगिताओं के लिए तैयार करने पर केंद्रित है। 2009 में सुहेम शेख द्वारा स्थापित, क्लब ने 32 नाविकों को भारतीय नौसेना और भारतीय सेना में शामिल होने में भी मदद की है। इसने 332 राष्ट्रीय पदक और 29 अंतर्राष्ट्रीय पदक जीते हैं।"
-      },
-      "gu": {
-        "question": "કઈ ભારતીય સંસ્થા 2026 માં વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ જીતનાર પ્રથમ બની હતી?",
-        "options": {
-          "A": "ભારતીય સેલિંગ ફેડરેશન",
-          "B": "રોયલ મદ્રાસ યાટ ક્લબ",
-          "C": "હૈદરાબાદની યાટ ક્લબ",
-          "D": "મુંબઈ યાટ ક્લબ"
-        },
-        "explanation": "યાટ ક્લબ ઓફ હૈદરાબાદ (YCH) 18 નવેમ્બર, 2026ના રોજ ચીનના કિંગદાઓ ખાતે પ્રતિષ્ઠિત વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ મેળવનાર પ્રથમ ભારતીય સંસ્થા બની. આ એવોર્ડ વર્લ્ડ સેઇલિંગ's Sustainability Agenda 2030.  club' ના ફ્લેગશિપ પ્રોગ્રામ પ્રોજેક્ટ નાવિકામાં યોગદાન આપતી પહેલોને માન્યતા આપે છે, જે હાંસિયામાં ધકેલાઈ ગયેલી પશ્ચાદભૂની છોકરીઓને તાલીમ આપવા અને તેમને એશિયન ગેમ્સ અને વર્લ્ડ ચેમ્પિયનશિપ જેવી આંતરરાષ્ટ્રીય સ્પર્ધાઓ માટે તૈયાર કરવા પર ધ્યાન કેન્દ્રિત કરે છે. સુહેમ શેખ દ્વારા 2009 માં સ્થપાયેલ, ક્લબએ 32 ખલાસીઓને ભારતીય નૌકાદળ અને ભારતીય સેનામાં જોડાવામાં પણ મદદ કરી છે. તેણે 332 રાષ્ટ્રીય મેડલ અને 29 આંતરરાષ્ટ્રીય મેડલ જીત્યા છે."
-      }
-    },
-    {
-      "id": "2026-11-22-4",
-      "date": "2026-11-22",
-      "qno": 4,
+      "qno": 2,
       "answer": "D",
       "category": "Defence",
       "en": {
@@ -72286,9 +72954,9 @@
       }
     },
     {
-      "id": "2026-11-22-5",
+      "id": "2026-11-22-3",
       "date": "2026-11-22",
-      "qno": 5,
+      "qno": 3,
       "answer": "C",
       "category": "Agriculture",
       "en": {
@@ -72323,9 +72991,9 @@
       }
     },
     {
-      "id": "2026-11-22-6",
+      "id": "2026-11-22-4",
       "date": "2026-11-22",
-      "qno": 6,
+      "qno": 4,
       "answer": "A",
       "category": "State",
       "en": {
@@ -72360,9 +73028,9 @@
       }
     },
     {
-      "id": "2026-11-22-7",
+      "id": "2026-11-22-5",
       "date": "2026-11-22",
-      "qno": 7,
+      "qno": 5,
       "answer": "A",
       "category": "Sports",
       "en": {
@@ -72394,6 +73062,80 @@
           "D": "ઈલાવેનિલ વાલારિવાન"
         },
         "explanation": "મનુ ભાકર, ભારત's double Olympic medallist માં shooting, હતું elected ને  આંતરરાષ્ટ્રીય Shooting Sport Federation (ISSF) Athletes Committee માટે  2026–2030 term. Her four-વર્ષ appointment provides her સાથે એક opportunity ને represent athletes માં વૈશ્વિક shooting sports administration. Her priorities include retaining  men'ની 25મી રેપિડ ફાયર પિસ્તોલ સ્પર્ધા ઓલિમ્પિક કાર્યક્રમમાં, ISSF વર્લ્ડ કપમાં ઈનામી રકમમાં વધારો અને સ્પર્ધાના સ્પષ્ટ નિયમો રજૂ કર્યા. તે વિશ્વભરમાં ઉભરતા શૂટર્સ માટે મજબૂત સમર્થનની પણ હિમાયત કરશે. મનુ ભાકરે પેરિસ 2024 ઓલિમ્પિકમાં એક જ ઓલિમ્પિક એડિશનમાં બે મેડલ જીતનાર સ્વતંત્રતા પછીના યુગમાં પ્રથમ ભારતીય એથ્લેટ બનીને ઈતિહાસ રચ્યો હતો."
+      }
+    },
+    {
+      "id": "2026-11-22-6",
+      "date": "2026-11-22",
+      "qno": 6,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "Which organisation signed a Memorandum of Understanding with Central Sanskrit University to provide structured Yoga learning and certification for Agniveervayu personnel?",
+        "options": {
+          "A": "Indian Army",
+          "B": "Indian Air Force",
+          "C": "Indian Navy",
+          "D": "Indian Coast Guard"
+        },
+        "explanation": "The Indian Air Force (IAF) signed a Memorandum of Understanding (MoU) with Central Sanskrit University on November 19, 2026, to provide structured Yoga learning and formal certification opportunities for Agniveervayu personnel. The agreement aims to promote capacity building and skill enhancement through collaboration with higher education institutions. The MoU was signed at Air Headquarters in New Delhi. The IAF was established on October 8, 1932, and is headquartered in New Delhi. The President of India serves as the Supreme Commander of the Indian Air Force."
+      },
+      "hi": {
+        "question": "अग्निवीरवायु कर्मियों के लिए संरचित योग शिक्षा और प्रमाणन प्रदान करने के लिए किस संगठन ने केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "options": {
+          "A": "भारतीय सेना",
+          "B": "भारतीय वायु सेना",
+          "C": "भारतीय नौसेना",
+          "D": "भारतीय तट रक्षक"
+        },
+        "explanation": "भारतीय वायु सेना (आईएएफ) ने अग्निवीरवायु कर्मियों के लिए संरचित योग सीखने और औपचारिक प्रमाणन अवसर प्रदान करने के लिए 19 नवंबर, 2026 को केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। समझौते का उद्देश्य उच्च शिक्षा संस्थानों के साथ सहयोग के माध्यम से क्षमता निर्माण और कौशल वृद्धि को बढ़ावा देना है। नई दिल्ली में वायु सेना मुख्यालय में समझौता ज्ञापन पर हस्ताक्षर किए गए। IAF की स्थापना 8 अक्टूबर, 1932 को हुई थी और इसका मुख्यालय नई दिल्ली में है। भारत के राष्ट्रपति भारतीय वायु सेना के सर्वोच्च कमांडर के रूप में कार्य करते हैं।"
+      },
+      "gu": {
+        "question": "અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શિક્ષણ અને પ્રમાણપત્ર પ્રદાન કરવા માટે કઈ સંસ્થાએ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે સમજૂતી કરાર પર હસ્તાક્ષર કર્યા?",
+        "options": {
+          "A": "ભારતીય સેના",
+          "B": "ભારતીય વાયુસેના",
+          "C": "ભારતીય નૌકાદળ",
+          "D": "ભારતીય કોસ્ટ ગાર્ડ"
+        },
+        "explanation": "ભારતીય વાયુસેના (IAF) એ 19 નવેમ્બર, 2026 ના રોજ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શીખવાની અને ઔપચારિક પ્રમાણપત્રની તકો પૂરી પાડવા માટે એક સમજૂતી કરાર (એમઓયુ) પર હસ્તાક્ષર કર્યા. કરારનો હેતુ ઉચ્ચ શિક્ષણ સંસ્થાઓ સાથે સહયોગ દ્વારા ક્ષમતા નિર્માણ અને કૌશલ્ય વૃદ્ધિને પ્રોત્સાહન આપવાનો છે. નવી દિલ્હીમાં એર હેડક્વાર્ટર ખાતે એમઓયુ પર હસ્તાક્ષર કરવામાં આવ્યા હતા. IAF ની સ્થાપના 8 ઓક્ટોબર, 1932ના રોજ કરવામાં આવી હતી અને તેનું મુખ્ય મથક નવી દિલ્હીમાં છે. ભારતના રાષ્ટ્રપતિ ભારતીય વાયુસેનાના સર્વોચ્ચ કમાન્ડર તરીકે સેવા આપે છે."
+      }
+    },
+    {
+      "id": "2026-11-22-7",
+      "date": "2026-11-22",
+      "qno": 7,
+      "answer": "C",
+      "category": "Sports",
+      "en": {
+        "question": "Which Indian organisation became the first to win the World Sailing 11th Hour Racing Impact Award in 2026?",
+        "options": {
+          "A": "Indian Sailing Federation",
+          "B": "Royal Madras Yacht Club",
+          "C": "Yacht Club of Hyderabad",
+          "D": "Mumbai Yacht Club"
+        },
+        "explanation": "Yacht Club of Hyderabad (YCH) became the first Indian organisation to receive the prestigious World Sailing 11th Hour Racing Impact Award on November 18, 2026, in Qingdao, China. The award recognizes initiatives that contribute to World Sailing's Sustainability Agenda 2030. The club's flagship programme, Project Naavika, focuses on training girls from marginalised backgrounds and preparing them for international competitions such as the Asian Games and World Championships. Founded in 2009 by Suheim Sheikh, the club has also helped 32 sailors join the Indian Navy and Indian Army. It has won 332 national medals and 29 international medals."
+      },
+      "hi": {
+        "question": "कौन सा भारतीय संगठन 2026 में वर्ल्ड सेलिंग 11वें आवर रेसिंग इम्पैक्ट अवार्ड जीतने वाला पहला संगठन बना?",
+        "options": {
+          "A": "भारतीय नौकायन संघ",
+          "B": "रॉयल मद्रास यॉट क्लब",
+          "C": "हैदराबाद का यॉट क्लब",
+          "D": "मुंबई यॉट क्लब"
+        },
+        "explanation": "यॉट क्लब ऑफ हैदराबाद (YCH) 18 नवंबर, 2026 को क़िंगदाओ, चीन में प्रतिष्ठित वर्ल्ड सेलिंग 11वें ऑवर रेसिंग इम्पैक्ट अवार्ड प्राप्त करने वाला पहला भारतीय संगठन बन गया। यह पुरस्कार उन पहलों को मान्यता देता है जो वर्ल्ड सेलिंग's Sustainability Agenda 2030.  club' के प्रमुख कार्यक्रम, प्रोजेक्ट नाविका में योगदान करते हैं, जो हाशिए की पृष्ठभूमि से लड़कियों को प्रशिक्षण देने और उन्हें एशियाई खेलों और विश्व चैंपियनशिप जैसी अंतरराष्ट्रीय प्रतियोगिताओं के लिए तैयार करने पर केंद्रित है। 2009 में सुहेम शेख द्वारा स्थापित, क्लब ने 32 नाविकों को भारतीय नौसेना और भारतीय सेना में शामिल होने में भी मदद की है। इसने 332 राष्ट्रीय पदक और 29 अंतर्राष्ट्रीय पदक जीते हैं।"
+      },
+      "gu": {
+        "question": "કઈ ભારતીય સંસ્થા 2026 માં વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ જીતનાર પ્રથમ બની હતી?",
+        "options": {
+          "A": "ભારતીય સેલિંગ ફેડરેશન",
+          "B": "રોયલ મદ્રાસ યાટ ક્લબ",
+          "C": "હૈદરાબાદની યાટ ક્લબ",
+          "D": "મુંબઈ યાટ ક્લબ"
+        },
+        "explanation": "યાટ ક્લબ ઓફ હૈદરાબાદ (YCH) 18 નવેમ્બર, 2026ના રોજ ચીનના કિંગદાઓ ખાતે પ્રતિષ્ઠિત વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ મેળવનાર પ્રથમ ભારતીય સંસ્થા બની. આ એવોર્ડ વર્લ્ડ સેઇલિંગ's Sustainability Agenda 2030.  club' ના ફ્લેગશિપ પ્રોગ્રામ પ્રોજેક્ટ નાવિકામાં યોગદાન આપતી પહેલોને માન્યતા આપે છે, જે હાંસિયામાં ધકેલાઈ ગયેલી પશ્ચાદભૂની છોકરીઓને તાલીમ આપવા અને તેમને એશિયન ગેમ્સ અને વર્લ્ડ ચેમ્પિયનશિપ જેવી આંતરરાષ્ટ્રીય સ્પર્ધાઓ માટે તૈયાર કરવા પર ધ્યાન કેન્દ્રિત કરે છે. સુહેમ શેખ દ્વારા 2009 માં સ્થપાયેલ, ક્લબએ 32 ખલાસીઓને ભારતીય નૌકાદળ અને ભારતીય સેનામાં જોડાવામાં પણ મદદ કરી છે. તેણે 332 રાષ્ટ્રીય મેડલ અને 29 આંતરરાષ્ટ્રીય મેડલ જીત્યા છે."
       }
     }
   ]
