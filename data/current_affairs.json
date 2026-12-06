@@ -1,5 +1,7 @@
 {
   "dates": [
+    "2026-12-05",
+    "2026-12-04",
     "2026-12-03",
     "2026-12-02",
     "2026-12-01",
@@ -72658,9 +72660,749 @@
       }
     },
     {
+      "id": "2026-12-05-1",
+      "date": "2026-12-05",
+      "qno": 1,
+      "answer": "B",
+      "category": "International",
+      "en": {
+        "question": "In which city was the Gusi Peace Prize 2026 ceremony held, where Dr Huzaifa Khorakiwala received the award?",
+        "options": {
+          "A": "Singapore",
+          "B": "Manila",
+          "C": "Bangkok",
+          "D": "Kuala Lumpur"
+        },
+        "explanation": "Manila, the capital city of the Philippines, hosted the Gusi Peace Prize 2026 ceremony on 2 December 2026. Indian humanitarian and philanthropist Dr. Huzaifa Khorakiwala received the prestigious award in recognition of his contributions to humanitarian service, healthcare access, social development and global peacebuilding. His work through the Wockhardt Foundation and the I Am Peacekeeper Movement played an important role in earning this recognition. The Gusi Peace Prize is an international award that honours individuals for their contributions to humanity and the promotion of peace. It is popularly known as the Nobel Peace Prize of Asia."
+      },
+      "hi": {
+        "question": "गुसी शांति पुरस्कार 2026 समारोह किस शहर में आयोजित किया गया था, जहाँ डॉ हुजैफ़ा खोराकीवाला को पुरस्कार मिला?",
+        "options": {
+          "A": "सिंगापुर",
+          "B": "मनीला",
+          "C": "बैंकॉक",
+          "D": "कुआलालंपुर"
+        },
+        "explanation": "फिलीपींस की राजधानी मनीला ने 2 दिसंबर 2026 को गुसी शांति पुरस्कार 2026 समारोह की मेजबानी की। भारतीय मानवतावादी और परोपकारी डॉ. हुजैफा खोराकीवाला को मानवीय सेवा, स्वास्थ्य देखभाल पहुंच, सामाजिक विकास और वैश्विक शांति निर्माण में उनके योगदान के लिए प्रतिष्ठित पुरस्कार मिला। वॉकहार्ट फाउंडेशन और आई एम पीसकीपर मूवमेंट के माध्यम से उनके काम ने इस मान्यता को अर्जित करने में महत्वपूर्ण भूमिका निभाई। गुसी शांति पुरस्कार एक अंतरराष्ट्रीय पुरस्कार है जो व्यक्तियों को मानवता और शांति को बढ़ावा देने में उनके योगदान के लिए सम्मानित करता है। इसे एशिया के नोबेल शांति पुरस्कार के नाम से जाना जाता है।"
+      },
+      "gu": {
+        "question": "ગુસી શાંતિ પુરસ્કાર 2026 સમારોહ કયા શહેરમાં યોજાયો હતો, જ્યાં ડો હુઝૈફા ખોરાકીવાલાને એવોર્ડ મળ્યો હતો?",
+        "options": {
+          "A": "સિંગાપોર",
+          "B": "મનિલા",
+          "C": "બેંગકોક",
+          "D": "કુઆલાલંપુર"
+        },
+        "explanation": "ફિલિપાઈન્સની રાજધાની મનીલાએ 2 ડિસેમ્બર 2026ના રોજ ગુસી પીસ પ્રાઈઝ 2026 સમારોહનું આયોજન કર્યું હતું. ભારતીય માનવતાવાદી અને પરોપકારી ડૉ. હુઝૈફા ખોરાકીવાલાને માનવતાવાદી સેવા, આરોગ્યસંભાળ ઍક્સેસ, સામાજિક વિકાસ અને વૈશ્વિક શાંતિ નિર્માણમાં તેમના યોગદાનની માન્યતામાં પ્રતિષ્ઠિત એવોર્ડ મળ્યો હતો. વોકહાર્ટ ફાઉન્ડેશન અને આઈ એમ પીસકીપર મૂવમેન્ટ દ્વારા તેમના કામે આ ઓળખ મેળવવામાં મહત્વની ભૂમિકા ભજવી હતી. ગુસી શાંતિ પુરસ્કાર એ એક આંતરરાષ્ટ્રીય પુરસ્કાર છે જે વ્યક્તિઓને માનવતા અને શાંતિના પ્રચાર માટે તેમના યોગદાન માટે સન્માનિત કરે છે. તે એશિયાના નોબેલ શાંતિ પુરસ્કાર તરીકે પ્રખ્યાત છે."
+      }
+    },
+    {
+      "id": "2026-12-05-2",
+      "date": "2026-12-05",
+      "qno": 2,
+      "answer": "C",
+      "category": "Important Days",
+      "en": {
+        "question": "When is International Volunteer Day observed every year to recognise the contributions of volunteers worldwide?",
+        "options": {
+          "A": "December 1",
+          "B": "December 10",
+          "C": "December 5",
+          "D": "December 15"
+        },
+        "explanation": "International Volunteer Day (IVD), officially known as International Volunteer Day for Economic and Social Development, is observed annually on December 5. The United Nations General Assembly established this observance in 1985 through Resolution A/RES/40/212 to recognise the valuable contributions of volunteers to economic and social development. The day highlights the importance of voluntary service in supporting communities and addressing social, economic and environmental challenges. The 2026 observance is associated with the theme “Every Contribution Matters” and the International Volunteer Year for Sustainable Development, emphasising the role of volunteerism in achieving the Sustainable Development Goals (SDGs)."
+      },
+      "hi": {
+        "question": "दुनिया भर में स्वयंसेवकों के योगदान को पहचानने के लिए हर साल अंतर्राष्ट्रीय स्वयंसेवक दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "1 दिसंबर",
+          "B": "10 दिसंबर",
+          "C": "5 दिसंबर",
+          "D": "15 दिसंबर"
+        },
+        "explanation": "अंतर्राष्ट्रीय स्वयंसेवक दिवस (आईवीडी), जिसे आधिकारिक तौर पर आर्थिक और सामाजिक विकास के लिए अंतर्राष्ट्रीय स्वयंसेवक दिवस के रूप में जाना जाता है, प्रतिवर्ष 5 दिसंबर को मनाया जाता है। संयुक्त राष्ट्र महासभा ने आर्थिक और सामाजिक विकास में स्वयंसेवकों के बहुमूल्य योगदान को मान्यता देने के लिए 1985 में संकल्प ए/आरईएस/40/212 के माध्यम से इस उत्सव की स्थापना की थी। यह दिन समुदायों का समर्थन करने और सामाजिक, आर्थिक और पर्यावरणीय चुनौतियों का समाधान करने में स्वैच्छिक सेवा के महत्व पर प्रकाश डालता है। 2026 का उत्सव theme “Every Contribution Matters” और  अंतर्राष्ट्रीय Volunteer साल के लिए Sustainable Development से जुड़ा है, जो सतत विकास लक्ष्यों (एसडीजी) को प्राप्त करने में स्वयंसेवा की भूमिका पर जोर देता है।"
+      },
+      "gu": {
+        "question": "વિશ્વભરમાં સ્વયંસેવકોના યોગદાનને માન્યતા આપવા માટે દર વર્ષે આંતરરાષ્ટ્રીય સ્વયંસેવક દિવસ ક્યારે ઉજવવામાં આવે છે?",
+        "options": {
+          "A": "1 ડિસેમ્બર",
+          "B": "10 ડિસેમ્બર",
+          "C": "5 ડિસેમ્બર",
+          "D": "15 ડિસેમ્બર"
+        },
+        "explanation": "આંતરરાષ્ટ્રીય સ્વયંસેવક દિવસ (IVD), જે સત્તાવાર રીતે આર્થિક અને સામાજિક વિકાસ માટે આંતરરાષ્ટ્રીય સ્વયંસેવક દિવસ તરીકે ઓળખાય છે, દર વર્ષે 5 ડિસેમ્બરે મનાવવામાં આવે છે. આર્થિક અને સામાજિક વિકાસમાં સ્વયંસેવકોના મૂલ્યવાન યોગદાનને ઓળખવા માટે સંયુક્ત રાષ્ટ્રસંઘની મહાસભાએ 1985માં ઠરાવ એક/RES/40/212 દ્વારા આ ઉજવણીની સ્થાપના કરી હતી. આ દિવસ સમુદાયોને ટેકો આપવા અને સામાજિક, આર્થિક અને પર્યાવરણીય પડકારોને સંબોધવામાં સ્વૈચ્છિક સેવાના મહત્વને પ્રકાશિત કરે છે. 2026નું પાલન theme “Every Contribution Matters” અને  આંતરરાષ્ટ્રીય Volunteer વર્ષ માટે Sustainable Development સાથે સંકળાયેલું છે, જે ટકાઉ વિકાસ લક્ષ્યો (SDGs) હાંસલ કરવામાં સ્વયંસેવકની ભૂમિકા પર ભાર મૂકે છે."
+      }
+    },
+    {
+      "id": "2026-12-05-3",
+      "date": "2026-12-05",
+      "qno": 3,
+      "answer": "D",
+      "category": "Persons",
+      "en": {
+        "question": "Who will become the first Indian artist to receive the Lifetime Achievement Award at the Swiss International Art and Culture Awards 2026?",
+        "options": {
+          "A": "Ram V. Sutar",
+          "B": "Jatin Das",
+          "C": "Anish Kapoor",
+          "D": "Sudarsan Pattnaik"
+        },
+        "explanation": "Sudarsan Pattnaik, the renowned Indian sand artist from Puri, Odisha, will receive the Lifetime Achievement Award at the Swiss International Art and Culture Awards 2026. The award ceremony is scheduled to take place on 12 December 2026 in Lucerne, Switzerland. He will become the first Indian artist to receive this prestigious recognition at the event. The award honours his outstanding contributions to sand art, art and culture, social awareness and humanitarian causes. Pattnaik is also a recipient of the Padma Shri, one of India's highest civilian honours. His sand sculptures frequently communicate important messages about environmental protection, public health and social issues."
+      },
+      "hi": {
+        "question": "स्विस इंटरनेशनल आर्ट एंड कल्चर अवार्ड्स 2026 में लाइफटाइम अचीवमेंट अवार्ड पाने वाले पहले भारतीय कलाकार कौन बनेंगे?",
+        "options": {
+          "A": "राम वी. सुतार",
+          "B": "जतिन दास",
+          "C": "अनीश कपूर",
+          "D": "सुदर्शन पटनायक"
+        },
+        "explanation": "पुरी, ओडिशा के प्रसिद्ध भारतीय रेत कलाकार सुदर्शन पटनायक को स्विस इंटरनेशनल आर्ट एंड कल्चर अवार्ड्स 2026 में लाइफटाइम अचीवमेंट अवार्ड मिलेगा। पुरस्कार समारोह 12 दिसंबर 2026 को ल्यूसर्न, स्विट्जरलैंड में होने वाला है। वह इस कार्यक्रम में यह प्रतिष्ठित सम्मान पाने वाले पहले भारतीय कलाकार बन जाएंगे। यह पुरस्कार रेत कला, कला और संस्कृति, सामाजिक जागरूकता और मानवीय कारणों में उनके उत्कृष्ट योगदान का सम्मान करता है। पटनायक भारत के सर्वोच्च नागरिक सम्मानों में से एक, पद्म श्री के भी प्राप्तकर्ता हैं। उनकी रेत की मूर्तियां अक्सर पर्यावरण संरक्षण, सार्वजनिक स्वास्थ्य और सामाजिक मुद्दों के बारे में महत्वपूर्ण संदेश देती हैं।"
+      },
+      "gu": {
+        "question": "સ્વિસ ઇન્ટરનેશનલ આર્ટ એન્ડ કલ્ચર એવોર્ડ્સ 2026માં લાઇફટાઇમ અચીવમેન્ટ એવોર્ડ મેળવનાર પ્રથમ ભારતીય કલાકાર કોણ બનશે?",
+        "options": {
+          "A": "રામ વી. સુતાર",
+          "B": "જતીન દાસ",
+          "C": "અનીશ કપૂર",
+          "D": "સુદર્શન પટ્ટનાઈક"
+        },
+        "explanation": "પુરી, ઓડિશાના પ્રખ્યાત ભારતીય રેતી કલાકાર સુદર્શન પટનાયકને સ્વિસ ઇન્ટરનેશનલ આર્ટ એન્ડ કલ્ચર એવોર્ડ્સ 2026માં લાઇફટાઇમ એચિવમેન્ટ એવોર્ડ મળશે. આ એવોર્ડ સમારોહ 12 ડિસેમ્બર 2026ના રોજ સ્વિટ્ઝર્લેન્ડના લ્યુસર્નમાં યોજાનાર છે. આ કાર્યક્રમમાં આ પ્રતિષ્ઠિત માન્યતા મેળવનાર તે પ્રથમ ભારતીય કલાકાર બનશે. આ પુરસ્કાર રેતી કલા, કલા અને સંસ્કૃતિ, સામાજિક જાગૃતિ અને માનવતાવાદી કાર્યોમાં તેમના ઉત્કૃષ્ટ યોગદાનને સન્માનિત કરે છે. પટ્ટનાયક ભારતના સર્વોચ્ચ નાગરિક સન્માનમાંના એક પદ્મશ્રીના પ્રાપ્તકર્તા પણ છે. તેમના રેતીના શિલ્પો વારંવાર પર્યાવરણીય સંરક્ષણ, જાહેર આરોગ્ય અને સામાજિક મુદ્દાઓ વિશે મહત્વપૂર્ણ સંદેશાઓનો સંચાર કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-05-4",
+      "date": "2026-12-05",
+      "qno": 4,
+      "answer": "A",
+      "category": "International",
+      "en": {
+        "question": "Which country is hosting the international celebration of World Soil Day 2026?",
+        "options": {
+          "A": "Uzbekistan",
+          "B": "Thailand",
+          "C": "Italy",
+          "D": "India"
+        },
+        "explanation": "Uzbekistan is hosting the international celebration of World Soil Day 2026, organised by the Food and Agriculture Organisation (FAO) and the Global Soil Partnership (GSP). The main celebration is scheduled to take place in Tashkent, Uzbekistan, on 3 December 2026. The event brings together policymakers, academics, farmers, pastoralists, young people, international organisations and technology experts to discuss soil health and sustainable soil management. An international conference organised by the Government of Uzbekistan will also provide an opportunity for countries to exchange knowledge and experiences on soil conservation and agricultural productivity."
+      },
+      "hi": {
+        "question": "कौन सा देश विश्व मृदा दिवस 2026 के अंतर्राष्ट्रीय उत्सव की मेजबानी कर रहा है?",
+        "options": {
+          "A": "उज़्बेकिस्तान",
+          "B": "थाईलैंड",
+          "C": "इटली",
+          "D": "भारत"
+        },
+        "explanation": "उज़्बेकिस्तान खाद्य और कृषि संगठन (एफएओ) और वैश्विक मृदा भागीदारी (जीएसपी) द्वारा आयोजित विश्व मृदा दिवस 2026 के अंतर्राष्ट्रीय उत्सव की मेजबानी कर रहा है। मुख्य उत्सव 3 दिसंबर 2026 को ताशकंद, उज़्बेकिस्तान में होने वाला है। यह कार्यक्रम मृदा स्वास्थ्य और टिकाऊ मृदा प्रबंधन पर चर्चा करने के लिए नीति निर्माताओं, शिक्षाविदों, किसानों, पशुपालकों, युवाओं, अंतर्राष्ट्रीय संगठनों और प्रौद्योगिकी विशेषज्ञों को एक साथ लाता है। उज़्बेकिस्तान सरकार द्वारा आयोजित एक अंतर्राष्ट्रीय सम्मेलन देशों को मृदा संरक्षण और कृषि उत्पादकता पर ज्ञान और अनुभवों का आदान-प्रदान करने का अवसर भी प्रदान करेगा।"
+      },
+      "gu": {
+        "question": "કયો દેશ વિશ્વ માટી દિવસ 2026 ની આંતરરાષ્ટ્રીય ઉજવણીનું આયોજન કરી રહ્યો છે?",
+        "options": {
+          "A": "ઉઝબેકિસ્તાન",
+          "B": "થાઈલેન્ડ",
+          "C": "ઇટાલી",
+          "D": "ભારત"
+        },
+        "explanation": "ઉઝબેકિસ્તાન ફૂડ એન્ડ એગ્રીકલ્ચર ઓર્ગેનાઈઝેશન (FAO) અને ગ્લોબલ સોઈલ પાર્ટનરશીપ (GSP) દ્વારા આયોજિત વર્લ્ડ સોઈલ ડે 2026ની આંતરરાષ્ટ્રીય ઉજવણીનું આયોજન કરી રહ્યું છે. મુખ્ય ઉજવણી તાશ્કંદ, ઉઝબેકિસ્તાનમાં 3 ડિસેમ્બર 2026ના રોજ થવાની છે. આ કાર્યક્રમ જમીનના સ્વાસ્થ્ય અને ટકાઉ જમીન વ્યવસ્થાપન અંગે ચર્ચા કરવા નીતિ નિર્માતાઓ, શિક્ષણવિદો, ખેડૂતો, પશુપાલકો, યુવાનો, આંતરરાષ્ટ્રીય સંસ્થાઓ અને ટેકનોલોજી નિષ્ણાતોને સાથે લાવે છે. ઉઝબેકિસ્તાન સરકાર દ્વારા આયોજિત આંતરરાષ્ટ્રીય પરિષદ દેશોને જમીન સંરક્ષણ અને કૃષિ ઉત્પાદકતા પર જ્ઞાન અને અનુભવોની આપલે કરવાની તક પણ પૂરી પાડશે."
+      }
+    },
+    {
+      "id": "2026-12-05-5",
+      "date": "2026-12-05",
+      "qno": 5,
+      "answer": "D",
+      "category": "International",
+      "en": {
+        "question": "What position did India secure in the first-ever IIAS Governance Index 2026?",
+        "options": {
+          "A": "45th",
+          "B": "48th",
+          "C": "50th",
+          "D": "52nd"
+        },
+        "explanation": "India secured the 52nd position among 164 countries in the first-ever International Institute of Administrative Sciences (IIAS) Governance Index 2026. The index was released during a conference held in Seoul, South Korea, from November 17 to 20, 2026. It evaluates governance and public administration using 50 indicators covering areas such as digital public institutions, administrative performance, trust in governance, the rule of law and sustainable development. Denmark secured the first position, followed by Australia and Norway. India’s participation in developing this index was linked to its presidency of the IIAS and its initiative to establish a new international governance assessment framework."
+      },
+      "hi": {
+        "question": "भारत ने पहले IIAS गवर्नेंस इंडेक्स 2026 में कौन सा स्थान हासिल किया?",
+        "options": {
+          "A": "45वां",
+          "B": "48वां",
+          "C": "50वां",
+          "D": "52वां"
+        },
+        "explanation": "भारत ने पहले इंटरनेशनल इंस्टीट्यूट ऑफ एडमिनिस्ट्रेटिव साइंसेज (आईआईएएस) गवर्नेंस इंडेक्स 2026 में 164 देशों के बीच 52 वां स्थान हासिल किया। सूचकांक 17 से 20 नवंबर, 2026 तक सियोल, दक्षिण कोरिया में आयोजित एक सम्मेलन के दौरान जारी किया गया था। यह डिजिटल सार्वजनिक संस्थानों, प्रशासनिक प्रदर्शन, शासन में विश्वास, कानून के शासन और सतत विकास जैसे क्षेत्रों को कवर करने वाले 50 संकेतकों का उपयोग करके शासन और सार्वजनिक प्रशासन का मूल्यांकन करता है। डेनमार्क ने पहला स्थान हासिल किया, उसके बाद ऑस्ट्रेलिया और नॉर्वे का स्थान रहा। इस सूचकांक को विकसित करने में भारत की भागीदारी आईआईएएस की अध्यक्षता और एक नए अंतर्राष्ट्रीय शासन मूल्यांकन ढांचे की स्थापना की पहल से जुड़ी थी।"
+      },
+      "gu": {
+        "question": "આઈઆઈએએસ ગવર્નન્સ ઈન્ડેક્સ 2026 માં ભારતે કયું સ્થાન મેળવ્યું?",
+        "options": {
+          "A": "45મી",
+          "B": "48મી",
+          "C": "50મી",
+          "D": "52મી"
+        },
+        "explanation": "ઈન્ટરનેશનલ ઈન્સ્ટિટ્યૂટ ઓફ એડમિનિસ્ટ્રેટિવ સાયન્સ (IIAS) ગવર્નન્સ ઈન્ડેક્સ 2026માં ભારતે 164 દેશોમાં 52મું સ્થાન મેળવ્યું છે. 17 થી 20 નવેમ્બર, 2026 દરમિયાન દક્ષિણ કોરિયાના સિયોલમાં યોજાયેલી કોન્ફરન્સ દરમિયાન આ ઈન્ડેક્સ બહાર પાડવામાં આવ્યો હતો. તે ગવર્નન્સ અને પબ્લિક એડમિનિસ્ટ્રેશનનું મૂલ્યાંકન કરે છે. શાસન, કાયદાનું શાસન અને ટકાઉ વિકાસ. ડેનમાર્કે પ્રથમ સ્થાન મેળવ્યું, ત્યારબાદ ઓસ્ટ્રેલિયા અને નોર્વેએ સ્થાન મેળવ્યું. આ ઈન્ડેક્સ વિકસાવવામાં ભારતની ભાગીદારી તેના આઈઆઈએએસના પ્રમુખપદ અને નવા આંતરરાષ્ટ્રીય ગવર્નન્સ એસેસમેન્ટ માળખું સ્થાપિત કરવાની તેની પહેલ સાથે જોડાયેલી હતી."
+      }
+    },
+    {
+      "id": "2026-12-05-6",
+      "date": "2026-12-05",
+      "qno": 6,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "Who assumed charge as the Controller of Warship Production & Acquisition (CWP&A) of the Indian Navy on 30 November 2026?",
+        "options": {
+          "A": "Vice Admiral Sanjay Bhalla",
+          "B": "Vice Admiral Deepak Kumar Goswami",
+          "C": "Vice Admiral Rajesh Pendharkar",
+          "D": "Vice Admiral Tarun Sobti"
+        },
+        "explanation": "Vice Admiral Deepak Kumar Goswami assumed charge as the Controller of Warship Production & Acquisition (CWP&A) of the Indian Navy on 30 November 2026. Before this appointment, he served as the Director General Naval Projects (DGNP), Mumbai. He joined the Indian Navy in 1988 and has completed more than 38 years of distinguished service in various operational and staff appointments. During his career, he also served as Admiral Superintendent of the Naval Dockyard, Mumbai, and Naval Ship Repair Yard, Karwar. He is a recipient of the Ati Vishisht Seva Medal (AVSM), awarded by the President of India for exceptional distinguished service."
+      },
+      "hi": {
+        "question": "30 नवंबर 2026 को भारतीय नौसेना के युद्धपोत उत्पादन और अधिग्रहण नियंत्रक (CWP&एक) के रूप में किसने कार्यभार संभाला?",
+        "options": {
+          "A": "वाइस एडमिरल संजय भल्ला",
+          "B": "वाइस एडमिरल दीपक कुमार गोस्वामी",
+          "C": "वाइस एडमिरल राजेश पेंढारकर",
+          "D": "वाइस एडमिरल तरूण सोबती"
+        },
+        "explanation": "वाइस एडमिरल दीपक कुमार गोस्वामी ने 30 नवंबर 2026 को भारतीय नौसेना के युद्धपोत उत्पादन और अधिग्रहण (सीडब्ल्यूपी एंड ए) के नियंत्रक के रूप में कार्यभार संभाला। इस नियुक्ति से पहले, उन्होंने महानिदेशक नौसेना परियोजना (डीजीएनपी), मुंबई के रूप में कार्य किया। वह 1988 में भारतीय नौसेना में शामिल हुए और विभिन्न परिचालन और स्टाफ नियुक्तियों में 38 वर्षों से अधिक की विशिष्ट सेवा पूरी की है। अपने करियर के दौरान, उन्होंने नौसेना डॉकयार्ड, मुंबई और नौसेना जहाज मरम्मत यार्ड, कारवार के एडमिरल अधीक्षक के रूप में भी कार्य किया। वह असाधारण विशिष्ट सेवा के लिए भारत के राष्ट्रपति द्वारा सम्मानित अति विशिष्ट सेवा पदक (एवीएसएम) के प्राप्तकर्ता हैं।"
+      },
+      "gu": {
+        "question": "30 નવેમ્બર 2026 ના રોજ ભારતીય નૌકાદળના યુદ્ધ જહાજ ઉત્પાદન અને સંપાદન (CWP&એક)ના નિયંત્રક તરીકે કોણે ચાર્જ સંભાળ્યો?",
+        "options": {
+          "A": "વાઇસ એડમિરલ સંજય ભલ્લા",
+          "B": "વાઇસ એડમિરલ દીપક કુમાર ગોસ્વામી",
+          "C": "વાઇસ એડમિરલ રાજેશ પેંઢારકર",
+          "D": "વાઇસ એડમિરલ તરુણ સોબતી"
+        },
+        "explanation": "વાઈસ એડમિરલ દીપક કુમાર ગોસ્વામીએ 30 નવેમ્બર 2026 ના રોજ ભારતીય નૌકાદળના યુદ્ધ જહાજ ઉત્પાદન અને સંપાદન નિયંત્રક (CWP&એક) તરીકેનો ચાર્જ સંભાળ્યો હતો. આ નિમણૂક પહેલાં, તેમણે ડિરેક્ટર જનરલ નેવલ પ્રોજેક્ટ્સ (DGNP), મુંબઈ તરીકે સેવા આપી હતી. તેઓ 1988 માં ભારતીય નૌકાદળમાં જોડાયા હતા અને વિવિધ ઓપરેશનલ અને સ્ટાફ નિમણૂંકોમાં 38 વર્ષથી વધુની વિશિષ્ટ સેવા પૂર્ણ કરી છે. તેમની કારકિર્દી દરમિયાન, તેમણે નેવલ ડોકયાર્ડ, મુંબઈ અને નેવલ શિપ રિપેર યાર્ડ, કારવારના એડમિરલ સુપરિન્ટેન્ડન્ટ તરીકે પણ સેવા આપી હતી. તેઓ અસાધારણ વિશિષ્ટ સેવા માટે ભારતના રાષ્ટ્રપતિ દ્વારા એનાયત કરાયેલ અતિ વિશિષ્ટ સેવા મેડલ (AVSM) ના પ્રાપ્તકર્તા છે."
+      }
+    },
+    {
+      "id": "2026-12-05-7",
+      "date": "2026-12-05",
+      "qno": 7,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "Which state government has approved renaming its secretariat Nabanna as ‘Seva Bhawan’?",
+        "options": {
+          "A": "West Bengal",
+          "B": "Odisha",
+          "C": "Bihar",
+          "D": "Jharkhand"
+        },
+        "explanation": "The West Bengal government has approved renaming its state secretariat, Nabanna, as ‘Seva Bhawan’. The decision was taken during a Cabinet meeting chaired by Chief Minister Suvendu Adhikari on 4 December 2026. The new name reflects the government's intention to highlight public service and the responsibility of administration towards citizens. Nabanna has served as the headquarters of the West Bengal government since 2013, when the administration shifted from the historic Writers’ Buildings (Mahakaran) in Kolkata to Howrah. Industry and Commerce Minister Tapas Roy and School Education Minister Dipak Burman announced the decision after the Cabinet meeting."
+      },
+      "hi": {
+        "question": "किस राज्य सरकार ने अपने सचिवालय नबन्ना का नाम बदलकर 'सेवा भवन' करने को मंजूरी दे दी है?",
+        "options": {
+          "A": "पश्चिम बंगाल",
+          "B": "ओडिशा",
+          "C": "बिहार",
+          "D": "झारखंड"
+        },
+        "explanation": "पश्चिम बंगाल सरकार ने अपने राज्य सचिवालय, नबन्ना का नाम बदलकर 'सेवा भवन' करने को मंजूरी दे दी है। यह निर्णय 4 दिसंबर 2026 को मुख्यमंत्री सुवेंदु अधिकारी की अध्यक्षता में हुई कैबिनेट बैठक के दौरान लिया गया। नया नाम सार्वजनिक सेवा और नागरिकों के प्रति प्रशासन की जिम्मेदारी को उजागर करने की सरकार की मंशा को दर्शाता है। नबन्ना ने 2013 से पश्चिम बंगाल सरकार के मुख्यालय के रूप में कार्य किया है, जब प्रशासन कोलकाता में ऐतिहासिक राइटर्स बिल्डिंग (महाकरण) से हावड़ा में स्थानांतरित हो गया था। उद्योग एवं वाणिज्य मंत्री तापस रॉय और स्कूल शिक्षा मंत्री दीपक बर्मन ने कैबिनेट बैठक के बाद फैसले की घोषणा की."
+      },
+      "gu": {
+        "question": "કઈ રાજ્ય સરકારે તેના સચિવાલય નબન્નાનું નામ બદલીને 'સેવા ભવન' રાખવાની મંજૂરી આપી છે?",
+        "options": {
+          "A": "પશ્ચિમ બંગાળ",
+          "B": "ઓડિશા",
+          "C": "બિહાર",
+          "D": "ઝારખંડ"
+        },
+        "explanation": "પશ્ચિમ બંગાળ સરકારે તેના રાજ્ય સચિવાલય, નબન્નાનું નામ બદલીને 'સેવા ભવન' રાખવાની મંજૂરી આપી છે. 4 ડિસેમ્બર 2026ના રોજ મુખ્યમંત્રી સુવેન્દુ અધિકારીની અધ્યક્ષતામાં મળેલી કેબિનેટની બેઠક દરમિયાન આ નિર્ણય લેવામાં આવ્યો હતો. નવું નામ જાહેર સેવા અને નાગરિકો પ્રત્યે વહીવટની જવાબદારીને પ્રકાશિત કરવાના સરકારના ઈરાદાને દર્શાવે છે. નબાન્નાએ 2013 થી પશ્ચિમ બંગાળ સરકારના મુખ્ય મથક તરીકે સેવા આપી છે, જ્યારે વહીવટ કોલકાતામાં ઐતિહાસિક રાઈટર્સ બિલ્ડીંગ્સ (મહાકરણ) થી હાવડામાં ખસેડવામાં આવ્યો હતો. કેબિનેટની બેઠક બાદ ઉદ્યોગ અને વાણિજ્ય મંત્રી તાપસ રોય અને શાળા શિક્ષણ મંત્રી દીપક બર્મને આ નિર્ણયની જાહેરાત કરી હતી."
+      }
+    },
+    {
+      "id": "2026-12-05-8",
+      "date": "2026-12-05",
+      "qno": 8,
+      "answer": "C",
+      "category": "International",
+      "en": {
+        "question": "Which country has announced plans to issue the world’s first purple gold coin in 2027 to mark the 300th anniversary of its founding?",
+        "options": {
+          "A": "United Arab Emirates",
+          "B": "Qatar",
+          "C": "Saudi Arabia",
+          "D": "Oman"
+        },
+        "explanation": "Saudi Arabia has announced plans to issue the world’s first purple gold coin in 2027 to commemorate the 300th anniversary of the establishment of the first Saudi state in 1727. The commemorative currency collection will include a purple gold coin, a yellow gold coin and a 300-riyal polymer banknote. The proposal was submitted by Crown Prince and Prime Minister Mohammed bin Salman and approved by King Salman. The collection will highlight the country's national identity, history and heritage, particularly Diriyah, which served as the capital of the first Saudi state. The Saudi Central Bank will oversee the currency issuance."
+      },
+      "hi": {
+        "question": "किस देश ने अपनी स्थापना की 300वीं वर्षगांठ के अवसर पर 2027 में दुनिया का पहला बैंगनी सोने का सिक्का जारी करने की योजना की घोषणा की है?",
+        "options": {
+          "A": "संयुक्त अरब अमीरात",
+          "B": "कतर",
+          "C": "सऊदी अरब",
+          "D": "ओमान"
+        },
+        "explanation": "सऊदी अरब ने 1727 में पहले सऊदी राज्य की स्थापना की 300वीं वर्षगांठ मनाने के लिए 2027 में दुनिया का पहला बैंगनी सोने का सिक्का जारी करने की योजना की घोषणा की है। स्मारक मुद्रा संग्रह में एक बैंगनी सोने का सिक्का, एक पीले सोने का सिक्का और एक 300-रियाल पॉलिमर बैंकनोट शामिल होंगे। यह प्रस्ताव क्राउन प्रिंस और प्रधान मंत्री मोहम्मद बिन सलमान द्वारा प्रस्तुत किया गया था और किंग सलमान द्वारा अनुमोदित किया गया था। यह संग्रह देश की राष्ट्रीय पहचान, इतिहास और विरासत को उजागर करेगा, विशेष रूप से दिरियाह, जो पहले सऊदी राज्य की राजधानी के रूप में कार्य करता था। सऊदी सेंट्रल बैंक मुद्रा जारी करने की निगरानी करेगा।"
+      },
+      "gu": {
+        "question": "કયા દેશે તેની સ્થાપનાની 300મી વર્ષગાંઠ નિમિત્તે 2027માં વિશ્વનો પ્રથમ જાંબલી સોનાનો સિક્કો બહાર પાડવાની યોજના જાહેર કરી છે?",
+        "options": {
+          "A": "સંયુક્ત આરબ અમીરાત",
+          "B": "કતાર",
+          "C": "સાઉદી અરેબિયા",
+          "D": "ઓમાન"
+        },
+        "explanation": "સાઉદી અરેબિયાએ 1727માં પ્રથમ સાઉદી રાજ્યની સ્થાપનાની 300મી વર્ષગાંઠની ઉજવણી નિમિત્તે 2027માં વિશ્વનો પ્રથમ જાંબલી સોનાનો સિક્કો જારી કરવાની યોજના જાહેર કરી છે. સ્મારક ચલણ સંગ્રહમાં જાંબલી સોનાનો સિક્કો, પીળો સોનાનો સિક્કો અને 300-રિયાલ પોલિમરનો બેંકનો સમાવેશ થશે. ક્રાઉન પ્રિન્સ અને વડા પ્રધાન મોહમ્મદ બિન સલમાન દ્વારા પ્રસ્તાવ રજૂ કરવામાં આવ્યો હતો અને કિંગ સલમાને તેને મંજૂરી આપી હતી. આ સંગ્રહ દેશની રાષ્ટ્રીય ઓળખ, ઈતિહાસ અને વારસાને પ્રકાશિત કરશે, ખાસ કરીને દિરિયા, જે પ્રથમ સાઉદી રાજ્યની રાજધાની તરીકે સેવા આપી હતી. સાઉદી સેન્ટ્રલ બેંક ચલણ જારી કરવાની દેખરેખ રાખશે."
+      }
+    },
+    {
+      "id": "2026-12-05-9",
+      "date": "2026-12-05",
+      "qno": 9,
+      "answer": "A",
+      "category": "Defence",
+      "en": {
+        "question": "Which country has partnered with India for the USD 8-billion project to construct six advanced conventional submarines for the Indian Navy?",
+        "options": {
+          "A": "Germany",
+          "B": "France",
+          "C": "Russia",
+          "D": "Japan"
+        },
+        "explanation": "Germany has partnered with India for a USD 8-billion submarine construction project to build six advanced conventional submarines for the Indian Navy. The commercial and partnership terms were finalised on 30 November 2026 under the Project-75 (India) (P-75I) programme. The project involves Mazagon Dock Shipbuilders Limited (MDL) of India and Germany's ThyssenKrupp Marine Systems (TKMS). The submarines will be based on the German Type 214 design and equipped with Air-Independent Propulsion (AIP) technology, allowing them to remain submerged for up to six days continuously. They will be constructed in Mumbai under the Make in India and Aatmanirbhar Bharat initiatives."
+      },
+      "hi": {
+        "question": "भारतीय नौसेना के लिए छह उन्नत पारंपरिक पनडुब्बियों के निर्माण के लिए 8 बिलियन अमेरिकी डॉलर की परियोजना के लिए किस देश ने भारत के साथ साझेदारी की है?",
+        "options": {
+          "A": "जर्मनी",
+          "B": "फ़्रांस",
+          "C": "रूस",
+          "D": "जापान"
+        },
+        "explanation": "जर्मनी ने भारतीय नौसेना के लिए छह उन्नत पारंपरिक पनडुब्बियों के निर्माण के लिए 8 बिलियन अमेरिकी डॉलर की पनडुब्बी निर्माण परियोजना के लिए भारत के साथ साझेदारी की है। प्रोजेक्ट-75 (भारत) (पी-75आई) कार्यक्रम के तहत वाणिज्यिक और साझेदारी की शर्तों को 30 नवंबर 2026 को अंतिम रूप दिया गया था। इस परियोजना में भारत की मझगांव डॉक शिपबिल्डर्स लिमिटेड (एमडीएल) और जर्मनी की थिसेनक्रुप मरीन सिस्टम्स (टीकेएमएस) शामिल हैं। पनडुब्बियां जर्मन टाइप 214 डिजाइन पर आधारित होंगी और एयर-इंडिपेंडेंट प्रोपल्शन (एआईपी) तकनीक से लैस होंगी, जो उन्हें लगातार छह दिनों तक पानी में रहने की अनुमति देगी। इनका निर्माण मेक इन इंडिया और आत्मनिर्भर भारत पहल के तहत मुंबई में किया जाएगा।"
+      },
+      "gu": {
+        "question": "કયા દેશે ભારતીય નૌકાદળ માટે છ અદ્યતન પરંપરાગત સબમરીન બનાવવા માટે USD-8-બિલિયન પ્રોજેક્ટ માટે ભારત સાથે ભાગીદારી કરી છે?",
+        "options": {
+          "A": "જર્મની",
+          "B": "ફ્રાન્સ",
+          "C": "રશિયા",
+          "D": "જાપાન"
+        },
+        "explanation": "જર્મનીએ ભારતીય નૌકાદળ માટે છ અદ્યતન પરંપરાગત સબમરીન બનાવવા માટે 8 બિલિયન ડોલરના સબમરીન નિર્માણ પ્રોજેક્ટ માટે ભારત સાથે ભાગીદારી કરી છે. પ્રોજેક્ટ-75 (ઇન્ડિયા) (P-75I) પ્રોગ્રામ હેઠળ 30 નવેમ્બર 2026ના રોજ વ્યાપારી અને ભાગીદારીની શરતોને અંતિમ સ્વરૂપ આપવામાં આવ્યું હતું. આ પ્રોજેક્ટમાં ભારતની Mazagon Dock Shipbuilders Limited (MDL) અને જર્મનીની ThyssenKrupp Marine Systems (TKMS) સામેલ છે. સબમરીન જર્મન ટાઈપ 214 ડિઝાઈન પર આધારિત હશે અને એર-ઈન્ડિપેન્ડન્ટ પ્રોપલ્શન (AIP) ટેક્નોલોજીથી સજ્જ હશે, જેનાથી તેઓ સતત છ દિવસ સુધી ડૂબી રહી શકે છે. તેનું નિર્માણ મુંબઈમાં મેક ઇન ઈન્ડિયા અને આત્મનિર્ભર ભારત પહેલ હેઠળ કરવામાં આવશે."
+      }
+    },
+    {
+      "id": "2026-12-05-10",
+      "date": "2026-12-05",
+      "qno": 10,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "Which naval air station in Visakhapatnam will serve as the home base for the Indian Navy’s Rafale Marine fighter jets?",
+        "options": {
+          "A": "INS Vikrant",
+          "B": "INS Dega",
+          "C": "INS Vikramaditya",
+          "D": "INS Circars"
+        },
+        "explanation": "INS Dega, located in Visakhapatnam, Andhra Pradesh, will serve as the home base for the Indian Navy’s Rafale Marine fighter jets after their induction into service. It operates under the Eastern Naval Command and plays an important role in naval aviation activities along India's eastern coast. The Indian Navy is developing the necessary infrastructure at the air station to accommodate the upcoming Rafale Marine fleet. India signed an agreement with France in April 2025 to procure 26 Rafale Marine aircraft, comprising 22 single-seat fighters and four twin-seat trainer aircraft. These aircraft will also operate from INS Vikrant."
+      },
+      "hi": {
+        "question": "विशाखापत्तनम में कौन सा नौसैनिक हवाई स्टेशन भारतीय नौसेना के राफेल समुद्री लड़ाकू जेट के लिए घरेलू आधार के रूप में काम करेगा?",
+        "options": {
+          "A": "आईएनएस विक्रांत",
+          "B": "आईएनएस डेगा",
+          "C": "आईएनएस विक्रमादित्य",
+          "D": "आईएनएस सरकार्स"
+        },
+        "explanation": "आंध्र प्रदेश के विशाखापत्तनम में स्थित आईएनएस डेगा, सेवा में शामिल होने के बाद भारतीय नौसेना के राफेल समुद्री लड़ाकू जेट के लिए घरेलू आधार के रूप में काम करेगा। यह पूर्वी नौसेना कमान के तहत संचालित होता है और भारत के पूर्वी तट पर नौसैनिक विमानन गतिविधियों में महत्वपूर्ण भूमिका निभाता है। भारतीय नौसेना आगामी राफेल समुद्री बेड़े को समायोजित करने के लिए एयर स्टेशन पर आवश्यक बुनियादी ढांचे का विकास कर रही है। भारत ने अप्रैल 2025 में 26 राफेल समुद्री विमान खरीदने के लिए फ्रांस के साथ एक समझौते पर हस्ताक्षर किए, जिसमें 22 सिंगल-सीट लड़ाकू विमान और चार ट्विन-सीट ट्रेनर विमान शामिल थे। ये विमान भी आईएनएस विक्रांत से संचालित होंगे।"
+      },
+      "gu": {
+        "question": "વિશાખાપટ્ટનમમાં કયું નૌકાદળ એર સ્ટેશન ભારતીય નૌકાદળના રાફેલ મરીન ફાઇટર જેટ્સ માટે હોમ બેઝ તરીકે સેવા આપશે?",
+        "options": {
+          "A": "INS વિક્રાંત",
+          "B": "INS દેગા",
+          "C": "INS વિક્રમાદિત્ય",
+          "D": "INS સર્કર્સ"
+        },
+        "explanation": "INS દેગા, વિશાખાપટ્ટનમ, આંધ્રપ્રદેશમાં સ્થિત, ભારતીય નૌકાદળના રાફેલ મરીન ફાઇટર જેટને સેવામાં સામેલ કર્યા પછી તેમના હોમ બેઝ તરીકે સેવા આપશે. તે ઈસ્ટર્ન નેવલ કમાન્ડ હેઠળ કામ કરે છે અને ભારતના પૂર્વ કિનારે નૌકાદળની ઉડ્ડયન પ્રવૃત્તિઓમાં મહત્વની ભૂમિકા ભજવે છે. ભારતીય નૌકાદળ આગામી રાફેલ મરીન ફ્લીટને સમાવવા માટે એર સ્ટેશન પર જરૂરી ઈન્ફ્રાસ્ટ્રક્ચર વિકસાવી રહી છે. ભારતે એપ્રિલ 2025 માં ફ્રાન્સ સાથે 26 રાફેલ મરીન એરક્રાફ્ટ ખરીદવા માટે કરાર પર હસ્તાક્ષર કર્યા હતા, જેમાં 22 સિંગલ-સીટ ફાઇટર અને ચાર ટ્વીન-સીટ ટ્રેનર એરક્રાફ્ટ હતા. આ વિમાન INS વિક્રાંતથી પણ ઓપરેટ થશે."
+      }
+    },
+    {
+      "id": "2026-12-04-1",
+      "date": "2026-12-04",
+      "qno": 1,
+      "answer": "D",
+      "category": "Persons",
+      "en": {
+        "question": "Who has been elected unopposed as the new president of the Indian Olympic Association (IOA) for the 2026–2030 term?",
+        "options": {
+          "A": "Ajay Patel",
+          "B": "Yogeshwar Dutt",
+          "C": "Raja Randhir Singh",
+          "D": "Gagan Narang"
+        },
+        "explanation": "Olympic bronze medallist Gagan Narang has been elected unopposed as the new president of the Indian Olympic Association (IOA) for the 2026–2030 term. He won a bronze medal in shooting at the 2012 London Olympics. With this appointment, he will become the first shooter to head the Indian Olympic Association. His election followed the withdrawal of nominations by other candidates. Narang's vision focuses on strengthening India's sporting ecosystem, improving athlete welfare, empowering State Olympic Associations and preparing a credible bid to host the 2036 Olympic Games."
+      },
+      "hi": {
+        "question": "2026-2030 कार्यकाल के लिए भारतीय ओलंपिक संघ (IOA) के नए अध्यक्ष के रूप में किसे निर्विरोध चुना गया है?",
+        "options": {
+          "A": "अजय पटेल",
+          "B": "योगेश्वर दत्त",
+          "C": "राजा रणधीर सिंह",
+          "D": "गगन नारंग"
+        },
+        "explanation": "ओलंपिक कांस्य पदक विजेता गगन नारंग को 2026-2030 कार्यकाल के लिए भारतीय ओलंपिक संघ (आईओए) के नए अध्यक्ष के रूप में निर्विरोध चुना गया है। उन्होंने 2012 लंदन ओलंपिक में निशानेबाजी में कांस्य पदक जीता था। इस नियुक्ति के साथ ही वह भारतीय ओलंपिक संघ का नेतृत्व करने वाले पहले निशानेबाज बन जायेंगे। उनका चुनाव अन्य उम्मीदवारों द्वारा नामांकन वापस लेने के बाद हुआ। Narang's vision focuses पर strengthening India's खेल पारिस्थितिकी तंत्र, एथलीट कल्याण में सुधार, राज्य ओलंपिक संघों को सशक्त बनाना और 2036 ओलंपिक खेलों की मेजबानी के लिए एक विश्वसनीय बोली तैयार करना।"
+      },
+      "gu": {
+        "question": "2026-2030 ટર્મ માટે ભારતીય ઓલિમ્પિક એસોસિએશન (IOA) ના નવા પ્રમુખ તરીકે કોણ બિનહરીફ ચૂંટાયા છે?",
+        "options": {
+          "A": "અજય પટેલ",
+          "B": "યોગેશ્વર દત્ત",
+          "C": "રાજા રણધીર સિંહ",
+          "D": "ગગન નારંગ"
+        },
+        "explanation": "ઓલિમ્પિક બ્રોન્ઝ મેડલ વિજેતા ગગન નારંગ 2026-2030 ટર્મ માટે ભારતીય ઓલિમ્પિક એસોસિએશન (IOA) ના નવા પ્રમુખ તરીકે બિનહરીફ ચૂંટાયા છે. તેણે 2012 લંડન ઓલિમ્પિકમાં શૂટિંગમાં બ્રોન્ઝ મેડલ જીત્યો હતો. આ નિમણૂક સાથે, તે ભારતીય ઓલિમ્પિક એસોસિએશનનું નેતૃત્વ કરનાર પ્રથમ શૂટર બનશે. તેમની ચૂંટણી અન્ય ઉમેદવારો દ્વારા નામાંકન પાછી ખેંચી લીધા બાદ થઈ હતી. નારંગ's vision focuses પર strengthening India'ની રમતગમતની ઇકોસિસ્ટમ, રમતવીરોના કલ્યાણમાં સુધારો કરવો, રાજ્ય ઓલિમ્પિક એસોસિએશનને સશક્તિકરણ કરવું અને 2036 ઓલિમ્પિક ગેમ્સની યજમાની કરવા માટે વિશ્વસનીય બિડ તૈયાર કરવી."
+      }
+    },
+    {
+      "id": "2026-12-04-2",
+      "date": "2026-12-04",
+      "qno": 2,
+      "answer": "C",
+      "category": "Art and Culture",
+      "en": {
+        "question": "Which cultural tradition was added to UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity in December 2026?",
+        "options": {
+          "A": "Yoga",
+          "B": "Ayurveda",
+          "C": "Henna",
+          "D": "Rangoli"
+        },
+        "explanation": "Henna has been added to UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity under the title “Henna: Rituals, Aesthetic and Social Practices.” The decision was adopted on December 3, 2026, during the 21st session of UNESCO’s Intergovernmental Committee in Xiamen, China. India joined 16 other countries in this multinational inscription, bringing the total number of participating countries to 17. With this recognition, India's total number of inscribed intangible cultural heritage elements has increased to 17. The inscription recognises traditional knowledge, skills, rituals, celebrations and social practices associated with henna."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में यूनेस्को की मानवता की अमूर्त सांस्कृतिक विरासत की प्रतिनिधि सूची में किस सांस्कृतिक परंपरा को जोड़ा गया?",
+        "options": {
+          "A": "योग",
+          "B": "आयुर्वेद",
+          "C": "मेंहदी",
+          "D": "रंगोली"
+        },
+        "explanation": "मेंहदी को यूनेस्को की मानवता की अमूर्त सांस्कृतिक विरासत की प्रतिनिधि सूची में \"मेंहदी: अनुष्ठान, सौंदर्य और सामाजिक प्रथाएं\" शीर्षक के तहत जोड़ा गया है। यह निर्णय 3 दिसंबर, 2026 को चीन के ज़ियामेन में यूनेस्को की अंतर सरकारी समिति के 21वें सत्र के दौरान अपनाया गया था। भारत इस बहुराष्ट्रीय शिलालेख में 16 अन्य देशों में शामिल हो गया, जिससे भाग लेने वाले देशों की कुल संख्या 17 हो गई। इस मान्यता के साथ, भारत की अंकित अमूर्त सांस्कृतिक विरासत तत्वों की कुल संख्या 17 हो गई है। शिलालेख मेंहदी से जुड़े पारंपरिक ज्ञान, कौशल, अनुष्ठानों, समारोहों और सामाजिक प्रथाओं को मान्यता देता है।"
+      },
+      "gu": {
+        "question": "ડિસેમ્બર 2026 માં યુનેસ્કોની માનવતાના અમૂર્ત સાંસ્કૃતિક વારસાની પ્રતિનિધિ સૂચિમાં કઈ સાંસ્કૃતિક પરંપરા ઉમેરવામાં આવી હતી?",
+        "options": {
+          "A": "યોગ",
+          "B": "આયુર્વેદ",
+          "C": "મેંદી",
+          "D": "રંગોળી"
+        },
+        "explanation": "હેનાને \"હેન્ના: ધાર્મિક વિધિઓ, સૌંદર્યલક્ષી અને સામાજિક પ્રથાઓ\" શીર્ષક હેઠળ માનવતાના અમૂર્ત સાંસ્કૃતિક વારસાની યુનેસ્કોની પ્રતિનિધિ સૂચિમાં ઉમેરવામાં આવી છે. આ નિર્ણય 3 ડિસેમ્બર, 2026ના રોજ ચીનના ઝિયામેનમાં યુનેસ્કોની આંતરસરકારી સમિતિના 21મા સત્ર દરમિયાન અપનાવવામાં આવ્યો હતો. ભારત આ બહુરાષ્ટ્રીય શિલાલેખમાં 16 અન્ય દેશોમાં જોડાયું, જેમાં ભાગ લેનારા દેશોની કુલ સંખ્યા 17 થઈ ગઈ. આ માન્યતા સાથે, ભારતના અમૂર્ત સાંસ્કૃતિક વારસાના ઘટકોની કુલ સંખ્યા વધીને 17 થઈ ગઈ છે. શિલાલેખ પરંપરાગત જ્ઞાન, કૌશલ્ય, ધાર્મિક વિધિઓ, ઉજવણીઓ અને મહેંદી સાથે સંકળાયેલ સામાજિક પ્રથાઓને માન્યતા આપે છે."
+      }
+    },
+    {
+      "id": "2026-12-04-3",
+      "date": "2026-12-04",
+      "qno": 3,
+      "answer": "C",
+      "category": "Economy",
+      "en": {
+        "question": "By how many basis points did the Reserve Bank of India (RBI) increase the repo rate in December 2026?",
+        "options": {
+          "A": "25 Basis Points",
+          "B": "75 Basis Points",
+          "C": "50 Basis Points",
+          "D": "100 Basis Points"
+        },
+        "explanation": "The Reserve Bank of India (RBI) increased the benchmark repo rate by 50 basis points in December 2026, raising it from 5.50% to 6.00%. The decision was announced by RBI Governor Sanjay Malhotra following the Monetary Policy Committee (MPC) meeting held from December 2 to 4, 2026. The rate hike was aimed at addressing rising inflation risks and maintaining price stability amid global economic uncertainty. One basis point is equal to 0.01 percentage point; therefore, a 50-basis-point increase represents a rise of 0.50 percentage point."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में भारतीय रिजर्व बैंक (RBI) ने रेपो रेट में कितने आधार अंकों की बढ़ोतरी की?",
+        "options": {
+          "A": "25 आधार अंक",
+          "B": "75 आधार अंक",
+          "C": "50 आधार अंक",
+          "D": "100 आधार अंक"
+        },
+        "explanation": "भारतीय रिजर्व बैंक (RBI) ने दिसंबर 2026 में बेंचमार्क रेपो रेट में 50 आधार अंकों की बढ़ोतरी की, इसे 5.50% से बढ़ाकर 6.00% कर दिया। इस निर्णय की घोषणा आरबीआई गवर्नर संजय मल्होत्रा ​​ने 2 से 4 दिसंबर, 2026 तक आयोजित मौद्रिक नीति समिति (एमपीसी) की बैठक के बाद की थी। दर वृद्धि का उद्देश्य बढ़ते मुद्रास्फीति जोखिमों को संबोधित करना और वैश्विक आर्थिक अनिश्चितता के बीच मूल्य स्थिरता बनाए रखना था। एक आधार अंक 0.01 प्रतिशत अंक के बराबर है; इसलिए, 50-आधार-बिंदु की वृद्धि 0.50 प्रतिशत अंक की वृद्धि दर्शाती है।"
+      },
+      "gu": {
+        "question": "રિઝર્વ બેંક ઓફ ઈન્ડિયા (RBI) એ ડિસેમ્બર 2026માં રેપો રેટમાં કેટલા બેસિસ પોઈન્ટનો વધારો કર્યો હતો?",
+        "options": {
+          "A": "25 આધાર બિંદુઓ",
+          "B": "75 બેઝિસ પોઈન્ટ્સ",
+          "C": "50 બેઝિસ પોઈન્ટ્સ",
+          "D": "100 બેઝિસ પોઈન્ટ્સ"
+        },
+        "explanation": "રિઝર્વ બેંક ઓફ ઈન્ડિયા (RBI) એ ડિસેમ્બર 2026 માં બેન્ચમાર્ક રેપો રેટમાં 50 બેસિસ પોઈન્ટનો વધારો કર્યો, તેને 5.50% થી વધારીને 6.00% કર્યો. 2 થી 4 ડિસેમ્બર, 2026 દરમિયાન યોજાયેલી મોનેટરી પોલિસી કમિટી (MPC)ની બેઠક બાદ આરબીઆઈના ગવર્નર સંજય મલ્હોત્રા દ્વારા આ નિર્ણયની જાહેરાત કરવામાં આવી હતી. વૈશ્વિક આર્થિક અનિશ્ચિતતા વચ્ચે ફુગાવાના વધતા જોખમોને સંબોધવા અને ભાવ સ્થિરતા જાળવવાના હેતુથી દરમાં વધારો કરવામાં આવ્યો હતો. એક બેસિસ પોઈન્ટ 0.01 ટકા પોઈન્ટની બરાબર છે; તેથી, 50-આધાર-પોઇન્ટનો વધારો 0.50 ટકા પોઇન્ટનો વધારો દર્શાવે છે."
+      }
+    },
+    {
+      "id": "2026-12-04-4",
+      "date": "2026-12-04",
+      "qno": 4,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "On which date is Indian Navy Day celebrated every year?",
+        "options": {
+          "A": "December 5",
+          "B": "December 4",
+          "C": "December 15",
+          "D": "October 21"
+        },
+        "explanation": "Indian Navy Day is observed every year on December 4 to commemorate the successful execution of Operation Trident during the 1971 Indo-Pakistan War. During this historic operation, the Indian Navy launched a successful attack on Karachi harbour, targeting Pakistani naval vessels and installations. The operation demonstrated the strength and operational capabilities of the Indian Navy. December 4 was formally adopted as Navy Day in 1972 at the Senior Naval Officers Conference. The day recognises the contributions of naval personnel in protecting India's maritime boundaries, safeguarding trade routes and maintaining national security."
+      },
+      "hi": {
+        "question": "भारतीय नौसेना दिवस हर वर्ष किस तारीख को मनाया जाता है?",
+        "options": {
+          "A": "5 दिसंबर",
+          "B": "4 दिसंबर",
+          "C": "15 दिसंबर",
+          "D": "21 अक्टूबर"
+        },
+        "explanation": "1971 के भारत-पाकिस्तान युद्ध के दौरान ऑपरेशन ट्राइडेंट के सफल क्रियान्वयन की याद में हर साल 4 दिसंबर को भारतीय नौसेना दिवस मनाया जाता है। इस ऐतिहासिक ऑपरेशन के दौरान, भारतीय नौसेना ने पाकिस्तानी नौसैनिक जहाजों और प्रतिष्ठानों को निशाना बनाते हुए कराची बंदरगाह पर एक सफल हमला किया। इस ऑपरेशन ने भारतीय नौसेना की ताकत और परिचालन क्षमताओं का प्रदर्शन किया। 1972 में वरिष्ठ नौसेना अधिकारी सम्मेलन में 4 दिसंबर को औपचारिक रूप से नौसेना दिवस के रूप में अपनाया गया था। यह दिन भारत की समुद्री सीमाओं की रक्षा, व्यापार मार्गों की सुरक्षा और राष्ट्रीय सुरक्षा बनाए रखने में नौसेना कर्मियों के योगदान को मान्यता देता है।"
+      },
+      "gu": {
+        "question": "દર વર્ષે ભારતીય નૌકાદળ દિવસ કઈ તારીખે ઉજવવામાં આવે છે?",
+        "options": {
+          "A": "5 ડિસેમ્બર",
+          "B": "4 ડિસેમ્બર",
+          "C": "15 ડિસેમ્બર",
+          "D": "21 ઓક્ટોબર"
+        },
+        "explanation": "1971ના ભારત-પાકિસ્તાન યુદ્ધ દરમિયાન ઓપરેશન ટ્રાઇડેન્ટના સફળ અમલની યાદમાં દર વર્ષે 4 ડિસેમ્બરે ભારતીય નૌકાદળ દિવસ મનાવવામાં આવે છે. આ ઐતિહાસિક ઓપરેશન દરમિયાન, ભારતીય નૌસેનાએ પાકિસ્તાની નૌકાદળના જહાજો અને સ્થાપનોને નિશાન બનાવીને કરાંચી બંદર પર સફળ હુમલો કર્યો. આ ઓપરેશને ભારતીય નૌકાદળની તાકાત અને ઓપરેશનલ ક્ષમતાઓ દર્શાવી હતી. વરિષ્ઠ નેવલ ઓફિસર્સ કોન્ફરન્સમાં 4 ડિસેમ્બરને ઔપચારિક રીતે 1972માં નેવી ડે તરીકે અપનાવવામાં આવ્યો હતો. આ દિવસ ભારતની દરિયાઈ સીમાઓની સુરક્ષા, વેપાર માર્ગોની સુરક્ષા અને રાષ્ટ્રીય સુરક્ષા જાળવવામાં નૌકાદળના કર્મચારીઓના યોગદાનને ઓળખે છે."
+      }
+    },
+    {
+      "id": "2026-12-04-5",
+      "date": "2026-12-04",
+      "qno": 5,
+      "answer": "A",
+      "category": "International",
+      "en": {
+        "question": "Which country will take over the chairship of the International IDEA Council of Member States from India for 2027?",
+        "options": {
+          "A": "South Africa",
+          "B": "Belgium",
+          "C": "Mauritius",
+          "D": "Mexico"
+        },
+        "explanation": "South Africa has taken over the chairship of the International Institute for Democracy and Electoral Assistance (International IDEA) Council of Member States from India. Chief Election Commissioner Gyanesh Kumar formally handed over the chairship to Mosotho Mopeya, Chairperson of South Africa’s Electoral Commission, on December 3, 2026, in New Delhi. India completed its year-long chairship, which began on December 3, 2025. During its tenure, India organised more than 45 events involving representatives from 59 Election Management Bodies and contributed to 36 thematic reports. South Africa will lead the council in 2027, with Belgium and Panama serving as vice-chairs."
+      },
+      "hi": {
+        "question": "कौन सा देश 2027 के लिए भारत से सदस्य देशों की अंतर्राष्ट्रीय IDEA परिषद की अध्यक्षता संभालेगा?",
+        "options": {
+          "A": "दक्षिण अफ़्रीका",
+          "B": "बेल्जियम",
+          "C": "मॉरीशस",
+          "D": "मेक्सिको"
+        },
+        "explanation": "दक्षिण अफ्रीका ने भारत से सदस्य देशों की इंटरनेशनल इंस्टीट्यूट फॉर डेमोक्रेसी एंड इलेक्टोरल असिस्टेंस (इंटरनेशनल आईडीईए) परिषद की अध्यक्षता संभाली है। मुख्य चुनाव आयुक्त ज्ञानेश कुमार ने 3 दिसंबर, 2026 को नई दिल्ली में औपचारिक रूप से दक्षिण अफ्रीका के चुनाव आयोग के अध्यक्ष मोसोथो मोपेया को अध्यक्षता सौंपी। भारत ने अपनी साल भर की अध्यक्षता पूरी की, जो 3 दिसंबर, 2025 को शुरू हुई। अपने कार्यकाल के दौरान, भारत ने 59 चुनाव प्रबंधन निकायों के प्रतिनिधियों को शामिल करते हुए 45 से अधिक कार्यक्रम आयोजित किए और 36 विषयगत रिपोर्टों में योगदान दिया। दक्षिण अफ्रीका 2027 में परिषद का नेतृत्व करेगा, जिसमें बेल्जियम और पनामा उपाध्यक्ष होंगे।"
+      },
+      "gu": {
+        "question": "કયો દેશ 2027 માટે ભારતમાંથી સભ્ય દેશોની આંતરરાષ્ટ્રીય IDEA કાઉન્સિલની અધ્યક્ષતા સંભાળશે?",
+        "options": {
+          "A": "દક્ષિણ આફ્રિકા",
+          "B": "બેલ્જિયમ",
+          "C": "મોરેશિયસ",
+          "D": "મેક્સિકો"
+        },
+        "explanation": "દક્ષિણ આફ્રિકાએ ભારતમાંથી ઇન્ટરનેશનલ ઇન્સ્ટિટ્યૂટ ફોર ડેમોક્રેસી એન્ડ ઇલેક્ટોરલ આસિસ્ટન્સ (ઇન્ટરનેશનલ IDEA) કાઉન્સિલ ઓફ મેમ્બર સ્ટેટ્સનું અધ્યક્ષપદ સંભાળ્યું છે. મુખ્ય ચૂંટણી કમિશનર જ્ઞાનેશ કુમારે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં દક્ષિણ આફ્રિકાના ચૂંટણી પંચના અધ્યક્ષ મોસોથો મોપેયાને ઔપચારિક રીતે અધ્યક્ષપદ સોંપ્યું. ભારતે 3 ડિસેમ્બર, 2025 ના રોજ શરૂ થયેલી તેની વર્ષ-લાંબી અધ્યક્ષતા પૂર્ણ કરી. તેના કાર્યકાળ દરમિયાન, ભારતે 59 ચૂંટણી વ્યવસ્થાપન સંસ્થાઓના પ્રતિનિધિઓને સામેલ કરતી 45 થી વધુ ઇવેન્ટ્સનું આયોજન કર્યું અને 36 વિષયોના અહેવાલોમાં યોગદાન આપ્યું. દક્ષિણ આફ્રિકા 2027 માં કાઉન્સિલનું નેતૃત્વ કરશે, જેમાં બેલ્જિયમ અને પનામા વાઇસ-ચેર તરીકે સેવા આપશે."
+      }
+    },
+    {
+      "id": "2026-12-04-6",
+      "date": "2026-12-04",
+      "qno": 6,
+      "answer": "A",
+      "category": "Important Days",
+      "en": {
+        "question": "When is International Cheetah Day celebrated every year?",
+        "options": {
+          "A": "December 4",
+          "B": "December 10",
+          "C": "November 29",
+          "D": "December 2"
+        },
+        "explanation": "International Cheetah Day is celebrated on December 4 every year to raise awareness about the threats facing cheetahs and the importance of their conservation. The day was established on December 4, 2010, in honour of Khayam, a female cheetah associated with American conservationist Dr Laurie Marker. Her experiences in Namibia inspired Marker to work towards protecting cheetahs. She established the Cheetah Conservation Fund (CCF) in 1990 to ensure the long-term survival of cheetahs and their natural habitats. The day highlights major threats such as habitat loss, declining prey, illegal wildlife trade and human-wildlife conflict."
+      },
+      "hi": {
+        "question": "हर वर्ष अंतर्राष्ट्रीय चीता दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "4 दिसंबर",
+          "B": "10 दिसंबर",
+          "C": "29 नवंबर",
+          "D": "2 दिसंबर"
+        },
+        "explanation": "चीतों के सामने आने वाले खतरों और उनके संरक्षण के महत्व के बारे में जागरूकता बढ़ाने के लिए हर साल 4 दिसंबर को अंतर्राष्ट्रीय चीता दिवस मनाया जाता है। इस दिन की स्थापना 4 दिसंबर 2010 को अमेरिकी संरक्षणवादी डॉ. लॉरी मार्कर से जुड़ी मादा चीता खय्याम के सम्मान में की गई थी। नामीबिया में उनके अनुभवों ने मार्कर को चीतों की सुरक्षा की दिशा में काम करने के लिए प्रेरित किया। उन्होंने चीतों और उनके प्राकृतिक आवासों के दीर्घकालिक अस्तित्व को सुनिश्चित करने के लिए 1990 में चीता संरक्षण कोष (सीसीएफ) की स्थापना की। यह दिन निवास स्थान के नुकसान, घटते शिकार, अवैध वन्यजीव व्यापार और मानव-वन्यजीव संघर्ष जैसे प्रमुख खतरों पर प्रकाश डालता है।"
+      },
+      "gu": {
+        "question": "દર વર્ષે આંતરરાષ્ટ્રીય ચિત્તા દિવસ ક્યારે ઉજવવામાં આવે છે?",
+        "options": {
+          "A": "4 ડિસેમ્બર",
+          "B": "10 ડિસેમ્બર",
+          "C": "29 નવેમ્બર",
+          "D": "2 ડિસેમ્બર"
+        },
+        "explanation": "ચિત્તા સામેના જોખમો અને તેમના સંરક્ષણના મહત્વ વિશે જાગૃતિ લાવવા દર વર્ષે 4 ડિસેમ્બરે આંતરરાષ્ટ્રીય ચિત્તા દિવસ ઉજવવામાં આવે છે. આ દિવસની સ્થાપના 4 ડિસેમ્બર, 2010ના રોજ અમેરિકન સંરક્ષણવાદી ડૉ. લૌરી માર્કર સાથે સંકળાયેલી માદા ચિત્તા ખયામના માનમાં કરવામાં આવી હતી. નામિબિયામાં તેના અનુભવોએ માર્કરને ચિત્તાના રક્ષણ તરફ કામ કરવા પ્રેરણા આપી. તેણીએ 1990 માં ચિત્તા સંરક્ષણ ભંડોળ (CCF) ની સ્થાપના કરી જેથી ચિત્તાઓ અને તેમના કુદરતી રહેઠાણોના લાંબા ગાળાના અસ્તિત્વની ખાતરી કરી શકાય. આ દિવસ વસવાટની ખોટ, ઘટતો શિકાર, ગેરકાયદેસર વન્યપ્રાણી વેપાર અને માનવ-વન્યજીવન સંઘર્ષ જેવા મુખ્ય જોખમોને પ્રકાશિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-04-7",
+      "date": "2026-12-04",
+      "qno": 7,
+      "answer": "D",
+      "category": "Important Days",
+      "en": {
+        "question": "On which date is the International Day of Banks celebrated every year?",
+        "options": {
+          "A": "December 10",
+          "B": "November 19",
+          "C": "December 1",
+          "D": "December 4"
+        },
+        "explanation": "International Day of Banks is celebrated every year on December 4 to recognise the important role of banks in promoting economic development, reducing poverty and improving people's lives. The United Nations General Assembly established this observance through Resolution A/RES/74/245, adopted on December 19, 2019. The day was first celebrated in 2020. It highlights the contributions of national and international banking institutions towards sustainable development and the 2030 Agenda for Sustainable Development. Banks play a vital role in providing financial services, supporting businesses, encouraging savings, promoting financial inclusion and funding development projects."
+      },
+      "hi": {
+        "question": "प्रत्येक वर्ष अंतर्राष्ट्रीय बैंक दिवस किस तारीख को मनाया जाता है?",
+        "options": {
+          "A": "10 दिसंबर",
+          "B": "19 नवंबर",
+          "C": "1 दिसंबर",
+          "D": "4 दिसंबर"
+        },
+        "explanation": "आर्थिक विकास को बढ़ावा देने, गरीबी कम करने और लोगों के जीवन में सुधार लाने में बैंकों की महत्वपूर्ण भूमिका को पहचानने के लिए हर साल 4 दिसंबर को अंतर्राष्ट्रीय बैंक दिवस मनाया जाता है। संयुक्त राष्ट्र महासभा ने 19 दिसंबर, 2019 को अपनाए गए संकल्प ए/आरईएस/74/245 के माध्यम से इस उत्सव की स्थापना की। यह दिन पहली बार 2020 में मनाया गया था। यह सतत विकास के लिए राष्ट्रीय और अंतर्राष्ट्रीय बैंकिंग संस्थानों के योगदान और सतत विकास के लिए 2030 एजेंडा पर प्रकाश डालता है। बैंक वित्तीय सेवाएँ प्रदान करने, व्यवसायों को समर्थन देने, बचत को प्रोत्साहित करने, वित्तीय समावेशन को बढ़ावा देने और विकास परियोजनाओं के वित्तपोषण में महत्वपूर्ण भूमिका निभाते हैं।"
+      },
+      "gu": {
+        "question": "દર વર્ષે કઈ તારીખે આંતરરાષ્ટ્રીય બેંક દિવસ ઉજવવામાં આવે છે?",
+        "options": {
+          "A": "10 ડિસેમ્બર",
+          "B": "19 નવેમ્બર",
+          "C": "1 ડિસેમ્બર",
+          "D": "4 ડિસેમ્બર"
+        },
+        "explanation": "આર્થિક વિકાસને પ્રોત્સાહન આપવા, ગરીબી ઘટાડવા અને લોકોના જીવનને સુધારવામાં બેંકોની મહત્વપૂર્ણ ભૂમિકાને ઓળખવા માટે દર વર્ષે 4 ડિસેમ્બરે આંતરરાષ્ટ્રીય બેંક દિવસ ઉજવવામાં આવે છે. યુનાઇટેડ નેશન્સ જનરલ એસેમ્બલીએ 19 ડિસેમ્બર, 2019 ના રોજ અપનાવવામાં આવેલા ઠરાવ એક/RES/74/245 દ્વારા આ પાલનની સ્થાપના કરી હતી. આ દિવસ સૌપ્રથમવાર 2020 માં ઉજવવામાં આવ્યો હતો. તે ટકાઉ વિકાસ અને 2030 એજન્ડા ફોર સસ્ટેનેબલ ડેવલપમેન્ટ તરફ રાષ્ટ્રીય અને આંતરરાષ્ટ્રીય બેંકિંગ સંસ્થાઓના યોગદાનને પ્રકાશિત કરે છે. બેંકો નાણાકીય સેવાઓ પૂરી પાડવા, વ્યવસાયોને ટેકો આપવા, બચતને પ્રોત્સાહિત કરવા, નાણાકીય સમાવેશને પ્રોત્સાહન આપવા અને વિકાસ પ્રોજેક્ટ્સને ભંડોળ પૂરું પાડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
+      }
+    },
+    {
+      "id": "2026-12-04-8",
+      "date": "2026-12-04",
+      "qno": 8,
+      "answer": "A",
+      "category": "International",
+      "en": {
+        "question": "Which country will host the World Travel and Tourism Council (WTTC) Global Summit 2027?",
+        "options": {
+          "A": "India",
+          "B": "Japan",
+          "C": "Australia",
+          "D": "Brazil"
+        },
+        "explanation": "India will host the World Travel and Tourism Council (WTTC) Global Summit 2027 in New Delhi from September 15 to 17, 2027. This will be the second time India hosts the prestigious international tourism event after a gap of 22 years, as the country last hosted it in 2005. The Ministry of Tourism has started preparations by forming a Stakeholders’ Committee chaired by Union Tourism and Culture Minister Gajendra Singh Shekhawat. Alongside the summit, the ministry also proposes to organise the India Tourism Investment Summit in partnership with Invest India to attract investments in the tourism and hospitality sectors."
+      },
+      "hi": {
+        "question": "विश्व यात्रा और पर्यटन परिषद (डब्ल्यूटीटीसी) वैश्विक शिखर सम्मेलन 2027 की मेजबानी कौन सा देश करेगा?",
+        "options": {
+          "A": "भारत",
+          "B": "जापान",
+          "C": "ऑस्ट्रेलिया",
+          "D": "ब्राज़ील"
+        },
+        "explanation": "भारत 15 से 17 सितंबर, 2027 तक नई दिल्ली में विश्व यात्रा और पर्यटन परिषद (डब्ल्यूटीटीसी) वैश्विक शिखर सम्मेलन 2027 की मेजबानी करेगा। यह दूसरी बार होगा जब भारत 22 वर्षों के अंतराल के बाद प्रतिष्ठित अंतरराष्ट्रीय पर्यटन कार्यक्रम की मेजबानी करेगा, क्योंकि देश ने आखिरी बार 2005 में इसकी मेजबानी की थी। पर्यटन मंत्रालय ने केंद्रीय पर्यटन और संस्कृति मंत्री गजेंद्र सिंह शेखावत की अध्यक्षता में एक हितधारक समिति का गठन करके तैयारी शुरू कर दी है। शिखर सम्मेलन के साथ-साथ, मंत्रालय ने पर्यटन और आतिथ्य क्षेत्रों में निवेश आकर्षित करने के लिए इन्वेस्ट इंडिया के साथ साझेदारी में भारत पर्यटन निवेश शिखर सम्मेलन आयोजित करने का भी प्रस्ताव रखा है।"
+      },
+      "gu": {
+        "question": "કયો દેશ વર્લ્ડ ટ્રાવેલ એન્ડ ટુરિઝમ કાઉન્સિલ (WTTC) ગ્લોબલ સમિટ 2027નું આયોજન કરશે?",
+        "options": {
+          "A": "ભારત",
+          "B": "જાપાન",
+          "C": "ઓસ્ટ્રેલિયા",
+          "D": "બ્રાઝિલ"
+        },
+        "explanation": "ભારત 15 થી 17 સપ્ટેમ્બર, 2027 દરમિયાન નવી દિલ્હીમાં વર્લ્ડ ટ્રાવેલ એન્ડ ટુરિઝમ કાઉન્સિલ (WTTC) ગ્લોબલ સમિટ 2027ની યજમાની કરશે. ભારત 22 વર્ષના અંતરાલ પછી આ બીજી વખત પ્રતિષ્ઠિત આંતરરાષ્ટ્રીય પ્રવાસન સમારોહનું આયોજન કરશે, કારણ કે દેશે છેલ્લે 2005માં તેની યજમાની કરી હતી. પ્રવાસન મંત્રાલયે સ્ટેહોલ્ડર્સની એક સમિતિ દ્વારા તૈયારી શરૂ કરી છે. પર્યટન અને સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત. સમિટની સાથે, મંત્રાલયે પ્રવાસન અને હોસ્પિટાલિટી ક્ષેત્રોમાં રોકાણ આકર્ષવા માટે ઈન્વેસ્ટ ઈન્ડિયા સાથે ભાગીદારીમાં ઈન્ડિયા ટુરિઝમ ઈન્વેસ્ટમેન્ટ સમિટનું આયોજન કરવાનો પ્રસ્તાવ પણ મૂક્યો છે."
+      }
+    },
+    {
+      "id": "2026-12-04-9",
+      "date": "2026-12-04",
+      "qno": 9,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "Where is the Indian Army's newly inaugurated headquarters, Shaurya Bhawan, located?",
+        "options": {
+          "A": "Mumbai",
+          "B": "New Delhi",
+          "C": "Jaipur",
+          "D": "Lucknow"
+        },
+        "explanation": "Shaurya Bhawan, the new headquarters of the Indian Army, is located in New Delhi. It was inaugurated in December 2026 by General Dhiraj Seth, the Chief of the Army Staff. The newly constructed eight-storey building is spread across 40 acres and can accommodate up to 5,500 personnel. It replaces the historic South Block, which served as the Army Headquarters for nearly eight decades. Shaurya Bhawan features modern infrastructure, technology-enabled facilities and sustainable building systems. Its architectural design consists of two wings arranged around a circular structure inspired by the Ashoka Chakra."
+      },
+      "hi": {
+        "question": "भारतीय सेना का नव उद्घाटन मुख्यालय, शौर्य भवन कहाँ स्थित है?",
+        "options": {
+          "A": "मुंबई",
+          "B": "नई दिल्ली",
+          "C": "जयपुर",
+          "D": "लखनऊ"
+        },
+        "explanation": "भारतीय सेना का नया मुख्यालय शौर्य भवन नई दिल्ली में स्थित है। इसका उद्घाटन दिसंबर 2026 में थल सेनाध्यक्ष जनरल धीरज सेठ ने किया था। नवनिर्मित आठ मंजिला इमारत 40 एकड़ में फैली हुई है और इसमें 5,500 कर्मचारी रह सकते हैं। यह ऐतिहासिक साउथ ब्लॉक का स्थान लेता है, जो लगभग आठ दशकों तक सेना मुख्यालय के रूप में कार्य करता था। शौर्य भवन में आधुनिक बुनियादी ढाँचा, प्रौद्योगिकी-सक्षम सुविधाएँ और टिकाऊ भवन प्रणालियाँ हैं। इसके वास्तुशिल्प डिजाइन में अशोक चक्र से प्रेरित एक गोलाकार संरचना के चारों ओर व्यवस्थित दो पंख शामिल हैं।"
+      },
+      "gu": {
+        "question": "ભારતીય સેનાનું નવું ઉદઘાટન થયેલ મુખ્ય મથક શૌર્ય ભવન ક્યાં આવેલું છે?",
+        "options": {
+          "A": "મુંબઈ",
+          "B": "નવી દિલ્હી",
+          "C": "જયપુર",
+          "D": "લખનૌ"
+        },
+        "explanation": "શૌર્ય ભવન, ભારતીય સેનાનું નવું મુખ્યાલય, નવી દિલ્હીમાં આવેલું છે. તેનું ઉદ્ઘાટન ડિસેમ્બર 2026 માં આર્મી સ્ટાફના વડા જનરલ ધીરજ સેઠ દ્વારા કરવામાં આવ્યું હતું. નવનિર્મિત આઠ માળની ઇમારત 40 એકરમાં ફેલાયેલી છે અને તેમાં 5,500 કર્મચારીઓને સમાવી શકાય છે. તે ઐતિહાસિક સાઉથ બ્લોકનું સ્થાન લે છે, જેણે લગભગ આઠ દાયકા સુધી આર્મી હેડક્વાર્ટર તરીકે સેવા આપી હતી. શૌર્ય ભવન આધુનિક ઈન્ફ્રાસ્ટ્રક્ચર, ટેક્નોલોજી-સક્ષમ સુવિધાઓ અને ટકાઉ બિલ્ડીંગ સિસ્ટમ ધરાવે છે. તેની આર્કિટેક્ચરલ ડિઝાઇનમાં અશોક ચક્રથી પ્રેરિત ગોળાકાર માળખાની આસપાસ ગોઠવાયેલી બે પાંખોનો સમાવેશ થાય છે."
+      }
+    },
+    {
       "id": "2026-11-29-1",
       "date": "2026-11-29",
       "qno": 1,
+      "answer": "B",
+      "category": "Technology",
+      "en": {
+        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
+        "options": {
+          "A": "Razorpay",
+          "B": "Cashfree Payments",
+          "C": "Paytm",
+          "D": "PhonePe"
+        },
+        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
+      },
+      "hi": {
+        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
+        "options": {
+          "A": "रेज़रपे",
+          "B": "कैशफ्री भुगतान",
+          "C": "पेटीएम",
+          "D": "फोनपे"
+        },
+        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
+      },
+      "gu": {
+        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
+        "options": {
+          "A": "રેઝરપે",
+          "B": "કેશફ્રી ચૂકવણીઓ",
+          "C": "પેટીએમ",
+          "D": "ફોનપે"
+        },
+        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
+      }
+    },
+    {
+      "id": "2026-11-29-2",
+      "date": "2026-11-29",
+      "qno": 2,
       "answer": "D",
       "category": "Technology",
       "en": {
@@ -72692,43 +73434,6 @@
           "D": "ભારતજન"
         },
         "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
-      }
-    },
-    {
-      "id": "2026-11-29-2",
-      "date": "2026-11-29",
-      "qno": 2,
-      "answer": "C",
-      "category": "National",
-      "en": {
-        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
-        "options": {
-          "A": "IIT Madras",
-          "B": "IIT Bombay",
-          "C": "IIT Kanpur",
-          "D": "IIT Delhi"
-        },
-        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
-      },
-      "hi": {
-        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
-        "options": {
-          "A": "आईआईटी मद्रास",
-          "B": "आईआईटी बॉम्बे",
-          "C": "आईआईटी कानपुर",
-          "D": "आईआईटी दिल्ली"
-        },
-        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
-      },
-      "gu": {
-        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
-        "options": {
-          "A": "IIT મદ્રાસ",
-          "B": "IIT બોમ્બે",
-          "C": "IIT કાનપુર",
-          "D": "IIT દિલ્હી"
-        },
-        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
       }
     },
     {
@@ -72773,43 +73478,6 @@
       "date": "2026-11-29",
       "qno": 4,
       "answer": "A",
-      "category": "Science",
-      "en": {
-        "question": "At which institution was India's first dedicated Human Metabolic Chamber Facility inaugurated?",
-        "options": {
-          "A": "CMC Vellore",
-          "B": "AIIMS New Delhi",
-          "C": "Tata Memorial Hospital",
-          "D": "JIPMER Puducherry"
-        },
-        "explanation": "India's first dedicated Human Metabolic Chamber Facility was inaugurated at Christian Medical College (CMC), Vellore, on November 23, 2026, by Union Health Secretary Punya Salila Srivastava. The facility was jointly established by the Tata Institute of Fundamental Research (TIFR) and CMC Vellore to advance research on metabolic disorders. It functions as a room-sized calorimeter that measures oxygen consumption and carbon dioxide production to calculate an individual's total energy expenditure over 24 hours or longer. It also helps researchers understand how the human body uses fats and carbohydrates during meals, physical activity and sleep. The facility is expected to support research into obesity, diabetes and other metabolic conditions."
-      },
-      "hi": {
-        "question": "भारत की पहली समर्पित मानव मेटाबोलिक चैंबर सुविधा का उद्घाटन किस संस्थान में किया गया?",
-        "options": {
-          "A": "सीएमसी वेल्लोर",
-          "B": "एम्स नई दिल्ली",
-          "C": "टाटा मेमोरियल हॉस्पिटल",
-          "D": "JIPMER पुडुचेरी"
-        },
-        "explanation": "भारत's पहला dedicated Human Metabolic Chamber Facility था inaugurated पर Christian Medical College (CMC), Vellore, पर November 23, 2026, द्वारा Union Health Secretary Punya Salila Srivastava.  facility था jointly established द्वारा  Tata Institute का Fundamental Research (TIFR) और CMC Vellore को advance research पर metabolic disorders. It functions as एक room-sized calorimeter वह measures oxygen consumption और carbon dioxide production को calculate एक individual' का कुल ऊर्जा व्यय 24 घंटे या उससे अधिक। यह शोधकर्ताओं को यह समझने में भी मदद करता है कि मानव शरीर भोजन, शारीरिक गतिविधि और नींद के दौरान वसा और कार्बोहाइड्रेट का उपयोग कैसे करता है। इस सुविधा से मोटापा, मधुमेह और अन्य चयापचय स्थितियों पर अनुसंधान में सहायता मिलने की उम्मीद है।"
-      },
-      "gu": {
-        "question": "ભારતની પ્રથમ સમર્પિત હ્યુમન મેટાબોલિક ચેમ્બર ફેસિલિટીનું ઉદ્ઘાટન કઈ સંસ્થામાં કરવામાં આવ્યું હતું?",
-        "options": {
-          "A": "સીએમસી વેલ્લોર",
-          "B": "એઈમ્સ નવી દિલ્હી",
-          "C": "ટાટા મેમોરિયલ હોસ્પિટલ",
-          "D": "JIPMER પુડુચેરી"
-        },
-        "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
-      }
-    },
-    {
-      "id": "2026-11-29-5",
-      "date": "2026-11-29",
-      "qno": 5,
-      "answer": "A",
       "category": "State",
       "en": {
         "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
@@ -72843,114 +73511,151 @@
       }
     },
     {
+      "id": "2026-11-29-5",
+      "date": "2026-11-29",
+      "qno": 5,
+      "answer": "A",
+      "category": "Science",
+      "en": {
+        "question": "At which institution was India's first dedicated Human Metabolic Chamber Facility inaugurated?",
+        "options": {
+          "A": "CMC Vellore",
+          "B": "AIIMS New Delhi",
+          "C": "Tata Memorial Hospital",
+          "D": "JIPMER Puducherry"
+        },
+        "explanation": "India's first dedicated Human Metabolic Chamber Facility was inaugurated at Christian Medical College (CMC), Vellore, on November 23, 2026, by Union Health Secretary Punya Salila Srivastava. The facility was jointly established by the Tata Institute of Fundamental Research (TIFR) and CMC Vellore to advance research on metabolic disorders. It functions as a room-sized calorimeter that measures oxygen consumption and carbon dioxide production to calculate an individual's total energy expenditure over 24 hours or longer. It also helps researchers understand how the human body uses fats and carbohydrates during meals, physical activity and sleep. The facility is expected to support research into obesity, diabetes and other metabolic conditions."
+      },
+      "hi": {
+        "question": "भारत की पहली समर्पित मानव मेटाबोलिक चैंबर सुविधा का उद्घाटन किस संस्थान में किया गया?",
+        "options": {
+          "A": "सीएमसी वेल्लोर",
+          "B": "एम्स नई दिल्ली",
+          "C": "टाटा मेमोरियल हॉस्पिटल",
+          "D": "JIPMER पुडुचेरी"
+        },
+        "explanation": "भारत's पहला dedicated Human Metabolic Chamber Facility था inaugurated पर Christian Medical College (CMC), Vellore, पर November 23, 2026, द्वारा Union Health Secretary Punya Salila Srivastava.  facility था jointly established द्वारा  Tata Institute का Fundamental Research (TIFR) और CMC Vellore को advance research पर metabolic disorders. It functions as एक room-sized calorimeter वह measures oxygen consumption और carbon dioxide production को calculate एक individual' का कुल ऊर्जा व्यय 24 घंटे या उससे अधिक। यह शोधकर्ताओं को यह समझने में भी मदद करता है कि मानव शरीर भोजन, शारीरिक गतिविधि और नींद के दौरान वसा और कार्बोहाइड्रेट का उपयोग कैसे करता है। इस सुविधा से मोटापा, मधुमेह और अन्य चयापचय स्थितियों पर अनुसंधान में सहायता मिलने की उम्मीद है।"
+      },
+      "gu": {
+        "question": "ભારતની પ્રથમ સમર્પિત હ્યુમન મેટાબોલિક ચેમ્બર ફેસિલિટીનું ઉદ્ઘાટન કઈ સંસ્થામાં કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "સીએમસી વેલ્લોર",
+          "B": "એઈમ્સ નવી દિલ્હી",
+          "C": "ટાટા મેમોરિયલ હોસ્પિટલ",
+          "D": "JIPMER પુડુચેરી"
+        },
+        "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
+      }
+    },
+    {
       "id": "2026-11-29-6",
       "date": "2026-11-29",
       "qno": 6,
-      "answer": "B",
-      "category": "Technology",
+      "answer": "C",
+      "category": "National",
       "en": {
-        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
+        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
         "options": {
-          "A": "Razorpay",
-          "B": "Cashfree Payments",
-          "C": "Paytm",
-          "D": "PhonePe"
+          "A": "IIT Madras",
+          "B": "IIT Bombay",
+          "C": "IIT Kanpur",
+          "D": "IIT Delhi"
         },
-        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
+        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
       },
       "hi": {
-        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
+        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
         "options": {
-          "A": "रेज़रपे",
-          "B": "कैशफ्री भुगतान",
-          "C": "पेटीएम",
-          "D": "फोनपे"
+          "A": "आईआईटी मद्रास",
+          "B": "आईआईटी बॉम्बे",
+          "C": "आईआईटी कानपुर",
+          "D": "आईआईटी दिल्ली"
         },
-        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
+        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
       },
       "gu": {
-        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
+        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
         "options": {
-          "A": "રેઝરપે",
-          "B": "કેશફ્રી ચૂકવણીઓ",
-          "C": "પેટીએમ",
-          "D": "ફોનપે"
+          "A": "IIT મદ્રાસ",
+          "B": "IIT બોમ્બે",
+          "C": "IIT કાનપુર",
+          "D": "IIT દિલ્હી"
         },
-        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
+        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
       }
     },
     {
       "id": "2026-11-22-1",
       "date": "2026-11-22",
       "qno": 1,
-      "answer": "C",
-      "category": "Agriculture",
+      "answer": "D",
+      "category": "Defence",
       "en": {
-        "question": "In which city was the 14th Indian Fisheries and Aquaculture Forum (14IFAF) held?",
+        "question": "Which country unveiled the SUPER ICE long-range cruise missile developed by Rafael Advanced Defence Systems?",
         "options": {
-          "A": "Hyderabad",
-          "B": "Chennai",
-          "C": "Bhubaneswar",
-          "D": "Kolkata"
+          "A": "United States",
+          "B": "France",
+          "C": "Russia",
+          "D": "Israel"
         },
-        "explanation": "Bhubaneswar, Odisha, hosted the 14th Indian Fisheries and Aquaculture Forum (14IFAF) at the ICAR-Central Institute of Freshwater Aquaculture (CIFA) from November 18 to 20, 2026. The three-day conference was organised under the theme \"Transforming Aquaculture and Fisheries: Bridging Science and Society\". More than 1,000 delegates from India and six other countries participated in the event. Key discussions focused on artificial intelligence, genome editing, precision aquaculture, genetic improvement and sustainable fisheries management. The forum aimed to strengthen scientific research, technological innovation and sustainable development in India's fisheries and aquaculture sectors."
+        "explanation": "Israel unveiled the SUPER ICE long-range cruise missile through its defence company, Rafael Advanced Defence Systems, on November 20, 2026. The missile is equipped with a 1,000-pound (454 kg) MK83-compatible warhead, which is four times heavier than the warhead of the earlier ICE BREAKER missile. It features autonomous navigation and Electro-Optical image-matching technology for precision targeting. The missile can fly at low altitudes, follow terrain and operate in all-weather conditions. It can be launched from aircraft, naval vessels and ground-based platforms, making it a versatile weapon for striking high-value strategic targets."
       },
       "hi": {
-        "question": "14वां भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) किस शहर में आयोजित किया गया था?",
+        "question": "राफेल एडवांस्ड डिफेंस सिस्टम्स द्वारा विकसित सुपर आईसीई लंबी दूरी की क्रूज मिसाइल का अनावरण किस देश ने किया?",
         "options": {
-          "A": "हैदराबाद",
-          "B": "चेन्नई",
-          "C": "भुवनेश्वर",
-          "D": "कोलकाता"
+          "A": "संयुक्त राज्य अमेरिका",
+          "B": "फ़्रांस",
+          "C": "रूस",
+          "D": "इजराइल"
         },
-        "explanation": "भुवनेश्वर, ओडिशा ने 18 से 20 नवंबर, 2026 तक आईसीएआर-सेंट्रल इंस्टीट्यूट ऑफ फ्रेशवाटर एक्वाकल्चर (CIFA) में 14वें भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) की मेजबानी की। तीन दिवसीय सम्मेलन theme \"Transforming Aquaculture और Fisheries: Bridging Science और Society\" के तहत आयोजित किया गया था। इस आयोजन में भारत और छह अन्य देशों के 1,000 से अधिक प्रतिनिधियों ने भाग लिया। मुख्य चर्चाएँ कृत्रिम बुद्धिमत्ता, जीनोम संपादन, सटीक जलीय कृषि, आनुवंशिक सुधार और टिकाऊ मत्स्य पालन प्रबंधन पर केंद्रित थीं। इस मंच का उद्देश्य भारत के मत्स्य पालन और जलीय कृषि क्षेत्रों में वैज्ञानिक अनुसंधान, तकनीकी नवाचार और सतत विकास को मजबूत करना है।"
+        "explanation": "इज़राइल ने 20 नवंबर, 2026 को अपनी रक्षा कंपनी, राफेल एडवांस्ड डिफेंस सिस्टम्स के माध्यम से सुपर आईसीई लंबी दूरी की क्रूज मिसाइल का अनावरण किया। मिसाइल 1,000 पाउंड (454 किलोग्राम) एमके83-संगत वारहेड से लैस है, जो पहले के आईसीई ब्रेकर मिसाइल के वारहेड से चार गुना भारी है। इसमें सटीक लक्ष्यीकरण के लिए स्वायत्त नेविगेशन और इलेक्ट्रो-ऑप्टिकल छवि-मिलान तकनीक की सुविधा है। मिसाइल कम ऊंचाई पर उड़ सकती है, इलाके का अनुसरण कर सकती है और हर मौसम में काम कर सकती है। इसे विमान, नौसैनिक जहाजों और जमीन-आधारित प्लेटफार्मों से लॉन्च किया जा सकता है, जिससे यह उच्च-मूल्य वाले रणनीतिक लक्ष्यों पर हमला करने के लिए एक बहुमुखी हथियार बन जाता है।"
       },
       "gu": {
-        "question": "14મી ભારતીય ફિશરીઝ એન્ડ એક્વાકલ્ચર ફોરમ (14IFAF) કયા શહેરમાં યોજાઈ હતી?",
+        "question": "કયા દેશે રાફેલ એડવાન્સ્ડ ડિફેન્સ સિસ્ટમ્સ દ્વારા વિકસિત SUPER ICE લાંબા અંતરની ક્રુઝ મિસાઈલનું અનાવરણ કર્યું?",
         "options": {
-          "A": "હૈદરાબાદ",
-          "B": "ચેન્નાઈ",
-          "C": "ભુવનેશ્વર",
-          "D": "કોલકાતા"
+          "A": "યુનાઇટેડ સ્ટેટ્સ",
+          "B": "ફ્રાન્સ",
+          "C": "રશિયા",
+          "D": "ઈઝરાયેલ"
         },
-        "explanation": "ભુવનેશ્વર, ઓડિશાએ 18 થી 20 નવેમ્બર, 2026 દરમિયાન ICAR-સેન્ટ્રલ ઇન્સ્ટિટ્યૂટ ઑફ ફ્રેશવોટર એક્વાકલ્ચર (CIFA) ખાતે 14મી ભારતીય મત્સ્યઉદ્યોગ અને એક્વાકલ્ચર ફોરમ (14IFAF) નું આયોજન કર્યું હતું. __ENG_THEME_TOKEN__000 હેઠળ ત્રણ દિવસીય કોન્ફરન્સનું આયોજન કરવામાં આવ્યું હતું. આ કાર્યક્રમમાં ભારત અને અન્ય છ દેશોના 1,000 થી વધુ પ્રતિનિધિઓએ ભાગ લીધો હતો. આર્ટિફિશિયલ ઇન્ટેલિજન્સ, જીનોમ એડિટિંગ, પ્રિસિઝન એક્વાકલ્ચર, આનુવંશિક સુધારણા અને ટકાઉ મત્સ્યઉદ્યોગ વ્યવસ્થાપન પર મુખ્ય ચર્ચાઓ કેન્દ્રિત હતી. આ ફોરમનો ઉદ્દેશ્ય ભારતના મત્સ્યોદ્યોગ અને જળચરઉછેર ક્ષેત્રોમાં વૈજ્ઞાનિક સંશોધન, તકનીકી નવીનતા અને ટકાઉ વિકાસને મજબૂત કરવાનો છે."
+        "explanation": "ઇઝરાયેલે તેની સંરક્ષણ કંપની, રાફેલ એડવાન્સ્ડ ડિફેન્સ સિસ્ટમ્સ દ્વારા 20 નવેમ્બર, 2026 ના રોજ સુપર ICE લાંબા અંતરની ક્રુઝ મિસાઇલનું અનાવરણ કર્યું હતું. મિસાઇલ 1,000-પાઉન્ડ (454 kg) MK83-સુસંગત વૉરહેડથી સજ્જ છે, જે અગાઉના CEBREAKER મિસાઇલના વૉરહેડ કરતાં ચાર ગણી ભારે છે. તે ચોકસાઇ લક્ષ્યીકરણ માટે સ્વાયત્ત નેવિગેશન અને ઇલેક્ટ્રો-ઓપ્ટિકલ ઇમેજ-મેચિંગ ટેક્નોલોજી દર્શાવે છે. મિસાઈલ ઓછી ઉંચાઈ પર ઉડી શકે છે, ભૂપ્રદેશને અનુસરી શકે છે અને તમામ હવામાન પરિસ્થિતિઓમાં કામ કરી શકે છે. તેને એરક્રાફ્ટ, નૌકાદળના જહાજો અને જમીન-આધારિત પ્લેટફોર્મ પરથી લોન્ચ કરી શકાય છે, જે તેને ઉચ્ચ મૂલ્યના વ્યૂહાત્મક લક્ષ્યો પર પ્રહાર કરવા માટે બહુમુખી શસ્ત્ર બનાવે છે."
       }
     },
     {
       "id": "2026-11-22-2",
       "date": "2026-11-22",
       "qno": 2,
-      "answer": "C",
-      "category": "Sports",
+      "answer": "B",
+      "category": "Education",
       "en": {
-        "question": "Which Indian organisation became the first to win the World Sailing 11th Hour Racing Impact Award in 2026?",
+        "question": "Which Indian institution emerged as the highest-ranked Indian university in the QS World University Rankings: Sustainability 2027?",
         "options": {
-          "A": "Indian Sailing Federation",
-          "B": "Royal Madras Yacht Club",
-          "C": "Yacht Club of Hyderabad",
-          "D": "Mumbai Yacht Club"
+          "A": "IIT Bombay",
+          "B": "IIT Delhi",
+          "C": "IIT Kharagpur",
+          "D": "University of Delhi"
         },
-        "explanation": "Yacht Club of Hyderabad (YCH) became the first Indian organisation to receive the prestigious World Sailing 11th Hour Racing Impact Award on November 18, 2026, in Qingdao, China. The award recognizes initiatives that contribute to World Sailing's Sustainability Agenda 2030. The club's flagship programme, Project Naavika, focuses on training girls from marginalised backgrounds and preparing them for international competitions such as the Asian Games and World Championships. Founded in 2009 by Suheim Sheikh, the club has also helped 32 sailors join the Indian Navy and Indian Army. It has won 332 national medals and 29 international medals."
+        "explanation": "IIT Delhi emerged as the highest-ranked Indian institution in the QS World University Rankings: Sustainability 2027, securing the 194th position globally. It improved its ranking by 11 places compared to the previous year. IIT Kharagpur secured the second position among Indian institutions at 224th, followed by the University of Delhi at 237th. The global rankings were released on November 17, 2026. Lund University of Sweden retained the first position worldwide, followed by ETH Zurich and the University of Toronto. The rankings assess universities based on environmental sustainability and social impact indicators, including equality, employability and sustainable research."
       },
       "hi": {
-        "question": "कौन सा भारतीय संगठन 2026 में वर्ल्ड सेलिंग 11वें आवर रेसिंग इम्पैक्ट अवार्ड जीतने वाला पहला संगठन बना?",
+        "question": "QS वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में कौन सा भारतीय संस्थान सर्वोच्च रैंक वाले भारतीय विश्वविद्यालय के रूप में उभरा?",
         "options": {
-          "A": "भारतीय नौकायन संघ",
-          "B": "रॉयल मद्रास यॉट क्लब",
-          "C": "हैदराबाद का यॉट क्लब",
-          "D": "मुंबई यॉट क्लब"
+          "A": "आईआईटी बॉम्बे",
+          "B": "आईआईटी दिल्ली",
+          "C": "आईआईटी खड़गपुर",
+          "D": "दिल्ली विश्वविद्यालय"
         },
-        "explanation": "यॉट क्लब ऑफ हैदराबाद (YCH) 18 नवंबर, 2026 को क़िंगदाओ, चीन में प्रतिष्ठित वर्ल्ड सेलिंग 11वें ऑवर रेसिंग इम्पैक्ट अवार्ड प्राप्त करने वाला पहला भारतीय संगठन बन गया। यह पुरस्कार उन पहलों को मान्यता देता है जो वर्ल्ड सेलिंग's Sustainability Agenda 2030.  club' के प्रमुख कार्यक्रम, प्रोजेक्ट नाविका में योगदान करते हैं, जो हाशिए की पृष्ठभूमि से लड़कियों को प्रशिक्षण देने और उन्हें एशियाई खेलों और विश्व चैंपियनशिप जैसी अंतरराष्ट्रीय प्रतियोगिताओं के लिए तैयार करने पर केंद्रित है। 2009 में सुहेम शेख द्वारा स्थापित, क्लब ने 32 नाविकों को भारतीय नौसेना और भारतीय सेना में शामिल होने में भी मदद की है। इसने 332 राष्ट्रीय पदक और 29 अंतर्राष्ट्रीय पदक जीते हैं।"
+        "explanation": "क्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में आईआईटी दिल्ली सर्वोच्च रैंक वाले भारतीय संस्थान के रूप में उभरा, जिसने विश्व स्तर पर 194वां स्थान हासिल किया। पिछले वर्ष की तुलना में इसने अपनी रैंकिंग में 11 स्थानों का सुधार किया। भारतीय संस्थानों में आईआईटी खड़गपुर ने 224वें स्थान पर दूसरा स्थान हासिल किया, उसके बाद दिल्ली विश्वविद्यालय 237वें स्थान पर रहा। वैश्विक रैंकिंग 17 नवंबर, 2026 को जारी की गई थी। स्वीडन के लुंड विश्वविद्यालय ने दुनिया भर में पहला स्थान बरकरार रखा, उसके बाद ईटीएच ज्यूरिख और टोरंटो विश्वविद्यालय का स्थान रहा। रैंकिंग समानता, रोजगार योग्यता और टिकाऊ अनुसंधान सहित पर्यावरणीय स्थिरता और सामाजिक प्रभाव संकेतकों के आधार पर विश्वविद्यालयों का मूल्यांकन करती है।"
       },
       "gu": {
-        "question": "કઈ ભારતીય સંસ્થા 2026 માં વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ જીતનાર પ્રથમ બની હતી?",
+        "question": "ક્યૂએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં કઈ ભારતીય સંસ્થા સૌથી વધુ ક્રમાંક ધરાવતી ભારતીય યુનિવર્સિટી તરીકે ઉભરી આવી?",
         "options": {
-          "A": "ભારતીય સેલિંગ ફેડરેશન",
-          "B": "રોયલ મદ્રાસ યાટ ક્લબ",
-          "C": "હૈદરાબાદની યાટ ક્લબ",
-          "D": "મુંબઈ યાટ ક્લબ"
+          "A": "IIT બોમ્બે",
+          "B": "આઈઆઈટી દિલ્હી",
+          "C": "IIT ખડગપુર",
+          "D": "દિલ્હી યુનિવર્સિટી"
         },
-        "explanation": "યાટ ક્લબ ઓફ હૈદરાબાદ (YCH) 18 નવેમ્બર, 2026ના રોજ ચીનના કિંગદાઓ ખાતે પ્રતિષ્ઠિત વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ મેળવનાર પ્રથમ ભારતીય સંસ્થા બની. આ એવોર્ડ વર્લ્ડ સેઇલિંગ's Sustainability Agenda 2030.  club' ના ફ્લેગશિપ પ્રોગ્રામ પ્રોજેક્ટ નાવિકામાં યોગદાન આપતી પહેલોને માન્યતા આપે છે, જે હાંસિયામાં ધકેલાઈ ગયેલી પશ્ચાદભૂની છોકરીઓને તાલીમ આપવા અને તેમને એશિયન ગેમ્સ અને વર્લ્ડ ચેમ્પિયનશિપ જેવી આંતરરાષ્ટ્રીય સ્પર્ધાઓ માટે તૈયાર કરવા પર ધ્યાન કેન્દ્રિત કરે છે. સુહેમ શેખ દ્વારા 2009 માં સ્થપાયેલ, ક્લબએ 32 ખલાસીઓને ભારતીય નૌકાદળ અને ભારતીય સેનામાં જોડાવામાં પણ મદદ કરી છે. તેણે 332 રાષ્ટ્રીય મેડલ અને 29 આંતરરાષ્ટ્રીય મેડલ જીત્યા છે."
+        "explanation": "IIT દિલ્હી ક્યુએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં સર્વોચ્ચ ક્રમાંક ધરાવતી ભારતીય સંસ્થા તરીકે ઉભરી, વૈશ્વિક સ્તરે 194મું સ્થાન મેળવ્યું. તેણે પાછલા વર્ષની સરખામણીમાં તેની રેન્કિંગમાં 11 સ્થાનનો સુધારો કર્યો છે. IIT ખડગપુરે ભારતીય સંસ્થાઓમાં 224મું સ્થાન મેળવ્યું છે, ત્યારબાદ દિલ્હી યુનિવર્સિટી 237માં સ્થાને છે. વૈશ્વિક રેન્કિંગ 17 નવેમ્બર, 2026 ના રોજ બહાર પાડવામાં આવ્યું હતું. સ્વીડનની લંડ યુનિવર્સિટીએ વિશ્વભરમાં પ્રથમ સ્થાન જાળવી રાખ્યું છે, ત્યારબાદ ETH ઝ્યુરિચ અને યુનિવર્સિટી ઓફ ટોરોન્ટો છે. રેન્કિંગમાં સમાનતા, રોજગારી અને ટકાઉ સંશોધન સહિત પર્યાવરણીય સ્થિરતા અને સામાજિક અસર સૂચકાંકોના આધારે યુનિવર્સિટીઓનું મૂલ્યાંકન કરવામાં આવે છે."
       }
     },
     {
@@ -73031,80 +73736,6 @@
       "id": "2026-11-22-5",
       "date": "2026-11-22",
       "qno": 5,
-      "answer": "D",
-      "category": "Defence",
-      "en": {
-        "question": "Which country unveiled the SUPER ICE long-range cruise missile developed by Rafael Advanced Defence Systems?",
-        "options": {
-          "A": "United States",
-          "B": "France",
-          "C": "Russia",
-          "D": "Israel"
-        },
-        "explanation": "Israel unveiled the SUPER ICE long-range cruise missile through its defence company, Rafael Advanced Defence Systems, on November 20, 2026. The missile is equipped with a 1,000-pound (454 kg) MK83-compatible warhead, which is four times heavier than the warhead of the earlier ICE BREAKER missile. It features autonomous navigation and Electro-Optical image-matching technology for precision targeting. The missile can fly at low altitudes, follow terrain and operate in all-weather conditions. It can be launched from aircraft, naval vessels and ground-based platforms, making it a versatile weapon for striking high-value strategic targets."
-      },
-      "hi": {
-        "question": "राफेल एडवांस्ड डिफेंस सिस्टम्स द्वारा विकसित सुपर आईसीई लंबी दूरी की क्रूज मिसाइल का अनावरण किस देश ने किया?",
-        "options": {
-          "A": "संयुक्त राज्य अमेरिका",
-          "B": "फ़्रांस",
-          "C": "रूस",
-          "D": "इजराइल"
-        },
-        "explanation": "इज़राइल ने 20 नवंबर, 2026 को अपनी रक्षा कंपनी, राफेल एडवांस्ड डिफेंस सिस्टम्स के माध्यम से सुपर आईसीई लंबी दूरी की क्रूज मिसाइल का अनावरण किया। मिसाइल 1,000 पाउंड (454 किलोग्राम) एमके83-संगत वारहेड से लैस है, जो पहले के आईसीई ब्रेकर मिसाइल के वारहेड से चार गुना भारी है। इसमें सटीक लक्ष्यीकरण के लिए स्वायत्त नेविगेशन और इलेक्ट्रो-ऑप्टिकल छवि-मिलान तकनीक की सुविधा है। मिसाइल कम ऊंचाई पर उड़ सकती है, इलाके का अनुसरण कर सकती है और हर मौसम में काम कर सकती है। इसे विमान, नौसैनिक जहाजों और जमीन-आधारित प्लेटफार्मों से लॉन्च किया जा सकता है, जिससे यह उच्च-मूल्य वाले रणनीतिक लक्ष्यों पर हमला करने के लिए एक बहुमुखी हथियार बन जाता है।"
-      },
-      "gu": {
-        "question": "કયા દેશે રાફેલ એડવાન્સ્ડ ડિફેન્સ સિસ્ટમ્સ દ્વારા વિકસિત SUPER ICE લાંબા અંતરની ક્રુઝ મિસાઈલનું અનાવરણ કર્યું?",
-        "options": {
-          "A": "યુનાઇટેડ સ્ટેટ્સ",
-          "B": "ફ્રાન્સ",
-          "C": "રશિયા",
-          "D": "ઈઝરાયેલ"
-        },
-        "explanation": "ઇઝરાયેલે તેની સંરક્ષણ કંપની, રાફેલ એડવાન્સ્ડ ડિફેન્સ સિસ્ટમ્સ દ્વારા 20 નવેમ્બર, 2026 ના રોજ સુપર ICE લાંબા અંતરની ક્રુઝ મિસાઇલનું અનાવરણ કર્યું હતું. મિસાઇલ 1,000-પાઉન્ડ (454 kg) MK83-સુસંગત વૉરહેડથી સજ્જ છે, જે અગાઉના CEBREAKER મિસાઇલના વૉરહેડ કરતાં ચાર ગણી ભારે છે. તે ચોકસાઇ લક્ષ્યીકરણ માટે સ્વાયત્ત નેવિગેશન અને ઇલેક્ટ્રો-ઓપ્ટિકલ ઇમેજ-મેચિંગ ટેક્નોલોજી દર્શાવે છે. મિસાઈલ ઓછી ઉંચાઈ પર ઉડી શકે છે, ભૂપ્રદેશને અનુસરી શકે છે અને તમામ હવામાન પરિસ્થિતિઓમાં કામ કરી શકે છે. તેને એરક્રાફ્ટ, નૌકાદળના જહાજો અને જમીન-આધારિત પ્લેટફોર્મ પરથી લોન્ચ કરી શકાય છે, જે તેને ઉચ્ચ મૂલ્યના વ્યૂહાત્મક લક્ષ્યો પર પ્રહાર કરવા માટે બહુમુખી શસ્ત્ર બનાવે છે."
-      }
-    },
-    {
-      "id": "2026-11-22-6",
-      "date": "2026-11-22",
-      "qno": 6,
-      "answer": "B",
-      "category": "Education",
-      "en": {
-        "question": "Which Indian institution emerged as the highest-ranked Indian university in the QS World University Rankings: Sustainability 2027?",
-        "options": {
-          "A": "IIT Bombay",
-          "B": "IIT Delhi",
-          "C": "IIT Kharagpur",
-          "D": "University of Delhi"
-        },
-        "explanation": "IIT Delhi emerged as the highest-ranked Indian institution in the QS World University Rankings: Sustainability 2027, securing the 194th position globally. It improved its ranking by 11 places compared to the previous year. IIT Kharagpur secured the second position among Indian institutions at 224th, followed by the University of Delhi at 237th. The global rankings were released on November 17, 2026. Lund University of Sweden retained the first position worldwide, followed by ETH Zurich and the University of Toronto. The rankings assess universities based on environmental sustainability and social impact indicators, including equality, employability and sustainable research."
-      },
-      "hi": {
-        "question": "QS वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में कौन सा भारतीय संस्थान सर्वोच्च रैंक वाले भारतीय विश्वविद्यालय के रूप में उभरा?",
-        "options": {
-          "A": "आईआईटी बॉम्बे",
-          "B": "आईआईटी दिल्ली",
-          "C": "आईआईटी खड़गपुर",
-          "D": "दिल्ली विश्वविद्यालय"
-        },
-        "explanation": "क्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में आईआईटी दिल्ली सर्वोच्च रैंक वाले भारतीय संस्थान के रूप में उभरा, जिसने विश्व स्तर पर 194वां स्थान हासिल किया। पिछले वर्ष की तुलना में इसने अपनी रैंकिंग में 11 स्थानों का सुधार किया। भारतीय संस्थानों में आईआईटी खड़गपुर ने 224वें स्थान पर दूसरा स्थान हासिल किया, उसके बाद दिल्ली विश्वविद्यालय 237वें स्थान पर रहा। वैश्विक रैंकिंग 17 नवंबर, 2026 को जारी की गई थी। स्वीडन के लुंड विश्वविद्यालय ने दुनिया भर में पहला स्थान बरकरार रखा, उसके बाद ईटीएच ज्यूरिख और टोरंटो विश्वविद्यालय का स्थान रहा। रैंकिंग समानता, रोजगार योग्यता और टिकाऊ अनुसंधान सहित पर्यावरणीय स्थिरता और सामाजिक प्रभाव संकेतकों के आधार पर विश्वविद्यालयों का मूल्यांकन करती है।"
-      },
-      "gu": {
-        "question": "ક્યૂએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં કઈ ભારતીય સંસ્થા સૌથી વધુ ક્રમાંક ધરાવતી ભારતીય યુનિવર્સિટી તરીકે ઉભરી આવી?",
-        "options": {
-          "A": "IIT બોમ્બે",
-          "B": "આઈઆઈટી દિલ્હી",
-          "C": "IIT ખડગપુર",
-          "D": "દિલ્હી યુનિવર્સિટી"
-        },
-        "explanation": "IIT દિલ્હી ક્યુએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં સર્વોચ્ચ ક્રમાંક ધરાવતી ભારતીય સંસ્થા તરીકે ઉભરી, વૈશ્વિક સ્તરે 194મું સ્થાન મેળવ્યું. તેણે પાછલા વર્ષની સરખામણીમાં તેની રેન્કિંગમાં 11 સ્થાનનો સુધારો કર્યો છે. IIT ખડગપુરે ભારતીય સંસ્થાઓમાં 224મું સ્થાન મેળવ્યું છે, ત્યારબાદ દિલ્હી યુનિવર્સિટી 237માં સ્થાને છે. વૈશ્વિક રેન્કિંગ 17 નવેમ્બર, 2026 ના રોજ બહાર પાડવામાં આવ્યું હતું. સ્વીડનની લંડ યુનિવર્સિટીએ વિશ્વભરમાં પ્રથમ સ્થાન જાળવી રાખ્યું છે, ત્યારબાદ ETH ઝ્યુરિચ અને યુનિવર્સિટી ઓફ ટોરોન્ટો છે. રેન્કિંગમાં સમાનતા, રોજગારી અને ટકાઉ સંશોધન સહિત પર્યાવરણીય સ્થિરતા અને સામાજિક અસર સૂચકાંકોના આધારે યુનિવર્સિટીઓનું મૂલ્યાંકન કરવામાં આવે છે."
-      }
-    },
-    {
-      "id": "2026-11-22-7",
-      "date": "2026-11-22",
-      "qno": 7,
       "answer": "A",
       "category": "Sports",
       "en": {
@@ -73136,6 +73767,80 @@
           "D": "ઈલાવેનિલ વાલારિવાન"
         },
         "explanation": "મનુ ભાકર, ભારત's double Olympic medallist માં shooting, હતું elected ને  આંતરરાષ્ટ્રીય Shooting Sport Federation (ISSF) Athletes Committee માટે  2026–2030 term. Her four-વર્ષ appointment provides her સાથે એક opportunity ને represent athletes માં વૈશ્વિક shooting sports administration. Her priorities include retaining  men'ની 25મી રેપિડ ફાયર પિસ્તોલ સ્પર્ધા ઓલિમ્પિક કાર્યક્રમમાં, ISSF વર્લ્ડ કપમાં ઈનામી રકમમાં વધારો અને સ્પર્ધાના સ્પષ્ટ નિયમો રજૂ કર્યા. તે વિશ્વભરમાં ઉભરતા શૂટર્સ માટે મજબૂત સમર્થનની પણ હિમાયત કરશે. મનુ ભાકરે પેરિસ 2024 ઓલિમ્પિકમાં એક જ ઓલિમ્પિક એડિશનમાં બે મેડલ જીતનાર સ્વતંત્રતા પછીના યુગમાં પ્રથમ ભારતીય એથ્લેટ બનીને ઈતિહાસ રચ્યો હતો."
+      }
+    },
+    {
+      "id": "2026-11-22-6",
+      "date": "2026-11-22",
+      "qno": 6,
+      "answer": "C",
+      "category": "Agriculture",
+      "en": {
+        "question": "In which city was the 14th Indian Fisheries and Aquaculture Forum (14IFAF) held?",
+        "options": {
+          "A": "Hyderabad",
+          "B": "Chennai",
+          "C": "Bhubaneswar",
+          "D": "Kolkata"
+        },
+        "explanation": "Bhubaneswar, Odisha, hosted the 14th Indian Fisheries and Aquaculture Forum (14IFAF) at the ICAR-Central Institute of Freshwater Aquaculture (CIFA) from November 18 to 20, 2026. The three-day conference was organised under the theme \"Transforming Aquaculture and Fisheries: Bridging Science and Society\". More than 1,000 delegates from India and six other countries participated in the event. Key discussions focused on artificial intelligence, genome editing, precision aquaculture, genetic improvement and sustainable fisheries management. The forum aimed to strengthen scientific research, technological innovation and sustainable development in India's fisheries and aquaculture sectors."
+      },
+      "hi": {
+        "question": "14वां भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) किस शहर में आयोजित किया गया था?",
+        "options": {
+          "A": "हैदराबाद",
+          "B": "चेन्नई",
+          "C": "भुवनेश्वर",
+          "D": "कोलकाता"
+        },
+        "explanation": "भुवनेश्वर, ओडिशा ने 18 से 20 नवंबर, 2026 तक आईसीएआर-सेंट्रल इंस्टीट्यूट ऑफ फ्रेशवाटर एक्वाकल्चर (CIFA) में 14वें भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) की मेजबानी की। तीन दिवसीय सम्मेलन theme \"Transforming Aquaculture और Fisheries: Bridging Science और Society\" के तहत आयोजित किया गया था। इस आयोजन में भारत और छह अन्य देशों के 1,000 से अधिक प्रतिनिधियों ने भाग लिया। मुख्य चर्चाएँ कृत्रिम बुद्धिमत्ता, जीनोम संपादन, सटीक जलीय कृषि, आनुवंशिक सुधार और टिकाऊ मत्स्य पालन प्रबंधन पर केंद्रित थीं। इस मंच का उद्देश्य भारत के मत्स्य पालन और जलीय कृषि क्षेत्रों में वैज्ञानिक अनुसंधान, तकनीकी नवाचार और सतत विकास को मजबूत करना है।"
+      },
+      "gu": {
+        "question": "14મી ભારતીય ફિશરીઝ એન્ડ એક્વાકલ્ચર ફોરમ (14IFAF) કયા શહેરમાં યોજાઈ હતી?",
+        "options": {
+          "A": "હૈદરાબાદ",
+          "B": "ચેન્નાઈ",
+          "C": "ભુવનેશ્વર",
+          "D": "કોલકાતા"
+        },
+        "explanation": "ભુવનેશ્વર, ઓડિશાએ 18 થી 20 નવેમ્બર, 2026 દરમિયાન ICAR-સેન્ટ્રલ ઇન્સ્ટિટ્યૂટ ઑફ ફ્રેશવોટર એક્વાકલ્ચર (CIFA) ખાતે 14મી ભારતીય મત્સ્યઉદ્યોગ અને એક્વાકલ્ચર ફોરમ (14IFAF) નું આયોજન કર્યું હતું. __ENG_THEME_TOKEN__000 હેઠળ ત્રણ દિવસીય કોન્ફરન્સનું આયોજન કરવામાં આવ્યું હતું. આ કાર્યક્રમમાં ભારત અને અન્ય છ દેશોના 1,000 થી વધુ પ્રતિનિધિઓએ ભાગ લીધો હતો. આર્ટિફિશિયલ ઇન્ટેલિજન્સ, જીનોમ એડિટિંગ, પ્રિસિઝન એક્વાકલ્ચર, આનુવંશિક સુધારણા અને ટકાઉ મત્સ્યઉદ્યોગ વ્યવસ્થાપન પર મુખ્ય ચર્ચાઓ કેન્દ્રિત હતી. આ ફોરમનો ઉદ્દેશ્ય ભારતના મત્સ્યોદ્યોગ અને જળચરઉછેર ક્ષેત્રોમાં વૈજ્ઞાનિક સંશોધન, તકનીકી નવીનતા અને ટકાઉ વિકાસને મજબૂત કરવાનો છે."
+      }
+    },
+    {
+      "id": "2026-11-22-7",
+      "date": "2026-11-22",
+      "qno": 7,
+      "answer": "C",
+      "category": "Sports",
+      "en": {
+        "question": "Which Indian organisation became the first to win the World Sailing 11th Hour Racing Impact Award in 2026?",
+        "options": {
+          "A": "Indian Sailing Federation",
+          "B": "Royal Madras Yacht Club",
+          "C": "Yacht Club of Hyderabad",
+          "D": "Mumbai Yacht Club"
+        },
+        "explanation": "Yacht Club of Hyderabad (YCH) became the first Indian organisation to receive the prestigious World Sailing 11th Hour Racing Impact Award on November 18, 2026, in Qingdao, China. The award recognizes initiatives that contribute to World Sailing's Sustainability Agenda 2030. The club's flagship programme, Project Naavika, focuses on training girls from marginalised backgrounds and preparing them for international competitions such as the Asian Games and World Championships. Founded in 2009 by Suheim Sheikh, the club has also helped 32 sailors join the Indian Navy and Indian Army. It has won 332 national medals and 29 international medals."
+      },
+      "hi": {
+        "question": "कौन सा भारतीय संगठन 2026 में वर्ल्ड सेलिंग 11वें आवर रेसिंग इम्पैक्ट अवार्ड जीतने वाला पहला संगठन बना?",
+        "options": {
+          "A": "भारतीय नौकायन संघ",
+          "B": "रॉयल मद्रास यॉट क्लब",
+          "C": "हैदराबाद का यॉट क्लब",
+          "D": "मुंबई यॉट क्लब"
+        },
+        "explanation": "यॉट क्लब ऑफ हैदराबाद (YCH) 18 नवंबर, 2026 को क़िंगदाओ, चीन में प्रतिष्ठित वर्ल्ड सेलिंग 11वें ऑवर रेसिंग इम्पैक्ट अवार्ड प्राप्त करने वाला पहला भारतीय संगठन बन गया। यह पुरस्कार उन पहलों को मान्यता देता है जो वर्ल्ड सेलिंग's Sustainability Agenda 2030.  club' के प्रमुख कार्यक्रम, प्रोजेक्ट नाविका में योगदान करते हैं, जो हाशिए की पृष्ठभूमि से लड़कियों को प्रशिक्षण देने और उन्हें एशियाई खेलों और विश्व चैंपियनशिप जैसी अंतरराष्ट्रीय प्रतियोगिताओं के लिए तैयार करने पर केंद्रित है। 2009 में सुहेम शेख द्वारा स्थापित, क्लब ने 32 नाविकों को भारतीय नौसेना और भारतीय सेना में शामिल होने में भी मदद की है। इसने 332 राष्ट्रीय पदक और 29 अंतर्राष्ट्रीय पदक जीते हैं।"
+      },
+      "gu": {
+        "question": "કઈ ભારતીય સંસ્થા 2026 માં વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ જીતનાર પ્રથમ બની હતી?",
+        "options": {
+          "A": "ભારતીય સેલિંગ ફેડરેશન",
+          "B": "રોયલ મદ્રાસ યાટ ક્લબ",
+          "C": "હૈદરાબાદની યાટ ક્લબ",
+          "D": "મુંબઈ યાટ ક્લબ"
+        },
+        "explanation": "યાટ ક્લબ ઓફ હૈદરાબાદ (YCH) 18 નવેમ્બર, 2026ના રોજ ચીનના કિંગદાઓ ખાતે પ્રતિષ્ઠિત વર્લ્ડ સેલિંગ 11મી અવર રેસિંગ ઈમ્પેક્ટ એવોર્ડ મેળવનાર પ્રથમ ભારતીય સંસ્થા બની. આ એવોર્ડ વર્લ્ડ સેઇલિંગ's Sustainability Agenda 2030.  club' ના ફ્લેગશિપ પ્રોગ્રામ પ્રોજેક્ટ નાવિકામાં યોગદાન આપતી પહેલોને માન્યતા આપે છે, જે હાંસિયામાં ધકેલાઈ ગયેલી પશ્ચાદભૂની છોકરીઓને તાલીમ આપવા અને તેમને એશિયન ગેમ્સ અને વર્લ્ડ ચેમ્પિયનશિપ જેવી આંતરરાષ્ટ્રીય સ્પર્ધાઓ માટે તૈયાર કરવા પર ધ્યાન કેન્દ્રિત કરે છે. સુહેમ શેખ દ્વારા 2009 માં સ્થપાયેલ, ક્લબએ 32 ખલાસીઓને ભારતીય નૌકાદળ અને ભારતીય સેનામાં જોડાવામાં પણ મદદ કરી છે. તેણે 332 રાષ્ટ્રીય મેડલ અને 29 આંતરરાષ્ટ્રીય મેડલ જીત્યા છે."
       }
     }
   ]
