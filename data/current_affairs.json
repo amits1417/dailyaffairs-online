@@ -1,5 +1,7 @@
 {
   "dates": [
+    "2026-12-11",
+    "2026-12-10",
     "2026-12-09",
     "2026-12-08",
     "2026-12-07",
@@ -74477,157 +74479,675 @@
       }
     },
     {
-      "id": "2026-12-06-1",
-      "date": "2026-12-06",
+      "id": "2026-12-11-1",
+      "date": "2026-12-11",
       "qno": 1,
+      "answer": "A",
+      "category": "Persons",
+      "en": {
+        "question": "Who received the IUCN Species Survival Commission Order of the California Condor in December 2026 for outstanding contributions to wildlife conservation?",
+        "options": {
+          "A": "M K Ranjitsinh",
+          "B": "Valmik Thapar",
+          "C": "Kailash Sankhala",
+          "D": "Belinda Wright"
+        },
+        "explanation": "M K Ranjitsinh Jhala, a renowned Indian wildlife conservationist, received the IUCN Species Survival Commission (SSC) Order of the California Condor on December 7, 2026, in New Delhi. This prestigious lifetime achievement award recognises outstanding contributions to species conservation and was presented for the first time outside the Americas. Ranjitsinh played a significant role in shaping India's wildlife protection policies and is recognised as the chief architect of the Wildlife (Protection) Act, 1972. He also served as India's first Director of Wildlife Preservation and contributed to Project Tiger. He currently serves as Chairman Emeritus of the Wildlife Trust of India."
+      },
+      "hi": {
+        "question": "वन्यजीव संरक्षण में उत्कृष्ट योगदान के लिए दिसंबर 2026 में कैलिफ़ोर्निया कोंडोर का IUCN प्रजाति जीवन रक्षा आयोग आदेश किसे प्राप्त हुआ?",
+        "options": {
+          "A": "एम के रणजीतसिंह",
+          "B": "वाल्मीक थापर",
+          "C": "कैलाश सांखला",
+          "D": "बेलिंडा राइट"
+        },
+        "explanation": "प्रसिद्ध भारतीय वन्यजीव संरक्षणवादी एम के रंजीतसिंह झाला को 7 दिसंबर, 2026 को नई दिल्ली में कैलिफोर्निया कोंडोर का IUCN प्रजाति जीवन रक्षा आयोग (SSC) ऑर्डर प्राप्त हुआ। यह प्रतिष्ठित लाइफटाइम अचीवमेंट पुरस्कार प्रजातियों के संरक्षण में उत्कृष्ट योगदान को मान्यता देता है और इसे पहली बार अमेरिका के बाहर प्रस्तुत किया गया था। रणजीतसिंह ने भारत_ENG_THEME_TOKEN_0__ के पहले वन्यजीव संरक्षण निदेशक को आकार देने में महत्वपूर्ण भूमिका निभाई और प्रोजेक्ट टाइगर में योगदान दिया। वह वर्तमान में भारतीय वन्यजीव ट्रस्ट के मानद अध्यक्ष के रूप में कार्यरत हैं।"
+      },
+      "gu": {
+        "question": "વન્યજીવ સંરક્ષણમાં ઉત્કૃષ્ટ યોગદાન માટે ડિસેમ્બર 2026 માં કેલિફોર્નિયા કોન્ડોરનો IUCN પ્રજાતિ સર્વાઇવલ કમિશન ઓર્ડર કોને મળ્યો?",
+        "options": {
+          "A": "એમ કે રણજીતસિંહ",
+          "B": "વાલ્મીક થાપર",
+          "C": "કૈલાશ સાંખલા",
+          "D": "બેલિન્ડા રાઈટ"
+        },
+        "explanation": "એમ કે રણજીતસિંહ ઝાલા, પ્રખ્યાત ભારતીય વન્યજીવ સંરક્ષણવાદી, નવી દિલ્હીમાં 7 ડિસેમ્બર, 2026 ના રોજ કેલિફોર્નિયા કોન્ડોરનો IUCN જાતિ સર્વાઇવલ કમિશન (SSC) ઓર્ડર મેળવ્યો. આ પ્રતિષ્ઠિત જીવનકાળ સિદ્ધિ પુરસ્કાર પ્રજાતિઓના સંરક્ષણમાં ઉત્કૃષ્ટ યોગદાનને માન્યતા આપે છે અને અમેરિકાની બહાર પ્રથમ વખત રજૂ કરવામાં આવ્યો હતો. રણજીતસિંહે ભારત's wildlife protection policies અને છે recognised as  મુખ્ય architect નું  Wildlife (Protection) Act, 1972. He પણ served as India'ના પ્રથમ વન્યજીવ સંરક્ષણ નિર્દેશકને આકાર આપવામાં મહત્વની ભૂમિકા ભજવી હતી અને પ્રોજેક્ટ ટાઇગરમાં યોગદાન આપ્યું હતું. તેઓ હાલમાં વાઈલ્ડલાઈફ ટ્રસ્ટ ઓફ ઈન્ડિયાના ચેરમેન ઈમેરેટસ તરીકે સેવા આપે છે."
+      }
+    },
+    {
+      "id": "2026-12-11-2",
+      "date": "2026-12-11",
+      "qno": 2,
+      "answer": "A",
+      "category": "International",
+      "en": {
+        "question": "Who became the 15th Prime Minister of Israel after replacing Benjamin Netanyahu in December 2026?",
+        "options": {
+          "A": "Gadi Eisenkot",
+          "B": "Yair Lapid",
+          "C": "Avigdor Lieberman",
+          "D": "Yair Golan"
+        },
+        "explanation": "Gadi Eisenkot became the 15th Prime Minister of Israel on December 10, 2026, after replacing Benjamin Netanyahu, who was the country's longest-serving prime minister. The Israeli parliament, known as the Knesset, approved his government with 58 votes in favour and 50 against. Eisenkot is a former military officer who served as the 21st Chief of Staff of the Israel Defence Forces (IDF) from 2015 to 2019. He entered electoral politics in 2022 and founded the Yashar Party. He now leads Israel's 38th government, a minority coalition supported by lawmakers from different political backgrounds."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में बेंजामिन नेतन्याहू की जगह लेने के बाद इज़राइल के 15वें प्रधान मंत्री कौन बने?",
+        "options": {
+          "A": "गाडी ईसेनकोट",
+          "B": "यायर लैपिड",
+          "C": "एविग्डोर लिबरमैन",
+          "D": "यायर गोलान"
+        },
+        "explanation": "गादी ईसेनकोट 10 दिसंबर, 2026 को बेंजामिन नेतन्याहू की जगह लेने के बाद इज़राइल के 15वें प्रधान मंत्री बने, जो देश's longest-serving प्रधान मंत्री.  Israeli parliament, known as  Knesset, approved his सरकार के साथ 58 votes में favour और 50 against. Eisenkot है एक former military officer कौन served as  21st मुख्य का Staff का  Israel Defence Forces (IDF) से 2015 को 2019. He entered electoral politics में 2022 और founded  Yashar Party. He now leads Israel' की 38वीं सरकार थी, जो विभिन्न राजनीतिक पृष्ठभूमि के सांसदों द्वारा समर्थित एक अल्पसंख्यक गठबंधन था।"
+      },
+      "gu": {
+        "question": "ડિસેમ્બર 2026 માં બેન્જામિન નેતન્યાહુની જગ્યા લીધા પછી ઇઝરાયેલના 15મા વડા પ્રધાન કોણ બન્યા?",
+        "options": {
+          "A": "ગાડી ઉસેનકોટ",
+          "B": "યાયર લેપિડ",
+          "C": "એવિગડોર લિબરમેન",
+          "D": "યાયર ગોલન"
+        },
+        "explanation": "ગેડી આઈસેનકોટ 10 ડિસેમ્બર, 2026 ના રોજ, બેન્જામિન નેતન્યાહુને બદલ્યા પછી, જેઓ દેશ's longest-serving પ્રધાન મંત્રી.  Israeli parliament, known as  Knesset, approved his સરકાર સાથે 58 votes માં favour અને 50 against. Eisenkot છે એક former military officer કોણ served as  21st મુખ્ય નું Staff નું  Israel Defence Forces (IDF) થી 2015 ને 2019. He entered electoral politics માં 2022 અને founded  Yashar Party. He now leads Israel'ની 38મી સરકાર હતી, જે વિવિધ રાજકીય પૃષ્ઠભૂમિના ધારાશાસ્ત્રીઓ દ્વારા સમર્થિત લઘુમતી ગઠબંધન હતા, ઇઝરાયેલના 15મા વડા પ્રધાન બન્યા હતા."
+      }
+    },
+    {
+      "id": "2026-12-11-3",
+      "date": "2026-12-11",
+      "qno": 3,
+      "answer": "C",
+      "category": "Important Days",
+      "en": {
+        "question": "When is International Mountain Day observed every year to raise awareness about the importance of mountains to people and the environment?",
+        "options": {
+          "A": "December 5",
+          "B": "December 10",
+          "C": "December 11",
+          "D": "December 15"
+        },
+        "explanation": "International Mountain Day is observed annually on December 11 to raise awareness about the importance of mountains to people and the environment. The United Nations General Assembly designated this day in 2002 through Resolution 57/245, and the first observance took place on December 11, 2003. The Food and Agriculture Organisation (FAO) coordinates the global celebrations. The 2026 theme is “Mountain pastoralists: Sustaining rangelands, knowledge and livelihoods,” highlighting the contribution of pastoral communities to food security, biodiversity conservation and the sustainable management of mountain ecosystems."
+      },
+      "hi": {
+        "question": "लोगों और पर्यावरण के लिए पहाड़ों के महत्व के बारे में जागरूकता बढ़ाने के लिए हर साल अंतर्राष्ट्रीय पर्वतीय दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "5 दिसंबर",
+          "B": "10 दिसंबर",
+          "C": "11 दिसंबर",
+          "D": "15 दिसंबर"
+        },
+        "explanation": "लोगों और पर्यावरण के लिए पहाड़ों के महत्व के बारे में जागरूकता बढ़ाने के लिए प्रतिवर्ष 11 दिसंबर को अंतर्राष्ट्रीय पर्वतीय दिवस मनाया जाता है। संयुक्त राष्ट्र महासभा ने 2002 में संकल्प 57/245 के माध्यम से इस दिन को नामित किया था, और पहला पालन 11 दिसंबर, 2003 को हुआ था। खाद्य और कृषि संगठन (एफएओ) वैश्विक समारोहों का समन्वय करता है। 2026 theme है “Mountain pastoralists: Sustaining rangelands, ज्ञान और आजीविका,'' खाद्य सुरक्षा, जैव विविधता संरक्षण और पर्वतीय पारिस्थितिकी प्रणालियों के स्थायी प्रबंधन में देहाती समुदायों के योगदान पर प्रकाश डालता है।"
+      },
+      "gu": {
+        "question": "લોકો અને પર્યાવરણ માટે પર્વતોના મહત્વ વિશે જાગૃતિ લાવવા દર વર્ષે આંતરરાષ્ટ્રીય પર્વત દિવસ ક્યારે મનાવવામાં આવે છે?",
+        "options": {
+          "A": "5 ડિસેમ્બર",
+          "B": "10 ડિસેમ્બર",
+          "C": "11 ડિસેમ્બર",
+          "D": "15 ડિસેમ્બર"
+        },
+        "explanation": "લોકો અને પર્યાવરણ માટે પર્વતોના મહત્વ વિશે જાગૃતિ લાવવા માટે દર વર્ષે 11 ડિસેમ્બરે આંતરરાષ્ટ્રીય પર્વત દિવસ મનાવવામાં આવે છે. યુનાઇટેડ નેશન્સ જનરલ એસેમ્બલીએ 2002 માં ઠરાવ 57/245 દ્વારા આ દિવસને નિયુક્ત કર્યો, અને પ્રથમ અવલોકન 11 ડિસેમ્બર, 2003 ના રોજ થયું. ફૂડ એન્ડ એગ્રીકલ્ચર ઓર્ગેનાઇઝેશન (FAO) વૈશ્વિક ઉજવણીનું સંકલન કરે છે. 2026 theme છે “Mountain pastoralists: Sustaining rangelands, જ્ઞાન અને આજીવિકા,\" ખોરાક સુરક્ષા, જૈવવિવિધતા સંરક્ષણ અને પર્વતીય ઇકોસિસ્ટમના ટકાઉ સંચાલનમાં પશુપાલન સમુદાયોના યોગદાનને પ્રકાશિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-11-4",
+      "date": "2026-12-11",
+      "qno": 4,
+      "answer": "D",
+      "category": "Technology",
+      "en": {
+        "question": "In which city of Madhya Pradesh is Asia’s first Telecom Manufacturing Zone (TMZ) scheduled to have its Bhoomipujan ceremony on December 24, 2026?",
+        "options": {
+          "A": "Indore",
+          "B": "Bhopal",
+          "C": "Jabalpur",
+          "D": "Gwalior"
+        },
+        "explanation": "Asia’s first Telecom Manufacturing Zone (TMZ) is being established in Gwalior, Madhya Pradesh, at the Shrimant Madhavrao Scindia Counter Magnet City (SADA). The Bhoomipujan ceremony is scheduled for December 24, 2026. The Central Government has approved ₹493 crore in financial assistance for Phase 1 infrastructure development, while the project has attracted investment commitments exceeding ₹5,500 crore. The zone will operate on a plug-and-play model and aims to accommodate more than 25 companies specialising in telecom equipment and components. It is expected to generate over 20,000 employment opportunities, focusing on 5G, 6G, semiconductors and optical fibre technologies."
+      },
+      "hi": {
+        "question": "मध्य प्रदेश के किस शहर में एशिया का पहला टेलीकॉम मैन्युफैक्चरिंग ज़ोन (TMZ) 24 दिसंबर, 2026 को अपना भूमिपूजन समारोह आयोजित करने वाला है?",
+        "options": {
+          "A": "इंदौर",
+          "B": "भोपाल",
+          "C": "जबलपुर",
+          "D": "ग्वालियर"
+        },
+        "explanation": "एशिया का पहला टेलीकॉम मैन्युफैक्चरिंग जोन (TMZ) मध्य प्रदेश के ग्वालियर में श्रीमंत माधवराव सिंधिया काउंटर मैग्नेट सिटी (SADA) में स्थापित किया जा रहा है। भूमिपूजन समारोह 24 दिसंबर, 2026 को निर्धारित है। केंद्र सरकार ने चरण 1 बुनियादी ढांचे के विकास के लिए वित्तीय सहायता में ₹493 करोड़ की मंजूरी दी है, जबकि परियोजना ने ₹5,500 करोड़ से अधिक की निवेश प्रतिबद्धताओं को आकर्षित किया है। यह ज़ोन प्लग-एंड-प्ले मॉडल पर काम करेगा और इसका लक्ष्य दूरसंचार उपकरण और घटकों में विशेषज्ञता वाली 25 से अधिक कंपनियों को समायोजित करना है। इसमें 5जी, 6जी, सेमीकंडक्टर और ऑप्टिकल फाइबर प्रौद्योगिकियों पर ध्यान केंद्रित करते हुए 20,000 से अधिक रोजगार के अवसर पैदा होने की उम्मीद है।"
+      },
+      "gu": {
+        "question": "મધ્યપ્રદેશના કયા શહેરમાં એશિયાનો પ્રથમ ટેલિકોમ મેન્યુફેક્ચરિંગ ઝોન (TMZ) 24 ડિસેમ્બર, 2026 ના રોજ તેનો ભૂમિપૂજન સમારોહ યોજાનાર છે?",
+        "options": {
+          "A": "ઈન્દોર",
+          "B": "ભોપાલ",
+          "C": "જબલપુર",
+          "D": "ગ્વાલિયર"
+        },
+        "explanation": "શ્રીમંત માધવરાવ સિંધિયા કાઉન્ટર મેગ્નેટ સિટી (SADA) ખાતે એશિયાનો પ્રથમ ટેલિકોમ મેન્યુફેક્ચરિંગ ઝોન (TMZ) ની સ્થાપના મધ્ય પ્રદેશના ગ્વાલિયરમાં કરવામાં આવી રહી છે. ભૂમિપૂજન સમારોહ 24 ડિસેમ્બર, 2026 ના રોજ સુનિશ્ચિત થયેલ છે. કેન્દ્ર સરકારે તબક્કો 1 ઇન્ફ્રાસ્ટ્રક્ચર ડેવલપમેન્ટ માટે ₹493 કરોડની નાણાકીય સહાય મંજૂર કરી છે, જ્યારે પ્રોજેક્ટે ₹5,500 કરોડથી વધુની રોકાણ પ્રતિબદ્ધતાઓ આકર્ષિત કરી છે. આ ઝોન પ્લગ-એન્ડ-પ્લે મોડલ પર કામ કરશે અને ટેલિકોમ સાધનો અને ઘટકોમાં વિશેષતા ધરાવતી 25 થી વધુ કંપનીઓને સમાવવાનો હેતુ છે. તે 5G, 6G, સેમિકન્ડક્ટર્સ અને ઓપ્ટિકલ ફાઈબર ટેક્નોલોજીઓ પર ધ્યાન કેન્દ્રિત કરીને 20,000 થી વધુ રોજગારીની તકો પેદા કરશે તેવી અપેક્ષા છે."
+      }
+    },
+    {
+      "id": "2026-12-11-5",
+      "date": "2026-12-11",
+      "qno": 5,
+      "answer": "B",
+      "category": "Art and Culture",
+      "en": {
+        "question": "In which city were the Master Creation-2 exhibition inaugurated and National Handicrafts Week 2026 launched by Minister of State for Textiles Pabitra Margherita?",
+        "options": {
+          "A": "Mumbai",
+          "B": "New Delhi",
+          "C": "Jaipur",
+          "D": "Lucknow"
+        },
+        "explanation": "National Handicrafts Week 2026 and the Master Creation-2 exhibition were inaugurated on December 8, 2026, in New Delhi by Minister of State for Textiles Pabitra Margherita. National Handicrafts Week was observed from December 8 to 14, while the exhibition was organised at Dilli Haat, INA, until December 15. The event featured 116 award-winning artisans and craftspersons from 17 States and Union Territories. It showcased 35 Geographical Indication (GI)-tagged products, including Lucknow Chikan, Madhubani Paintings, Kani Shawl and Pochampally Ikat, celebrating India's rich handicraft and handloom heritage."
+      },
+      "hi": {
+        "question": "कपड़ा राज्य मंत्री पबित्रा मार्गेरिटा द्वारा किस शहर में मास्टर क्रिएशन-2 प्रदर्शनी का उद्घाटन और राष्ट्रीय हस्तशिल्प सप्ताह 2026 का शुभारंभ किया गया?",
+        "options": {
+          "A": "मुंबई",
+          "B": "नई दिल्ली",
+          "C": "जयपुर",
+          "D": "लखनऊ"
+        },
+        "explanation": "राष्ट्रीय हस्तशिल्प सप्ताह 2026 और मास्टर क्रिएशन-2 प्रदर्शनी का उद्घाटन 8 दिसंबर, 2026 को नई दिल्ली में कपड़ा राज्य मंत्री पबित्रा मार्गेरिटा द्वारा किया गया। राष्ट्रीय हस्तशिल्प सप्ताह 8 से 14 दिसंबर तक मनाया गया, जबकि प्रदर्शनी 15 दिसंबर तक दिल्ली हाट, आईएनए में आयोजित की गई थी। इस कार्यक्रम में 17 राज्यों और केंद्र शासित प्रदेशों के 116 पुरस्कार विजेता कारीगरों और शिल्पकारों ने भाग लिया। इसमें भारत की समृद्ध हस्तकला और हथकरघा विरासत का जश्न मनाते हुए लखनऊ चिकन, मधुबनी पेंटिंग, कानी शॉल और पोचमपल्ली इकत सहित 35 भौगोलिक संकेत (जीआई) टैग वाले उत्पादों का प्रदर्शन किया गया।"
+      },
+      "gu": {
+        "question": "કયા શહેરમાં માસ્ટર ક્રિએશન-2 પ્રદર્શનનું ઉદ્ઘાટન કરવામાં આવ્યું હતું અને કાપડ રાજ્ય મંત્રી પવિત્રા માર્ગેરિટા દ્વારા રાષ્ટ્રીય હસ્તકલા સપ્તાહ 2026નો પ્રારંભ કરવામાં આવ્યો હતો?",
+        "options": {
+          "A": "મુંબઈ",
+          "B": "નવી દિલ્હી",
+          "C": "જયપુર",
+          "D": "લખનૌ"
+        },
+        "explanation": "રાષ્ટ્રીય હસ્તકલા સપ્તાહ 2026 અને માસ્ટર ક્રિએશન-2 પ્રદર્શનનું ઉદ્ઘાટન 8 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં કાપડ રાજ્ય મંત્રી પવિત્રા માર્ગેરિતા દ્વારા કરવામાં આવ્યું હતું. 8 થી 14 ડિસેમ્બર સુધી રાષ્ટ્રીય હસ્તકલા સપ્તાહ મનાવવામાં આવ્યું હતું, જ્યારે પ્રદર્શનનું આયોજન દિલ્લી હાટ, INA ખાતે 15 ડિસેમ્બર સુધી કરવામાં આવ્યું હતું. આ કાર્યક્રમમાં 17 રાજ્યો અને કેન્દ્રશાસિત પ્રદેશોના 116 પુરસ્કાર વિજેતા કારીગરો અને કારીગરો દર્શાવવામાં આવ્યા હતા. તેમાં લખનૌ ચિકન, મધુબની પેઈન્ટિંગ્સ, કાની શાલ અને પોચમપલ્લી ઈકત સહિત 35 ભૌગોલિક સંકેત (GI)-ટેગવાળા ઉત્પાદનોનું પ્રદર્શન કરવામાં આવ્યું હતું, જે ભારતના સમૃદ્ધ હસ્તકલા અને હાથશાળના વારસાની ઉજવણી કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-11-6",
+      "date": "2026-12-11",
+      "qno": 6,
+      "answer": "D",
+      "category": "State",
+      "en": {
+        "question": "Which state Legislative Assembly unanimously passed the Competitive Examination (Prevention of Unfair Activities) Amendment Bill, 2026, to prevent examination paper leaks and organised cheating?",
+        "options": {
+          "A": "Gujarat",
+          "B": "Rajasthan",
+          "C": "Madhya Pradesh",
+          "D": "Maharashtra"
+        },
+        "explanation": "Maharashtra passed the Maharashtra Competitive Examination (Prevention of Unfair Activities) Amendment Bill, 2026, unanimously on December 10, 2026, during its winter session in Nagpur. The Bill was introduced by Chief Minister Devendra Fadnavis to strengthen measures against question paper leaks and organised examination fraud. It proposes stringent punishments, including imprisonment of up to 10 years and heavy financial penalties. It also provides for the confiscation of assets, time-bound investigations and the establishment of Special Sessions Courts to ensure faster trials. The Bill must receive approval from the Maharashtra Legislative Council to complete the legislative process."
+      },
+      "hi": {
+        "question": "किस राज्य विधान सभा ने परीक्षा पेपर लीक और संगठित धोखाधड़ी को रोकने के लिए प्रतियोगी परीक्षा (अनुचित गतिविधियों की रोकथाम) संशोधन विधेयक, 2026 को सर्वसम्मति से पारित किया?",
+        "options": {
+          "A": "गुजरात",
+          "B": "राजस्थान",
+          "C": "मध्य प्रदेश",
+          "D": "महाराष्ट्र"
+        },
+        "explanation": "महाराष्ट्र ने नागपुर में अपने शीतकालीन सत्र के दौरान 10 दिसंबर, 2026 को सर्वसम्मति से महाराष्ट्र प्रतियोगी परीक्षा (अनुचित गतिविधियों की रोकथाम) संशोधन विधेयक, 2026 पारित किया। प्रश्न पत्र लीक और संगठित परीक्षा धोखाधड़ी के खिलाफ उपायों को मजबूत करने के लिए मुख्यमंत्री देवेंद्र फड़नवीस द्वारा विधेयक पेश किया गया था। इसमें कड़ी सजा का प्रस्ताव है, जिसमें 10 साल तक की कैद और भारी वित्तीय दंड शामिल है। यह संपत्तियों की जब्ती, समयबद्ध जांच और तेजी से सुनवाई सुनिश्चित करने के लिए विशेष सत्र न्यायालयों की स्थापना का भी प्रावधान करता है। विधायी प्रक्रिया को पूरा करने के लिए विधेयक को महाराष्ट्र विधान परिषद से अनुमोदन प्राप्त करना होगा।"
+      },
+      "gu": {
+        "question": "પરીક્ષાના પેપર લીક અને સંગઠિત છેતરપિંડી અટકાવવા માટે કયા રાજ્યની વિધાનસભાએ સ્પર્ધાત્મક પરીક્ષા (અયોગ્ય પ્રવૃત્તિઓનું નિવારણ) સંશોધન બિલ, 2026 સર્વસંમતિથી પસાર કર્યું?",
+        "options": {
+          "A": "ગુજરાત",
+          "B": "રાજસ્થાન",
+          "C": "મધ્યપ્રદેશ",
+          "D": "મહારાષ્ટ્ર"
+        },
+        "explanation": "મહારાષ્ટ્રે નાગપુરમાં તેના શિયાળુ સત્ર દરમિયાન 10 ડિસેમ્બર, 2026ના રોજ સર્વસંમતિથી મહારાષ્ટ્ર સ્પર્ધાત્મક પરીક્ષા (અયોગ્ય પ્રવૃત્તિઓનું નિવારણ) સંશોધન બિલ, 2026 પસાર કર્યું હતું. પ્રશ્નપત્ર લીક અને સંગઠિત પરીક્ષામાં છેતરપિંડી સામે પગલાં મજબૂત કરવા માટે મુખ્ય પ્રધાન દેવેન્દ્ર ફડણવીસ દ્વારા બિલ રજૂ કરવામાં આવ્યું હતું. તેમાં 10 વર્ષ સુધીની જેલ અને ભારે નાણાકીય દંડ સહિતની કડક સજાનો પ્રસ્તાવ છે. તે અસ્કયામતોની જપ્તી, સમયબદ્ધ તપાસ અને ઝડપી ટ્રાયલ સુનિશ્ચિત કરવા માટે વિશેષ સત્ર અદાલતોની સ્થાપનાની પણ જોગવાઈ કરે છે. વિધેયક પ્રક્રિયા પૂર્ણ કરવા માટે મહારાષ્ટ્ર વિધાન પરિષદની મંજૂરી મેળવવી આવશ્યક છે."
+      }
+    },
+    {
+      "id": "2026-12-11-7",
+      "date": "2026-12-11",
+      "qno": 7,
+      "answer": "B",
+      "category": "Important Days",
+      "en": {
+        "question": "When is UNICEF Foundation Day observed every year to commemorate the establishment of the organisation?",
+        "options": {
+          "A": "December 10",
+          "B": "December 11",
+          "C": "November 20",
+          "D": "December 12"
+        },
+        "explanation": "December 11 is observed every year as UNICEF Foundation Day, marking the establishment of the United Nations International Children’s Emergency Fund in 1946. The United Nations General Assembly established UNICEF in the aftermath of the Second World War to provide emergency assistance to children and mothers affected by the conflict, particularly in Europe and China. Initially, the organisation focused on providing food, clothing, medicines and healthcare to children in need. Over the years, its responsibilities expanded to include child health, nutrition, education, protection and development. In 2026, UNICEF celebrates its 80th anniversary."
+      },
+      "hi": {
+        "question": "संगठन की स्थापना के उपलक्ष्य में हर वर्ष यूनिसेफ स्थापना दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "10 दिसंबर",
+          "B": "11 दिसंबर",
+          "C": "20 नवंबर",
+          "D": "12 दिसंबर"
+        },
+        "explanation": "11 दिसंबर को हर साल यूनिसेफ स्थापना दिवस के रूप में मनाया जाता है, जो 1946 में संयुक्त राष्ट्र अंतर्राष्ट्रीय बाल आपातकालीन कोष की स्थापना का प्रतीक है। संयुक्त राष्ट्र महासभा ने द्वितीय विश्व युद्ध के बाद, विशेष रूप से यूरोप और चीन में संघर्ष से प्रभावित बच्चों और माताओं को आपातकालीन सहायता प्रदान करने के लिए यूनिसेफ की स्थापना की थी। प्रारंभ में, संगठन ने जरूरतमंद बच्चों को भोजन, कपड़े, दवाएँ और स्वास्थ्य देखभाल प्रदान करने पर ध्यान केंद्रित किया। इन वर्षों में, इसकी जिम्मेदारियों में बाल स्वास्थ्य, पोषण, शिक्षा, सुरक्षा और विकास शामिल हो गया है। 2026 में, यूनिसेफ अपनी 80वीं वर्षगांठ मनाएगा।"
+      },
+      "gu": {
+        "question": "સંસ્થાની સ્થાપનાની યાદમાં દર વર્ષે યુનિસેફ સ્થાપના દિવસ ક્યારે મનાવવામાં આવે છે?",
+        "options": {
+          "A": "10 ડિસેમ્બર",
+          "B": "11 ડિસેમ્બર",
+          "C": "20 નવેમ્બર",
+          "D": "12 ડિસેમ્બર"
+        },
+        "explanation": "1946માં યુનાઈટેડ નેશન્સ ઈન્ટરનેશનલ ચિલ્ડ્રન્સ ઈમરજન્સી ફંડની સ્થાપનાને ચિહ્નિત કરીને દર વર્ષે 11 ડિસેમ્બરને યુનિસેફ સ્થાપના દિવસ તરીકે મનાવવામાં આવે છે. યુનાઈટેડ નેશન્સ જનરલ એસેમ્બલીએ બીજા વિશ્વયુદ્ધ પછી યુનિસેફની સ્થાપના કરી હતી, જેથી સંઘર્ષથી પ્રભાવિત બાળકો અને માતાઓને કટોકટી સહાય પૂરી પાડવામાં આવે, ખાસ કરીને યુરોપ અને ચીનમાં. શરૂઆતમાં, સંસ્થાએ જરૂરિયાતમંદ બાળકોને ખોરાક, કપડાં, દવાઓ અને આરોગ્ય સંભાળ પૂરી પાડવા પર ધ્યાન કેન્દ્રિત કર્યું. વર્ષોથી, તેની જવાબદારીઓમાં બાળ આરોગ્ય, પોષણ, શિક્ષણ, સંરક્ષણ અને વિકાસનો સમાવેશ થાય છે. 2026 માં, યુનિસેફ તેની 80મી વર્ષગાંઠ ઉજવે છે."
+      }
+    },
+    {
+      "id": "2026-12-11-8",
+      "date": "2026-12-11",
+      "qno": 8,
+      "answer": "C",
+      "category": "International",
+      "en": {
+        "question": "Which country's Head of Mission jointly unveiled a commemorative plaque honouring Dr. B.R. Ambedkar at Kanika House in New Delhi?",
+        "options": {
+          "A": "Germany",
+          "B": "France",
+          "C": "Poland",
+          "D": "Japan"
+        },
+        "explanation": "India and Poland jointly unveiled a commemorative plaque honouring Dr. B.R. Ambedkar at Kanika House, New Delhi, on December 8, 2026. The event was attended by the Union Minister for Social Justice and Empowerment and the Head of Mission of Poland. Kanika House, located at 1, Tilak Marg, served as Dr. Ambedkar's residence from 1947 to 1951, during his tenure as India's first Law Minister and Chairman of the Drafting Committee of the Constitution. Since 1978, the building has functioned as the official residence of the Ambassador of the Republic of Poland to India."
+      },
+      "hi": {
+        "question": "किस देश के मिशन प्रमुख ने संयुक्त रूप से डॉ. बी.आर. के सम्मान में एक स्मारक पट्टिका का अनावरण किया? नई दिल्ली में कनिका हाउस में अम्बेडकर?",
+        "options": {
+          "A": "जर्मनी",
+          "B": "फ़्रांस",
+          "C": "पोलैंड",
+          "D": "जापान"
+        },
+        "explanation": "भारत और पोलैंड ने संयुक्त रूप से डॉ. बी.आर. के सम्मान में एक स्मारक पट्टिका का अनावरण किया। 8 दिसंबर, 2026 को कनिका हाउस, नई दिल्ली में अम्बेडकर। इस कार्यक्रम में केंद्रीय सामाजिक न्याय और अधिकारिता मंत्री और पोलैंड के मिशन प्रमुख ने भाग लिया। 1, तिलक मार्ग पर स्थित कनिका हाउस ने डॉ. अम्बेडकर_ENG_THEME_TOKEN_0__ के पहले कानून मंत्री और संविधान की मसौदा समिति के अध्यक्ष के रूप में कार्य किया। 1978 से, यह इमारत भारत में पोलैंड गणराज्य के राजदूत के आधिकारिक निवास के रूप में कार्य कर रही है।"
+      },
+      "gu": {
+        "question": "કયા દેશના મિશનના વડાએ સંયુક્ત રીતે ડૉ. બી.આર.નું સન્માન કરતી સ્મારક તકતીનું અનાવરણ કર્યું હતું. નવી દિલ્હીમાં કનિકા હાઉસમાં આંબેડકર?",
+        "options": {
+          "A": "જર્મની",
+          "B": "ફ્રાન્સ",
+          "C": "પોલેન્ડ",
+          "D": "જાપાન"
+        },
+        "explanation": "ભારત અને પોલેન્ડે સંયુક્ત રીતે ડૉ. બી.આર.નું સન્માન કરતી સ્મારક તકતીનું અનાવરણ કર્યું. 8 ડિસેમ્બર, 2026ના રોજ કનિકા હાઉસ, નવી દિલ્હી ખાતે આંબેડકર. આ કાર્યક્રમમાં કેન્દ્રીય સામાજિક ન્યાય અને સશક્તિકરણ મંત્રી અને પોલેન્ડના મિશનના વડાએ હાજરી આપી હતી. કનિકા હાઉસ, 1, તિલક માર્ગ પર સ્થિત, ડૉ. આંબેડકર's residence થી 1947 ને 1951, દરમિયાન his tenure as India'ના પ્રથમ કાયદા મંત્રી અને બંધારણની મુસદ્દા સમિતિના અધ્યક્ષ તરીકે સેવા આપી હતી. 1978 થી, આ ઇમારત ભારતમાં રિપબ્લિક ઓફ પોલેન્ડના રાજદૂતના સત્તાવાર નિવાસસ્થાન તરીકે કાર્યરત છે."
+      }
+    },
+    {
+      "id": "2026-12-10-1",
+      "date": "2026-12-10",
+      "qno": 1,
+      "answer": "C",
+      "category": "Environment",
+      "en": {
+        "question": "Towards which country was Cyclone Kaani expected to move and cross during December 2026?",
+        "options": {
+          "A": "Sri Lanka",
+          "B": "Seychelles",
+          "C": "Maldives",
+          "D": "Mauritius"
+        },
+        "explanation": "Cyclone Kaani developed over the Equatorial Indian Ocean in December 2026 and was forecast to move towards the Maldives. According to the India Meteorological Department (IMD) bulletin issued on December 9, the cyclone was expected to intensify into a Severe Cyclonic Storm, with maximum sustained wind speeds of 110–120 kmph and gusts reaching 130 kmph. It was forecast to cross the Maldives during the morning to noon of December 11, 2026. The Maldives Meteorological Service also issued a White Alert as the cyclone approached the island nation."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 के दौरान चक्रवात कानी के किस देश की ओर बढ़ने और पार होने की उम्मीद थी?",
+        "options": {
+          "A": "श्रीलंका",
+          "B": "सेशेल्स",
+          "C": "मालदीव",
+          "D": "मॉरीशस"
+        },
+        "explanation": "चक्रवात कानी दिसंबर 2026 में भूमध्यरेखीय हिंद महासागर के ऊपर विकसित हुआ और इसके मालदीव की ओर बढ़ने का अनुमान था। 9 दिसंबर को जारी भारत मौसम विज्ञान विभाग (आईएमडी) बुलेटिन के अनुसार, चक्रवात के गंभीर चक्रवाती तूफान में तब्दील होने की आशंका थी, जिसमें हवा की अधिकतम गति 110-120 किमी प्रति घंटे और झोंके 130 किमी प्रति घंटे तक पहुंच सकते थे। 11 दिसंबर, 2026 की सुबह से दोपहर के दौरान इसके मालदीव को पार करने का अनुमान था। चक्रवात के द्वीप राष्ट्र के करीब पहुंचने पर मालदीव मौसम विज्ञान सेवा ने एक व्हाइट अलर्ट भी जारी किया।"
+      },
+      "gu": {
+        "question": "ડિસેમ્બર 2026 દરમિયાન ચક્રવાત કાની કયા દેશ તરફ આગળ વધવાની અને પાર થવાની ધારણા હતી?",
+        "options": {
+          "A": "શ્રીલંકા",
+          "B": "સેશેલ્સ",
+          "C": "માલદીવ",
+          "D": "મોરેશિયસ"
+        },
+        "explanation": "ચક્રવાત કાની ડિસેમ્બર 2026 માં વિષુવવૃત્તીય હિંદ મહાસાગર પર વિકસિત થયું હતું અને માલદીવ તરફ આગળ વધવાની આગાહી કરવામાં આવી હતી. 9 ડિસેમ્બરના રોજ જારી કરાયેલા ભારતીય હવામાન વિભાગ (IMD)ના બુલેટિન મુજબ, ચક્રવાત તીવ્ર ચક્રવાતી વાવાઝોડામાં તીવ્ર બનવાની ધારણા હતી, જેમાં પવનની મહત્તમ ગતિ 110-120 kmph અને 130 kmph સુધી પહોંચે છે. 11 ડિસેમ્બર, 2026 ના રોજ સવારથી બપોર દરમિયાન માલદીવને પાર કરવાની આગાહી કરવામાં આવી હતી. ચક્રવાત ટાપુ રાષ્ટ્રની નજીક આવતાની સાથે માલદીવની હવામાન સેવાએ પણ વ્હાઇટ એલર્ટ જારી કર્યું હતું."
+      }
+    },
+    {
+      "id": "2026-12-10-2",
+      "date": "2026-12-10",
+      "qno": 2,
+      "answer": "B",
+      "category": "Sports",
+      "en": {
+        "question": "Which city will host the opening ceremony of the 8th edition of the Khelo India Youth Games 2026?",
+        "options": {
+          "A": "Chennai",
+          "B": "Hyderabad",
+          "C": "Bengaluru",
+          "D": "Amaravati"
+        },
+        "explanation": "Hyderabad, the capital city of Telangana, will host the opening ceremony of the 8th edition of the Khelo India Youth Games (KIYG) 2026. The ceremony is scheduled to take place on December 11, 2026, at Lal Bahadur Shastri Stadium. The 12-day sporting event will conclude on December 22, 2026, and will be organised across six cities in Telangana. Approximately 5,914 athletes are expected to participate in 29 sports, comprising 27 competitive sports and two demonstration events. The Games aim to promote young sporting talent, encourage physical fitness and strengthen India's sports ecosystem."
+      },
+      "hi": {
+        "question": "खेलो इंडिया यूथ गेम्स 2026 के 8वें संस्करण के उद्घाटन समारोह की मेजबानी कौन सा शहर करेगा?",
+        "options": {
+          "A": "चेन्नई",
+          "B": "हैदराबाद",
+          "C": "बेंगलुरु",
+          "D": "अमरावती"
+        },
+        "explanation": "तेलंगाना की राजधानी हैदराबाद, खेलो इंडिया यूथ गेम्स (KIYG) 2026 के 8वें संस्करण के उद्घाटन समारोह की मेजबानी करेगी। यह समारोह 11 दिसंबर, 2026 को लाल बहादुर शास्त्री स्टेडियम में होने वाला है। 12 दिवसीय खेल आयोजन 22 दिसंबर, 2026 को समाप्त होगा और तेलंगाना के छह शहरों में आयोजित किया जाएगा। लगभग 5,914 एथलीटों के 29 खेलों में भाग लेने की उम्मीद है, जिसमें 27 प्रतिस्पर्धी खेल और दो प्रदर्शन कार्यक्रम शामिल हैं। खेलों का उद्देश्य युवा खेल प्रतिभाओं को बढ़ावा देना, शारीरिक फिटनेस को प्रोत्साहित करना और भारत के खेल पारिस्थितिकी तंत्र को मजबूत करना है।"
+      },
+      "gu": {
+        "question": "ખેલો ઈન્ડિયા યુથ ગેમ્સ 2026 ની 8મી આવૃત્તિના ઉદઘાટન સમારોહનું આયોજન કયું શહેર કરશે?",
+        "options": {
+          "A": "ચેન્નાઈ",
+          "B": "હૈદરાબાદ",
+          "C": "બેંગલુરુ",
+          "D": "અમરાવતી"
+        },
+        "explanation": "તેલંગાણાની રાજધાની હૈદરાબાદ, ખેલો ઈન્ડિયા યુથ ગેમ્સ (KIYG) 2026ની 8મી આવૃત્તિના ઉદઘાટન સમારોહનું આયોજન કરશે. આ સમારોહ 11 ડિસેમ્બર, 2026ના રોજ લાલ બહાદુર શાસ્ત્રી સ્ટેડિયમ ખાતે યોજાનાર છે. 12-દિવસીય રમતોત્સવ 22 ડિસેમ્બર, 2026 ના રોજ સમાપ્ત થશે અને તેલંગાણાના છ શહેરોમાં તેનું આયોજન કરવામાં આવશે. અંદાજે 5,914 એથ્લેટ્સ 29 રમતોમાં ભાગ લે તેવી અપેક્ષા છે, જેમાં 27 સ્પર્ધાત્મક રમતો અને બે પ્રદર્શન ઇવેન્ટનો સમાવેશ થાય છે. આ ગેમ્સનો ઉદ્દેશ્ય યુવા રમત પ્રતિભાને પ્રોત્સાહન આપવા, શારીરિક તંદુરસ્તીને પ્રોત્સાહિત કરવાનો અને ભારતની રમત ઇકોસિસ્ટમને મજબૂત કરવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-10-3",
+      "date": "2026-12-10",
+      "qno": 3,
+      "answer": "C",
+      "category": "Defence",
+      "en": {
+        "question": "Which company has received the ₹650 crore contract from the Ministry of Defence to upgrade EO/IR systems on 32 Indian Coast Guard Dornier aircraft?",
+        "options": {
+          "A": "Bharat Electronics Limited (BEL)",
+          "B": "Bharat Dynamics Limited (BDL)",
+          "C": "HAL",
+          "D": "Mazagon Dock Shipbuilders Limited (MDL)"
+        },
+        "explanation": "Hindustan Aeronautics Limited (HAL) has received a ₹650 crore contract from the Ministry of Defence to procure, install and integrate upgraded Electro-Optical Infra-Red (EO/IR) systems on 32 Indian Coast Guard Dornier aircraft. The contract was signed on December 9, 2026, in New Delhi under the 'Buy (Indian)' category. The upgraded digital systems will replace the existing CoMPASS-III equipment and enhance surveillance and reconnaissance capabilities during day, night and adverse weather conditions. The project will also support indigenous defence manufacturing under the Aatmanirbhar Bharat and Make in India initiatives, generating approximately 30,000–35,000 man-hours of work."
+      },
+      "hi": {
+        "question": "किस कंपनी को 32 भारतीय तटरक्षक डोर्नियर विमानों पर EO/IR सिस्टम को अपग्रेड करने के लिए रक्षा मंत्रालय से ₹650 करोड़ का अनुबंध प्राप्त हुआ है?",
+        "options": {
+          "A": "भारत इलेक्ट्रॉनिक्स लिमिटेड (बीईएल)",
+          "B": "भारत डायनेमिक्स लिमिटेड (बीडीएल)",
+          "C": "एचएएल",
+          "D": "मझगांव डॉक शिपबिल्डर्स लिमिटेड (एमडीएल)"
+        },
+        "explanation": "हिंदुस्तान एयरोनॉटिक्स लिमिटेड (एचएएल) को 32 भारतीय तटरक्षक डोर्नियर विमानों पर उन्नत इलेक्ट्रो-ऑप्टिकल इंफ्रा-रेड (ईओ/आईआर) सिस्टम की खरीद, स्थापना और एकीकरण के लिए रक्षा मंत्रालय से ₹650 करोड़ का अनुबंध मिला है। अनुबंध पर 9 दिसंबर, 2026 को नई दिल्ली में 'Buy (Indian)' श्रेणी के तहत हस्ताक्षर किए गए थे। उन्नत डिजिटल सिस्टम मौजूदा CoMPASS-III उपकरणों की जगह लेंगे और दिन, रात और प्रतिकूल मौसम की स्थिति के दौरान निगरानी और टोही क्षमताओं को बढ़ाएंगे। यह परियोजना आत्मनिर्भर भारत और मेक इन इंडिया पहल के तहत स्वदेशी रक्षा विनिर्माण का भी समर्थन करेगी, जिससे लगभग 30,000-35,000 मानव-घंटे का काम पैदा होगा।"
+      },
+      "gu": {
+        "question": "કઈ કંપનીને 32 ભારતીય કોસ્ટ ગાર્ડ ડોર્નિયર એરક્રાફ્ટ પર EO/IR સિસ્ટમને અપગ્રેડ કરવા માટે સંરક્ષણ મંત્રાલય તરફથી ₹650 કરોડનો કોન્ટ્રાક્ટ મળ્યો છે?",
+        "options": {
+          "A": "ભારત ઈલેક્ટ્રોનિક્સ લિમિટેડ (BEL)",
+          "B": "ભારત ડાયનેમિક્સ લિમિટેડ (BDL)",
+          "C": "HAL",
+          "D": "મઝાગોન ડોક શિપબિલ્ડર્સ લિમિટેડ (MDL)"
+        },
+        "explanation": "હિંદુસ્તાન એરોનોટિક્સ લિમિટેડ (HAL) ને 32 ભારતીય કોસ્ટ ગાર્ડ ડોર્નિયર એરક્રાફ્ટ પર અપગ્રેડેડ ઈલેક્ટ્રો-ઓપ્ટિકલ ઈન્ફ્રા-રેડ (EO/IR) સિસ્ટમ્સ પ્રાપ્ત કરવા, સ્થાપિત કરવા અને સંકલિત કરવા માટે સંરક્ષણ મંત્રાલય તરફથી ₹650 કરોડનો કરાર મળ્યો છે. 'Buy (Indian)' શ્રેણી હેઠળ નવી દિલ્હીમાં 9 ડિસેમ્બર, 2026 ના રોજ કરાર પર હસ્તાક્ષર કરવામાં આવ્યા હતા. અપગ્રેડ કરેલી ડિજિટલ સિસ્ટમ્સ હાલના CoMPASS-III સાધનોને બદલશે અને દિવસ, રાત્રિ અને પ્રતિકૂળ હવામાન પરિસ્થિતિઓ દરમિયાન દેખરેખ અને જાસૂસી ક્ષમતાઓને વધારશે. આ પ્રોજેક્ટ આત્મનિર્ભર ભારત અને મેક ઇન ઇન્ડિયા પહેલ હેઠળ સ્વદેશી સંરક્ષણ ઉત્પાદનને પણ ટેકો આપશે, જે લગભગ 30,000-35,000 માનવ-કલાકનું કાર્ય પેદા કરશે."
+      }
+    },
+    {
+      "id": "2026-12-10-4",
+      "date": "2026-12-10",
+      "qno": 4,
+      "answer": "D",
+      "category": "Economy",
+      "en": {
+        "question": "By how many basis points did the US Federal Reserve increase its benchmark interest rate on December 9, 2026?",
+        "options": {
+          "A": "50 Basis Points",
+          "B": "75 Basis Points",
+          "C": "100 Basis Points",
+          "D": "25 Basis Points"
+        },
+        "explanation": "On December 9, 2026, the US Federal Reserve increased its benchmark interest rate by 25 basis points through a decision approved by the Federal Open Market Committee (FOMC). This increase brought the federal funds rate to a range of 4.00%–4.25%. The primary objective of the rate hike was to control persistent inflation and bring it closer to the Federal Reserve's long-term target of 2%. One basis point represents 0.01 percentage point, meaning 25 basis points equal 0.25 percentage point. The Fed also indicated the possibility of further interest rate increases in 2027 to maintain price stability."
+      },
+      "hi": {
+        "question": "9 दिसंबर, 2026 को अमेरिकी फेडरल रिजर्व ने अपनी बेंचमार्क ब्याज दर में कितने आधार अंकों की वृद्धि की?",
+        "options": {
+          "A": "50 आधार अंक",
+          "B": "75 आधार अंक",
+          "C": "100 आधार अंक",
+          "D": "25 आधार अंक"
+        },
+        "explanation": "9 दिसंबर, 2026 को, यूएस फेडरल रिजर्व ने फेडरल ओपन मार्केट कमेटी (FOMC) द्वारा अनुमोदित एक निर्णय के माध्यम से अपनी बेंचमार्क ब्याज दर में 25 आधार अंकों की वृद्धि की। इस वृद्धि ने संघीय निधि दर को 4.00%-4.25% की सीमा तक ला दिया। दर वृद्धि का प्राथमिक उद्देश्य लगातार मुद्रास्फीति को नियंत्रित करना और इसे फेडरल रिजर्व के 2% के दीर्घकालिक लक्ष्य के करीब लाना था। एक आधार बिंदु 0.01 प्रतिशत बिंदु का प्रतिनिधित्व करता है, जिसका अर्थ है कि 25 आधार अंक 0.25 प्रतिशत बिंदु के बराबर है। फेड ने मूल्य स्थिरता बनाए रखने के लिए 2027 में ब्याज दरों में और बढ़ोतरी की संभावना का भी संकेत दिया।"
+      },
+      "gu": {
+        "question": "યુએસ ફેડરલ રિઝર્વે 9 ડિસેમ્બર, 2026 ના રોજ તેના બેન્ચમાર્ક વ્યાજ દરમાં કેટલા બેસિસ પોઈન્ટનો વધારો કર્યો?",
+        "options": {
+          "A": "50 બેઝિસ પોઈન્ટ્સ",
+          "B": "75 બેઝિસ પોઈન્ટ્સ",
+          "C": "100 બેઝિસ પોઈન્ટ્સ",
+          "D": "25 આધાર બિંદુઓ"
+        },
+        "explanation": "9 ડિસેમ્બર, 2026 ના રોજ, યુએસ ફેડરલ રિઝર્વે ફેડરલ ઓપન માર્કેટ કમિટી (એફઓએમસી) દ્વારા મંજૂર કરેલા નિર્ણય દ્વારા તેના બેન્ચમાર્ક વ્યાજ દરમાં 25 બેસિસ પોઈન્ટનો વધારો કર્યો. આ વધારો ફેડરલ ફંડ રેટને 4.00%–4.25% ની રેન્જમાં લઈ ગયો. દર વધારાનો પ્રાથમિક ઉદ્દેશ સતત ફુગાવાને નિયંત્રિત કરવાનો અને તેને ફેડરલ રિઝર્વના 2% ના લાંબા ગાળાના લક્ષ્યની નજીક લાવવાનો હતો. એક બેસિસ પોઈન્ટ 0.01 ટકા પોઈન્ટ દર્શાવે છે, એટલે કે 25 બેસિસ પોઈન્ટ 0.25 ટકા પોઈન્ટ બરાબર છે. ફેડએ ભાવ સ્થિરતા જાળવવા માટે 2027માં વધુ વ્યાજ દરમાં વધારાની શક્યતા પણ દર્શાવી હતી."
+      }
+    },
+    {
+      "id": "2026-12-10-5",
+      "date": "2026-12-10",
+      "qno": 5,
+      "answer": "A",
+      "category": "Important Days",
+      "en": {
+        "question": "When is Human Rights Day celebrated annually across the world?",
+        "options": {
+          "A": "December 10",
+          "B": "December 5",
+          "C": "December 15",
+          "D": "December 20"
+        },
+        "explanation": "Human Rights Day is celebrated annually on December 10 to commemorate the adoption of the Universal Declaration of Human Rights (UDHR) by the United Nations General Assembly in 1948. The declaration was proclaimed in Paris, France, as a common standard of achievement for all people and nations. It established universal standards for protecting fundamental human rights, regardless of nationality, religion, gender, language or other differences. The day highlights the importance of human dignity, equality, freedom, inclusiveness and justice. It also encourages governments and individuals to protect human rights and prevent discrimination."
+      },
+      "hi": {
+        "question": "विश्व भर में प्रतिवर्ष मानवाधिकार दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "10 दिसंबर",
+          "B": "5 दिसंबर",
+          "C": "15 दिसंबर",
+          "D": "20 दिसंबर"
+        },
+        "explanation": "1948 में संयुक्त राष्ट्र महासभा द्वारा मानव अधिकारों की सार्वभौम घोषणा (यूडीएचआर) को अपनाने के उपलक्ष्य में प्रतिवर्ष 10 दिसंबर को मानवाधिकार दिवस मनाया जाता है। इस घोषणा को सभी लोगों और राष्ट्रों के लिए उपलब्धि के एक सामान्य मानक के रूप में पेरिस, फ्रांस में घोषित किया गया था। इसने राष्ट्रीयता, धर्म, लिंग, भाषा या अन्य मतभेदों की परवाह किए बिना मौलिक मानवाधिकारों की रक्षा के लिए सार्वभौमिक मानक स्थापित किए। यह दिन मानवीय गरिमा, समानता, स्वतंत्रता, समावेशिता और न्याय के महत्व पर प्रकाश डालता है। यह सरकारों और व्यक्तियों को मानवाधिकारों की रक्षा करने और भेदभाव को रोकने के लिए भी प्रोत्साहित करता है।"
+      },
+      "gu": {
+        "question": "સમગ્ર વિશ્વમાં દર વર્ષે માનવ અધિકાર દિવસ ક્યારે ઉજવવામાં આવે છે?",
+        "options": {
+          "A": "10 ડિસેમ્બર",
+          "B": "5 ડિસેમ્બર",
+          "C": "15 ડિસેમ્બર",
+          "D": "20 ડિસેમ્બર"
+        },
+        "explanation": "1948માં યુનાઈટેડ નેશન્સ જનરલ એસેમ્બલી દ્વારા માનવાધિકારની સાર્વત્રિક ઘોષણા (UDHR)ને અપનાવવાની યાદમાં દર વર્ષે 10 ડિસેમ્બરે માનવ અધિકાર દિવસ ઉજવવામાં આવે છે. આ ઘોષણા પેરિસ, ફ્રાંસમાં તમામ લોકો અને રાષ્ટ્રો માટે સિદ્ધિના સામાન્ય ધોરણ તરીકે જાહેર કરવામાં આવી હતી. તેણે રાષ્ટ્રીયતા, ધર્મ, લિંગ, ભાષા અથવા અન્ય તફાવતોને ધ્યાનમાં લીધા વિના, મૂળભૂત માનવ અધિકારોના રક્ષણ માટે સાર્વત્રિક ધોરણો સ્થાપિત કર્યા. આ દિવસ માનવીય ગૌરવ, સમાનતા, સ્વતંત્રતા, સર્વસમાવેશકતા અને ન્યાયના મહત્વને પ્રકાશિત કરે છે. તે સરકારો અને વ્યક્તિઓને માનવ અધિકારોનું રક્ષણ કરવા અને ભેદભાવને રોકવા માટે પણ પ્રોત્સાહિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-10-6",
+      "date": "2026-12-10",
+      "qno": 6,
+      "answer": "D",
+      "category": "International",
+      "en": {
+        "question": "With which country has the Union Cabinet approved the Coastal Shipping Agreement to strengthen bilateral maritime connectivity with India?",
+        "options": {
+          "A": "Bangladesh",
+          "B": "Sri Lanka",
+          "C": "Thailand",
+          "D": "Myanmar"
+        },
+        "explanation": "India has approved the India-Myanmar Coastal Shipping Agreement to strengthen maritime connectivity and bilateral trade between the two neighbouring countries. The agreement was approved by the Union Cabinet, chaired by Prime Minister Narendra Modi. It allows shipping companies and shipowners from both countries to undertake coastal shipping using their own or chartered vessels. Key provisions include reciprocal access to ports and waters, simplified customs and immigration formalities, and the establishment of a Joint Shipping Committee to monitor implementation. The agreement has an initial duration of five years and supports India's Act East Policy by strengthening regional connectivity with Southeast Asia."
+      },
+      "hi": {
+        "question": "केंद्रीय मंत्रिमंडल ने भारत के साथ द्विपक्षीय समुद्री संपर्क को मजबूत करने के लिए किस देश के साथ तटीय शिपिंग समझौते को मंजूरी दे दी है?",
+        "options": {
+          "A": "बांग्लादेश",
+          "B": "श्रीलंका",
+          "C": "थाईलैंड",
+          "D": "म्यांमार"
+        },
+        "explanation": "भारत ने दोनों पड़ोसी देशों के बीच समुद्री संपर्क और द्विपक्षीय व्यापार को मजबूत करने के लिए भारत-म्यांमार तटीय शिपिंग समझौते को मंजूरी दे दी है। इस समझौते को प्रधानमंत्री नरेंद्र मोदी की अध्यक्षता में केंद्रीय मंत्रिमंडल ने मंजूरी दे दी। यह दोनों देशों की शिपिंग कंपनियों और जहाज मालिकों को अपने स्वयं के या चार्टर्ड जहाजों का उपयोग करके तटीय शिपिंग करने की अनुमति देता है। मुख्य प्रावधानों में बंदरगाहों और पानी तक पारस्परिक पहुंच, सरलीकृत सीमा शुल्क और आव्रजन औपचारिकताएं, और कार्यान्वयन की निगरानी के लिए एक संयुक्त शिपिंग समिति की स्थापना शामिल है। समझौते की प्रारंभिक अवधि पांच साल है और यह दक्षिण पूर्व एशिया के साथ क्षेत्रीय कनेक्टिविटी को मजबूत करके भारत की एक्ट ईस्ट नीति का समर्थन करता है।"
+      },
+      "gu": {
+        "question": "કેન્દ્રીય કેબિનેટે ભારત સાથે દ્વિપક્ષીય દરિયાઈ જોડાણને મજબૂત કરવા માટે કોસ્ટલ શિપિંગ કરારને કયા દેશ સાથે મંજૂરી આપી છે?",
+        "options": {
+          "A": "બાંગ્લાદેશ",
+          "B": "શ્રીલંકા",
+          "C": "થાઈલેન્ડ",
+          "D": "મ્યાનમાર"
+        },
+        "explanation": "ભારતે બંને પાડોશી દેશો વચ્ચે દરિયાઈ જોડાણ અને દ્વિપક્ષીય વેપારને મજબૂત કરવા માટે ભારત-મ્યાનમાર કોસ્ટલ શિપિંગ કરારને મંજૂરી આપી છે. વડાપ્રધાન નરેન્દ્ર મોદીની અધ્યક્ષતામાં કેન્દ્રીય કેબિનેટે આ કરારને મંજૂરી આપી હતી. તે બંને દેશોની શિપિંગ કંપનીઓ અને શિપ માલિકોને તેમના પોતાના અથવા ચાર્ટર્ડ જહાજોનો ઉપયોગ કરીને દરિયાકાંઠાના શિપિંગ હાથ ધરવા માટે પરવાનગી આપે છે. મુખ્ય જોગવાઈઓમાં બંદરો અને પાણીની પારસ્પરિક પહોંચ, સરળ કસ્ટમ્સ અને ઈમિગ્રેશન ઔપચારિકતાઓ અને અમલીકરણ પર દેખરેખ રાખવા માટે સંયુક્ત શિપિંગ સમિતિની સ્થાપનાનો સમાવેશ થાય છે. આ કરારનો પ્રારંભિક સમયગાળો પાંચ વર્ષનો છે અને દક્ષિણપૂર્વ એશિયા સાથે પ્રાદેશિક જોડાણને મજબૂત કરીને ભારતની એક્ટ ઈસ્ટ પોલિસીને સમર્થન આપે છે."
+      }
+    },
+    {
+      "id": "2026-12-10-7",
+      "date": "2026-12-10",
+      "qno": 7,
       "answer": "A",
       "category": "National",
       "en": {
-        "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
+        "question": "Which scheme has been approved by the Union Cabinet with a budgetary outlay of ₹8,872.85 crore for a period of 10 years to strengthen India's maritime infrastructure?",
         "options": {
-          "A": "Spotify",
-          "B": "YouTube Music",
-          "C": "Apple Music",
-          "D": "Amazon Music"
+          "A": "Sagarmala 2.0",
+          "B": "Maritime India Mission 2.0",
+          "C": "Bharatmala Pariyojana 2.0",
+          "D": "Sagar Setu 2.0"
         },
-        "explanation": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify India LLP on December 3, 2026, in New Delhi to support classical and folk artists in developing their digital careers. The agreement was signed by Union Minister of Culture Gajendra Singh Shekhawat and Spotify India Managing Director Amarjit Singh Batra. The initiative aims to provide mentorship, collaboration opportunities, and global recognition for traditional Indian artists. It also focuses on copyright awareness, intellectual property protection, digital distribution, and platform monetisation. Spotify launched its operations in the Indian market in 2019 and plays an important role in connecting artists with digital audiences."
+        "explanation": "Sagarmala 2.0 is a 10-year government scheme approved by the Union Cabinet, chaired by Prime Minister Narendra Modi, with a total budgetary outlay of ₹8,872.85 crore. It will be implemented from FY 2026–27 to FY 2035–36 to strengthen India's maritime infrastructure through port-led development and improved connectivity. The scheme focuses on five major pillars: port-led development, island development, coastal community development and coastal shipping, port modernisation, and port connectivity. It also aims to improve port capacity, promote coastal livelihoods, develop industrial clusters and strengthen India's maritime sector in line with national maritime development visions."
       },
       "hi": {
-        "question": "डिजिटल करियर बनाने में शास्त्रीय और लोक कलाकारों का समर्थन करने के लिए किस डिजिटल संगीत स्ट्रीमिंग प्लेटफॉर्म ने संस्कृति मंत्रालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "question": "भारत के समुद्री बुनियादी ढांचे को मजबूत करने के लिए 10 वर्षों की अवधि के लिए 8,872.85 करोड़ रुपये के बजटीय परिव्यय के साथ केंद्रीय मंत्रिमंडल ने किस योजना को मंजूरी दी है?",
         "options": {
-          "A": "स्पॉटिफाई करें",
-          "B": "यूट्यूब संगीत",
-          "C": "एप्पल संगीत",
-          "D": "अमेज़ॅन संगीत"
+          "A": "सागरमाला 2.0",
+          "B": "मैरीटाइम इंडिया मिशन 2.0",
+          "C": "भारतमाला परियोजना 2.0",
+          "D": "सागर सेतु 2.0"
         },
-        "explanation": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों को उनके डिजिटल करियर को विकसित करने में समर्थन देने के लिए 3 दिसंबर, 2026 को नई दिल्ली में Spotify India LLP के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। समझौते पर केंद्रीय संस्कृति मंत्री गजेंद्र सिंह शेखावत और स्पॉटिफ़ इंडिया के प्रबंध निदेशक अमरजीत सिंह बत्रा ने हस्ताक्षर किए। इस पहल का उद्देश्य पारंपरिक भारतीय कलाकारों को मार्गदर्शन, सहयोग के अवसर और वैश्विक मान्यता प्रदान करना है। यह कॉपीराइट जागरूकता, बौद्धिक संपदा संरक्षण, डिजिटल वितरण और प्लेटफ़ॉर्म मुद्रीकरण पर भी ध्यान केंद्रित करता है। Spotify ने 2019 में भारतीय बाजार में अपना परिचालन शुरू किया और कलाकारों को डिजिटल दर्शकों से जोड़ने में महत्वपूर्ण भूमिका निभाई।"
+        "explanation": "सागरमाला 2.0 एक 10-वर्षीय सरकारी योजना है जिसे प्रधान मंत्री नरेंद्र मोदी की अध्यक्षता में केंद्रीय मंत्रिमंडल द्वारा अनुमोदित किया गया है, जिसका कुल बजटीय परिव्यय ₹8,872.85 करोड़ है। इसे राष्ट्रीय समुद्री विकास दृष्टिकोण के अनुरूप भारत's maritime infrastructure के माध्यम से port-led development और improved connectivity.  योजना focuses पर five major pillars: port-led development, island development, coastal community development और coastal shipping, port modernisation, और port connectivity. It भी aims को improve port capacity, promote coastal livelihoods, develop industrial clusters और strengthen India' के समुद्री क्षेत्र को मजबूत करने के लिए वित्तीय वर्ष 2026-27 से वित्तीय वर्ष 2035-36 तक लागू किया जाएगा।"
       },
       "gu": {
-        "question": "ક્યા ડિજિટલ મ્યુઝિક સ્ટ્રીમિંગ પ્લેટફોર્મે શાસ્ત્રીય અને લોક કલાકારોને ડિજિટલ કારકિર્દી બનાવવામાં મદદ કરવા માટે સંસ્કૃતિ મંત્રાલય સાથે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
+        "question": "કેન્દ્રીય કેબિનેટ દ્વારા ભારતના દરિયાઈ માળખાને મજબૂત કરવા માટે 10 વર્ષના સમયગાળા માટે ₹8,872.85 કરોડના અંદાજપત્રીય ખર્ચ સાથે કઈ યોજનાને મંજૂરી આપવામાં આવી છે?",
         "options": {
-          "A": "Spotify",
-          "B": "YouTube સંગીત",
-          "C": "એપલ સંગીત",
-          "D": "એમેઝોન સંગીત"
+          "A": "સાગરમાલા 2.0",
+          "B": "મેરીટાઇમ ઈન્ડિયા મિશન 2.0",
+          "C": "ભારતમાલા પરિયોજના 2.0",
+          "D": "સાગર સેતુ 2.0"
         },
-        "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
+        "explanation": "સાગરમાલા 2.0 એ પ્રધાનમંત્રી નરેન્દ્ર મોદીની અધ્યક્ષતામાં કેન્દ્રીય કેબિનેટ દ્વારા મંજૂર કરાયેલ 10-વર્ષીય સરકારી યોજના છે, જેનો કુલ અંદાજપત્ર ₹8,872.85 કરોડ છે. રાષ્ટ્રીય મેરીટાઇમ ડેવલપમેન્ટ વિઝનને અનુરૂપ ભારતના મેરીટાઇમ સેક્ટરને મજબૂત કરવા માટે તે નાણાકીય વર્ષ 2026-27 થી નાણાકીય વર્ષ 2035-36 સુધી લાગુ કરવામાં આવશે."
       }
     },
     {
-      "id": "2026-12-06-2",
-      "date": "2026-12-06",
-      "qno": 2,
-      "answer": "C",
-      "category": "State",
+      "id": "2026-12-10-8",
+      "date": "2026-12-10",
+      "qno": 8,
+      "answer": "B",
+      "category": "Agriculture",
       "en": {
-        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
+        "question": "To which country did Chhattisgarh export its first-ever consignment of certified organic chamomile in December 2026?",
         "options": {
-          "A": "Telangana",
-          "B": "Karnataka",
-          "C": "Andhra Pradesh",
-          "D": "Tamil Nadu"
+          "A": "France",
+          "B": "Germany",
+          "C": "Japan",
+          "D": "United Kingdom"
         },
-        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
+        "explanation": "Chhattisgarh dispatched its first-ever export consignment of certified organic chamomile to Germany on December 7, 2026. The shipment originated from Raipur and was sent to Hamburg, Germany. It consisted of 910 kg of dried chamomile flowers cultivated in the Raipur district. The export was valued at approximately ₹7.3 lakh, with an export price of ₹800 per kg, nearly double the domestic market rate. The Agricultural and Processed Food Products Export Development Authority (APEDA) supported the export process. This initiative aims to encourage crop diversification, promote organic farming and increase farmers' income through high-value agricultural exports."
       },
       "hi": {
-        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
+        "question": "दिसंबर 2026 में छत्तीसगढ़ ने प्रमाणित जैविक कैमोमाइल की अपनी पहली खेप किस देश को निर्यात की?",
         "options": {
-          "A": "तेलंगाना",
-          "B": "कर्नाटक",
-          "C": "आंध्र प्रदेश",
-          "D": "तमिलनाडु"
+          "A": "फ़्रांस",
+          "B": "जर्मनी",
+          "C": "जापान",
+          "D": "यूनाइटेड किंगडम"
         },
-        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
+        "explanation": "छत्तीसगढ़ ने 7 दिसंबर, 2026 को प्रमाणित जैविक कैमोमाइल की अपनी पहली निर्यात खेप जर्मनी को भेजी। शिपमेंट रायपुर से शुरू हुआ और हैम्बर्ग, जर्मनी भेजा गया। इसमें रायपुर जिले में उगाए गए 910 किलोग्राम सूखे कैमोमाइल फूल शामिल थे। निर्यात का मूल्य लगभग ₹7.3 लाख था, जिसका निर्यात मूल्य ₹800 प्रति किलोग्राम था, जो घरेलू बाज़ार दर से लगभग दोगुना था। कृषि और प्रसंस्कृत खाद्य उत्पाद निर्यात विकास प्राधिकरण (एपीडा) ने निर्यात प्रक्रिया का समर्थन किया। इस पहल का उद्देश्य फसल विविधीकरण को प्रोत्साहित करना, जैविक खेती को बढ़ावा देना और उच्च मूल्य वाले कृषि निर्यात के माध्यम से किसानों की आय में वृद्धि करना है।"
       },
       "gu": {
-        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
+        "question": "ડિસેમ્બર 2026માં છત્તીસગઢે પ્રમાણિત ઓર્ગેનિક કેમોમાઈલના તેના પ્રથમ માલની નિકાસ કયા દેશમાં કરી?",
         "options": {
-          "A": "તેલંગાણા",
-          "B": "કર્ણાટક",
-          "C": "આંધ્ર પ્રદેશ",
-          "D": "તમિલનાડુ"
+          "A": "ફ્રાન્સ",
+          "B": "જર્મની",
+          "C": "જાપાન",
+          "D": "યુનાઇટેડ કિંગડમ"
         },
-        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+        "explanation": "છત્તીસગઢે 7 ડિસેમ્બર, 2026ના રોજ જર્મની માટે પ્રમાણિત ઓર્ગેનિક કેમોમાઈલનું તેનું પ્રથમ નિકાસ માલ મોકલ્યું હતું. આ શિપમેન્ટ રાયપુરથી નીકળ્યું હતું અને જર્મનીના હેમ્બર્ગમાં મોકલવામાં આવ્યું હતું. તેમાં રાયપુર જિલ્લામાં ઉગાડવામાં આવેલા 910 કિલો સુકા કેમોલી ફૂલોનો સમાવેશ થાય છે. નિકાસનું મૂલ્ય આશરે ₹7.3 લાખ હતું, જેની નિકાસ કિંમત ₹800 પ્રતિ કિલો છે, જે સ્થાનિક બજાર દર કરતાં લગભગ બમણી છે. એગ્રીકલ્ચર એન્ડ પ્રોસેસ્ડ ફૂડ પ્રોડક્ટ્સ એક્સપોર્ટ ડેવલપમેન્ટ ઓથોરિટી (APEDA) એ નિકાસ પ્રક્રિયાને ટેકો આપ્યો હતો. આ પહેલનો ઉદ્દેશ્ય પાક વૈવિધ્યકરણને પ્રોત્સાહિત કરવાનો, જૈવિક ખેતીને પ્રોત્સાહન આપવા અને ઉચ્ચ મૂલ્યની કૃષિ નિકાસ દ્વારા ખેડૂતોની આવક વધારવાનો છે."
       }
     },
     {
-      "id": "2026-12-06-3",
-      "date": "2026-12-06",
-      "qno": 3,
-      "answer": "D",
-      "category": "Finance",
+      "id": "2026-12-10-9",
+      "date": "2026-12-10",
+      "qno": 9,
+      "answer": "B",
+      "category": "Important Days",
       "en": {
-        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
+        "question": "When is Nobel Prize Day observed every year to commemorate the death anniversary of Alfred Nobel?",
         "options": {
-          "A": "World Bank",
-          "B": "International Monetary Fund",
-          "C": "New Development Bank",
-          "D": "Asian Development Bank"
+          "A": "December 5",
+          "B": "December 10",
+          "C": "December 15",
+          "D": "December 20"
         },
-        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
+        "explanation": "Nobel Prize Day is observed annually on December 10 to commemorate the death anniversary of Alfred Nobel, the Swedish inventor, chemist and engineer, who died on this date in 1896. He established the foundation for the Nobel Prizes through his final will signed in 1895, directing that most of his wealth be used to recognise individuals who made outstanding contributions to humanity. The Nobel Prizes are awarded in six categories: Physics, Chemistry, Physiology or Medicine, Literature, Peace and Economic Sciences. The first Nobel Prizes were presented in 1901, and the annual award ceremonies are held in Stockholm, Sweden, and Oslo, Norway."
       },
       "hi": {
-        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
+        "question": "अल्फ्रेड नोबेल की पुण्य तिथि के उपलक्ष्य में हर वर्ष नोबेल पुरस्कार दिवस कब मनाया जाता है?",
         "options": {
-          "A": "विश्व बैंक",
-          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
-          "C": "नया विकास बैंक",
-          "D": "एशियाई विकास बैंक"
+          "A": "5 दिसंबर",
+          "B": "10 दिसंबर",
+          "C": "15 दिसंबर",
+          "D": "20 दिसंबर"
         },
-        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
+        "explanation": "स्वीडिश आविष्कारक, रसायनज्ञ और इंजीनियर अल्फ्रेड नोबेल की मृत्यु की सालगिरह मनाने के लिए हर साल 10 दिसंबर को नोबेल पुरस्कार दिवस मनाया जाता है, जिनकी मृत्यु 1896 में इसी दिन हुई थी। उन्होंने 1895 में हस्ताक्षरित अपनी अंतिम वसीयत के माध्यम से नोबेल पुरस्कारों की नींव रखी, जिसमें निर्देश दिया गया कि उनकी अधिकांश संपत्ति का उपयोग उन व्यक्तियों को पहचानने के लिए किया जाएगा जिन्होंने मानवता के लिए उत्कृष्ट योगदान दिया है। नोबेल पुरस्कार छह श्रेणियों में दिए जाते हैं: भौतिकी, रसायन विज्ञान, शरीर विज्ञान या चिकित्सा, साहित्य, शांति और आर्थिक विज्ञान। पहला नोबेल पुरस्कार 1901 में प्रदान किया गया था, और वार्षिक पुरस्कार समारोह स्टॉकहोम, स्वीडन और ओस्लो, नॉर्वे में आयोजित किए जाते हैं।"
       },
       "gu": {
-        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
+        "question": "આલ્ફ્રેડ નોબેલની પુણ્યતિથિ નિમિત્તે દર વર્ષે નોબેલ પ્રાઈઝ ડે ક્યારે મનાવવામાં આવે છે?",
         "options": {
-          "A": "વિશ્વ બેંક",
-          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
-          "C": "નવી વિકાસ બેંક",
-          "D": "એશિયન ડેવલપમેન્ટ બેંક"
+          "A": "5 ડિસેમ્બર",
+          "B": "10 ડિસેમ્બર",
+          "C": "15 ડિસેમ્બર",
+          "D": "20 ડિસેમ્બર"
         },
-        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
+        "explanation": "1896માં આ તારીખે અવસાન પામેલા સ્વીડિશ શોધક, રસાયણશાસ્ત્રી અને ઈજનેર આલ્ફ્રેડ નોબેલની પુણ્યતિથિની યાદમાં દર વર્ષે 10 ડિસેમ્બરે નોબેલ પ્રાઈઝ ડે મનાવવામાં આવે છે. તેમણે 1895માં હસ્તાક્ષર કરેલા તેમના અંતિમ વિલ દ્વારા નોબેલ પુરસ્કારો માટે પાયો સ્થાપ્યો હતો. નોબેલ પુરસ્કારો છ કેટેગરીમાં આપવામાં આવે છે: ભૌતિકશાસ્ત્ર, રસાયણશાસ્ત્ર, શરીરવિજ્ઞાન અથવા દવા, સાહિત્ય, શાંતિ અને આર્થિક વિજ્ઞાન. પ્રથમ નોબેલ પારિતોષિકો 1901 માં રજૂ કરવામાં આવ્યા હતા, અને વાર્ષિક પુરસ્કાર સમારંભો સ્ટોકહોમ, સ્વીડન અને ઓસ્લો, નોર્વેમાં યોજાય છે."
       }
     },
     {
-      "id": "2026-12-06-4",
-      "date": "2026-12-06",
-      "qno": 4,
+      "id": "2026-12-10-10",
+      "date": "2026-12-10",
+      "qno": 10,
       "answer": "A",
-      "category": "State",
+      "category": "Art and Culture",
       "en": {
-        "question": "In which district of Tamil Nadu was the first Toda Embroidery Cluster inaugurated to preserve traditional tribal handicrafts?",
+        "question": "Under which Article of the Indian Constitution does Parliament have the power to change the name of an existing state?",
         "options": {
-          "A": "Nilgiris",
-          "B": "Coimbatore",
-          "C": "Erode",
-          "D": "Salem"
+          "A": "Article 3",
+          "B": "Article 2",
+          "C": "Article 4",
+          "D": "Article 368"
         },
-        "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu on December 2, 2026, by the Ministry of Tribal Affairs. The initiative aims to preserve and promote the traditional embroidery skills of the Toda tribal community, which is classified as a Particularly Vulnerable Tribal Group (PVTG). The project has received a financial allocation of ₹1.12 crore and is being implemented through the National Design Centre (NDC). It includes training and production facilities, business development support, and a dedicated brand named \"Puhoor – Threads of Toda\" to improve the market reach of traditional tribal products."
+        "explanation": "Article 3 of the Indian Constitution empowers Parliament to form new states and alter the areas, boundaries or names of existing states. The procedure requires the President's recommendation before a Bill proposing a state name change can be introduced in Parliament. The President refers the Bill to the concerned State Legislature to obtain its views within a specified period. However, the State Legislature's opinion is not binding on Parliament. Both Houses of Parliament must pass the Bill, and it becomes law after receiving the President's assent. This provision is relevant to the proposed renaming of West Bengal as Paschim Banga."
       },
       "hi": {
-        "question": "पारंपरिक आदिवासी हस्तशिल्प को संरक्षित करने के लिए तमिलनाडु के किस जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था?",
+        "question": "भारतीय संविधान के किस अनुच्छेद के तहत संसद को किसी मौजूदा राज्य का नाम बदलने की शक्ति है?",
         "options": {
-          "A": "नीलगिरी",
-          "B": "कोयंबटूर",
-          "C": "इरोड",
-          "D": "सेलम"
+          "A": "अनुच्छेद 3",
+          "B": "अनुच्छेद 2",
+          "C": "अनुच्छेद 4",
+          "D": "अनुच्छेद 368"
         },
-        "explanation": "जनजातीय मामलों के मंत्रालय द्वारा 2 दिसंबर, 2026 को तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था। इस पहल का उद्देश्य टोडा आदिवासी समुदाय के पारंपरिक कढ़ाई कौशल को संरक्षित और बढ़ावा देना है, जिसे विशेष रूप से कमजोर जनजातीय समूह (पीवीटीजी) के रूप में वर्गीकृत किया गया है। परियोजना को ₹1.12 करोड़ का वित्तीय आवंटन प्राप्त हुआ है और इसे राष्ट्रीय डिजाइन केंद्र (एनडीसी) के माध्यम से कार्यान्वित किया जा रहा है। इसमें पारंपरिक जनजातीय उत्पादों की बाजार पहुंच में सुधार के लिए प्रशिक्षण और उत्पादन सुविधाएं, व्यवसाय विकास सहायता और \"Puhoor – Threads का Toda\" नामक एक समर्पित ब्रांड शामिल है।"
+        "explanation": "भारतीय संविधान का अनुच्छेद 3 संसद को नए राज्य बनाने और मौजूदा राज्यों के क्षेत्रों, सीमाओं या नामों को बदलने का अधिकार देता है। इस प्रक्रिया के लिए राष्ट्रपति's recommendation से पहले एक Bill proposing एक राज्य name change सकता है be introduced में Parliament.  राष्ट्रपति refers  Bill को  concerned राज्य Legislature को obtain its views within एक specified period. However,  राज्य Legislature' की राय की आवश्यकता होती है, जो संसद पर बाध्यकारी नहीं है। संसद के दोनों सदनों को विधेयक पारित करना होगा, और राष्ट्रपति की सहमति मिलने के बाद यह कानून बन जाएगा। यह प्रावधान पश्चिम बंगाल का प्रस्तावित नाम बदलकर पश्चिम बंग करने के लिए प्रासंगिक है।"
       },
       "gu": {
-        "question": "તમિલનાડુના કયા જિલ્લામાં પરંપરાગત આદિવાસી હસ્તકલાને સાચવવા માટે પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
+        "question": "ભારતીય બંધારણના કયા અનુચ્છેદ હેઠળ સંસદને વર્તમાન રાજ્યનું નામ બદલવાની સત્તા છે?",
         "options": {
-          "A": "નીલગીરી",
-          "B": "કોઈમ્બતુર",
-          "C": "ઇરોડ",
-          "D": "સાલેમ"
+          "A": "કલમ 3",
+          "B": "કલમ 2",
+          "C": "કલમ 4",
+          "D": "કલમ 368"
         },
-        "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
+        "explanation": "ભારતીય બંધારણની કલમ 3 સંસદને નવા રાજ્યોની રચના કરવાની અને હાલના રાજ્યોના વિસ્તારો, સીમાઓ અથવા નામોમાં ફેરફાર કરવાની સત્તા આપે છે. પ્રક્રિયા માટે જરૂરી છે કે રાષ્ટ્રપતિ's recommendation પહેલાં એક Bill proposing એક રાજ્ય name change શકે છે be introduced માં Parliament.  રાષ્ટ્રપતિ refers  Bill ને  concerned રાજ્ય Legislature ને obtain its views within એક specified period. However,  રાજ્ય Legislature'નો અભિપ્રાય સંસદ માટે બંધનકર્તા નથી. સંસદના બંને ગૃહોએ બિલ પસાર કરવું આવશ્યક છે, અને તે રાષ્ટ્રપતિની સંમતિ પ્રાપ્ત કર્યા પછી કાયદો બની જાય છે. આ જોગવાઈ પશ્ચિમ બંગાળના પ્રસ્તાવિત નામ બદલીને પશ્ચિમ બંગા કરવા માટે સંબંધિત છે."
       }
     },
     {
-      "id": "2026-12-06-5",
+      "id": "2026-12-06-1",
       "date": "2026-12-06",
-      "qno": 5,
+      "qno": 1,
       "answer": "B",
       "category": "Defence",
       "en": {
@@ -74662,9 +75182,83 @@
       }
     },
     {
-      "id": "2026-12-06-6",
+      "id": "2026-12-06-2",
       "date": "2026-12-06",
-      "qno": 6,
+      "qno": 2,
+      "answer": "D",
+      "category": "Finance",
+      "en": {
+        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
+        "options": {
+          "A": "World Bank",
+          "B": "International Monetary Fund",
+          "C": "New Development Bank",
+          "D": "Asian Development Bank"
+        },
+        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
+      },
+      "hi": {
+        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
+        "options": {
+          "A": "विश्व बैंक",
+          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
+          "C": "नया विकास बैंक",
+          "D": "एशियाई विकास बैंक"
+        },
+        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
+      },
+      "gu": {
+        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
+        "options": {
+          "A": "વિશ્વ બેંક",
+          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
+          "C": "નવી વિકાસ બેંક",
+          "D": "એશિયન ડેવલપમેન્ટ બેંક"
+        },
+        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
+      }
+    },
+    {
+      "id": "2026-12-06-3",
+      "date": "2026-12-06",
+      "qno": 3,
+      "answer": "A",
+      "category": "National",
+      "en": {
+        "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
+        "options": {
+          "A": "Spotify",
+          "B": "YouTube Music",
+          "C": "Apple Music",
+          "D": "Amazon Music"
+        },
+        "explanation": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify India LLP on December 3, 2026, in New Delhi to support classical and folk artists in developing their digital careers. The agreement was signed by Union Minister of Culture Gajendra Singh Shekhawat and Spotify India Managing Director Amarjit Singh Batra. The initiative aims to provide mentorship, collaboration opportunities, and global recognition for traditional Indian artists. It also focuses on copyright awareness, intellectual property protection, digital distribution, and platform monetisation. Spotify launched its operations in the Indian market in 2019 and plays an important role in connecting artists with digital audiences."
+      },
+      "hi": {
+        "question": "डिजिटल करियर बनाने में शास्त्रीय और लोक कलाकारों का समर्थन करने के लिए किस डिजिटल संगीत स्ट्रीमिंग प्लेटफॉर्म ने संस्कृति मंत्रालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "options": {
+          "A": "स्पॉटिफाई करें",
+          "B": "यूट्यूब संगीत",
+          "C": "एप्पल संगीत",
+          "D": "अमेज़ॅन संगीत"
+        },
+        "explanation": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों को उनके डिजिटल करियर को विकसित करने में समर्थन देने के लिए 3 दिसंबर, 2026 को नई दिल्ली में Spotify India LLP के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। समझौते पर केंद्रीय संस्कृति मंत्री गजेंद्र सिंह शेखावत और स्पॉटिफ़ इंडिया के प्रबंध निदेशक अमरजीत सिंह बत्रा ने हस्ताक्षर किए। इस पहल का उद्देश्य पारंपरिक भारतीय कलाकारों को मार्गदर्शन, सहयोग के अवसर और वैश्विक मान्यता प्रदान करना है। यह कॉपीराइट जागरूकता, बौद्धिक संपदा संरक्षण, डिजिटल वितरण और प्लेटफ़ॉर्म मुद्रीकरण पर भी ध्यान केंद्रित करता है। Spotify ने 2019 में भारतीय बाजार में अपना परिचालन शुरू किया और कलाकारों को डिजिटल दर्शकों से जोड़ने में महत्वपूर्ण भूमिका निभाई।"
+      },
+      "gu": {
+        "question": "ક્યા ડિજિટલ મ્યુઝિક સ્ટ્રીમિંગ પ્લેટફોર્મે શાસ્ત્રીય અને લોક કલાકારોને ડિજિટલ કારકિર્દી બનાવવામાં મદદ કરવા માટે સંસ્કૃતિ મંત્રાલય સાથે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
+        "options": {
+          "A": "Spotify",
+          "B": "YouTube સંગીત",
+          "C": "એપલ સંગીત",
+          "D": "એમેઝોન સંગીત"
+        },
+        "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-4",
+      "date": "2026-12-06",
+      "qno": 4,
       "answer": "B",
       "category": "Business",
       "en": {
@@ -74699,120 +75293,83 @@
       }
     },
     {
-      "id": "2026-11-29-1",
-      "date": "2026-11-29",
-      "qno": 1,
+      "id": "2026-12-06-5",
+      "date": "2026-12-06",
+      "qno": 5,
       "answer": "C",
-      "category": "National",
+      "category": "State",
       "en": {
-        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
+        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
         "options": {
-          "A": "IIT Madras",
-          "B": "IIT Bombay",
-          "C": "IIT Kanpur",
-          "D": "IIT Delhi"
+          "A": "Telangana",
+          "B": "Karnataka",
+          "C": "Andhra Pradesh",
+          "D": "Tamil Nadu"
         },
-        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
+        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
       },
       "hi": {
-        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
+        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
         "options": {
-          "A": "आईआईटी मद्रास",
-          "B": "आईआईटी बॉम्बे",
-          "C": "आईआईटी कानपुर",
-          "D": "आईआईटी दिल्ली"
+          "A": "तेलंगाना",
+          "B": "कर्नाटक",
+          "C": "आंध्र प्रदेश",
+          "D": "तमिलनाडु"
         },
-        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
+        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
       },
       "gu": {
-        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
+        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
         "options": {
-          "A": "IIT મદ્રાસ",
-          "B": "IIT બોમ્બે",
-          "C": "IIT કાનપુર",
-          "D": "IIT દિલ્હી"
+          "A": "તેલંગાણા",
+          "B": "કર્ણાટક",
+          "C": "આંધ્ર પ્રદેશ",
+          "D": "તમિલનાડુ"
         },
-        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
+        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
       }
     },
     {
-      "id": "2026-11-29-2",
-      "date": "2026-11-29",
-      "qno": 2,
-      "answer": "B",
-      "category": "Technology",
-      "en": {
-        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
-        "options": {
-          "A": "Razorpay",
-          "B": "Cashfree Payments",
-          "C": "Paytm",
-          "D": "PhonePe"
-        },
-        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
-      },
-      "hi": {
-        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
-        "options": {
-          "A": "रेज़रपे",
-          "B": "कैशफ्री भुगतान",
-          "C": "पेटीएम",
-          "D": "फोनपे"
-        },
-        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
-      },
-      "gu": {
-        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
-        "options": {
-          "A": "રેઝરપે",
-          "B": "કેશફ્રી ચૂકવણીઓ",
-          "C": "પેટીએમ",
-          "D": "ફોનપે"
-        },
-        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
-      }
-    },
-    {
-      "id": "2026-11-29-3",
-      "date": "2026-11-29",
-      "qno": 3,
+      "id": "2026-12-06-6",
+      "date": "2026-12-06",
+      "qno": 6,
       "answer": "A",
       "category": "State",
       "en": {
-        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
+        "question": "In which district of Tamil Nadu was the first Toda Embroidery Cluster inaugurated to preserve traditional tribal handicrafts?",
         "options": {
-          "A": "Uttarakhand",
-          "B": "Himachal Pradesh",
-          "C": "Uttar Pradesh",
-          "D": "Haryana"
+          "A": "Nilgiris",
+          "B": "Coimbatore",
+          "C": "Erode",
+          "D": "Salem"
         },
-        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
+        "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu on December 2, 2026, by the Ministry of Tribal Affairs. The initiative aims to preserve and promote the traditional embroidery skills of the Toda tribal community, which is classified as a Particularly Vulnerable Tribal Group (PVTG). The project has received a financial allocation of ₹1.12 crore and is being implemented through the National Design Centre (NDC). It includes training and production facilities, business development support, and a dedicated brand named \"Puhoor – Threads of Toda\" to improve the market reach of traditional tribal products."
       },
       "hi": {
-        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
+        "question": "पारंपरिक आदिवासी हस्तशिल्प को संरक्षित करने के लिए तमिलनाडु के किस जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था?",
         "options": {
-          "A": "उत्तराखंड",
-          "B": "हिमाचल प्रदेश",
-          "C": "उत्तर प्रदेश",
-          "D": "हरियाणा"
+          "A": "नीलगिरी",
+          "B": "कोयंबटूर",
+          "C": "इरोड",
+          "D": "सेलम"
         },
-        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
+        "explanation": "जनजातीय मामलों के मंत्रालय द्वारा 2 दिसंबर, 2026 को तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था। इस पहल का उद्देश्य टोडा आदिवासी समुदाय के पारंपरिक कढ़ाई कौशल को संरक्षित और बढ़ावा देना है, जिसे विशेष रूप से कमजोर जनजातीय समूह (पीवीटीजी) के रूप में वर्गीकृत किया गया है। परियोजना को ₹1.12 करोड़ का वित्तीय आवंटन प्राप्त हुआ है और इसे राष्ट्रीय डिजाइन केंद्र (एनडीसी) के माध्यम से कार्यान्वित किया जा रहा है। इसमें पारंपरिक जनजातीय उत्पादों की बाजार पहुंच में सुधार के लिए प्रशिक्षण और उत्पादन सुविधाएं, व्यवसाय विकास सहायता और \"Puhoor – Threads का Toda\" नामक एक समर्पित ब्रांड शामिल है।"
       },
       "gu": {
-        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
+        "question": "તમિલનાડુના કયા જિલ્લામાં પરંપરાગત આદિવાસી હસ્તકલાને સાચવવા માટે પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
         "options": {
-          "A": "ઉત્તરાખંડ",
-          "B": "હિમાચલ પ્રદેશ",
-          "C": "ઉત્તર પ્રદેશ",
-          "D": "હરિયાણા"
+          "A": "નીલગીરી",
+          "B": "કોઈમ્બતુર",
+          "C": "ઇરોડ",
+          "D": "સાલેમ"
         },
-        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
+        "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
       }
     },
     {
-      "id": "2026-11-29-4",
+      "id": "2026-11-29-1",
       "date": "2026-11-29",
-      "qno": 4,
+      "qno": 1,
       "answer": "A",
       "category": "Science",
       "en": {
@@ -74847,9 +75404,9 @@
       }
     },
     {
-      "id": "2026-11-29-5",
+      "id": "2026-11-29-2",
       "date": "2026-11-29",
-      "qno": 5,
+      "qno": 2,
       "answer": "D",
       "category": "Technology",
       "en": {
@@ -74881,6 +75438,117 @@
           "D": "ભારતજન"
         },
         "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
+      }
+    },
+    {
+      "id": "2026-11-29-3",
+      "date": "2026-11-29",
+      "qno": 3,
+      "answer": "B",
+      "category": "Technology",
+      "en": {
+        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
+        "options": {
+          "A": "Razorpay",
+          "B": "Cashfree Payments",
+          "C": "Paytm",
+          "D": "PhonePe"
+        },
+        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
+      },
+      "hi": {
+        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
+        "options": {
+          "A": "रेज़रपे",
+          "B": "कैशफ्री भुगतान",
+          "C": "पेटीएम",
+          "D": "फोनपे"
+        },
+        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
+      },
+      "gu": {
+        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
+        "options": {
+          "A": "રેઝરપે",
+          "B": "કેશફ્રી ચૂકવણીઓ",
+          "C": "પેટીએમ",
+          "D": "ફોનપે"
+        },
+        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
+      }
+    },
+    {
+      "id": "2026-11-29-4",
+      "date": "2026-11-29",
+      "qno": 4,
+      "answer": "C",
+      "category": "National",
+      "en": {
+        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
+        "options": {
+          "A": "IIT Madras",
+          "B": "IIT Bombay",
+          "C": "IIT Kanpur",
+          "D": "IIT Delhi"
+        },
+        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
+      },
+      "hi": {
+        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
+        "options": {
+          "A": "आईआईटी मद्रास",
+          "B": "आईआईटी बॉम्बे",
+          "C": "आईआईटी कानपुर",
+          "D": "आईआईटी दिल्ली"
+        },
+        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
+      },
+      "gu": {
+        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
+        "options": {
+          "A": "IIT મદ્રાસ",
+          "B": "IIT બોમ્બે",
+          "C": "IIT કાનપુર",
+          "D": "IIT દિલ્હી"
+        },
+        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
+      }
+    },
+    {
+      "id": "2026-11-29-5",
+      "date": "2026-11-29",
+      "qno": 5,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
+        "options": {
+          "A": "Uttarakhand",
+          "B": "Himachal Pradesh",
+          "C": "Uttar Pradesh",
+          "D": "Haryana"
+        },
+        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
+      },
+      "hi": {
+        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
+        "options": {
+          "A": "उत्तराखंड",
+          "B": "हिमाचल प्रदेश",
+          "C": "उत्तर प्रदेश",
+          "D": "हरियाणा"
+        },
+        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
+      },
+      "gu": {
+        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
+        "options": {
+          "A": "ઉત્તરાખંડ",
+          "B": "હિમાચલ પ્રદેશ",
+          "C": "ઉત્તર પ્રદેશ",
+          "D": "હરિયાણા"
+        },
+        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
       }
     },
     {
@@ -74961,117 +75629,43 @@
       "id": "2026-11-22-2",
       "date": "2026-11-22",
       "qno": 2,
-      "answer": "C",
-      "category": "Agriculture",
+      "answer": "B",
+      "category": "Defence",
       "en": {
-        "question": "In which city was the 14th Indian Fisheries and Aquaculture Forum (14IFAF) held?",
+        "question": "Which organisation signed a Memorandum of Understanding with Central Sanskrit University to provide structured Yoga learning and certification for Agniveervayu personnel?",
         "options": {
-          "A": "Hyderabad",
-          "B": "Chennai",
-          "C": "Bhubaneswar",
-          "D": "Kolkata"
+          "A": "Indian Army",
+          "B": "Indian Air Force",
+          "C": "Indian Navy",
+          "D": "Indian Coast Guard"
         },
-        "explanation": "Bhubaneswar, Odisha, hosted the 14th Indian Fisheries and Aquaculture Forum (14IFAF) at the ICAR-Central Institute of Freshwater Aquaculture (CIFA) from November 18 to 20, 2026. The three-day conference was organised under the theme \"Transforming Aquaculture and Fisheries: Bridging Science and Society\". More than 1,000 delegates from India and six other countries participated in the event. Key discussions focused on artificial intelligence, genome editing, precision aquaculture, genetic improvement and sustainable fisheries management. The forum aimed to strengthen scientific research, technological innovation and sustainable development in India's fisheries and aquaculture sectors."
+        "explanation": "The Indian Air Force (IAF) signed a Memorandum of Understanding (MoU) with Central Sanskrit University on November 19, 2026, to provide structured Yoga learning and formal certification opportunities for Agniveervayu personnel. The agreement aims to promote capacity building and skill enhancement through collaboration with higher education institutions. The MoU was signed at Air Headquarters in New Delhi. The IAF was established on October 8, 1932, and is headquartered in New Delhi. The President of India serves as the Supreme Commander of the Indian Air Force."
       },
       "hi": {
-        "question": "14वां भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) किस शहर में आयोजित किया गया था?",
+        "question": "अग्निवीरवायु कर्मियों के लिए संरचित योग शिक्षा और प्रमाणन प्रदान करने के लिए किस संगठन ने केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
         "options": {
-          "A": "हैदराबाद",
-          "B": "चेन्नई",
-          "C": "भुवनेश्वर",
-          "D": "कोलकाता"
+          "A": "भारतीय सेना",
+          "B": "भारतीय वायु सेना",
+          "C": "भारतीय नौसेना",
+          "D": "भारतीय तट रक्षक"
         },
-        "explanation": "भुवनेश्वर, ओडिशा ने 18 से 20 नवंबर, 2026 तक आईसीएआर-सेंट्रल इंस्टीट्यूट ऑफ फ्रेशवाटर एक्वाकल्चर (CIFA) में 14वें भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) की मेजबानी की। तीन दिवसीय सम्मेलन theme \"Transforming Aquaculture और Fisheries: Bridging Science और Society\" के तहत आयोजित किया गया था। इस आयोजन में भारत और छह अन्य देशों के 1,000 से अधिक प्रतिनिधियों ने भाग लिया। मुख्य चर्चाएँ कृत्रिम बुद्धिमत्ता, जीनोम संपादन, सटीक जलीय कृषि, आनुवंशिक सुधार और टिकाऊ मत्स्य पालन प्रबंधन पर केंद्रित थीं। इस मंच का उद्देश्य भारत के मत्स्य पालन और जलीय कृषि क्षेत्रों में वैज्ञानिक अनुसंधान, तकनीकी नवाचार और सतत विकास को मजबूत करना है।"
+        "explanation": "भारतीय वायु सेना (आईएएफ) ने अग्निवीरवायु कर्मियों के लिए संरचित योग सीखने और औपचारिक प्रमाणन अवसर प्रदान करने के लिए 19 नवंबर, 2026 को केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। समझौते का उद्देश्य उच्च शिक्षा संस्थानों के साथ सहयोग के माध्यम से क्षमता निर्माण और कौशल वृद्धि को बढ़ावा देना है। नई दिल्ली में वायु सेना मुख्यालय में समझौता ज्ञापन पर हस्ताक्षर किए गए। IAF की स्थापना 8 अक्टूबर, 1932 को हुई थी और इसका मुख्यालय नई दिल्ली में है। भारत के राष्ट्रपति भारतीय वायु सेना के सर्वोच्च कमांडर के रूप में कार्य करते हैं।"
       },
       "gu": {
-        "question": "14મી ભારતીય ફિશરીઝ એન્ડ એક્વાકલ્ચર ફોરમ (14IFAF) કયા શહેરમાં યોજાઈ હતી?",
+        "question": "અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શિક્ષણ અને પ્રમાણપત્ર પ્રદાન કરવા માટે કઈ સંસ્થાએ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે સમજૂતી કરાર પર હસ્તાક્ષર કર્યા?",
         "options": {
-          "A": "હૈદરાબાદ",
-          "B": "ચેન્નાઈ",
-          "C": "ભુવનેશ્વર",
-          "D": "કોલકાતા"
+          "A": "ભારતીય સેના",
+          "B": "ભારતીય વાયુસેના",
+          "C": "ભારતીય નૌકાદળ",
+          "D": "ભારતીય કોસ્ટ ગાર્ડ"
         },
-        "explanation": "ભુવનેશ્વર, ઓડિશાએ 18 થી 20 નવેમ્બર, 2026 દરમિયાન ICAR-સેન્ટ્રલ ઇન્સ્ટિટ્યૂટ ઑફ ફ્રેશવોટર એક્વાકલ્ચર (CIFA) ખાતે 14મી ભારતીય મત્સ્યઉદ્યોગ અને એક્વાકલ્ચર ફોરમ (14IFAF) નું આયોજન કર્યું હતું. __ENG_THEME_TOKEN__000 હેઠળ ત્રણ દિવસીય કોન્ફરન્સનું આયોજન કરવામાં આવ્યું હતું. આ કાર્યક્રમમાં ભારત અને અન્ય છ દેશોના 1,000 થી વધુ પ્રતિનિધિઓએ ભાગ લીધો હતો. આર્ટિફિશિયલ ઇન્ટેલિજન્સ, જીનોમ એડિટિંગ, પ્રિસિઝન એક્વાકલ્ચર, આનુવંશિક સુધારણા અને ટકાઉ મત્સ્યઉદ્યોગ વ્યવસ્થાપન પર મુખ્ય ચર્ચાઓ કેન્દ્રિત હતી. આ ફોરમનો ઉદ્દેશ્ય ભારતના મત્સ્યોદ્યોગ અને જળચરઉછેર ક્ષેત્રોમાં વૈજ્ઞાનિક સંશોધન, તકનીકી નવીનતા અને ટકાઉ વિકાસને મજબૂત કરવાનો છે."
+        "explanation": "ભારતીય વાયુસેના (IAF) એ 19 નવેમ્બર, 2026 ના રોજ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શીખવાની અને ઔપચારિક પ્રમાણપત્રની તકો પૂરી પાડવા માટે એક સમજૂતી કરાર (એમઓયુ) પર હસ્તાક્ષર કર્યા. કરારનો હેતુ ઉચ્ચ શિક્ષણ સંસ્થાઓ સાથે સહયોગ દ્વારા ક્ષમતા નિર્માણ અને કૌશલ્ય વૃદ્ધિને પ્રોત્સાહન આપવાનો છે. નવી દિલ્હીમાં એર હેડક્વાર્ટર ખાતે એમઓયુ પર હસ્તાક્ષર કરવામાં આવ્યા હતા. IAF ની સ્થાપના 8 ઓક્ટોબર, 1932ના રોજ કરવામાં આવી હતી અને તેનું મુખ્ય મથક નવી દિલ્હીમાં છે. ભારતના રાષ્ટ્રપતિ ભારતીય વાયુસેનાના સર્વોચ્ચ કમાન્ડર તરીકે સેવા આપે છે."
       }
     },
     {
       "id": "2026-11-22-3",
       "date": "2026-11-22",
       "qno": 3,
-      "answer": "B",
-      "category": "Education",
-      "en": {
-        "question": "Which Indian institution emerged as the highest-ranked Indian university in the QS World University Rankings: Sustainability 2027?",
-        "options": {
-          "A": "IIT Bombay",
-          "B": "IIT Delhi",
-          "C": "IIT Kharagpur",
-          "D": "University of Delhi"
-        },
-        "explanation": "IIT Delhi emerged as the highest-ranked Indian institution in the QS World University Rankings: Sustainability 2027, securing the 194th position globally. It improved its ranking by 11 places compared to the previous year. IIT Kharagpur secured the second position among Indian institutions at 224th, followed by the University of Delhi at 237th. The global rankings were released on November 17, 2026. Lund University of Sweden retained the first position worldwide, followed by ETH Zurich and the University of Toronto. The rankings assess universities based on environmental sustainability and social impact indicators, including equality, employability and sustainable research."
-      },
-      "hi": {
-        "question": "QS वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में कौन सा भारतीय संस्थान सर्वोच्च रैंक वाले भारतीय विश्वविद्यालय के रूप में उभरा?",
-        "options": {
-          "A": "आईआईटी बॉम्बे",
-          "B": "आईआईटी दिल्ली",
-          "C": "आईआईटी खड़गपुर",
-          "D": "दिल्ली विश्वविद्यालय"
-        },
-        "explanation": "क्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में आईआईटी दिल्ली सर्वोच्च रैंक वाले भारतीय संस्थान के रूप में उभरा, जिसने विश्व स्तर पर 194वां स्थान हासिल किया। पिछले वर्ष की तुलना में इसने अपनी रैंकिंग में 11 स्थानों का सुधार किया। भारतीय संस्थानों में आईआईटी खड़गपुर ने 224वें स्थान पर दूसरा स्थान हासिल किया, उसके बाद दिल्ली विश्वविद्यालय 237वें स्थान पर रहा। वैश्विक रैंकिंग 17 नवंबर, 2026 को जारी की गई थी। स्वीडन के लुंड विश्वविद्यालय ने दुनिया भर में पहला स्थान बरकरार रखा, उसके बाद ईटीएच ज्यूरिख और टोरंटो विश्वविद्यालय का स्थान रहा। रैंकिंग समानता, रोजगार योग्यता और टिकाऊ अनुसंधान सहित पर्यावरणीय स्थिरता और सामाजिक प्रभाव संकेतकों के आधार पर विश्वविद्यालयों का मूल्यांकन करती है।"
-      },
-      "gu": {
-        "question": "ક્યૂએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં કઈ ભારતીય સંસ્થા સૌથી વધુ ક્રમાંક ધરાવતી ભારતીય યુનિવર્સિટી તરીકે ઉભરી આવી?",
-        "options": {
-          "A": "IIT બોમ્બે",
-          "B": "આઈઆઈટી દિલ્હી",
-          "C": "IIT ખડગપુર",
-          "D": "દિલ્હી યુનિવર્સિટી"
-        },
-        "explanation": "IIT દિલ્હી ક્યુએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં સર્વોચ્ચ ક્રમાંક ધરાવતી ભારતીય સંસ્થા તરીકે ઉભરી, વૈશ્વિક સ્તરે 194મું સ્થાન મેળવ્યું. તેણે પાછલા વર્ષની સરખામણીમાં તેની રેન્કિંગમાં 11 સ્થાનનો સુધારો કર્યો છે. IIT ખડગપુરે ભારતીય સંસ્થાઓમાં 224મું સ્થાન મેળવ્યું છે, ત્યારબાદ દિલ્હી યુનિવર્સિટી 237માં સ્થાને છે. વૈશ્વિક રેન્કિંગ 17 નવેમ્બર, 2026 ના રોજ બહાર પાડવામાં આવ્યું હતું. સ્વીડનની લંડ યુનિવર્સિટીએ વિશ્વભરમાં પ્રથમ સ્થાન જાળવી રાખ્યું છે, ત્યારબાદ ETH ઝ્યુરિચ અને યુનિવર્સિટી ઓફ ટોરોન્ટો છે. રેન્કિંગમાં સમાનતા, રોજગારી અને ટકાઉ સંશોધન સહિત પર્યાવરણીય સ્થિરતા અને સામાજિક અસર સૂચકાંકોના આધારે યુનિવર્સિટીઓનું મૂલ્યાંકન કરવામાં આવે છે."
-      }
-    },
-    {
-      "id": "2026-11-22-4",
-      "date": "2026-11-22",
-      "qno": 4,
-      "answer": "D",
-      "category": "Defence",
-      "en": {
-        "question": "Which country unveiled the SUPER ICE long-range cruise missile developed by Rafael Advanced Defence Systems?",
-        "options": {
-          "A": "United States",
-          "B": "France",
-          "C": "Russia",
-          "D": "Israel"
-        },
-        "explanation": "Israel unveiled the SUPER ICE long-range cruise missile through its defence company, Rafael Advanced Defence Systems, on November 20, 2026. The missile is equipped with a 1,000-pound (454 kg) MK83-compatible warhead, which is four times heavier than the warhead of the earlier ICE BREAKER missile. It features autonomous navigation and Electro-Optical image-matching technology for precision targeting. The missile can fly at low altitudes, follow terrain and operate in all-weather conditions. It can be launched from aircraft, naval vessels and ground-based platforms, making it a versatile weapon for striking high-value strategic targets."
-      },
-      "hi": {
-        "question": "राफेल एडवांस्ड डिफेंस सिस्टम्स द्वारा विकसित सुपर आईसीई लंबी दूरी की क्रूज मिसाइल का अनावरण किस देश ने किया?",
-        "options": {
-          "A": "संयुक्त राज्य अमेरिका",
-          "B": "फ़्रांस",
-          "C": "रूस",
-          "D": "इजराइल"
-        },
-        "explanation": "इज़राइल ने 20 नवंबर, 2026 को अपनी रक्षा कंपनी, राफेल एडवांस्ड डिफेंस सिस्टम्स के माध्यम से सुपर आईसीई लंबी दूरी की क्रूज मिसाइल का अनावरण किया। मिसाइल 1,000 पाउंड (454 किलोग्राम) एमके83-संगत वारहेड से लैस है, जो पहले के आईसीई ब्रेकर मिसाइल के वारहेड से चार गुना भारी है। इसमें सटीक लक्ष्यीकरण के लिए स्वायत्त नेविगेशन और इलेक्ट्रो-ऑप्टिकल छवि-मिलान तकनीक की सुविधा है। मिसाइल कम ऊंचाई पर उड़ सकती है, इलाके का अनुसरण कर सकती है और हर मौसम में काम कर सकती है। इसे विमान, नौसैनिक जहाजों और जमीन-आधारित प्लेटफार्मों से लॉन्च किया जा सकता है, जिससे यह उच्च-मूल्य वाले रणनीतिक लक्ष्यों पर हमला करने के लिए एक बहुमुखी हथियार बन जाता है।"
-      },
-      "gu": {
-        "question": "કયા દેશે રાફેલ એડવાન્સ્ડ ડિફેન્સ સિસ્ટમ્સ દ્વારા વિકસિત SUPER ICE લાંબા અંતરની ક્રુઝ મિસાઈલનું અનાવરણ કર્યું?",
-        "options": {
-          "A": "યુનાઇટેડ સ્ટેટ્સ",
-          "B": "ફ્રાન્સ",
-          "C": "રશિયા",
-          "D": "ઈઝરાયેલ"
-        },
-        "explanation": "ઇઝરાયેલે તેની સંરક્ષણ કંપની, રાફેલ એડવાન્સ્ડ ડિફેન્સ સિસ્ટમ્સ દ્વારા 20 નવેમ્બર, 2026 ના રોજ સુપર ICE લાંબા અંતરની ક્રુઝ મિસાઇલનું અનાવરણ કર્યું હતું. મિસાઇલ 1,000-પાઉન્ડ (454 kg) MK83-સુસંગત વૉરહેડથી સજ્જ છે, જે અગાઉના CEBREAKER મિસાઇલના વૉરહેડ કરતાં ચાર ગણી ભારે છે. તે ચોકસાઇ લક્ષ્યીકરણ માટે સ્વાયત્ત નેવિગેશન અને ઇલેક્ટ્રો-ઓપ્ટિકલ ઇમેજ-મેચિંગ ટેક્નોલોજી દર્શાવે છે. મિસાઈલ ઓછી ઉંચાઈ પર ઉડી શકે છે, ભૂપ્રદેશને અનુસરી શકે છે અને તમામ હવામાન પરિસ્થિતિઓમાં કામ કરી શકે છે. તેને એરક્રાફ્ટ, નૌકાદળના જહાજો અને જમીન-આધારિત પ્લેટફોર્મ પરથી લોન્ચ કરી શકાય છે, જે તેને ઉચ્ચ મૂલ્યના વ્યૂહાત્મક લક્ષ્યો પર પ્રહાર કરવા માટે બહુમુખી શસ્ત્ર બનાવે છે."
-      }
-    },
-    {
-      "id": "2026-11-22-5",
-      "date": "2026-11-22",
-      "qno": 5,
       "answer": "A",
       "category": "Sports",
       "en": {
@@ -75106,9 +75700,9 @@
       }
     },
     {
-      "id": "2026-11-22-6",
+      "id": "2026-11-22-4",
       "date": "2026-11-22",
-      "qno": 6,
+      "qno": 4,
       "answer": "A",
       "category": "State",
       "en": {
@@ -75143,40 +75737,114 @@
       }
     },
     {
+      "id": "2026-11-22-5",
+      "date": "2026-11-22",
+      "qno": 5,
+      "answer": "B",
+      "category": "Education",
+      "en": {
+        "question": "Which Indian institution emerged as the highest-ranked Indian university in the QS World University Rankings: Sustainability 2027?",
+        "options": {
+          "A": "IIT Bombay",
+          "B": "IIT Delhi",
+          "C": "IIT Kharagpur",
+          "D": "University of Delhi"
+        },
+        "explanation": "IIT Delhi emerged as the highest-ranked Indian institution in the QS World University Rankings: Sustainability 2027, securing the 194th position globally. It improved its ranking by 11 places compared to the previous year. IIT Kharagpur secured the second position among Indian institutions at 224th, followed by the University of Delhi at 237th. The global rankings were released on November 17, 2026. Lund University of Sweden retained the first position worldwide, followed by ETH Zurich and the University of Toronto. The rankings assess universities based on environmental sustainability and social impact indicators, including equality, employability and sustainable research."
+      },
+      "hi": {
+        "question": "QS वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में कौन सा भारतीय संस्थान सर्वोच्च रैंक वाले भारतीय विश्वविद्यालय के रूप में उभरा?",
+        "options": {
+          "A": "आईआईटी बॉम्बे",
+          "B": "आईआईटी दिल्ली",
+          "C": "आईआईटी खड़गपुर",
+          "D": "दिल्ली विश्वविद्यालय"
+        },
+        "explanation": "क्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: सस्टेनेबिलिटी 2027 में आईआईटी दिल्ली सर्वोच्च रैंक वाले भारतीय संस्थान के रूप में उभरा, जिसने विश्व स्तर पर 194वां स्थान हासिल किया। पिछले वर्ष की तुलना में इसने अपनी रैंकिंग में 11 स्थानों का सुधार किया। भारतीय संस्थानों में आईआईटी खड़गपुर ने 224वें स्थान पर दूसरा स्थान हासिल किया, उसके बाद दिल्ली विश्वविद्यालय 237वें स्थान पर रहा। वैश्विक रैंकिंग 17 नवंबर, 2026 को जारी की गई थी। स्वीडन के लुंड विश्वविद्यालय ने दुनिया भर में पहला स्थान बरकरार रखा, उसके बाद ईटीएच ज्यूरिख और टोरंटो विश्वविद्यालय का स्थान रहा। रैंकिंग समानता, रोजगार योग्यता और टिकाऊ अनुसंधान सहित पर्यावरणीय स्थिरता और सामाजिक प्रभाव संकेतकों के आधार पर विश्वविद्यालयों का मूल्यांकन करती है।"
+      },
+      "gu": {
+        "question": "ક્યૂએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં કઈ ભારતીય સંસ્થા સૌથી વધુ ક્રમાંક ધરાવતી ભારતીય યુનિવર્સિટી તરીકે ઉભરી આવી?",
+        "options": {
+          "A": "IIT બોમ્બે",
+          "B": "આઈઆઈટી દિલ્હી",
+          "C": "IIT ખડગપુર",
+          "D": "દિલ્હી યુનિવર્સિટી"
+        },
+        "explanation": "IIT દિલ્હી ક્યુએસ વર્લ્ડ યુનિવર્સિટી રેન્કિંગ્સ: સસ્ટેનેબિલિટી 2027માં સર્વોચ્ચ ક્રમાંક ધરાવતી ભારતીય સંસ્થા તરીકે ઉભરી, વૈશ્વિક સ્તરે 194મું સ્થાન મેળવ્યું. તેણે પાછલા વર્ષની સરખામણીમાં તેની રેન્કિંગમાં 11 સ્થાનનો સુધારો કર્યો છે. IIT ખડગપુરે ભારતીય સંસ્થાઓમાં 224મું સ્થાન મેળવ્યું છે, ત્યારબાદ દિલ્હી યુનિવર્સિટી 237માં સ્થાને છે. વૈશ્વિક રેન્કિંગ 17 નવેમ્બર, 2026 ના રોજ બહાર પાડવામાં આવ્યું હતું. સ્વીડનની લંડ યુનિવર્સિટીએ વિશ્વભરમાં પ્રથમ સ્થાન જાળવી રાખ્યું છે, ત્યારબાદ ETH ઝ્યુરિચ અને યુનિવર્સિટી ઓફ ટોરોન્ટો છે. રેન્કિંગમાં સમાનતા, રોજગારી અને ટકાઉ સંશોધન સહિત પર્યાવરણીય સ્થિરતા અને સામાજિક અસર સૂચકાંકોના આધારે યુનિવર્સિટીઓનું મૂલ્યાંકન કરવામાં આવે છે."
+      }
+    },
+    {
+      "id": "2026-11-22-6",
+      "date": "2026-11-22",
+      "qno": 6,
+      "answer": "C",
+      "category": "Agriculture",
+      "en": {
+        "question": "In which city was the 14th Indian Fisheries and Aquaculture Forum (14IFAF) held?",
+        "options": {
+          "A": "Hyderabad",
+          "B": "Chennai",
+          "C": "Bhubaneswar",
+          "D": "Kolkata"
+        },
+        "explanation": "Bhubaneswar, Odisha, hosted the 14th Indian Fisheries and Aquaculture Forum (14IFAF) at the ICAR-Central Institute of Freshwater Aquaculture (CIFA) from November 18 to 20, 2026. The three-day conference was organised under the theme \"Transforming Aquaculture and Fisheries: Bridging Science and Society\". More than 1,000 delegates from India and six other countries participated in the event. Key discussions focused on artificial intelligence, genome editing, precision aquaculture, genetic improvement and sustainable fisheries management. The forum aimed to strengthen scientific research, technological innovation and sustainable development in India's fisheries and aquaculture sectors."
+      },
+      "hi": {
+        "question": "14वां भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) किस शहर में आयोजित किया गया था?",
+        "options": {
+          "A": "हैदराबाद",
+          "B": "चेन्नई",
+          "C": "भुवनेश्वर",
+          "D": "कोलकाता"
+        },
+        "explanation": "भुवनेश्वर, ओडिशा ने 18 से 20 नवंबर, 2026 तक आईसीएआर-सेंट्रल इंस्टीट्यूट ऑफ फ्रेशवाटर एक्वाकल्चर (CIFA) में 14वें भारतीय मत्स्य पालन और एक्वाकल्चर फोरम (14IFAF) की मेजबानी की। तीन दिवसीय सम्मेलन theme \"Transforming Aquaculture और Fisheries: Bridging Science और Society\" के तहत आयोजित किया गया था। इस आयोजन में भारत और छह अन्य देशों के 1,000 से अधिक प्रतिनिधियों ने भाग लिया। मुख्य चर्चाएँ कृत्रिम बुद्धिमत्ता, जीनोम संपादन, सटीक जलीय कृषि, आनुवंशिक सुधार और टिकाऊ मत्स्य पालन प्रबंधन पर केंद्रित थीं। इस मंच का उद्देश्य भारत के मत्स्य पालन और जलीय कृषि क्षेत्रों में वैज्ञानिक अनुसंधान, तकनीकी नवाचार और सतत विकास को मजबूत करना है।"
+      },
+      "gu": {
+        "question": "14મી ભારતીય ફિશરીઝ એન્ડ એક્વાકલ્ચર ફોરમ (14IFAF) કયા શહેરમાં યોજાઈ હતી?",
+        "options": {
+          "A": "હૈદરાબાદ",
+          "B": "ચેન્નાઈ",
+          "C": "ભુવનેશ્વર",
+          "D": "કોલકાતા"
+        },
+        "explanation": "ભુવનેશ્વર, ઓડિશાએ 18 થી 20 નવેમ્બર, 2026 દરમિયાન ICAR-સેન્ટ્રલ ઇન્સ્ટિટ્યૂટ ઑફ ફ્રેશવોટર એક્વાકલ્ચર (CIFA) ખાતે 14મી ભારતીય મત્સ્યઉદ્યોગ અને એક્વાકલ્ચર ફોરમ (14IFAF) નું આયોજન કર્યું હતું. __ENG_THEME_TOKEN__000 હેઠળ ત્રણ દિવસીય કોન્ફરન્સનું આયોજન કરવામાં આવ્યું હતું. આ કાર્યક્રમમાં ભારત અને અન્ય છ દેશોના 1,000 થી વધુ પ્રતિનિધિઓએ ભાગ લીધો હતો. આર્ટિફિશિયલ ઇન્ટેલિજન્સ, જીનોમ એડિટિંગ, પ્રિસિઝન એક્વાકલ્ચર, આનુવંશિક સુધારણા અને ટકાઉ મત્સ્યઉદ્યોગ વ્યવસ્થાપન પર મુખ્ય ચર્ચાઓ કેન્દ્રિત હતી. આ ફોરમનો ઉદ્દેશ્ય ભારતના મત્સ્યોદ્યોગ અને જળચરઉછેર ક્ષેત્રોમાં વૈજ્ઞાનિક સંશોધન, તકનીકી નવીનતા અને ટકાઉ વિકાસને મજબૂત કરવાનો છે."
+      }
+    },
+    {
       "id": "2026-11-22-7",
       "date": "2026-11-22",
       "qno": 7,
-      "answer": "B",
+      "answer": "D",
       "category": "Defence",
       "en": {
-        "question": "Which organisation signed a Memorandum of Understanding with Central Sanskrit University to provide structured Yoga learning and certification for Agniveervayu personnel?",
+        "question": "Which country unveiled the SUPER ICE long-range cruise missile developed by Rafael Advanced Defence Systems?",
         "options": {
-          "A": "Indian Army",
-          "B": "Indian Air Force",
-          "C": "Indian Navy",
-          "D": "Indian Coast Guard"
+          "A": "United States",
+          "B": "France",
+          "C": "Russia",
+          "D": "Israel"
         },
-        "explanation": "The Indian Air Force (IAF) signed a Memorandum of Understanding (MoU) with Central Sanskrit University on November 19, 2026, to provide structured Yoga learning and formal certification opportunities for Agniveervayu personnel. The agreement aims to promote capacity building and skill enhancement through collaboration with higher education institutions. The MoU was signed at Air Headquarters in New Delhi. The IAF was established on October 8, 1932, and is headquartered in New Delhi. The President of India serves as the Supreme Commander of the Indian Air Force."
+        "explanation": "Israel unveiled the SUPER ICE long-range cruise missile through its defence company, Rafael Advanced Defence Systems, on November 20, 2026. The missile is equipped with a 1,000-pound (454 kg) MK83-compatible warhead, which is four times heavier than the warhead of the earlier ICE BREAKER missile. It features autonomous navigation and Electro-Optical image-matching technology for precision targeting. The missile can fly at low altitudes, follow terrain and operate in all-weather conditions. It can be launched from aircraft, naval vessels and ground-based platforms, making it a versatile weapon for striking high-value strategic targets."
       },
       "hi": {
-        "question": "अग्निवीरवायु कर्मियों के लिए संरचित योग शिक्षा और प्रमाणन प्रदान करने के लिए किस संगठन ने केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "question": "राफेल एडवांस्ड डिफेंस सिस्टम्स द्वारा विकसित सुपर आईसीई लंबी दूरी की क्रूज मिसाइल का अनावरण किस देश ने किया?",
         "options": {
-          "A": "भारतीय सेना",
-          "B": "भारतीय वायु सेना",
-          "C": "भारतीय नौसेना",
-          "D": "भारतीय तट रक्षक"
+          "A": "संयुक्त राज्य अमेरिका",
+          "B": "फ़्रांस",
+          "C": "रूस",
+          "D": "इजराइल"
         },
-        "explanation": "भारतीय वायु सेना (आईएएफ) ने अग्निवीरवायु कर्मियों के लिए संरचित योग सीखने और औपचारिक प्रमाणन अवसर प्रदान करने के लिए 19 नवंबर, 2026 को केंद्रीय संस्कृत विश्वविद्यालय के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। समझौते का उद्देश्य उच्च शिक्षा संस्थानों के साथ सहयोग के माध्यम से क्षमता निर्माण और कौशल वृद्धि को बढ़ावा देना है। नई दिल्ली में वायु सेना मुख्यालय में समझौता ज्ञापन पर हस्ताक्षर किए गए। IAF की स्थापना 8 अक्टूबर, 1932 को हुई थी और इसका मुख्यालय नई दिल्ली में है। भारत के राष्ट्रपति भारतीय वायु सेना के सर्वोच्च कमांडर के रूप में कार्य करते हैं।"
+        "explanation": "इज़राइल ने 20 नवंबर, 2026 को अपनी रक्षा कंपनी, राफेल एडवांस्ड डिफेंस सिस्टम्स के माध्यम से सुपर आईसीई लंबी दूरी की क्रूज मिसाइल का अनावरण किया। मिसाइल 1,000 पाउंड (454 किलोग्राम) एमके83-संगत वारहेड से लैस है, जो पहले के आईसीई ब्रेकर मिसाइल के वारहेड से चार गुना भारी है। इसमें सटीक लक्ष्यीकरण के लिए स्वायत्त नेविगेशन और इलेक्ट्रो-ऑप्टिकल छवि-मिलान तकनीक की सुविधा है। मिसाइल कम ऊंचाई पर उड़ सकती है, इलाके का अनुसरण कर सकती है और हर मौसम में काम कर सकती है। इसे विमान, नौसैनिक जहाजों और जमीन-आधारित प्लेटफार्मों से लॉन्च किया जा सकता है, जिससे यह उच्च-मूल्य वाले रणनीतिक लक्ष्यों पर हमला करने के लिए एक बहुमुखी हथियार बन जाता है।"
       },
       "gu": {
-        "question": "અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શિક્ષણ અને પ્રમાણપત્ર પ્રદાન કરવા માટે કઈ સંસ્થાએ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે સમજૂતી કરાર પર હસ્તાક્ષર કર્યા?",
+        "question": "કયા દેશે રાફેલ એડવાન્સ્ડ ડિફેન્સ સિસ્ટમ્સ દ્વારા વિકસિત SUPER ICE લાંબા અંતરની ક્રુઝ મિસાઈલનું અનાવરણ કર્યું?",
         "options": {
-          "A": "ભારતીય સેના",
-          "B": "ભારતીય વાયુસેના",
-          "C": "ભારતીય નૌકાદળ",
-          "D": "ભારતીય કોસ્ટ ગાર્ડ"
+          "A": "યુનાઇટેડ સ્ટેટ્સ",
+          "B": "ફ્રાન્સ",
+          "C": "રશિયા",
+          "D": "ઈઝરાયેલ"
         },
-        "explanation": "ભારતીય વાયુસેના (IAF) એ 19 નવેમ્બર, 2026 ના રોજ કેન્દ્રીય સંસ્કૃત યુનિવર્સિટી સાથે અગ્નિવીરવાયુ કર્મચારીઓ માટે સંરચિત યોગ શીખવાની અને ઔપચારિક પ્રમાણપત્રની તકો પૂરી પાડવા માટે એક સમજૂતી કરાર (એમઓયુ) પર હસ્તાક્ષર કર્યા. કરારનો હેતુ ઉચ્ચ શિક્ષણ સંસ્થાઓ સાથે સહયોગ દ્વારા ક્ષમતા નિર્માણ અને કૌશલ્ય વૃદ્ધિને પ્રોત્સાહન આપવાનો છે. નવી દિલ્હીમાં એર હેડક્વાર્ટર ખાતે એમઓયુ પર હસ્તાક્ષર કરવામાં આવ્યા હતા. IAF ની સ્થાપના 8 ઓક્ટોબર, 1932ના રોજ કરવામાં આવી હતી અને તેનું મુખ્ય મથક નવી દિલ્હીમાં છે. ભારતના રાષ્ટ્રપતિ ભારતીય વાયુસેનાના સર્વોચ્ચ કમાન્ડર તરીકે સેવા આપે છે."
+        "explanation": "ઇઝરાયેલે તેની સંરક્ષણ કંપની, રાફેલ એડવાન્સ્ડ ડિફેન્સ સિસ્ટમ્સ દ્વારા 20 નવેમ્બર, 2026 ના રોજ સુપર ICE લાંબા અંતરની ક્રુઝ મિસાઇલનું અનાવરણ કર્યું હતું. મિસાઇલ 1,000-પાઉન્ડ (454 kg) MK83-સુસંગત વૉરહેડથી સજ્જ છે, જે અગાઉના CEBREAKER મિસાઇલના વૉરહેડ કરતાં ચાર ગણી ભારે છે. તે ચોકસાઇ લક્ષ્યીકરણ માટે સ્વાયત્ત નેવિગેશન અને ઇલેક્ટ્રો-ઓપ્ટિકલ ઇમેજ-મેચિંગ ટેક્નોલોજી દર્શાવે છે. મિસાઈલ ઓછી ઉંચાઈ પર ઉડી શકે છે, ભૂપ્રદેશને અનુસરી શકે છે અને તમામ હવામાન પરિસ્થિતિઓમાં કામ કરી શકે છે. તેને એરક્રાફ્ટ, નૌકાદળના જહાજો અને જમીન-આધારિત પ્લેટફોર્મ પરથી લોન્ચ કરી શકાય છે, જે તેને ઉચ્ચ મૂલ્યના વ્યૂહાત્મક લક્ષ્યો પર પ્રહાર કરવા માટે બહુમુખી શસ્ત્ર બનાવે છે."
       }
     }
   ]
