@@ -1,5 +1,7 @@
 {
   "dates": [
+    "2026-12-15",
+    "2026-12-14",
     "2026-12-13",
     "2026-12-12",
     "2026-12-11",
@@ -76072,6 +76074,783 @@
       }
     },
     {
+      "id": "2026-12-15-1",
+      "date": "2026-12-15",
+      "qno": 1,
+      "answer": "D",
+      "category": "Sports",
+      "en": {
+        "question": "Who set a new Asian record in the 24-hour ultrarunning event by covering 290.819 kilometres at the 2026 Soochow University International Ultra Marathon in Taipei?",
+        "options": {
+          "A": "Hidekazu Tanaka",
+          "B": "Ryotaro Kamoshida",
+          "C": "Neeraj Chopra",
+          "D": "Amar Singh Devanda"
+        },
+        "explanation": "Amar Singh Devanda, an Indian ultrarunner, established a new Asian record in the 24-hour ultrarunning event by covering 290.819 kilometres at the 2026 Soochow University International Ultra Marathon in Taipei, Taiwan. The race concluded on December 6, 2026, and Devanda also won the men's competition, setting a new event record. He surpassed the previous Asian record of 285.366 km, which had stood since 2014, and improved his own Indian national record of 282.881 km. He became the first Asian athlete to cover more than 290 kilometres in a 24-hour race."
+      },
+      "hi": {
+        "question": "ताइपे में 2026 सूचो यूनिवर्सिटी इंटरनेशनल अल्ट्रा मैराथन में 290.819 किलोमीटर की दूरी तय करके 24 घंटे की अल्ट्रारनिंग स्पर्धा में नया एशियाई रिकॉर्ड किसने बनाया?",
+        "options": {
+          "A": "हिदेकाज़ु तनाका",
+          "B": "रयोटारो कामोशिदा",
+          "C": "नीरज चोपड़ा",
+          "D": "अमर सिंह देवंदा"
+        },
+        "explanation": "भारतीय अल्ट्रारनर अमर सिंह देवंदा ने ताइपेई, ताइवान में 2026 सूचो यूनिवर्सिटी इंटरनेशनल अल्ट्रा मैराथन में 290.819 किलोमीटर की दूरी तय करके 24 घंटे की अल्ट्रारनिंग स्पर्धा में एक नया एशियाई रिकॉर्ड स्थापित किया। दौड़ 6 दिसंबर, 2026 को समाप्त हुई और देवंदा ने एक नया इवेंट रिकॉर्ड स्थापित करते हुए पुरुषों की प्रतियोगिता भी जीत ली। उन्होंने 285.366 किमी के पिछले एशियाई रिकॉर्ड को पीछे छोड़ दिया, जो 2014 से कायम था, और 282.881 किमी के अपने स्वयं के भारतीय राष्ट्रीय रिकॉर्ड में सुधार किया। वह 24 घंटे की दौड़ में 290 किलोमीटर से अधिक की दूरी तय करने वाले पहले एशियाई एथलीट बने।"
+      },
+      "gu": {
+        "question": "તાઈપેઈમાં 2026 સૂચો યુનિવર્સિટી ઈન્ટરનેશનલ અલ્ટ્રા મેરેથોનમાં 290.819 કિલોમીટર કવર કરીને 24-કલાકની અલ્ટ્રા-રનિંગ ઇવેન્ટમાં નવો એશિયન રેકોર્ડ કોણે બનાવ્યો?",
+        "options": {
+          "A": "હિડેકાઝુ તનાકા",
+          "B": "Ryotaro Kamoshida",
+          "C": "નીરજ ચોપરા",
+          "D": "અમરસિંહ દેવાંદા"
+        },
+        "explanation": "અમર સિંહ દેવાંદા, એક ભારતીય અલ્ટ્રા-રનર, તાઈપેઈ, તાઈવાનમાં 2026 સૂચો યુનિવર્સિટી ઈન્ટરનેશનલ અલ્ટ્રા મેરેથોનમાં 24-કલાકની અલ્ટ્રા-રનિંગ ઈવેન્ટમાં 290.819 કિલોમીટરનું અંતર કાપીને નવો એશિયન રેકોર્ડ સ્થાપિત કર્યો. આ રેસ 6 ડિસેમ્બર, 2026 ના રોજ સમાપ્ત થઈ, અને દેવંદાએ એક નવો ઈવેન્ટ રેકોર્ડ સ્થાપિત કરીને પુરૂષોની સ્પર્ધા પણ જીતી. તેણે 285.366 કિમીના અગાઉના એશિયન રેકોર્ડને વટાવ્યો, જે 2014 થી ઊભો હતો, અને તેણે પોતાનો 282.881 કિમીનો ભારતીય રાષ્ટ્રીય રેકોર્ડ સુધાર્યો. 24 કલાકની રેસમાં 290 કિલોમીટરથી વધુનું અંતર કાપનાર તે પ્રથમ એશિયન એથ્લેટ બન્યો હતો."
+      }
+    },
+    {
+      "id": "2026-12-15-2",
+      "date": "2026-12-15",
+      "qno": 2,
+      "answer": "C",
+      "category": "Persons",
+      "en": {
+        "question": "Who was elected to the Executive Committee of the International Shooting Sport Federation (ISSF) during its General Assembly held in Rome, Italy, in December 2026?",
+        "options": {
+          "A": "Pawankumar Singh",
+          "B": "Manu Bhaker",
+          "C": "Kalikesh Narayan Singh Deo",
+          "D": "Abhinav Bindra"
+        },
+        "explanation": "Kalikesh Narayan Singh Deo, President of the National Rifle Association of India (NRAI), was elected to the Executive Committee of the International Shooting Sport Federation (ISSF) on December 14, 2026, during the ISSF General Assembly held in Rome, Italy. He secured 42.75% of the votes and was among five candidates elected to the committee. In another important development, NRAI Secretary General Pawankumar Singh was elected unopposed as Chairperson of the ISSF Judges Committee. These appointments strengthened India's representation in international shooting administration and provided opportunities to contribute to the sport's global governance and development."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में रोम, इटली में आयोजित महासभा के दौरान अंतर्राष्ट्रीय शूटिंग स्पोर्ट फेडरेशन (आईएसएसएफ) की कार्यकारी समिति के लिए किसे चुना गया था?",
+        "options": {
+          "A": "पवनकुमार सिंह",
+          "B": "मनु भाकर",
+          "C": "कलिकेश नारायण सिंह देव",
+          "D": "अभिनव बिंद्रा"
+        },
+        "explanation": "नेशनल राइफल एसोसिएशन ऑफ इंडिया (एनआरएआई) के अध्यक्ष कलिकेश नारायण सिंह देव को 14 दिसंबर, 2026 को रोम, इटली में आयोजित आईएसएसएफ महासभा के दौरान अंतर्राष्ट्रीय शूटिंग स्पोर्ट फेडरेशन (आईएसएसएफ) की कार्यकारी समिति के लिए चुना गया था। उन्होंने 42.75% वोट हासिल किए और समिति के लिए चुने गए पांच उम्मीदवारों में से थे। एक अन्य महत्वपूर्ण घटनाक्रम में, एनआरएआई महासचिव पवनकुमार सिंह को आईएसएसएफ न्यायाधीश समिति के अध्यक्ष के रूप में निर्विरोध चुना गया। इन नियुक्तियों ने भारत's representation में अंतर्राष्ट्रीय shooting administration और provided opportunities को contribute को  sport' के वैश्विक शासन और विकास को मजबूत किया।"
+      },
+      "gu": {
+        "question": "ઇન્ટરનેશનલ શૂટિંગ સ્પોર્ટ ફેડરેશન (ISSF)ની ડિસેમ્બર 2026 માં રોમ, ઇટાલીમાં યોજાયેલી તેની જનરલ એસેમ્બલી દરમિયાન કોની કારોબારી સમિતિમાં પસંદગી કરવામાં આવી હતી?",
+        "options": {
+          "A": "પવનકુમાર સિંહ",
+          "B": "મનુ ભાકર",
+          "C": "કલિકેશ નારાયણ સિંહ દેવ",
+          "D": "અભિનવ બિન્દ્રા"
+        },
+        "explanation": "ભારતીય રાષ્ટ્રીય રાઇફલ એસોસિએશન (NRAI) ના પ્રમુખ કલિકેશ નારાયણ સિંહ દેવ, ઇટાલીના રોમમાં યોજાયેલી ISSF જનરલ એસેમ્બલી દરમિયાન 14 ડિસેમ્બર, 2026 ના રોજ ઇન્ટરનેશનલ શૂટિંગ સ્પોર્ટ ફેડરેશન (ISSF) ની કાર્યકારી સમિતિમાં ચૂંટાયા હતા. તેમણે 42.75% મતો મેળવ્યા હતા અને સમિતિમાં ચૂંટાયેલા પાંચ ઉમેદવારોમાં તેઓ હતા. અન્ય મહત્વના વિકાસમાં, NRAIના મહાસચિવ પવનકુમાર સિંઘને ISSF ન્યાયાધીશો સમિતિના અધ્યક્ષ તરીકે બિનહરીફ ચૂંટવામાં આવ્યા હતા. આ નિમણૂંકોએ ભારત's representation માં આંતરરાષ્ટ્રીય shooting administration અને provided opportunities ને contribute ને  sport'ના વૈશ્વિક શાસન અને વિકાસને મજબૂત બનાવ્યો."
+      }
+    },
+    {
+      "id": "2026-12-15-3",
+      "date": "2026-12-15",
+      "qno": 3,
+      "answer": "A",
+      "category": "Sports",
+      "en": {
+        "question": "Which country won its maiden FIFA U-17 World Cup title in 2026 after defeating Spain in the final?",
+        "options": {
+          "A": "Italy",
+          "B": "France",
+          "C": "Germany",
+          "D": "Portugal"
+        },
+        "explanation": "Italy won its maiden FIFA U-17 World Cup title by defeating Spain 3–1 in the 2026 final held at Ahmad Bin Ali Stadium in Qatar on December 13, 2026. Jacopo Landi opened the scoring for Italy, while Diego Perillo and substitute Tommaso Casagrande added the other goals. Spain finished as the runner-up. This victory marked a historic achievement for Italy, completing a memorable year in which the team also won the UEFA U-17 European Championship. Daniele Franceschini was the head coach of the victorious Italian team."
+      },
+      "hi": {
+        "question": "2026 में फाइनल में स्पेन को हराकर किस देश ने अपना पहला फीफा अंडर-17 विश्व कप खिताब जीता?",
+        "options": {
+          "A": "इटली",
+          "B": "फ़्रांस",
+          "C": "जर्मनी",
+          "D": "पुर्तगाल"
+        },
+        "explanation": "इटली ने 13 दिसंबर, 2026 को कतर के अहमद बिन अली स्टेडियम में आयोजित 2026 के फाइनल में स्पेन को 3-1 से हराकर अपना पहला फीफा अंडर-17 विश्व कप खिताब जीता। जैकोपो लैंडी ने इटली के लिए स्कोरिंग की शुरुआत की, जबकि डिएगो पेरिलो और स्थानापन्न टॉमासो कासाग्रांडे ने अन्य गोल किए। स्पेन उपविजेता रहा। इस जीत ने इटली के लिए एक ऐतिहासिक उपलब्धि दर्ज की, जिससे एक यादगार वर्ष पूरा हुआ जिसमें टीम ने यूईएफए अंडर-17 यूरोपीय चैम्पियनशिप भी जीती। डेनियल फ्रांसेचिनी विजयी इतालवी टीम के मुख्य कोच थे।"
+      },
+      "gu": {
+        "question": "ફાઇનલમાં સ્પેનને હરાવીને કયા દેશે 2026માં પ્રથમ વખત FIFA U-17 વર્લ્ડ કપનો ખિતાબ જીત્યો?",
+        "options": {
+          "A": "ઇટાલી",
+          "B": "ફ્રાન્સ",
+          "C": "જર્મની",
+          "D": "પોર્ટુગલ"
+        },
+        "explanation": "ઇટાલીએ 13 ડિસેમ્બર, 2026ના રોજ કતારના અહમદ બિન અલી સ્ટેડિયમ ખાતે આયોજિત 2026ની ફાઇનલમાં સ્પેનને 3-1થી હરાવીને તેનું પ્રથમ FIFA U-17 વર્લ્ડ કપ ટાઇટલ જીત્યું. જેકોપો લેન્ડીએ ઇટાલી માટે સ્કોરિંગ શરૂ કર્યું, જ્યારે ડિએગો પેરિલો અને અવેજી ટોમ્માસો કાસાગ્રાન્ડે અન્ય ગોલ ઉમેર્યા. સ્પેન રનર અપ તરીકે સમાપ્ત થયું. આ વિજય ઇટાલી માટે ઐતિહાસિક સિદ્ધિ તરીકે ચિહ્નિત થયો, એક યાદગાર વર્ષ પૂર્ણ કર્યું જેમાં ટીમે UEFA U-17 યુરોપિયન ચેમ્પિયનશિપ પણ જીતી. ડેનિયલ ફ્રાન્સચિની વિજયી ઇટાલિયન ટીમના મુખ્ય કોચ હતા."
+      }
+    },
+    {
+      "id": "2026-12-15-4",
+      "date": "2026-12-15",
+      "qno": 4,
+      "answer": "B",
+      "category": "National",
+      "en": {
+        "question": "In which city was India's first National Services Sector Conclave organised by NITI Aayog and the Government of Gujarat on December 4, 2026?",
+        "options": {
+          "A": "Gandhinagar",
+          "B": "Ahmedabad",
+          "C": "Mumbai",
+          "D": "New Delhi"
+        },
+        "explanation": "India's first National Services Sector Conclave was organised on December 4, 2026, by NITI Aayog and the Government of Gujarat at the Entrepreneurship Development Institute of India (EDII). The conclave was held in Ahmedabad, Gujarat, under the theme “Services Surplus to Services Leadership: Talent, Technology and Trade.” It brought together representatives from governments, industries, academic institutions and skilling organisations to discuss strategies for strengthening India's services sector. Four major sessions focused on women's workforce participation, state policies, technology adoption, employment and tourism. The discussions aimed to develop policy recommendations supporting services-led economic growth and the vision of Viksit Bharat@2047."
+      },
+      "hi": {
+        "question": "4 दिसंबर, 2026 को नीति आयोग और गुजरात सरकार द्वारा भारत का पहला राष्ट्रीय सेवा क्षेत्र कॉन्क्लेव किस शहर में आयोजित किया गया था?",
+        "options": {
+          "A": "गांधीनगर",
+          "B": "अहमदाबाद",
+          "C": "मुंबई",
+          "D": "नई दिल्ली"
+        },
+        "explanation": "भारत's पहला राष्ट्रीय Services Sector Conclave था organised पर December 4, 2026, द्वारा NITI Aayog और  सरकार का Gujarat पर  Entrepreneurship Development Institute का India (EDII).  conclave था आयोजित में Ahmedabad, Gujarat, के तहत  theme “Services Surplus को Services Leadership: Talent, Technology और Trade.” It brought together representatives से governments, industries, academic institutions और skilling organisations को discuss strategies के लिए strengthening India's सेवा क्षेत्र। चार प्रमुख सत्र महिला कार्यबल की भागीदारी, राज्य की नीतियों, प्रौद्योगिकी अपनाने, रोजगार और पर्यटन पर केंद्रित थे। चर्चा का उद्देश्य सेवा-आधारित आर्थिक विकास और विकसित भारत@2047 के दृष्टिकोण का समर्थन करने वाली नीति सिफारिशें विकसित करना था।"
+      },
+      "gu": {
+        "question": "4 ડિસેમ્બર, 2026 ના રોજ નીતિ આયોગ અને ગુજરાત સરકાર દ્વારા ભારતનું પ્રથમ રાષ્ટ્રીય સેવા ક્ષેત્ર કોન્ક્લેવ કયા શહેરમાં આયોજિત કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "ગાંધીનગર",
+          "B": "અમદાવાદ",
+          "C": "મુંબઈ",
+          "D": "નવી દિલ્હી"
+        },
+        "explanation": "ભારત's પ્રથમ રાષ્ટ્રીય Services Sector Conclave હતું organised પર December 4, 2026, દ્વારા NITI Aayog અને  સરકાર નું Gujarat પર  Entrepreneurship Development Institute નું India (EDII).  conclave હતું યોજાયો માં Ahmedabad, Gujarat, હેઠળ  theme “Services Surplus ને Services Leadership: Talent, Technology અને Trade.” It brought together representatives થી governments, industries, academic institutions અને skilling organisations ને discuss strategies માટે strengthening India'નું સેવા ક્ષેત્ર. ચાર મુખ્ય સત્રો મહિલા કર્મચારીઓની ભાગીદારી, રાજ્યની નીતિઓ, ટેક્નોલોજી અપનાવવા, રોજગાર અને પ્રવાસન પર કેન્દ્રિત હતા. ચર્ચાઓનો ઉદ્દેશ્ય સેવાઓની આગેવાની હેઠળની આર્થિક વૃદ્ધિ અને Viksit Bharat@2047ના વિઝનને સમર્થન આપતી નીતિ ભલામણો વિકસાવવાનો હતો."
+      }
+    },
+    {
+      "id": "2026-12-15-5",
+      "date": "2026-12-15",
+      "qno": 5,
+      "answer": "C",
+      "category": "Defence",
+      "en": {
+        "question": "Which Indian Navy vessel features a crest inspired by a conch shell found around Amini Island in Lakshadweep?",
+        "options": {
+          "A": "INS Arnala",
+          "B": "INS Androth",
+          "C": "INS Amini",
+          "D": "INS Mahe"
+        },
+        "explanation": "INS Amini is an indigenous Anti-Submarine Warfare Shallow Water Craft (ASW SWC) of the Indian Navy. Its crest is inspired by a conch shell found around Amini Island in Lakshadweep, symbolising communication, unity, strength, resilience and operational readiness. The vessel was designed and built by Garden Reach Shipbuilders and Engineers (GRSE), Kolkata, and delivered to the Indian Navy on November 5, 2026. It is equipped with lightweight torpedoes, indigenous rocket launchers and sonars for detecting underwater threats and supporting coastal surveillance. The vessel was scheduled for commissioning on December 18, 2026, and has over 80% indigenous content."
+      },
+      "hi": {
+        "question": "भारतीय नौसेना के किस जहाज की शिखा लक्षद्वीप में अमिनी द्वीप के आसपास पाए गए शंख से प्रेरित है?",
+        "options": {
+          "A": "आईएनएस अर्नाला",
+          "B": "आईएनएस एंड्रोथ",
+          "C": "आईएनएस अमिनी",
+          "D": "आईएनएस माहे"
+        },
+        "explanation": "आईएनएस अमिनी भारतीय नौसेना का एक स्वदेशी एंटी-सबमरीन वारफेयर शैलो वॉटर क्राफ्ट (एएसडब्ल्यू एसडब्ल्यूसी) है। इसकी शिखा लक्षद्वीप में अमिनी द्वीप के आसपास पाए जाने वाले शंख से प्रेरित है, जो संचार, एकता, शक्ति, लचीलापन और परिचालन तत्परता का प्रतीक है। जहाज को गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स (जीआरएसई), कोलकाता द्वारा डिजाइन और निर्मित किया गया था और 5 नवंबर, 2026 को भारतीय नौसेना को सौंप दिया गया था। यह पानी के नीचे खतरों का पता लगाने और तटीय निगरानी का समर्थन करने के लिए हल्के टॉरपीडो, स्वदेशी रॉकेट लॉन्चर और सोनार से लैस है। जहाज को 18 दिसंबर, 2026 को चालू करने के लिए निर्धारित किया गया था और इसमें 80% से अधिक स्वदेशी सामग्री है।"
+      },
+      "gu": {
+        "question": "ભારતીય નૌકાદળના કયા જહાજમાં લક્ષદ્વીપમાં અમિની દ્વીપની આસપાસ મળી આવેલા શંખથી પ્રેરિત ક્રેસ્ટ છે?",
+        "options": {
+          "A": "INS અર્નાલા",
+          "B": "INS એન્ડ્રોથ",
+          "C": "INS અમીની",
+          "D": "INS માહે"
+        },
+        "explanation": "INS અમીની એ ભારતીય નૌકાદળનું સ્વદેશી એન્ટિ-સબમરીન વોરફેર શેલો વોટર ક્રાફ્ટ (ASW SWC) છે. તેનું શિખર લક્ષદ્વીપમાં અમિની ટાપુની આસપાસ મળી આવતા શંખથી પ્રેરિત છે, જે સંચાર, એકતા, શક્તિ, સ્થિતિસ્થાપકતા અને ઓપરેશનલ તૈયારીનું પ્રતીક છે. આ જહાજ ગાર્ડન રીચ શિપબિલ્ડર્સ એન્ડ એન્જિનિયર્સ (GRSE), કોલકાતા દ્વારા ડિઝાઇન અને બનાવવામાં આવ્યું હતું અને 5 નવેમ્બર, 2026 ના રોજ ભારતીય નૌકાદળને પહોંચાડવામાં આવ્યું હતું. તે પાણીની અંદરના જોખમોને શોધવા અને દરિયાકાંઠાના સર્વેલન્સને સમર્થન આપવા માટે હળવા વજનના ટોર્પિડોઝ, સ્વદેશી રોકેટ લોન્ચર્સ અને સોનારથી સજ્જ છે. આ જહાજ 18 ડિસેમ્બર, 2026 ના રોજ કાર્યરત થવાનું હતું અને તેમાં 80% થી વધુ સ્વદેશી સામગ્રી છે."
+      }
+    },
+    {
+      "id": "2026-12-15-6",
+      "date": "2026-12-15",
+      "qno": 6,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "Who assumed charge as the 38th Commandant of the National Defence College (NDC), New Delhi, on December 14, 2026?",
+        "options": {
+          "A": "Air Marshal Manish Kumar Gupta",
+          "B": "Vice Admiral CR Praveen Nair",
+          "C": "Vice Admiral Sanjay J Singh",
+          "D": "Admiral Dinesh K Tripathi"
+        },
+        "explanation": "Vice Admiral CR Praveen Nair assumed charge as the 38th Commandant of the National Defence College (NDC), New Delhi, on December 14, 2026. He succeeded Air Marshal Manish Kumar Gupta. Commissioned into the Indian Navy on July 1, 1991, he is a Surface Warfare Officer specialising in communications and electronic warfare. During his distinguished naval career, he commanded INS Vikramaditya and the Western Fleet. He also served as Controller Personnel Services at Naval Headquarters. He received prestigious honours, including the Ati Vishisht Seva Medal and Nao Sena Medal. The National Defence College functions under the Ministry of Defence."
+      },
+      "hi": {
+        "question": "14 दिसंबर, 2026 को राष्ट्रीय रक्षा कॉलेज (एनडीसी), नई दिल्ली के 38वें कमांडेंट के रूप में किसने कार्यभार संभाला?",
+        "options": {
+          "A": "एयर मार्शल मनीष कुमार गुप्ता",
+          "B": "वाइस एडमिरल सीआर प्रवीण नायर",
+          "C": "वाइस एडमिरल संजय जे सिंह",
+          "D": "एडमिरल दिनेश के त्रिपाठी"
+        },
+        "explanation": "वाइस एडमिरल सीआर प्रवीण नायर ने 14 दिसंबर, 2026 को नेशनल डिफेंस कॉलेज (एनडीसी), नई दिल्ली के 38वें कमांडेंट के रूप में कार्यभार संभाला। उन्होंने एयर मार्शल मनीष कुमार गुप्ता का स्थान लिया। 1 जुलाई 1991 को भारतीय नौसेना में कमीशन प्राप्त, वह एक भूतल युद्ध अधिकारी हैं जो संचार और इलेक्ट्रॉनिक युद्ध में विशेषज्ञता रखते हैं। अपने प्रतिष्ठित नौसैनिक करियर के दौरान, उन्होंने आईएनएस विक्रमादित्य और पश्चिमी बेड़े की कमान संभाली। उन्होंने नौसेना मुख्यालय में कार्मिक सेवा नियंत्रक के रूप में भी कार्य किया। उन्हें अति विशिष्ट सेवा पदक और नाव सेना पदक सहित प्रतिष्ठित सम्मान प्राप्त हुए। राष्ट्रीय रक्षा महाविद्यालय रक्षा मंत्रालय के अधीन कार्य करता है।"
+      },
+      "gu": {
+        "question": "14 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીની નેશનલ ડિફેન્સ કોલેજ (NDC)ના 38મા કમાન્ડન્ટ તરીકે કોણે ચાર્જ સંભાળ્યો?",
+        "options": {
+          "A": "એર માર્શલ મનીષ કુમાર ગુપ્તા",
+          "B": "વાઇસ એડમિરલ સીઆર પ્રવીણ નાયર",
+          "C": "વાઇસ એડમિરલ સંજય જે સિંહ",
+          "D": "એડમિરલ દિનેશ કે ત્રિપાઠી"
+        },
+        "explanation": "વાઈસ એડમિરલ સીઆર પ્રવીણ નાયરે 14 ડિસેમ્બર, 2026ના રોજ નેશનલ ડિફેન્સ કોલેજ (એનડીસી), નવી દિલ્હીના 38મા કમાન્ડન્ટ તરીકેનો ચાર્જ સંભાળ્યો હતો. તેઓ એર માર્શલ મનીષ કુમાર ગુપ્તાનું અનુગામી બન્યા હતા. 1 જુલાઈ, 1991ના રોજ ભારતીય નૌકાદળમાં નિયુક્ત, તેઓ સંચાર અને ઈલેક્ટ્રોનિક યુદ્ધમાં વિશેષતા ધરાવતા સરફેસ વોરફેર ઓફિસર છે. તેમની પ્રતિષ્ઠિત નૌકાદળ કારકિર્દી દરમિયાન, તેમણે INS વિક્રમાદિત્ય અને પશ્ચિમી ફ્લીટની કમાન સંભાળી હતી. તેમણે નેવલ હેડક્વાર્ટરમાં કંટ્રોલર પર્સનલ સર્વિસ તરીકે પણ સેવા આપી હતી. તેમને અતિ વિશિષ્ટ સેવા મેડલ અને નાઓ સેના મેડલ સહિતના પ્રતિષ્ઠિત સન્માનો પ્રાપ્ત થયા. નેશનલ ડિફેન્સ કોલેજ સંરક્ષણ મંત્રાલય હેઠળ કાર્ય કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-15-7",
+      "date": "2026-12-15",
+      "qno": 7,
+      "answer": "B",
+      "category": "State",
+      "en": {
+        "question": "Which state became the fifth state in India to pass Uniform Civil Code (UCC) legislation in December 2026?",
+        "options": {
+          "A": "Gujarat",
+          "B": "Rajasthan",
+          "C": "Assam",
+          "D": "Madhya Pradesh"
+        },
+        "explanation": "Rajasthan became the fifth state in India to pass Uniform Civil Code (UCC) legislation after its Legislative Assembly passed the Rajasthan UCC Bill, 2026, on December 14, 2026. The Bill proposes a common legal framework covering marriage, divorce, inheritance, succession, maintenance and live-in relationships. It aims to provide uniform legal provisions across communities, with exemptions for Scheduled Tribes and certain constitutionally protected customary rights. The four states that passed UCC legislation before Rajasthan are Uttarakhand, Gujarat, Assam and Madhya Pradesh. However, the Bill is not yet in force, as it requires Presidential assent and a government commencement notification."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में कौन सा राज्य समान नागरिक संहिता (यूसीसी) कानून पारित करने वाला भारत का पांचवां राज्य बन गया?",
+        "options": {
+          "A": "गुजरात",
+          "B": "राजस्थान",
+          "C": "असम",
+          "D": "मध्य प्रदेश"
+        },
+        "explanation": "14 दिसंबर, 2026 को राजस्थान विधानसभा द्वारा राजस्थान यूसीसी विधेयक, 2026 पारित करने के बाद राजस्थान समान नागरिक संहिता (यूसीसी) कानून पारित करने वाला भारत का पांचवां राज्य बन गया। विधेयक में विवाह, तलाक, विरासत, उत्तराधिकार, रखरखाव और लिव-इन संबंधों को कवर करने वाले एक सामान्य कानूनी ढांचे का प्रस्ताव है। इसका उद्देश्य अनुसूचित जनजातियों के लिए छूट और कुछ संवैधानिक रूप से संरक्षित प्रथागत अधिकारों के साथ समुदायों में समान कानूनी प्रावधान प्रदान करना है। राजस्थान से पहले यूसीसी कानून पारित करने वाले चार राज्य उत्तराखंड, गुजरात, असम और मध्य प्रदेश हैं। हालाँकि, विधेयक अभी तक लागू नहीं है, क्योंकि इसके लिए राष्ट्रपति की सहमति और सरकारी प्रारंभ अधिसूचना की आवश्यकता है।"
+      },
+      "gu": {
+        "question": "કયું રાજ્ય ડિસેમ્બર 2026 માં યુનિફોર્મ સિવિલ કોડ (UCC) કાયદો પસાર કરનાર ભારતમાં પાંચમું રાજ્ય બન્યું?",
+        "options": {
+          "A": "ગુજરાત",
+          "B": "રાજસ્થાન",
+          "C": "આસામ",
+          "D": "મધ્યપ્રદેશ"
+        },
+        "explanation": "14 ડિસેમ્બર, 2026ના રોજ તેની વિધાનસભાએ રાજસ્થાન UCC બિલ, 2026 પસાર કર્યા પછી રાજસ્થાન યુનિફોર્મ સિવિલ કોડ (UCC) કાયદો પસાર કરનાર ભારતનું પાંચમું રાજ્ય બન્યું. આ બિલ લગ્ન, છૂટાછેડા, વારસો, ઉત્તરાધિકાર, જાળવણી અને લિવ-ઇન સંબંધોને આવરી લેતું એક સામાન્ય કાનૂની માળખું પ્રસ્તાવિત કરે છે. તેનો હેતુ અનુસૂચિત જનજાતિ અને અમુક બંધારણીય રીતે સંરક્ષિત રૂઢિગત અધિકારો માટે મુક્તિ સાથે સમુદાયોમાં સમાન કાનૂની જોગવાઈઓ પ્રદાન કરવાનો છે. રાજસ્થાન પહેલા UCC કાયદો પસાર કરનાર ચાર રાજ્યોમાં ઉત્તરાખંડ, ગુજરાત, આસામ અને મધ્યપ્રદેશ છે. જો કે, બિલ હજુ અમલમાં નથી, કારણ કે તેને રાષ્ટ્રપતિની સંમતિ અને સરકારની શરૂઆતની સૂચનાની જરૂર છે."
+      }
+    },
+    {
+      "id": "2026-12-15-8",
+      "date": "2026-12-15",
+      "qno": 8,
+      "answer": "A",
+      "category": "International",
+      "en": {
+        "question": "Which country has announced the substantial conclusion of negotiations with India on an Interim Bilateral Trade Agreement?",
+        "options": {
+          "A": "United States",
+          "B": "United Kingdom",
+          "C": "Australia",
+          "D": "Canada"
+        },
+        "explanation": "The United States has announced the substantial conclusion of negotiations with India on an Interim Bilateral Trade Agreement. The framework aims to strengthen bilateral economic cooperation and expand opportunities for Indian businesses, farmers, entrepreneurs and skilled workers. It also seeks to increase bilateral trade to USD 500 billion by 2030. The proposed agreement covers several sectors, including agriculture, textiles, pharmaceuticals, manufacturing, technology and digital services. India also intends to purchase USD 500 billion worth of US products over five years, subject to certain conditions. The agreement will take effect only after signing the final text and completing domestic legal procedures in both countries."
+      },
+      "hi": {
+        "question": "किस देश ने अंतरिम द्विपक्षीय व्यापार समझौते पर भारत के साथ वार्ता के ठोस निष्कर्ष की घोषणा की है?",
+        "options": {
+          "A": "संयुक्त राज्य अमेरिका",
+          "B": "यूनाइटेड किंगडम",
+          "C": "ऑस्ट्रेलिया",
+          "D": "कनाडा"
+        },
+        "explanation": "संयुक्त राज्य अमेरिका ने अंतरिम द्विपक्षीय व्यापार समझौते पर भारत के साथ वार्ता के ठोस निष्कर्ष की घोषणा की है। रूपरेखा का उद्देश्य द्विपक्षीय आर्थिक सहयोग को मजबूत करना और भारतीय व्यवसायों, किसानों, उद्यमियों और कुशल श्रमिकों के लिए अवसरों का विस्तार करना है। इसका लक्ष्य 2030 तक द्विपक्षीय व्यापार को 500 बिलियन अमेरिकी डॉलर तक बढ़ाना है। प्रस्तावित समझौते में कृषि, कपड़ा, फार्मास्यूटिकल्स, विनिर्माण, प्रौद्योगिकी और डिजिटल सेवाओं सहित कई क्षेत्र शामिल हैं। भारत का इरादा कुछ शर्तों के अधीन पांच वर्षों में 500 अरब अमेरिकी डॉलर मूल्य के अमेरिकी उत्पाद खरीदने का भी है। समझौता अंतिम पाठ पर हस्ताक्षर करने और दोनों देशों में घरेलू कानूनी प्रक्रियाओं को पूरा करने के बाद ही प्रभावी होगा।"
+      },
+      "gu": {
+        "question": "કયા દેશે ભારત સાથે વચગાળાના દ્વિપક્ષીય વેપાર કરાર પર વાટાઘાટોના નોંધપાત્ર નિષ્કર્ષની જાહેરાત કરી છે?",
+        "options": {
+          "A": "યુનાઇટેડ સ્ટેટ્સ",
+          "B": "યુનાઇટેડ કિંગડમ",
+          "C": "ઓસ્ટ્રેલિયા",
+          "D": "કેનેડા"
+        },
+        "explanation": "યુનાઇટેડ સ્ટેટ્સે ભારત સાથે વચગાળાના દ્વિપક્ષીય વેપાર કરાર પર વાટાઘાટોના નોંધપાત્ર નિષ્કર્ષની જાહેરાત કરી છે. આ ફ્રેમવર્કનો ઉદ્દેશ્ય દ્વિપક્ષીય આર્થિક સહયોગને મજબૂત કરવાનો અને ભારતીય વ્યવસાયો, ખેડૂતો, ઉદ્યોગસાહસિકો અને કુશળ કામદારો માટે તકોનું વિસ્તરણ કરવાનો છે. તે 2030 સુધીમાં દ્વિપક્ષીય વેપારને USD 500 બિલિયન સુધી વધારવાનો પણ પ્રયાસ કરે છે. સૂચિત કરારમાં કૃષિ, કાપડ, ફાર્માસ્યુટિકલ્સ, ઉત્પાદન, ટેકનોલોજી અને ડિજિટલ સેવાઓ સહિતના ઘણા ક્ષેત્રોને આવરી લેવામાં આવ્યા છે. ભારત અમુક શરતોને આધીન, પાંચ વર્ષમાં USD 500 બિલિયન મૂલ્યના યુએસ ઉત્પાદનો ખરીદવા માંગે છે. અંતિમ ટેક્સ્ટ પર હસ્તાક્ષર કર્યા પછી અને બંને દેશોમાં સ્થાનિક કાયદાકીય પ્રક્રિયાઓ પૂર્ણ કર્યા પછી જ કરાર અમલમાં આવશે."
+      }
+    },
+    {
+      "id": "2026-12-15-9",
+      "date": "2026-12-15",
+      "qno": 9,
+      "answer": "D",
+      "category": "International",
+      "en": {
+        "question": "Which country jointly launched the Group of Friends for Digital Public Infrastructure (DPI) along with India at the United Nations in December 2026?",
+        "options": {
+          "A": "Kenya",
+          "B": "Uganda",
+          "C": "Rwanda",
+          "D": "Tanzania"
+        },
+        "explanation": "India and Tanzania jointly launched the Group of Friends for Digital Public Infrastructure (DPI) at the United Nations on December 14, 2026. The initiative aims to promote international cooperation, digital inclusion and improved public service delivery. The group will provide a platform for participating countries to exchange national experiences, share knowledge and develop practical cooperation in digital public services. India's Permanent Representative to the UN, P. Harish, highlighted India's achievements in digital identity, real-time payments, financial inclusion and direct benefit transfers. The initiative builds on the digital infrastructure framework promoted during India's G20 Presidency in 2023."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में संयुक्त राष्ट्र में भारत के साथ किस देश ने संयुक्त रूप से ग्रुप ऑफ फ्रेंड्स फॉर डिजिटल पब्लिक इंफ्रास्ट्रक्चर (डीपीआई) लॉन्च किया?",
+        "options": {
+          "A": "केन्या",
+          "B": "युगांडा",
+          "C": "रवांडा",
+          "D": "तंजानिया"
+        },
+        "explanation": "भारत और तंजानिया ने संयुक्त रूप से 14 दिसंबर, 2026 को संयुक्त राष्ट्र में ग्रुप ऑफ फ्रेंड्स फॉर डिजिटल पब्लिक इंफ्रास्ट्रक्चर (DPI) लॉन्च किया। इस पहल का उद्देश्य अंतर्राष्ट्रीय सहयोग, डिजिटल समावेशन और बेहतर सार्वजनिक सेवा वितरण को बढ़ावा देना है। समूह भाग लेने वाले देशों को राष्ट्रीय अनुभवों का आदान-प्रदान करने, ज्ञान साझा करने और डिजिटल सार्वजनिक सेवाओं में व्यावहारिक सहयोग विकसित करने के लिए एक मंच प्रदान करेगा। डिजिटल पहचान, वास्तविक समय भुगतान, वित्तीय समावेशन और प्रत्यक्ष लाभ हस्तांतरण में भारत's Permanent Representative को  UN, P. Harish, highlighted India' की उपलब्धियाँ। यह पहल 2023 में भारत की G20 प्रेसीडेंसी के दौरान प्रचारित डिजिटल बुनियादी ढांचे के ढांचे पर आधारित है।"
+      },
+      "gu": {
+        "question": "ક્યા દેશે ડિસેમ્બર 2026માં સંયુક્ત રાષ્ટ્રમાં ભારત સાથે મળીને ગ્રુપ ઓફ ફ્રેન્ડ્સ ફોર ડિજિટલ પબ્લિક ઈન્ફ્રાસ્ટ્રક્ચર (DPI)ની શરૂઆત કરી?",
+        "options": {
+          "A": "કેન્યા",
+          "B": "યુગાન્ડા",
+          "C": "રવાન્ડા",
+          "D": "તાન્ઝાનિયા"
+        },
+        "explanation": "ભારત અને તાંઝાનિયાએ સંયુક્ત રૂપે 14 ડિસેમ્બર, 2026 ના રોજ સંયુક્ત રાષ્ટ્રસંઘમાં ફ્રેન્ડ્સ ફોર ડિજિટલ પબ્લિક ઇન્ફ્રાસ્ટ્રક્ચર (DPI)ની શરૂઆત કરી. આ પહેલનો ઉદ્દેશ્ય આંતરરાષ્ટ્રીય સહયોગ, ડિજિટલ સમાવેશ અને જાહેર સેવાની બહેતર વિતરણને પ્રોત્સાહન આપવાનો છે. આ જૂથ ભાગ લેનારા દેશોને રાષ્ટ્રીય અનુભવોનું આદાનપ્રદાન કરવા, જ્ઞાનનું આદાન-પ્રદાન કરવા અને ડિજિટલ જાહેર સેવાઓમાં વ્યવહારિક સહકાર વિકસાવવા માટે પ્લેટફોર્મ પૂરું પાડશે. ભારત's Permanent Representative ને  UN, P. Harish, highlighted India'ની ડિજિટલ ઓળખ, રીઅલ-ટાઇમ ચૂકવણી, નાણાકીય સમાવેશ અને સીધા લાભ ટ્રાન્સફરમાં સિદ્ધિઓ. આ પહેલ 2023માં ભારતના G20 પ્રેસિડેન્સી દરમિયાન પ્રમોટ કરાયેલ ડિજિટલ ઈન્ફ્રાસ્ટ્રક્ચર ફ્રેમવર્ક પર આધારિત છે."
+      }
+    },
+    {
+      "id": "2026-12-15-10",
+      "date": "2026-12-15",
+      "qno": 10,
+      "answer": "C",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "Who won the Ramnath Goenka Excellence in Journalism Award in the Hindi print category for exposing billing fraud under the Rajasthan Government Health Scheme (RGHS)?",
+        "options": {
+          "A": "Ravish Kumar",
+          "B": "Saurabh Dwivedi",
+          "C": "Awadhesh Akodia",
+          "D": "Punya Prasun Bajpai"
+        },
+        "explanation": "Awadhesh Akodia, an investigative journalist and Special Correspondent with Dainik Bhaskar, won the Ramnath Goenka Excellence in Journalism Award in the Hindi print category. He was recognised for his investigative reporting that exposed alleged billing fraud under the Rajasthan Government Health Scheme (RGHS). His investigation uncovered irregularities involving private hospitals, pharmacies and government officials, including unnecessary hospital admissions and treatments to inflate medical claims. The award was presented at the 21st Ramnath Goenka Excellence in Journalism Awards ceremony held in New Delhi on December 14, 2026. Following the investigation, the Rajasthan government reportedly removed 119 hospitals and medical stores from the RGHS panel."
+      },
+      "hi": {
+        "question": "राजस्थान सरकार स्वास्थ्य योजना (आरजीएचएस) के तहत बिलिंग धोखाधड़ी को उजागर करने के लिए हिंदी प्रिंट श्रेणी में रामनाथ गोयनका उत्कृष्टता पत्रकारिता पुरस्कार किसने जीता?",
+        "options": {
+          "A": "रवीश कुमार",
+          "B": "-सौरभ द्विवेदी",
+          "C": "-अवधेश अकोदिया",
+          "D": "पुण्य प्रसून बाजपेयी"
+        },
+        "explanation": "खोजी पत्रकार और दैनिक भास्कर के विशेष संवाददाता अवधेश अकोदिया ने हिंदी प्रिंट श्रेणी में रामनाथ गोयनका उत्कृष्ट पत्रकारिता पुरस्कार जीता। उन्हें उनकी खोजी रिपोर्टिंग के लिए पहचाना गया, जिसने राजस्थान सरकार स्वास्थ्य योजना (आरजीएचएस) के तहत कथित बिलिंग धोखाधड़ी को उजागर किया। उनकी जांच में निजी अस्पतालों, फार्मेसियों और सरकारी अधिकारियों से जुड़ी अनियमितताएं उजागर हुईं, जिनमें अनावश्यक अस्पताल में प्रवेश और चिकित्सा दावों को बढ़ाने के लिए उपचार शामिल थे। यह पुरस्कार 14 दिसंबर, 2026 को नई दिल्ली में आयोजित 21वें रामनाथ गोयनका उत्कृष्टता पत्रकारिता पुरस्कार समारोह में प्रदान किया गया। जांच के बाद, राजस्थान सरकार ने कथित तौर पर 119 अस्पतालों और मेडिकल स्टोरों को आरजीएचएस पैनल से हटा दिया।"
+      },
+      "gu": {
+        "question": "રાજસ્થાન ગવર્નમેન્ટ હેલ્થ સ્કીમ (RGHS) હેઠળ બિલિંગ છેતરપિંડીનો પર્દાફાશ કરવા બદલ હિન્દી પ્રિન્ટ કેટેગરીમાં રામનાથ ગોએન્કા એક્સેલન્સ ઇન જર્નાલિઝમ એવોર્ડ કોણે જીત્યો?",
+        "options": {
+          "A": "રવીશ કુમાર",
+          "B": "સૌરભ દ્વિવેદી",
+          "C": "અવધેશ અકોડિયા",
+          "D": "પુણ્ય પ્રસુન બાજપાઈ"
+        },
+        "explanation": "અવધેશ અકોડિયા, સંશોધનાત્મક પત્રકાર અને દૈનિક ભાસ્કરના વિશેષ સંવાદદાતા, હિન્દી પ્રિન્ટ કેટેગરીમાં રામનાથ ગોએન્કા એક્સેલન્સ ઇન જર્નાલિઝમ એવોર્ડ જીત્યો. રાજસ્થાન ગવર્નમેન્ટ હેલ્થ સ્કીમ (RGHS) હેઠળ કથિત બિલિંગ છેતરપિંડીનો પર્દાફાશ કરનાર તેમના તપાસાત્મક રિપોર્ટિંગ માટે તેમની ઓળખ થઈ હતી. તેમની તપાસમાં ખાનગી હોસ્પિટલો, ફાર્મસીઓ અને સરકારી અધિકારીઓ સાથે સંકળાયેલી અનિયમિતતાઓનો પર્દાફાશ થયો હતો, જેમાં બિનજરૂરી હોસ્પિટલમાં પ્રવેશ અને તબીબી દાવાઓને વધારવા માટે સારવારનો સમાવેશ થાય છે. 14 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં આયોજિત 21મા રામનાથ ગોએન્કા એક્સેલન્સ ઇન જર્નાલિઝમ એવોર્ડ સમારોહમાં એવોર્ડ આપવામાં આવ્યો હતો. તપાસ બાદ, રાજસ્થાન સરકારે RGHS પેનલમાંથી 119 હોસ્પિટલો અને મેડિકલ સ્ટોર્સને દૂર કર્યા હોવાનું કહેવાય છે."
+      }
+    },
+    {
+      "id": "2026-12-15-11",
+      "date": "2026-12-15",
+      "qno": 11,
+      "answer": "A",
+      "category": "National",
+      "en": {
+        "question": "In which city was India's first commercial-scale sintered rare-earth permanent magnet manufacturing plant inaugurated on December 14, 2026?",
+        "options": {
+          "A": "Hyderabad",
+          "B": "Bengaluru",
+          "C": "Chennai",
+          "D": "Pune"
+        },
+        "explanation": "India's first commercial-scale sintered rare-earth permanent magnet manufacturing plant was inaugurated on December 14, 2026, at IDA Bollaram, near Hyderabad, Telangana. The facility was developed by Midwest Energy with an investment of approximately ₹250 crore and has an initial production capacity of 500 tonnes per annum. It will manufacture neodymium-iron-boron (NdFeB) magnets, which are widely used in electric vehicle motors, wind turbines, electronics, medical equipment and defence systems. The project received ₹125 crore in financial assistance from the Technology Development Board. This initiative aims to strengthen India's domestic manufacturing capabilities, reduce import dependence and support the Atmanirbhar Bharat mission."
+      },
+      "hi": {
+        "question": "14 दिसंबर, 2026 को किस शहर में भारत के पहले व्यावसायिक पैमाने के सिन्टरयुक्त दुर्लभ-पृथ्वी स्थायी चुंबक विनिर्माण संयंत्र का उद्घाटन किया गया?",
+        "options": {
+          "A": "हैदराबाद",
+          "B": "बेंगलुरु",
+          "C": "चेन्नई",
+          "D": "पुणे"
+        },
+        "explanation": "India's पहला commercial-scale sintered rare-earth permanent magnet manufacturing plant था inaugurated पर December 14, 2026, पर IDA Bollaram, near Hyderabad, Telangana.  facility था विकसित किया द्वारा Midwest Energy के साथ एक investment का approximately ₹250 crore और के पास है एक initial production capacity का 500 tonnes per annum. It होगा manufacture neodymium-iron-boron (NdFeB) magnets, कौन सा हैं widely used में electric vehicle motors, wind turbines, electronics, medical equipment और defence systems.  परियोजना received ₹125 crore में financial assistance से  Technology Development Board. यह initiative aims को strengthen India' की घरेलू विनिर्माण क्षमताएं, आयात निर्भरता को कम करती हैं और आत्मनिर्भर भारत मिशन का समर्थन करती हैं।"
+      },
+      "gu": {
+        "question": "14 ડિસેમ્બર, 2026 ના રોજ ભારતના પ્રથમ વ્યાપારી-સ્કેલ સિન્ટર્ડ રેર-અર્થ પરમેનેન્ટ મેગ્નેટ મેન્યુફેક્ચરિંગ પ્લાન્ટનું ઉદ્ઘાટન કયા શહેરમાં થયું હતું?",
+        "options": {
+          "A": "હૈદરાબાદ",
+          "B": "બેંગલુરુ",
+          "C": "ચેન્નાઈ",
+          "D": "પુણે"
+        },
+        "explanation": "ભારત's પ્રથમ commercial-scale sintered rare-earth permanent magnet manufacturing plant હતું inaugurated પર December 14, 2026, પર IDA Bollaram, near Hyderabad, Telangana.  facility હતું વિકસાવ્યું દ્વારા Midwest Energy સાથે એક investment નું approximately ₹250 crore અને છે એક initial production capacity નું 500 tonnes per annum. It થશે manufacture neodymium-iron-boron (NdFeB) magnets, કયું છે widely used માં electric vehicle motors, wind turbines, electronics, medical equipment અને defence systems.  પરિયોજના received ₹125 crore માં financial assistance થી  Technology Development Board. આ initiative aims ને strengthen India'ની સ્થાનિક ઉત્પાદન ક્ષમતાઓ, આયાત નિર્ભરતા ઘટાડે છે અને આત્મનિર્ભર ભારત મિશનને સમર્થન આપે છે."
+      }
+    },
+    {
+      "id": "2026-12-14-1",
+      "date": "2026-12-14",
+      "qno": 1,
+      "answer": "B",
+      "category": "Important Days",
+      "en": {
+        "question": "On which date is National Energy Conservation Day observed annually in India?",
+        "options": {
+          "A": "December 12",
+          "B": "December 14",
+          "C": "October 22",
+          "D": "November 14"
+        },
+        "explanation": "National Energy Conservation Day is observed every year on December 14 in India to promote awareness about energy efficiency and the responsible use of energy. The observance began in 1991, along with the introduction of the National Energy Conservation Awards (NECA). The Bureau of Energy Efficiency (BEE), functioning under the Ministry of Power, plays a major role in organising the celebrations. The day encourages individuals, industries and institutions to adopt energy-saving practices, use efficient technologies and reduce unnecessary energy consumption. It also highlights India's efforts towards sustainable development and environmental protection."
+      },
+      "hi": {
+        "question": "भारत में राष्ट्रीय ऊर्जा संरक्षण दिवस प्रतिवर्ष किस तिथि को मनाया जाता है?",
+        "options": {
+          "A": "12 दिसंबर",
+          "B": "14 दिसंबर",
+          "C": "22 अक्टूबर",
+          "D": "14 नवंबर"
+        },
+        "explanation": "ऊर्जा दक्षता और ऊर्जा के जिम्मेदार उपयोग के बारे में जागरूकता को बढ़ावा देने के लिए भारत में हर साल 14 दिसंबर को राष्ट्रीय ऊर्जा संरक्षण दिवस मनाया जाता है। इसका पालन 1991 में राष्ट्रीय ऊर्जा संरक्षण पुरस्कार (एनईसीए) की शुरुआत के साथ शुरू हुआ। ऊर्जा मंत्रालय के तहत कार्यरत ऊर्जा दक्षता ब्यूरो (बीईई) समारोह के आयोजन में प्रमुख भूमिका निभाता है। यह दिन व्यक्तियों, उद्योगों और संस्थानों को ऊर्जा-बचत प्रथाओं को अपनाने, कुशल प्रौद्योगिकियों का उपयोग करने और अनावश्यक ऊर्जा खपत को कम करने के लिए प्रोत्साहित करता है। यह सतत विकास और पर्यावरण संरक्षण की दिशा में भारत के प्रयासों पर भी प्रकाश डालता है।"
+      },
+      "gu": {
+        "question": "ભારતમાં દર વર્ષે કઈ તારીખે રાષ્ટ્રીય ઉર્જા સંરક્ષણ દિવસ મનાવવામાં આવે છે?",
+        "options": {
+          "A": "12 ડિસેમ્બર",
+          "B": "14 ડિસેમ્બર",
+          "C": "22 ઓક્ટોબર",
+          "D": "નવેમ્બર 14"
+        },
+        "explanation": "ઉર્જા કાર્યક્ષમતા અને ઉર્જાના જવાબદાર ઉપયોગ વિશે જાગૃતિને પ્રોત્સાહન આપવા ભારતમાં દર વર્ષે 14 ડિસેમ્બરે રાષ્ટ્રીય ઉર્જા સંરક્ષણ દિવસ મનાવવામાં આવે છે. નેશનલ એનર્જી કન્ઝર્વેશન એવોર્ડ્સ (NECA) ની રજૂઆત સાથે, 1991 માં પાલનની શરૂઆત થઈ. ઊર્જા મંત્રાલય હેઠળ કાર્યરત બ્યુરો ઓફ એનર્જી એફિશિયન્સી (BEE), ઉજવણીના આયોજનમાં મુખ્ય ભૂમિકા ભજવે છે. આ દિવસ વ્યક્તિઓ, ઉદ્યોગો અને સંસ્થાઓને ઉર્જા બચત પદ્ધતિઓ અપનાવવા, કાર્યક્ષમ ટેકનોલોજીનો ઉપયોગ કરવા અને બિનજરૂરી ઉર્જા વપરાશ ઘટાડવા પ્રોત્સાહિત કરે છે. તે ટકાઉ વિકાસ અને પર્યાવરણ સંરક્ષણ તરફ ભારતના પ્રયાસોને પણ પ્રકાશિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-14-2",
+      "date": "2026-12-14",
+      "qno": 2,
+      "answer": "B",
+      "category": "National",
+      "en": {
+        "question": "From which date will the Department of Telecommunications (DoT) mandate SIM binding for all new and existing accounts on messaging apps?",
+        "options": {
+          "A": "December 31, 2026",
+          "B": "January 1, 2027",
+          "C": "February 1, 2027",
+          "D": "March 1, 2027"
+        },
+        "explanation": "The Department of Telecommunications (DoT), under the Ministry of Communications, has mandated SIM binding for all new and existing accounts on app-based communication platforms from January 1, 2027. The initiative aims to prevent cybercrime and unauthorised access by ensuring that messaging accounts remain linked to the registered SIM card physically present in the device. All messaging app providers must complete the implementation by December 31, 2026. Automated verification will be used to check SIM availability. Accounts that fail to comply may face gradual usage restrictions and permanent logouts after the permitted grace period."
+      },
+      "hi": {
+        "question": "दूरसंचार विभाग (DoT) किस तारीख से मैसेजिंग ऐप्स पर सभी नए और मौजूदा खातों के लिए सिम बाइंडिंग अनिवार्य करेगा?",
+        "options": {
+          "A": "31 दिसंबर 2026",
+          "B": "1 जनवरी 2027",
+          "C": "1 फ़रवरी 2027",
+          "D": "1 मार्च 2027"
+        },
+        "explanation": "संचार मंत्रालय के तहत दूरसंचार विभाग (DoT) ने 1 जनवरी, 2027 से ऐप-आधारित संचार प्लेटफार्मों पर सभी नए और मौजूदा खातों के लिए सिम बाइंडिंग अनिवार्य कर दी है। इस पहल का उद्देश्य यह सुनिश्चित करके साइबर अपराध और अनधिकृत पहुंच को रोकना है कि मैसेजिंग खाते डिवाइस में भौतिक रूप से मौजूद पंजीकृत सिम कार्ड से जुड़े रहें। सभी मैसेजिंग ऐप प्रदाताओं को 31 दिसंबर, 2026 तक कार्यान्वयन पूरा करना होगा। सिम उपलब्धता की जांच के लिए स्वचालित सत्यापन का उपयोग किया जाएगा। जो खाते अनुपालन में विफल रहते हैं, उन्हें अनुमत अनुग्रह अवधि के बाद धीरे-धीरे उपयोग प्रतिबंध और स्थायी लॉगआउट का सामना करना पड़ सकता है।"
+      },
+      "gu": {
+        "question": "ડિપાર્ટમેન્ટ ઓફ ટેલિકોમ્યુનિકેશન્સ (DoT) કઈ તારીખથી મેસેજિંગ એપ પર તમામ નવા અને હાલના એકાઉન્ટ્સ માટે સિમ બંધનકર્તા ફરજિયાત કરશે?",
+        "options": {
+          "A": "ડિસેમ્બર 31, 2026",
+          "B": "1 જાન્યુઆરી, 2027",
+          "C": "ફેબ્રુઆરી 1, 2027",
+          "D": "1 માર્ચ, 2027"
+        },
+        "explanation": "ડિપાર્ટમેન્ટ ઓફ ટેલિકોમ્યુનિકેશન્સ (DoT), સંચાર મંત્રાલય હેઠળ, 1 જાન્યુઆરી, 2027 થી એપ-આધારિત સંચાર પ્લેટફોર્મ પર તમામ નવા અને હાલના એકાઉન્ટ્સ માટે સિમ બંધનકર્તા ફરજિયાત છે. પહેલનો હેતુ સાયબર ક્રાઇમ અને અનધિકૃત ઍક્સેસને રોકવાનો છે તેની ખાતરી કરીને કે મેસેજિંગ એકાઉન્ટ્સ ભૌતિક રીતે રજિસ્ટર્ડ સિમ કાર્ડ સાથે જોડાયેલા રહે છે. તમામ મેસેજિંગ એપ્લિકેશન પ્રદાતાઓએ 31 ડિસેમ્બર, 2026 સુધીમાં અમલીકરણ પૂર્ણ કરવું આવશ્યક છે. સિમની ઉપલબ્ધતા તપાસવા માટે સ્વચાલિત ચકાસણીનો ઉપયોગ કરવામાં આવશે. જે એકાઉન્ટ્સનું પાલન કરવામાં નિષ્ફળ જાય છે તેમને અનુમતિ આપવામાં આવેલ ગ્રેસ પીરિયડ પછી ધીમે ધીમે વપરાશ પ્રતિબંધો અને કાયમી લોગઆઉટનો સામનો કરવો પડી શકે છે."
+      }
+    },
+    {
+      "id": "2026-12-14-3",
+      "date": "2026-12-14",
+      "qno": 3,
+      "answer": "D",
+      "category": "National",
+      "en": {
+        "question": "Which country’s President Anura Kumara Dissanayake has been invited as the Chief Guest for India’s 78th Republic Day celebrations in 2027?",
+        "options": {
+          "A": "Maldives",
+          "B": "Bangladesh",
+          "C": "Nepal",
+          "D": "Sri Lanka"
+        },
+        "explanation": "Sri Lanka’s President Anura Kumara Dissanayake has been invited as the Chief Guest for India’s 78th Republic Day celebrations on January 26, 2027, in New Delhi. This will be the third time a Sri Lankan leader has received this honour, following Sirimavo Bandaranaike in 1974 and J. R. Jayewardene in 1988. The invitation reflects India’s efforts to strengthen bilateral relations under its Neighbourhood First Policy. India and Sri Lanka share important cooperation in areas such as maritime security, defence, energy, trade and economic development. The visit also highlights Sri Lanka’s strategic importance in the Indian Ocean region."
+      },
+      "hi": {
+        "question": "2027 में भारत के 78वें गणतंत्र दिवस समारोह के लिए किस देश की राष्ट्रपति अनुरा कुमारा दिसानायके को मुख्य अतिथि के रूप में आमंत्रित किया गया है?",
+        "options": {
+          "A": "मालदीव",
+          "B": "बांग्लादेश",
+          "C": "नेपाल",
+          "D": "श्रीलंका"
+        },
+        "explanation": "श्रीलंका के राष्ट्रपति अनुरा कुमारा दिसानायके को 26 जनवरी, 2027 को नई दिल्ली में भारत के 78वें गणतंत्र दिवस समारोह के लिए मुख्य अतिथि के रूप में आमंत्रित किया गया है। 1974 में सिरिमावो भंडारनायके और 1988 में जे.आर. जयवर्धने के बाद यह तीसरी बार होगा जब किसी श्रीलंकाई नेता को यह सम्मान मिला है। यह निमंत्रण पड़ोसी प्रथम नीति के तहत द्विपक्षीय संबंधों को मजबूत करने के भारत के प्रयासों को दर्शाता है। भारत और श्रीलंका समुद्री सुरक्षा, रक्षा, ऊर्जा, व्यापार और आर्थिक विकास जैसे क्षेत्रों में महत्वपूर्ण सहयोग साझा करते हैं। यह यात्रा हिंद महासागर क्षेत्र में श्रीलंका के रणनीतिक महत्व पर भी प्रकाश डालती है।"
+      },
+      "gu": {
+        "question": "2027 માં ભારતના 78મા પ્રજાસત્તાક દિવસની ઉજવણી માટે કયા દેશના રાષ્ટ્રપતિ અનુરા કુમારા દિસાનાયકેને મુખ્ય અતિથિ તરીકે આમંત્રિત કરવામાં આવ્યા છે?",
+        "options": {
+          "A": "માલદીવ",
+          "B": "બાંગ્લાદેશ",
+          "C": "નેપાળ",
+          "D": "શ્રીલંકા"
+        },
+        "explanation": "નવી દિલ્હીમાં 26 જાન્યુઆરી, 2027 ના રોજ ભારતના 78મા પ્રજાસત્તાક દિવસની ઉજવણી માટે શ્રીલંકાના રાષ્ટ્રપતિ અનુરા કુમારા દિસાનાયકેને મુખ્ય અતિથિ તરીકે આમંત્રિત કરવામાં આવ્યા છે. 1974માં સિરીમાવો બંદરનાઈકે અને 1988માં જે.આર. જયવર્દને બાદ આ ત્રીજી વખત કોઈ શ્રીલંકાના નેતાને આ સન્માન મળ્યું હશે. આ આમંત્રણ તેની નેબરહુડ ફર્સ્ટ પોલિસી હેઠળ દ્વિપક્ષીય સંબંધોને મજબૂત કરવાના ભારતના પ્રયાસોને પ્રતિબિંબિત કરે છે. ભારત અને શ્રીલંકા દરિયાઈ સુરક્ષા, સંરક્ષણ, ઉર્જા, વેપાર અને આર્થિક વિકાસ જેવા ક્ષેત્રોમાં મહત્વપૂર્ણ સહયોગ વહેંચે છે. આ મુલાકાત હિંદ મહાસાગર ક્ષેત્રમાં શ્રીલંકાના વ્યૂહાત્મક મહત્વને પણ દર્શાવે છે."
+      }
+    },
+    {
+      "id": "2026-12-14-4",
+      "date": "2026-12-14",
+      "qno": 4,
+      "answer": "C",
+      "category": "International",
+      "en": {
+        "question": "Which city in the United States is hosting the 21st G20 Leaders’ Summit in 2026?",
+        "options": {
+          "A": "Washington, D.C.",
+          "B": "New York",
+          "C": "Miami",
+          "D": "Los Angeles"
+        },
+        "explanation": "Miami, Florida, in the United States, is hosting the 21st G20 Leaders’ Summit on December 14–15, 2026. The summit is chaired by US President Donald Trump under the theme “Unleashing Prosperity, Delivering Real Results.” The discussions focus on three major priorities: economic growth and deregulation, affordable and secure energy supplies, and emerging technologies and innovation. Prime Minister Narendra Modi is representing India and is scheduled to address all three sessions. The summit brings together leaders of major economies to discuss global economic cooperation, energy security, technological development and other international priorities."
+      },
+      "hi": {
+        "question": "संयुक्त राज्य अमेरिका का कौन सा शहर 2026 में 21वें G20 नेताओं के शिखर सम्मेलन की मेजबानी कर रहा है?",
+        "options": {
+          "A": "वाशिंगटन, डी.सी.",
+          "B": "न्यूयॉर्क",
+          "C": "मियामी",
+          "D": "लॉस एंजिलिस"
+        },
+        "explanation": "संयुक्त राज्य अमेरिका में मियामी, फ्लोरिडा, 14-15 दिसंबर, 2026 को 21वें जी20 नेताओं के शिखर सम्मेलन की मेजबानी कर रहा है। शिखर सम्मेलन की अध्यक्षता अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प theme “Unleashing Prosperity के तहत कर रहे हैं, जो वास्तविक परिणाम प्रदान करता है। चर्चाएँ तीन प्रमुख प्राथमिकताओं पर केंद्रित हैं: आर्थिक विकास और अविनियमन, सस्ती और सुरक्षित ऊर्जा आपूर्ति, और उभरती हुई प्रौद्योगिकियाँ और नवाचार। प्रधान मंत्री नरेंद्र मोदी भारत का प्रतिनिधित्व कर रहे हैं और सभी तीन सत्रों को संबोधित करने वाले हैं। शिखर सम्मेलन वैश्विक आर्थिक सहयोग, ऊर्जा सुरक्षा, तकनीकी विकास और अन्य अंतरराष्ट्रीय प्राथमिकताओं पर चर्चा करने के लिए प्रमुख अर्थव्यवस्थाओं के नेताओं को एक साथ लाता है।"
+      },
+      "gu": {
+        "question": "યુનાઇટેડ સ્ટેટ્સનું કયું શહેર 2026માં 21મી G20 લીડર્સ સમિટનું આયોજન કરી રહ્યું છે?",
+        "options": {
+          "A": "વોશિંગ્ટન, ડી.સી.",
+          "B": "ન્યુયોર્ક",
+          "C": "મિયામી",
+          "D": "લોસ એન્જલસ"
+        },
+        "explanation": "મિયામી, ફ્લોરિડા, યુનાઇટેડ સ્ટેટ્સમાં, 14-15 ડિસેમ્બર, 2026 ના રોજ 21મી G20 લીડર્સ સમિટનું આયોજન કરી રહ્યું છે. આ સમિટની અધ્યક્ષતા યુએસ પ્રમુખ ડોનાલ્ડ ટ્રમ્પ theme “Unleashing Prosperity હેઠળ, વાસ્તવિક પરિણામો પ્રદાન કરે છે. ચર્ચાઓ ત્રણ મુખ્ય પ્રાથમિકતાઓ પર ધ્યાન કેન્દ્રિત કરે છે: આર્થિક વૃદ્ધિ અને નિયંત્રણમુક્ત, સસ્તું અને સુરક્ષિત ઊર્જા પુરવઠો અને ઉભરતી તકનીકો અને નવીનતા. વડાપ્રધાન નરેન્દ્ર મોદી ભારતનું પ્રતિનિધિત્વ કરી રહ્યા છે અને ત્રણેય સત્રોને સંબોધવાના છે. સમિટ વૈશ્વિક આર્થિક સહયોગ, ઉર્જા સુરક્ષા, તકનીકી વિકાસ અને અન્ય આંતરરાષ્ટ્રીય પ્રાથમિકતાઓ પર ચર્ચા કરવા માટે મુખ્ય અર્થતંત્રોના નેતાઓને એકસાથે લાવે છે."
+      }
+    },
+    {
+      "id": "2026-12-14-5",
+      "date": "2026-12-14",
+      "qno": 5,
+      "answer": "A",
+      "category": "Important Days",
+      "en": {
+        "question": "On which date will Punjab observe Guru Tegh Bahadur Martyrdom Day in 2026?",
+        "options": {
+          "A": "December 14",
+          "B": "November 24",
+          "C": "December 15",
+          "D": "November 25"
+        },
+        "explanation": "Guru Tegh Bahadur Martyrdom Day, also known as Shaheedi Diwas, will be observed in Punjab on December 14, 2026. The day commemorates the supreme sacrifice of Guru Tegh Bahadur, the ninth Sikh Guru, who was martyred in Delhi in 1675. He is remembered for defending religious freedom and protecting the right of Kashmiri Pandits to practise their faith. The Shiromani Gurdwara Parbandhak Committee (SGPC) follows the traditional lunar calendar for this observance. The central government calendar lists November 24, 2026, based on a different calendar system."
+      },
+      "hi": {
+        "question": "2026 में पंजाब किस तारीख को गुरु तेग बहादुर शहीदी दिवस मनाएगा?",
+        "options": {
+          "A": "14 दिसंबर",
+          "B": "24 नवंबर",
+          "C": "15 दिसंबर",
+          "D": "25 नवंबर"
+        },
+        "explanation": "गुरु तेग बहादुर शहीदी दिवस, जिसे शहीदी दिवस के रूप में भी जाना जाता है, पंजाब में 14 दिसंबर, 2026 को मनाया जाएगा। यह दिन नौवें सिख गुरु, गुरु तेग बहादुर के सर्वोच्च बलिदान की याद दिलाता है, जो 1675 में दिल्ली में शहीद हुए थे। उन्हें धार्मिक स्वतंत्रता की रक्षा करने और कश्मीरी पंडितों के अपने विश्वास का पालन करने के अधिकार की रक्षा करने के लिए याद किया जाता है। शिरोमणि गुरुद्वारा प्रबंधक समिति (एसजीपीसी) इस अनुष्ठान के लिए पारंपरिक चंद्र कैलेंडर का पालन करती है। केंद्र सरकार के कैलेंडर में एक अलग कैलेंडर प्रणाली के आधार पर 24 नवंबर, 2026 को सूचीबद्ध किया गया है।"
+      },
+      "gu": {
+        "question": "2026માં પંજાબ કઈ તારીખે ગુરુ તેગ બહાદુર શહીદ દિવસ મનાવશે?",
+        "options": {
+          "A": "14 ડિસેમ્બર",
+          "B": "24 નવેમ્બર",
+          "C": "15 ડિસેમ્બર",
+          "D": "25 નવેમ્બર"
+        },
+        "explanation": "ગુરુ તેગ બહાદુર શહીદ દિવસ, જેને શહીદી દિવસ તરીકે પણ ઓળખવામાં આવે છે, તે 14 ડિસેમ્બર, 2026ના રોજ પંજાબમાં મનાવવામાં આવશે. આ દિવસ 1675માં દિલ્હીમાં શહીદ થયેલા નવમા શીખ ગુરુ, ગુરુ તેગ બહાદુરના સર્વોચ્ચ બલિદાનની યાદમાં છે. તેમને ધાર્મિક સ્વતંત્રતાની રક્ષા કરવા અને કાશ્મીરના પંડિતોના અધિકારોના રક્ષણ માટે યાદ કરવામાં આવે છે. શિરોમણી ગુરુદ્વારા પ્રબંધક સમિતિ (SGPC) આ પાલન માટે પરંપરાગત ચંદ્ર કેલેન્ડરને અનુસરે છે. કેન્દ્ર સરકારના કેલેન્ડરમાં 24 નવેમ્બર, 2026ની યાદી અલગ કેલેન્ડર સિસ્ટમ પર આધારિત છે."
+      }
+    },
+    {
+      "id": "2026-12-14-6",
+      "date": "2026-12-14",
+      "qno": 6,
+      "answer": "D",
+      "category": "Defence",
+      "en": {
+        "question": "In which city was India's first 100% indigenous AK-203 assault rifle, named ‘SHER’, manufactured?",
+        "options": {
+          "A": "Kanpur",
+          "B": "Hyderabad",
+          "C": "Lucknow",
+          "D": "Amethi"
+        },
+        "explanation": "Amethi in Uttar Pradesh is the location of India's first 100% indigenous AK-203 assault rifle manufacturing facility. Defence Minister Rajnath Singh received the first fully indigenous AK-203 rifle, named ‘SHER’, at the Korwa facility on December 12, 2026. The project marks a major milestone in India's defence manufacturing sector, transitioning from licensed production to complete domestic manufacturing. The facility is operated by Indo-Russian Rifles Private Limited (IRRPL), established in 2019 through an inter-governmental agreement between India and Russia. The project aims to manufacture over six lakh rifles with support from nearly 100 Indian MSMEs."
+      },
+      "hi": {
+        "question": "भारत की पहली 100% स्वदेशी AK-203 असॉल्ट राइफल, जिसका नाम 'SHER' है, का निर्माण किस शहर में किया गया था?",
+        "options": {
+          "A": "कानपुर",
+          "B": "हैदराबाद",
+          "C": "लखनऊ",
+          "D": "अमेठी"
+        },
+        "explanation": "उत्तर प्रदेश में अमेठी भारत_ENG_THEME_TOKEN_0__ के रक्षा विनिर्माण क्षेत्र का स्थान है, जो लाइसेंस प्राप्त उत्पादन से पूर्ण घरेलू विनिर्माण की ओर संक्रमण कर रहा है। यह सुविधा इंडो-रूसी राइफल्स प्राइवेट लिमिटेड (आईआरआरपीएल) द्वारा संचालित है, जिसे भारत और रूस के बीच एक अंतर-सरकारी समझौते के माध्यम से 2019 में स्थापित किया गया था। इस परियोजना का लक्ष्य लगभग 100 भारतीय एमएसएमई के समर्थन से छह लाख से अधिक राइफलों का निर्माण करना है।"
+      },
+      "gu": {
+        "question": "ભારતની સૌપ્રથમ 100% સ્વદેશી AK-203 એસોલ્ટ રાઈફલનું નિર્માણ 'શેર' કયા શહેરમાં થયું હતું?",
+        "options": {
+          "A": "કાનપુર",
+          "B": "હૈદરાબાદ",
+          "C": "લખનૌ",
+          "D": "અમેઠી"
+        },
+        "explanation": "ઉત્તર પ્રદેશમાં અમેઠી એ ભારત's પ્રથમ 100% indigenous AK-203 assault rifle manufacturing facility. Defence મંત્રી Rajnath Singh received  પ્રથમ fully indigenous AK-203 rifle, named ‘SHER’, પર  Korwa facility પર December 12, 2026.  પરિયોજના marks એક major milestone માં India' ના સંરક્ષણ ઉત્પાદન ક્ષેત્રનું સ્થાન છે, જે લાઇસન્સ પ્રાપ્ત ઉત્પાદનમાંથી પૂર્ણ સ્થાનિક ઉત્પાદનમાં સંક્રમણ કરે છે. આ સુવિધા ઈન્ડો-રશિયન રાઈફલ્સ પ્રાઈવેટ લિમિટેડ (IRRPL) દ્વારા સંચાલિત કરવામાં આવે છે, જેની સ્થાપના ભારત અને રશિયા વચ્ચેના આંતર-સરકારી કરાર દ્વારા 2019 માં કરવામાં આવી હતી. આ પ્રોજેક્ટનો ઉદ્દેશ્ય લગભગ 100 ભારતીય MSMEના સમર્થન સાથે છ લાખથી વધુ રાઈફલ્સનું ઉત્પાદન કરવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-14-7",
+      "date": "2026-12-14",
+      "qno": 7,
+      "answer": "B",
+      "category": "Banking",
+      "en": {
+        "question": "Which credit rating agency commenced operations on December 14, 2026, as India's ninth credit rating agency?",
+        "options": {
+          "A": "Acuite Ratings",
+          "B": "Cria",
+          "C": "Brickwork Ratings",
+          "D": "India Ratings"
+        },
+        "explanation": "Cria Ratings commenced operations on December 14, 2026, becoming India's ninth credit rating agency. Formally registered as Credstone Ratings Private Limited, the Mumbai-based agency received approval from the Securities and Exchange Board of India (SEBI) on May 26, 2026. It plans to provide credit ratings for debt instruments, issuers and capital market transactions, including bonds, debentures and commercial papers. The agency is promoted by chartered accountants Manish Jain and Siddharth Bhansali, who jointly hold a 74% stake, while Neon Labs holds the remaining 26%. Its proposed entry into bank loan ratings is subject to approval from the Reserve Bank of India (RBI)."
+      },
+      "hi": {
+        "question": "किस क्रेडिट रेटिंग एजेंसी ने 14 दिसंबर, 2026 को भारत की नौवीं क्रेडिट रेटिंग एजेंसी के रूप में परिचालन शुरू किया?",
+        "options": {
+          "A": "एक्यूइट रेटिंग्स",
+          "B": "क्रिआ",
+          "C": "ब्रिकवर्क रेटिंग्स",
+          "D": "इंडिया रेटिंग्स"
+        },
+        "explanation": "क्रिआ रेटिंग्स ने 14 दिसंबर, 2026 को परिचालन शुरू किया और भारत की नौवीं क्रेडिट रेटिंग एजेंसी बन गई। औपचारिक रूप से क्रेडस्टोन रेटिंग्स प्राइवेट लिमिटेड के रूप में पंजीकृत, मुंबई स्थित एजेंसी को 26 मई, 2026 को भारतीय प्रतिभूति और विनिमय बोर्ड (सेबी) से मंजूरी मिली। यह बांड, डिबेंचर और वाणिज्यिक पत्रों सहित ऋण उपकरणों, जारीकर्ताओं और पूंजी बाजार लेनदेन के लिए क्रेडिट रेटिंग प्रदान करने की योजना बना रही है। एजेंसी का प्रचार चार्टर्ड अकाउंटेंट मनीष जैन और सिद्धार्थ भंसाली द्वारा किया जाता है, जिनके पास संयुक्त रूप से 74% हिस्सेदारी है, जबकि नियॉन लैब्स के पास शेष 26% हिस्सेदारी है। बैंक ऋण रेटिंग में इसकी प्रस्तावित प्रविष्टि भारतीय रिजर्व बैंक (आरबीआई) से अनुमोदन के अधीन है।"
+      },
+      "gu": {
+        "question": "કઈ ક્રેડિટ રેટિંગ એજન્સીએ 14 ડિસેમ્બર, 2026 ના રોજ ભારતની નવમી ક્રેડિટ રેટિંગ એજન્સી તરીકે કામગીરી શરૂ કરી?",
+        "options": {
+          "A": "Acuite રેટિંગ્સ",
+          "B": "ક્રીયા",
+          "C": "બ્રિકવર્ક રેટિંગ્સ",
+          "D": "ભારત રેટિંગ્સ"
+        },
+        "explanation": "Cria રેટિંગ્સે 14 ડિસેમ્બર, 2026ના રોજ કામગીરી શરૂ કરી, જે ભારતની નવમી ક્રેડિટ રેટિંગ એજન્સી બની. ક્રેડસ્ટોન રેટિંગ્સ પ્રાઈવેટ લિમિટેડ તરીકે ઔપચારિક રીતે નોંધાયેલ, મુંબઈ સ્થિત એજન્સીને 26 મે, 2026 ના રોજ સિક્યોરિટીઝ એન્ડ એક્સચેન્જ બોર્ડ ઓફ ઈન્ડિયા (SEBI) તરફથી મંજૂરી મળી. તે બોન્ડ્સ, ડિબેન્ચર્સ અને કોમર્શિયલ પેપર્સ સહિત ડેટ ઈન્સ્ટ્રુમેન્ટ્સ, ઈશ્યુઅર્સ અને મૂડી બજારના વ્યવહારો માટે ક્રેડિટ રેટિંગ પ્રદાન કરવાની યોજના ધરાવે છે. એજન્સીને ચાર્ટર્ડ એકાઉન્ટન્ટ્સ મનીષ જૈન અને સિદ્ધાર્થ ભણસાલી દ્વારા પ્રમોટ કરવામાં આવે છે, જેઓ સંયુક્ત રીતે 74% હિસ્સો ધરાવે છે, જ્યારે નિયોન લેબ્સનો બાકીનો 26% હિસ્સો છે. બેંક લોન રેટિંગમાં તેની સૂચિત એન્ટ્રી રિઝર્વ બેંક ઓફ ઈન્ડિયા (RBI) ની મંજૂરીને આધીન છે."
+      }
+    },
+    {
+      "id": "2026-12-14-8",
+      "date": "2026-12-14",
+      "qno": 8,
+      "answer": "C",
+      "category": "International",
+      "en": {
+        "question": "To which country did India hand over five elite Mithun breeding bulls in December 2026 to support livestock development?",
+        "options": {
+          "A": "Nepal",
+          "B": "Myanmar",
+          "C": "Bhutan",
+          "D": "Bangladesh"
+        },
+        "explanation": "India handed over five elite Mithun breeding bulls to Bhutan on December 12, 2026, to strengthen genetic diversity and support livestock development. The animals were provided by the ICAR–National Research Centre on Mithun (NRC on Mithun), located at Medziphema, Nagaland. The bulls were selected from the Centre's elite herd to support Bhutan's National Mithun Breeding Centre. Bhutanese farmers use Mithun bulls for crossbreeding with native Nublang and Siri cattle. The resulting hybrids are known as Jatsha (males) and Jatsham (females), which are valued for their draught power and milk production."
+      },
+      "hi": {
+        "question": "भारत ने पशुधन विकास का समर्थन करने के लिए दिसंबर 2026 में पांच विशिष्ट मिथुन प्रजनन बैल किस देश को सौंपे?",
+        "options": {
+          "A": "नेपाल",
+          "B": "म्यांमार",
+          "C": "भूटान",
+          "D": "बांग्लादेश"
+        },
+        "explanation": "भारत ने आनुवंशिक विविधता को मजबूत करने और पशुधन विकास का समर्थन करने के लिए 12 दिसंबर, 2026 को भूटान को पांच विशिष्ट मिथुन प्रजनन बैल सौंपे। ये जानवर नागालैंड के मेडजिफेमा स्थित आईसीएआर-राष्ट्रीय मिथुन अनुसंधान केंद्र (मिथुन पर एनआरसी) द्वारा प्रदान किए गए थे। बैलों को केंद्र_ENG_THEME_TOKEN_0__ के राष्ट्रीय मिथुन प्रजनन केंद्र से चुना गया था। भूटानी किसान देशी नुबलांग और सिरी मवेशियों के साथ प्रजनन के लिए मिथुन बैल का उपयोग करते हैं। परिणामी संकरों को जटशा (नर) और जटशम (मादा) के रूप में जाना जाता है, जो अपनी भारोत्तोलन शक्ति और दूध उत्पादन के लिए मूल्यवान हैं।"
+      },
+      "gu": {
+        "question": "ભારતે પશુધનના વિકાસને ટેકો આપવા માટે ડિસેમ્બર 2026માં પાંચ ચુનંદા મિથુન સંવર્ધન બળદો કયા દેશને સોંપ્યા?",
+        "options": {
+          "A": "નેપાળ",
+          "B": "મ્યાનમાર",
+          "C": "ભુતાન",
+          "D": "બાંગ્લાદેશ"
+        },
+        "explanation": "ભારતે આનુવંશિક વિવિધતાને મજબૂત કરવા અને પશુધનના વિકાસને ટેકો આપવા માટે 12 ડિસેમ્બર, 2026ના રોજ ભૂટાનને પાંચ ચુનંદા મિથુન સંવર્ધન આખલો સોંપ્યા. નાગાલેન્ડના મેડઝીફેમા ખાતે સ્થિત ICAR-નેશનલ રિસર્ચ સેન્ટર ઓન મિથુન (NRC ઓન મિથુન) દ્વારા પ્રાણીઓ પૂરા પાડવામાં આવ્યા હતા. આખલાઓની પસંદગી કેન્દ્ર's elite herd ને support Bhutan'ના રાષ્ટ્રીય મિથુન સંવર્ધન કેન્દ્રમાંથી કરવામાં આવી હતી. ભૂટાનના ખેડૂતો મિથુન બળદનો ઉપયોગ મૂળ નુબ્લંગ અને સિરી પશુઓ સાથે સંવર્ધન માટે કરે છે. પરિણામી વર્ણસંકર જાટશા (નર) અને જટશામ (માદા) તરીકે ઓળખાય છે, જે તેમની ડ્રાફ્ટ પાવર અને દૂધ ઉત્પાદન માટે મૂલ્યવાન છે."
+      }
+    },
+    {
+      "id": "2026-12-14-9",
+      "date": "2026-12-14",
+      "qno": 9,
+      "answer": "A",
+      "category": "Economy",
+      "en": {
+        "question": "What was India's Wholesale Price Index (WPI)-based inflation rate in November 2026?",
+        "options": {
+          "A": "11.92%",
+          "B": "12.29%",
+          "C": "9.35%",
+          "D": "11.22%"
+        },
+        "explanation": "India's Wholesale Price Index (WPI)-based inflation declined to 11.92% in November 2026 from 12.29% in October 2026 on a year-on-year basis. The data was released by the Ministry of Commerce and Industry. The decline was mainly driven by easing inflation in the Fuel and Power and Manufactured Products sectors. Fuel and Power inflation decreased from 32.84% to 31.22%, while Manufactured Products inflation declined from 9.54% to 9.05%. However, Primary Articles inflation increased slightly from 9.24% to 9.35%. The WPI measures changes in the prices of goods at the wholesale level."
+      },
+      "hi": {
+        "question": "नवंबर 2026 में भारत की थोक मूल्य सूचकांक (WPI) आधारित मुद्रास्फीति दर क्या थी?",
+        "options": {
+          "A": "11.92%",
+          "B": "12.29%",
+          "C": "9.35%",
+          "D": "11.22%"
+        },
+        "explanation": "भारत की थोक मूल्य सूचकांक (डब्ल्यूपीआई) आधारित मुद्रास्फीति साल-दर-साल आधार पर अक्टूबर 2026 में 12.29% से घटकर नवंबर 2026 में 11.92% हो गई। यह डेटा वाणिज्य एवं उद्योग मंत्रालय द्वारा जारी किया गया। गिरावट मुख्य रूप से ईंधन और बिजली और विनिर्मित उत्पाद क्षेत्रों में मुद्रास्फीति कम होने से प्रेरित थी। ईंधन और बिजली मुद्रास्फीति 32.84% से घटकर 31.22% हो गई, जबकि विनिर्मित उत्पाद मुद्रास्फीति 9.54% से घटकर 9.05% हो गई। हालाँकि, प्राथमिक वस्तुओं की मुद्रास्फीति 9.24% से थोड़ी बढ़कर 9.35% हो गई। WPI थोक स्तर पर वस्तुओं की कीमतों में बदलाव को मापता है।"
+      },
+      "gu": {
+        "question": "નવેમ્બર 2026 માં ભારતનો જથ્થાબંધ ભાવ સૂચકાંક (WPI) આધારિત ફુગાવાનો દર શું હતો?",
+        "options": {
+          "A": "11.92%",
+          "B": "12.29%",
+          "C": "9.35%",
+          "D": "11.22%"
+        },
+        "explanation": "ભારતનો જથ્થાબંધ ભાવ સૂચકાંક (WPI) આધારિત ફુગાવો નવેમ્બર 2026માં ઘટીને 11.92% થયો હતો જે ઓક્ટોબર 2026માં વાર્ષિક ધોરણે 12.29% હતો. વાણિજ્ય અને ઉદ્યોગ મંત્રાલય દ્વારા આ આંકડા જાહેર કરવામાં આવ્યા છે. આ ઘટાડો મુખ્યત્વે ફ્યુઅલ અને પાવર અને મેન્યુફેક્ચર્ડ પ્રોડક્ટ્સ સેક્ટરમાં ફુગાવો હળવો થવાને કારણે થયો હતો. ઇંધણ અને પાવર ફુગાવો 32.84% થી ઘટીને 31.22% થયો, જ્યારે ઉત્પાદિત ઉત્પાદનોનો ફુગાવો 9.54% થી ઘટીને 9.05% થયો. જો કે, પ્રાથમિક લેખોનો ફુગાવો 9.24% થી સહેજ વધીને 9.35% થયો છે. WPI જથ્થાબંધ સ્તરે માલના ભાવમાં ફેરફારને માપે છે."
+      }
+    },
+    {
+      "id": "2026-12-14-10",
+      "date": "2026-12-14",
+      "qno": 10,
+      "answer": "A",
+      "category": "Persons",
+      "en": {
+        "question": "Which British boxer defeated Tyson Fury to win the vacant WBA ‘super’ heavyweight title on December 11, 2026?",
+        "options": {
+          "A": "Anthony Joshua",
+          "B": "Oleksandr Usyk",
+          "C": "Deontay Wilder",
+          "D": "Daniel Dubois"
+        },
+        "explanation": "Anthony Joshua defeated Tyson Fury on December 11, 2026, to claim the vacant World Boxing Association (WBA) ‘super’ heavyweight title. The championship bout was held at the Principality Stadium in Cardiff, Wales. Joshua secured victory by majority decision, with two judges scoring the contest 116–112 in his favour, while the third judge scored it 114–114. With this victory, Joshua became a three-time heavyweight world champion. He also represented Great Britain at the 2012 London Olympics, where he won a gold medal in the super-heavyweight boxing division."
+      },
+      "hi": {
+        "question": "11 दिसंबर, 2026 को किस ब्रिटिश मुक्केबाज ने टायसन फ्यूरी को हराकर रिक्त WBA 'सुपर' हैवीवेट खिताब जीता?",
+        "options": {
+          "A": "एंथोनी जोशुआ",
+          "B": "ऑलेक्ज़ेंडर उसिक",
+          "C": "डोंटे वाइल्डर",
+          "D": "डेनियल डुबोइस"
+        },
+        "explanation": "एंथोनी जोशुआ ने 11 दिसंबर, 2026 को टायसन फ्यूरी को हराकर विश्व मुक्केबाजी संघ (डब्ल्यूबीए) के रिक्त 'सुपर' हैवीवेट खिताब पर कब्जा कर लिया। चैंपियनशिप मुकाबला कार्डिफ़, वेल्स के प्रिंसिपलिटी स्टेडियम में आयोजित किया गया था। जोशुआ ने बहुमत के फैसले से जीत हासिल की, दो जजों ने मुकाबले को उसके पक्ष में 116-112 स्कोर दिया, जबकि तीसरे जज ने इसे 114-114 का स्कोर दिया। इस जीत के साथ, जोशुआ तीन बार हैवीवेट विश्व चैंपियन बन गए। उन्होंने 2012 लंदन ओलंपिक में ग्रेट ब्रिटेन का भी प्रतिनिधित्व किया, जहां उन्होंने सुपर-हैवीवेट बॉक्सिंग डिवीजन में स्वर्ण पदक जीता।"
+      },
+      "gu": {
+        "question": "કયા બ્રિટિશ બોક્સરે 11 ડિસેમ્બર, 2026 ના રોજ ખાલી પડેલું WBA 'સુપર' હેવીવેઇટ ટાઇટલ જીતવા માટે ટાયસન ફ્યુરીને હરાવી?",
+        "options": {
+          "A": "એન્થોની જોશુઆ",
+          "B": "ઓલેક્ઝાન્ડર યુસિક",
+          "C": "Deontay Wilder",
+          "D": "ડેનિયલ ડુબોઇસ"
+        },
+        "explanation": "એન્થોની જોશુઆએ 11 ડિસેમ્બર, 2026ના રોજ ટાયસન ફ્યુરીને હરાવીને વર્લ્ડ બોક્સિંગ એસોસિએશન (WBA)ના 'સુપર' હેવીવેઇટ ટાઇટલનો દાવો કર્યો. ચેમ્પિયનશિપનો મુકાબલો કાર્ડિફ, વેલ્સના પ્રિન્સિપાલિટી સ્ટેડિયમ ખાતે યોજાયો હતો. જોશુઆએ બહુમતી નિર્ણય દ્વારા વિજય મેળવ્યો, જેમાં બે ન્યાયાધીશોએ તેમની તરફેણમાં 116-112નો સ્કોર કર્યો, જ્યારે ત્રીજા ન્યાયાધીશે તેને 114-114 સ્કોર કર્યો. આ જીત સાથે જ જોશુઆ ત્રણ વખતનો હેવીવેઇટ વર્લ્ડ ચેમ્પિયન બન્યો. તેણે 2012 લંડન ઓલિમ્પિક્સમાં પણ ગ્રેટ બ્રિટનનું પ્રતિનિધિત્વ કર્યું હતું, જ્યાં તેણે સુપર-હેવીવેઇટ બોક્સિંગ વિભાગમાં ગોલ્ડ મેડલ જીત્યો હતો."
+      }
+    },
+    {
       "id": "2026-12-06-1",
       "date": "2026-12-06",
       "qno": 1,
@@ -76112,37 +76891,37 @@
       "id": "2026-12-06-2",
       "date": "2026-12-06",
       "qno": 2,
-      "answer": "C",
-      "category": "State",
+      "answer": "D",
+      "category": "Finance",
       "en": {
-        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
+        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
         "options": {
-          "A": "Telangana",
-          "B": "Karnataka",
-          "C": "Andhra Pradesh",
-          "D": "Tamil Nadu"
+          "A": "World Bank",
+          "B": "International Monetary Fund",
+          "C": "New Development Bank",
+          "D": "Asian Development Bank"
         },
-        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
+        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
       },
       "hi": {
-        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
+        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
         "options": {
-          "A": "तेलंगाना",
-          "B": "कर्नाटक",
-          "C": "आंध्र प्रदेश",
-          "D": "तमिलनाडु"
+          "A": "विश्व बैंक",
+          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
+          "C": "नया विकास बैंक",
+          "D": "एशियाई विकास बैंक"
         },
-        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
+        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
       },
       "gu": {
-        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
+        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
         "options": {
-          "A": "તેલંગાણા",
-          "B": "કર્ણાટક",
-          "C": "આંધ્ર પ્રદેશ",
-          "D": "તમિલનાડુ"
+          "A": "વિશ્વ બેંક",
+          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
+          "C": "નવી વિકાસ બેંક",
+          "D": "એશિયન ડેવલપમેન્ટ બેંક"
         },
-        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
       }
     },
     {
@@ -76186,37 +76965,37 @@
       "id": "2026-12-06-4",
       "date": "2026-12-06",
       "qno": 4,
-      "answer": "D",
-      "category": "Finance",
+      "answer": "C",
+      "category": "State",
       "en": {
-        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
+        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
         "options": {
-          "A": "World Bank",
-          "B": "International Monetary Fund",
-          "C": "New Development Bank",
-          "D": "Asian Development Bank"
+          "A": "Telangana",
+          "B": "Karnataka",
+          "C": "Andhra Pradesh",
+          "D": "Tamil Nadu"
         },
-        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
+        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
       },
       "hi": {
-        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
+        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
         "options": {
-          "A": "विश्व बैंक",
-          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
-          "C": "नया विकास बैंक",
-          "D": "एशियाई विकास बैंक"
+          "A": "तेलंगाना",
+          "B": "कर्नाटक",
+          "C": "आंध्र प्रदेश",
+          "D": "तमिलनाडु"
         },
-        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
+        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
       },
       "gu": {
-        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
+        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
         "options": {
-          "A": "વિશ્વ બેંક",
-          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
-          "C": "નવી વિકાસ બેંક",
-          "D": "એશિયન ડેવલપમેન્ટ બેંક"
+          "A": "તેલંગાણા",
+          "B": "કર્ણાટક",
+          "C": "આંધ્ર પ્રદેશ",
+          "D": "તમિલનાડુ"
         },
-        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
+        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
       }
     },
     {
@@ -76297,43 +77076,6 @@
       "id": "2026-11-29-1",
       "date": "2026-11-29",
       "qno": 1,
-      "answer": "A",
-      "category": "Science",
-      "en": {
-        "question": "At which institution was India's first dedicated Human Metabolic Chamber Facility inaugurated?",
-        "options": {
-          "A": "CMC Vellore",
-          "B": "AIIMS New Delhi",
-          "C": "Tata Memorial Hospital",
-          "D": "JIPMER Puducherry"
-        },
-        "explanation": "India's first dedicated Human Metabolic Chamber Facility was inaugurated at Christian Medical College (CMC), Vellore, on November 23, 2026, by Union Health Secretary Punya Salila Srivastava. The facility was jointly established by the Tata Institute of Fundamental Research (TIFR) and CMC Vellore to advance research on metabolic disorders. It functions as a room-sized calorimeter that measures oxygen consumption and carbon dioxide production to calculate an individual's total energy expenditure over 24 hours or longer. It also helps researchers understand how the human body uses fats and carbohydrates during meals, physical activity and sleep. The facility is expected to support research into obesity, diabetes and other metabolic conditions."
-      },
-      "hi": {
-        "question": "भारत की पहली समर्पित मानव मेटाबोलिक चैंबर सुविधा का उद्घाटन किस संस्थान में किया गया?",
-        "options": {
-          "A": "सीएमसी वेल्लोर",
-          "B": "एम्स नई दिल्ली",
-          "C": "टाटा मेमोरियल हॉस्पिटल",
-          "D": "JIPMER पुडुचेरी"
-        },
-        "explanation": "भारत's पहला dedicated Human Metabolic Chamber Facility था inaugurated पर Christian Medical College (CMC), Vellore, पर November 23, 2026, द्वारा Union Health Secretary Punya Salila Srivastava.  facility था jointly established द्वारा  Tata Institute का Fundamental Research (TIFR) और CMC Vellore को advance research पर metabolic disorders. It functions as एक room-sized calorimeter वह measures oxygen consumption और carbon dioxide production को calculate एक individual' का कुल ऊर्जा व्यय 24 घंटे या उससे अधिक। यह शोधकर्ताओं को यह समझने में भी मदद करता है कि मानव शरीर भोजन, शारीरिक गतिविधि और नींद के दौरान वसा और कार्बोहाइड्रेट का उपयोग कैसे करता है। इस सुविधा से मोटापा, मधुमेह और अन्य चयापचय स्थितियों पर अनुसंधान में सहायता मिलने की उम्मीद है।"
-      },
-      "gu": {
-        "question": "ભારતની પ્રથમ સમર્પિત હ્યુમન મેટાબોલિક ચેમ્બર ફેસિલિટીનું ઉદ્ઘાટન કઈ સંસ્થામાં કરવામાં આવ્યું હતું?",
-        "options": {
-          "A": "સીએમસી વેલ્લોર",
-          "B": "એઈમ્સ નવી દિલ્હી",
-          "C": "ટાટા મેમોરિયલ હોસ્પિટલ",
-          "D": "JIPMER પુડુચેરી"
-        },
-        "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
-      }
-    },
-    {
-      "id": "2026-11-29-2",
-      "date": "2026-11-29",
-      "qno": 2,
       "answer": "B",
       "category": "Important Days",
       "en": {
@@ -76368,46 +77110,46 @@
       }
     },
     {
-      "id": "2026-11-29-3",
+      "id": "2026-11-29-2",
       "date": "2026-11-29",
-      "qno": 3,
-      "answer": "D",
+      "qno": 2,
+      "answer": "B",
       "category": "Technology",
       "en": {
-        "question": "Which Indian organisation launched Patram 1.5, an indigenous vision-language AI model designed to process handwritten documents and blurry scans?",
+        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
         "options": {
-          "A": "Sarvam AI",
-          "B": "Digital India Corporation",
-          "C": "NITI Aayog",
-          "D": "BharatGen"
+          "A": "Razorpay",
+          "B": "Cashfree Payments",
+          "C": "Paytm",
+          "D": "PhonePe"
         },
-        "explanation": "BharatGen launched Patram 1.5 on November 26, 2026, as an indigenous vision-language Artificial Intelligence (AI) model designed to read messy handwritten documents and blurry scanned images. It features a 7-billion-parameter open-weight architecture and supports a context window of up to 32K tokens. Its advanced OCR 3.0 technology combines image reading and reasoning to process stamps, signatures, handwritten notes, tables and forms. The model can extract information into structured formats such as JSON, Markdown, HTML and plain text. BharatGen is an Indian not-for-profit AI company established in October 2024 and supported by the Department of Science and Technology (DST) and the IndiaAI Mission."
+        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
       },
       "hi": {
-        "question": "किस भारतीय संगठन ने हस्तलिखित दस्तावेज़ों और धुंधले स्कैन को संसाधित करने के लिए डिज़ाइन किया गया एक स्वदेशी दृष्टि-भाषा AI मॉडल पैट्रम 1.5 लॉन्च किया?",
+        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
         "options": {
-          "A": "सर्वम ए.आई",
-          "B": "डिजिटल इंडिया कॉर्पोरेशन",
-          "C": "नीति आयोग",
-          "D": "भारतजेन"
+          "A": "रेज़रपे",
+          "B": "कैशफ्री भुगतान",
+          "C": "पेटीएम",
+          "D": "फोनपे"
         },
-        "explanation": "भारतजेन ने 26 नवंबर, 2026 को पैट्रम 1.5 को एक स्वदेशी दृष्टि-भाषा आर्टिफिशियल इंटेलिजेंस (एआई) मॉडल के रूप में लॉन्च किया, जिसे गंदे हस्तलिखित दस्तावेजों और धुंधली स्कैन की गई छवियों को पढ़ने के लिए डिज़ाइन किया गया है। इसमें 7-बिलियन-पैरामीटर ओपन-वेट आर्किटेक्चर है और 32K टोकन तक की संदर्भ विंडो का समर्थन करता है। इसकी उन्नत OCR 3.0 तकनीक टिकटों, हस्ताक्षरों, हस्तलिखित नोट्स, तालिकाओं और प्रपत्रों को संसाधित करने के लिए छवि पढ़ने और तर्क को जोड़ती है। मॉडल JSON, मार्कडाउन, HTML और सादे पाठ जैसे संरचित प्रारूपों में जानकारी निकाल सकता है। भारतजेन अक्टूबर 2024 में स्थापित एक भारतीय गैर-लाभकारी एआई कंपनी है और विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) और इंडियाएआई मिशन द्वारा समर्थित है।"
+        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
       },
       "gu": {
-        "question": "કઈ ભારતીય સંસ્થાએ હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન પર પ્રક્રિયા કરવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા AI મોડેલ, Patram 1.5 લોન્ચ કર્યું?",
+        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
         "options": {
-          "A": "સર્વમ એ.આઈ",
-          "B": "ડિજિટલ ઈન્ડિયા કોર્પોરેશન",
-          "C": "નીતિ આયોગ",
-          "D": "ભારતજન"
+          "A": "રેઝરપે",
+          "B": "કેશફ્રી ચૂકવણીઓ",
+          "C": "પેટીએમ",
+          "D": "ફોનપે"
         },
-        "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
+        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
       }
     },
     {
-      "id": "2026-11-29-4",
+      "id": "2026-11-29-3",
       "date": "2026-11-29",
-      "qno": 4,
+      "qno": 3,
       "answer": "A",
       "category": "State",
       "en": {
@@ -76442,9 +77184,83 @@
       }
     },
     {
+      "id": "2026-11-29-4",
+      "date": "2026-11-29",
+      "qno": 4,
+      "answer": "D",
+      "category": "Technology",
+      "en": {
+        "question": "Which Indian organisation launched Patram 1.5, an indigenous vision-language AI model designed to process handwritten documents and blurry scans?",
+        "options": {
+          "A": "Sarvam AI",
+          "B": "Digital India Corporation",
+          "C": "NITI Aayog",
+          "D": "BharatGen"
+        },
+        "explanation": "BharatGen launched Patram 1.5 on November 26, 2026, as an indigenous vision-language Artificial Intelligence (AI) model designed to read messy handwritten documents and blurry scanned images. It features a 7-billion-parameter open-weight architecture and supports a context window of up to 32K tokens. Its advanced OCR 3.0 technology combines image reading and reasoning to process stamps, signatures, handwritten notes, tables and forms. The model can extract information into structured formats such as JSON, Markdown, HTML and plain text. BharatGen is an Indian not-for-profit AI company established in October 2024 and supported by the Department of Science and Technology (DST) and the IndiaAI Mission."
+      },
+      "hi": {
+        "question": "किस भारतीय संगठन ने हस्तलिखित दस्तावेज़ों और धुंधले स्कैन को संसाधित करने के लिए डिज़ाइन किया गया एक स्वदेशी दृष्टि-भाषा AI मॉडल पैट्रम 1.5 लॉन्च किया?",
+        "options": {
+          "A": "सर्वम ए.आई",
+          "B": "डिजिटल इंडिया कॉर्पोरेशन",
+          "C": "नीति आयोग",
+          "D": "भारतजेन"
+        },
+        "explanation": "भारतजेन ने 26 नवंबर, 2026 को पैट्रम 1.5 को एक स्वदेशी दृष्टि-भाषा आर्टिफिशियल इंटेलिजेंस (एआई) मॉडल के रूप में लॉन्च किया, जिसे गंदे हस्तलिखित दस्तावेजों और धुंधली स्कैन की गई छवियों को पढ़ने के लिए डिज़ाइन किया गया है। इसमें 7-बिलियन-पैरामीटर ओपन-वेट आर्किटेक्चर है और 32K टोकन तक की संदर्भ विंडो का समर्थन करता है। इसकी उन्नत OCR 3.0 तकनीक टिकटों, हस्ताक्षरों, हस्तलिखित नोट्स, तालिकाओं और प्रपत्रों को संसाधित करने के लिए छवि पढ़ने और तर्क को जोड़ती है। मॉडल JSON, मार्कडाउन, HTML और सादे पाठ जैसे संरचित प्रारूपों में जानकारी निकाल सकता है। भारतजेन अक्टूबर 2024 में स्थापित एक भारतीय गैर-लाभकारी एआई कंपनी है और विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) और इंडियाएआई मिशन द्वारा समर्थित है।"
+      },
+      "gu": {
+        "question": "કઈ ભારતીય સંસ્થાએ હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન પર પ્રક્રિયા કરવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા AI મોડેલ, Patram 1.5 લોન્ચ કર્યું?",
+        "options": {
+          "A": "સર્વમ એ.આઈ",
+          "B": "ડિજિટલ ઈન્ડિયા કોર્પોરેશન",
+          "C": "નીતિ આયોગ",
+          "D": "ભારતજન"
+        },
+        "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
+      }
+    },
+    {
       "id": "2026-11-29-5",
       "date": "2026-11-29",
       "qno": 5,
+      "answer": "A",
+      "category": "Science",
+      "en": {
+        "question": "At which institution was India's first dedicated Human Metabolic Chamber Facility inaugurated?",
+        "options": {
+          "A": "CMC Vellore",
+          "B": "AIIMS New Delhi",
+          "C": "Tata Memorial Hospital",
+          "D": "JIPMER Puducherry"
+        },
+        "explanation": "India's first dedicated Human Metabolic Chamber Facility was inaugurated at Christian Medical College (CMC), Vellore, on November 23, 2026, by Union Health Secretary Punya Salila Srivastava. The facility was jointly established by the Tata Institute of Fundamental Research (TIFR) and CMC Vellore to advance research on metabolic disorders. It functions as a room-sized calorimeter that measures oxygen consumption and carbon dioxide production to calculate an individual's total energy expenditure over 24 hours or longer. It also helps researchers understand how the human body uses fats and carbohydrates during meals, physical activity and sleep. The facility is expected to support research into obesity, diabetes and other metabolic conditions."
+      },
+      "hi": {
+        "question": "भारत की पहली समर्पित मानव मेटाबोलिक चैंबर सुविधा का उद्घाटन किस संस्थान में किया गया?",
+        "options": {
+          "A": "सीएमसी वेल्लोर",
+          "B": "एम्स नई दिल्ली",
+          "C": "टाटा मेमोरियल हॉस्पिटल",
+          "D": "JIPMER पुडुचेरी"
+        },
+        "explanation": "भारत's पहला dedicated Human Metabolic Chamber Facility था inaugurated पर Christian Medical College (CMC), Vellore, पर November 23, 2026, द्वारा Union Health Secretary Punya Salila Srivastava.  facility था jointly established द्वारा  Tata Institute का Fundamental Research (TIFR) और CMC Vellore को advance research पर metabolic disorders. It functions as एक room-sized calorimeter वह measures oxygen consumption और carbon dioxide production को calculate एक individual' का कुल ऊर्जा व्यय 24 घंटे या उससे अधिक। यह शोधकर्ताओं को यह समझने में भी मदद करता है कि मानव शरीर भोजन, शारीरिक गतिविधि और नींद के दौरान वसा और कार्बोहाइड्रेट का उपयोग कैसे करता है। इस सुविधा से मोटापा, मधुमेह और अन्य चयापचय स्थितियों पर अनुसंधान में सहायता मिलने की उम्मीद है।"
+      },
+      "gu": {
+        "question": "ભારતની પ્રથમ સમર્પિત હ્યુમન મેટાબોલિક ચેમ્બર ફેસિલિટીનું ઉદ્ઘાટન કઈ સંસ્થામાં કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "સીએમસી વેલ્લોર",
+          "B": "એઈમ્સ નવી દિલ્હી",
+          "C": "ટાટા મેમોરિયલ હોસ્પિટલ",
+          "D": "JIPMER પુડુચેરી"
+        },
+        "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
+      }
+    },
+    {
+      "id": "2026-11-29-6",
+      "date": "2026-11-29",
+      "qno": 6,
       "answer": "C",
       "category": "National",
       "en": {
@@ -76476,43 +77292,6 @@
           "D": "IIT દિલ્હી"
         },
         "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
-      }
-    },
-    {
-      "id": "2026-11-29-6",
-      "date": "2026-11-29",
-      "qno": 6,
-      "answer": "B",
-      "category": "Technology",
-      "en": {
-        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
-        "options": {
-          "A": "Razorpay",
-          "B": "Cashfree Payments",
-          "C": "Paytm",
-          "D": "PhonePe"
-        },
-        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
-      },
-      "hi": {
-        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
-        "options": {
-          "A": "रेज़रपे",
-          "B": "कैशफ्री भुगतान",
-          "C": "पेटीएम",
-          "D": "फोनपे"
-        },
-        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
-      },
-      "gu": {
-        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
-        "options": {
-          "A": "રેઝરપે",
-          "B": "કેશફ્રી ચૂકવણીઓ",
-          "C": "પેટીએમ",
-          "D": "ફોનપે"
-        },
-        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
       }
     }
   ]
