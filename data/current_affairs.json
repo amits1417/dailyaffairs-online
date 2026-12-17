@@ -76854,43 +76854,6 @@
       "id": "2026-12-06-1",
       "date": "2026-12-06",
       "qno": 1,
-      "answer": "B",
-      "category": "Defence",
-      "en": {
-        "question": "In which city was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
-        "options": {
-          "A": "New Delhi",
-          "B": "Jaipur",
-          "C": "Mumbai",
-          "D": "Hyderabad"
-        },
-        "explanation": "The 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting concluded in Jaipur, Rajasthan, on December 3, 2026. The meeting was co-chaired by Shri Amitabh Prasad, Joint Secretary in the Ministry of Defence, and Major General Fadhil Omary Nondo, Land Force Commander of Tanzania. Both countries discussed strengthening defence cooperation in areas such as Unmanned Aerial Systems (UAS), counter-drone technology, military medicine, and counter-terrorism operations. They also explored opportunities for joint production of drone and counter-drone systems. India and Tanzania's defence partnership is based on a Memorandum of Understanding signed in 2003."
-      },
-      "hi": {
-        "question": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (JDCC) की बैठक किस शहर में आयोजित की गई?",
-        "options": {
-          "A": "नई दिल्ली",
-          "B": "जयपुर",
-          "C": "मुंबई",
-          "D": "हैदराबाद"
-        },
-        "explanation": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (जेडीसीसी) की बैठक 3 दिसंबर, 2026 को जयपुर, राजस्थान में संपन्न हुई। बैठक की सह-अध्यक्षता रक्षा मंत्रालय में संयुक्त सचिव श्री अमिताभ प्रसाद और तंजानिया के भूमि बल कमांडर मेजर जनरल फादिल ओमारी नॉनडो ने की। दोनों देशों ने मानव रहित हवाई प्रणाली (यूएएस), ड्रोन-विरोधी तकनीक, सैन्य चिकित्सा और आतंकवाद-रोधी अभियानों जैसे क्षेत्रों में रक्षा सहयोग को मजबूत करने पर चर्चा की। उन्होंने ड्रोन और काउंटर-ड्रोन सिस्टम के संयुक्त उत्पादन के अवसर भी तलाशे। भारत और तंजानिया की रक्षा साझेदारी 2003 में हस्ताक्षरित एक समझौता ज्ञापन पर आधारित है।"
-      },
-      "gu": {
-        "question": "5મી ભારત-તાંઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક કયા શહેરમાં યોજાઈ હતી?",
-        "options": {
-          "A": "નવી દિલ્હી",
-          "B": "જયપુર",
-          "C": "મુંબઈ",
-          "D": "હૈદરાબાદ"
-        },
-        "explanation": "5મી ભારત-તાન્ઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક 3 ડિસેમ્બર, 2026ના રોજ રાજસ્થાનના જયપુરમાં પૂર્ણ થઈ. આ બેઠકની સહ-અધ્યક્ષતા શ્રી અમિતાભ પ્રસાદ, સંરક્ષણ મંત્રાલયના સંયુક્ત સચિવ અને તાંઝાનિયાના લેન્ડ ફોર્સ કમાન્ડર મેજર જનરલ ફાદિલ ઓમરી નોન્ડોએ કરી હતી. બંને દેશોએ માનવરહિત એરિયલ સિસ્ટમ્સ (UAS), કાઉન્ટર-ડ્રોન ટેક્નોલોજી, મિલિટરી મેડિસિન અને આતંકવાદ વિરોધી કામગીરી જેવા ક્ષેત્રોમાં સંરક્ષણ સહયોગને મજબૂત કરવા ચર્ચા કરી હતી. તેઓએ ડ્રોન અને કાઉન્ટર-ડ્રોન સિસ્ટમના સંયુક્ત ઉત્પાદન માટેની તકોની પણ શોધ કરી. ભારત અને તાંઝાનિયાની સંરક્ષણ ભાગીદારી 2003માં હસ્તાક્ષર કરાયેલા સમજૂતી કરાર પર આધારિત છે."
-      }
-    },
-    {
-      "id": "2026-12-06-2",
-      "date": "2026-12-06",
-      "qno": 2,
       "answer": "D",
       "category": "Finance",
       "en": {
@@ -76925,120 +76888,46 @@
       }
     },
     {
+      "id": "2026-12-06-2",
+      "date": "2026-12-06",
+      "qno": 2,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "In which city was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
+        "options": {
+          "A": "New Delhi",
+          "B": "Jaipur",
+          "C": "Mumbai",
+          "D": "Hyderabad"
+        },
+        "explanation": "The 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting concluded in Jaipur, Rajasthan, on December 3, 2026. The meeting was co-chaired by Shri Amitabh Prasad, Joint Secretary in the Ministry of Defence, and Major General Fadhil Omary Nondo, Land Force Commander of Tanzania. Both countries discussed strengthening defence cooperation in areas such as Unmanned Aerial Systems (UAS), counter-drone technology, military medicine, and counter-terrorism operations. They also explored opportunities for joint production of drone and counter-drone systems. India and Tanzania's defence partnership is based on a Memorandum of Understanding signed in 2003."
+      },
+      "hi": {
+        "question": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (JDCC) की बैठक किस शहर में आयोजित की गई?",
+        "options": {
+          "A": "नई दिल्ली",
+          "B": "जयपुर",
+          "C": "मुंबई",
+          "D": "हैदराबाद"
+        },
+        "explanation": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (जेडीसीसी) की बैठक 3 दिसंबर, 2026 को जयपुर, राजस्थान में संपन्न हुई। बैठक की सह-अध्यक्षता रक्षा मंत्रालय में संयुक्त सचिव श्री अमिताभ प्रसाद और तंजानिया के भूमि बल कमांडर मेजर जनरल फादिल ओमारी नॉनडो ने की। दोनों देशों ने मानव रहित हवाई प्रणाली (यूएएस), ड्रोन-विरोधी तकनीक, सैन्य चिकित्सा और आतंकवाद-रोधी अभियानों जैसे क्षेत्रों में रक्षा सहयोग को मजबूत करने पर चर्चा की। उन्होंने ड्रोन और काउंटर-ड्रोन सिस्टम के संयुक्त उत्पादन के अवसर भी तलाशे। भारत और तंजानिया की रक्षा साझेदारी 2003 में हस्ताक्षरित एक समझौता ज्ञापन पर आधारित है।"
+      },
+      "gu": {
+        "question": "5મી ભારત-તાંઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક કયા શહેરમાં યોજાઈ હતી?",
+        "options": {
+          "A": "નવી દિલ્હી",
+          "B": "જયપુર",
+          "C": "મુંબઈ",
+          "D": "હૈદરાબાદ"
+        },
+        "explanation": "5મી ભારત-તાન્ઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક 3 ડિસેમ્બર, 2026ના રોજ રાજસ્થાનના જયપુરમાં પૂર્ણ થઈ. આ બેઠકની સહ-અધ્યક્ષતા શ્રી અમિતાભ પ્રસાદ, સંરક્ષણ મંત્રાલયના સંયુક્ત સચિવ અને તાંઝાનિયાના લેન્ડ ફોર્સ કમાન્ડર મેજર જનરલ ફાદિલ ઓમરી નોન્ડોએ કરી હતી. બંને દેશોએ માનવરહિત એરિયલ સિસ્ટમ્સ (UAS), કાઉન્ટર-ડ્રોન ટેક્નોલોજી, મિલિટરી મેડિસિન અને આતંકવાદ વિરોધી કામગીરી જેવા ક્ષેત્રોમાં સંરક્ષણ સહયોગને મજબૂત કરવા ચર્ચા કરી હતી. તેઓએ ડ્રોન અને કાઉન્ટર-ડ્રોન સિસ્ટમના સંયુક્ત ઉત્પાદન માટેની તકોની પણ શોધ કરી. ભારત અને તાંઝાનિયાની સંરક્ષણ ભાગીદારી 2003માં હસ્તાક્ષર કરાયેલા સમજૂતી કરાર પર આધારિત છે."
+      }
+    },
+    {
       "id": "2026-12-06-3",
       "date": "2026-12-06",
       "qno": 3,
-      "answer": "A",
-      "category": "National",
-      "en": {
-        "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
-        "options": {
-          "A": "Spotify",
-          "B": "YouTube Music",
-          "C": "Apple Music",
-          "D": "Amazon Music"
-        },
-        "explanation": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify India LLP on December 3, 2026, in New Delhi to support classical and folk artists in developing their digital careers. The agreement was signed by Union Minister of Culture Gajendra Singh Shekhawat and Spotify India Managing Director Amarjit Singh Batra. The initiative aims to provide mentorship, collaboration opportunities, and global recognition for traditional Indian artists. It also focuses on copyright awareness, intellectual property protection, digital distribution, and platform monetisation. Spotify launched its operations in the Indian market in 2019 and plays an important role in connecting artists with digital audiences."
-      },
-      "hi": {
-        "question": "डिजिटल करियर बनाने में शास्त्रीय और लोक कलाकारों का समर्थन करने के लिए किस डिजिटल संगीत स्ट्रीमिंग प्लेटफॉर्म ने संस्कृति मंत्रालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
-        "options": {
-          "A": "स्पॉटिफाई करें",
-          "B": "यूट्यूब संगीत",
-          "C": "एप्पल संगीत",
-          "D": "अमेज़ॅन संगीत"
-        },
-        "explanation": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों को उनके डिजिटल करियर को विकसित करने में समर्थन देने के लिए 3 दिसंबर, 2026 को नई दिल्ली में Spotify India LLP के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। समझौते पर केंद्रीय संस्कृति मंत्री गजेंद्र सिंह शेखावत और स्पॉटिफ़ इंडिया के प्रबंध निदेशक अमरजीत सिंह बत्रा ने हस्ताक्षर किए। इस पहल का उद्देश्य पारंपरिक भारतीय कलाकारों को मार्गदर्शन, सहयोग के अवसर और वैश्विक मान्यता प्रदान करना है। यह कॉपीराइट जागरूकता, बौद्धिक संपदा संरक्षण, डिजिटल वितरण और प्लेटफ़ॉर्म मुद्रीकरण पर भी ध्यान केंद्रित करता है। Spotify ने 2019 में भारतीय बाजार में अपना परिचालन शुरू किया और कलाकारों को डिजिटल दर्शकों से जोड़ने में महत्वपूर्ण भूमिका निभाई।"
-      },
-      "gu": {
-        "question": "ક્યા ડિજિટલ મ્યુઝિક સ્ટ્રીમિંગ પ્લેટફોર્મે શાસ્ત્રીય અને લોક કલાકારોને ડિજિટલ કારકિર્દી બનાવવામાં મદદ કરવા માટે સંસ્કૃતિ મંત્રાલય સાથે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
-        "options": {
-          "A": "Spotify",
-          "B": "YouTube સંગીત",
-          "C": "એપલ સંગીત",
-          "D": "એમેઝોન સંગીત"
-        },
-        "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
-      }
-    },
-    {
-      "id": "2026-12-06-4",
-      "date": "2026-12-06",
-      "qno": 4,
-      "answer": "C",
-      "category": "State",
-      "en": {
-        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
-        "options": {
-          "A": "Telangana",
-          "B": "Karnataka",
-          "C": "Andhra Pradesh",
-          "D": "Tamil Nadu"
-        },
-        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
-      },
-      "hi": {
-        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
-        "options": {
-          "A": "तेलंगाना",
-          "B": "कर्नाटक",
-          "C": "आंध्र प्रदेश",
-          "D": "तमिलनाडु"
-        },
-        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
-      },
-      "gu": {
-        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
-        "options": {
-          "A": "તેલંગાણા",
-          "B": "કર્ણાટક",
-          "C": "આંધ્ર પ્રદેશ",
-          "D": "તમિલનાડુ"
-        },
-        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
-      }
-    },
-    {
-      "id": "2026-12-06-5",
-      "date": "2026-12-06",
-      "qno": 5,
-      "answer": "B",
-      "category": "Business",
-      "en": {
-        "question": "Which company established the wholly owned subsidiary OIL Overseas IFSC Limited in GIFT City, Gujarat?",
-        "options": {
-          "A": "ONGC",
-          "B": "Oil India",
-          "C": "Indian Oil Corporation",
-          "D": "Bharat Petroleum"
-        },
-        "explanation": "Oil India Limited (OIL), a Maharatna Central Public Sector Enterprise (CPSE), incorporated its wholly owned subsidiary, OIL Overseas IFSC Limited, in GIFT City, Gujarat, on November 30, 2026. The new subsidiary was established to manage global and regional corporate treasury activities, undertake investments, and hold securities in accordance with International Financial Services Centre (IFSC) regulations. Oil India invested ₹5 crore by subscribing to 50 lakh equity shares with a face value of ₹10 each. The company operates under the administrative control of the Ministry of Petroleum and Natural Gas, with its registered office in Duliajan, Assam."
-      },
-      "hi": {
-        "question": "किस कंपनी ने GIFT सिटी, गुजरात में पूर्ण स्वामित्व वाली सहायक कंपनी OIL ओवरसीज IFSC लिमिटेड की स्थापना की?",
-        "options": {
-          "A": "ओएनजीसी",
-          "B": "ऑयल इंडिया",
-          "C": "इंडियन ऑयल कॉर्पोरेशन",
-          "D": "भारत पेट्रोलियम"
-        },
-        "explanation": "ऑयल इंडिया लिमिटेड (OIL), एक महारत्न सेंट्रल पब्लिक सेक्टर एंटरप्राइज (CPSE) ने 30 नवंबर, 2026 को GIFT सिटी, गुजरात में अपनी पूर्ण स्वामित्व वाली सहायक कंपनी, OIL ओवरसीज IFSC लिमिटेड को शामिल किया। नई सहायक कंपनी की स्थापना वैश्विक और क्षेत्रीय कॉर्पोरेट ट्रेजरी गतिविधियों का प्रबंधन करने, निवेश करने और अंतर्राष्ट्रीय वित्तीय सेवा केंद्र (IFSC) नियमों के अनुसार प्रतिभूतियों को रखने के लिए की गई थी। ऑयल इंडिया ने ₹10 अंकित मूल्य वाले 50 लाख इक्विटी शेयरों की सदस्यता लेकर ₹5 करोड़ का निवेश किया। कंपनी पेट्रोलियम और प्राकृतिक गैस मंत्रालय के प्रशासनिक नियंत्रण के तहत काम करती है, जिसका पंजीकृत कार्यालय असम के दुलियाजान में है।"
-      },
-      "gu": {
-        "question": "કઈ કંપનીએ ગિફ્ટ સિટી, ગુજરાતમાં સંપૂર્ણ માલિકીની પેટાકંપની OIL ઓવરસીઝ IFSC લિમિટેડની સ્થાપના કરી?",
-        "options": {
-          "A": "ઓએનજીસી",
-          "B": "ઓઈલ ઈન્ડિયા",
-          "C": "ઈન્ડિયન ઓઈલ કોર્પોરેશન",
-          "D": "ભારત પેટ્રોલિયમ"
-        },
-        "explanation": "ઓઇલ ઇન્ડિયા લિમિટેડ (OIL), એક મહારત્ન સેન્ટ્રલ પબ્લિક સેક્ટર એન્ટરપ્રાઇઝ (CPSE), તેની સંપૂર્ણ માલિકીની પેટાકંપની, OIL ઓવરસીઝ IFSC લિમિટેડ, ગિફ્ટ સિટી, ગુજરાતમાં, 30 નવેમ્બર, 2026 ના રોજ સમાવિષ્ટ કરવામાં આવી હતી. નવી પેટાકંપનીની સ્થાપના વૈશ્વિક અને પ્રાદેશિક કોર્પોરેટ ટ્રેઝરી પ્રવૃત્તિઓનું સંચાલન કરવા માટે કરવામાં આવી હતી. કેન્દ્ર (IFSC) નિયમો. ઓઈલ ઈન્ડિયાએ ₹10ની ફેસ વેલ્યુ સાથે 50 લાખ ઈક્વિટી શેરમાં સબ્સ્ક્રાઇબ કરીને ₹5 કરોડનું રોકાણ કર્યું. કંપની પેટ્રોલિયમ અને કુદરતી ગેસ મંત્રાલયના વહીવટી નિયંત્રણ હેઠળ કામ કરે છે, તેની રજિસ્ટર્ડ ઓફિસ દુલિયાજાન, આસામમાં છે."
-      }
-    },
-    {
-      "id": "2026-12-06-6",
-      "date": "2026-12-06",
-      "qno": 6,
       "answer": "A",
       "category": "State",
       "en": {
@@ -77073,120 +76962,120 @@
       }
     },
     {
+      "id": "2026-12-06-4",
+      "date": "2026-12-06",
+      "qno": 4,
+      "answer": "A",
+      "category": "National",
+      "en": {
+        "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
+        "options": {
+          "A": "Spotify",
+          "B": "YouTube Music",
+          "C": "Apple Music",
+          "D": "Amazon Music"
+        },
+        "explanation": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify India LLP on December 3, 2026, in New Delhi to support classical and folk artists in developing their digital careers. The agreement was signed by Union Minister of Culture Gajendra Singh Shekhawat and Spotify India Managing Director Amarjit Singh Batra. The initiative aims to provide mentorship, collaboration opportunities, and global recognition for traditional Indian artists. It also focuses on copyright awareness, intellectual property protection, digital distribution, and platform monetisation. Spotify launched its operations in the Indian market in 2019 and plays an important role in connecting artists with digital audiences."
+      },
+      "hi": {
+        "question": "डिजिटल करियर बनाने में शास्त्रीय और लोक कलाकारों का समर्थन करने के लिए किस डिजिटल संगीत स्ट्रीमिंग प्लेटफॉर्म ने संस्कृति मंत्रालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "options": {
+          "A": "स्पॉटिफाई करें",
+          "B": "यूट्यूब संगीत",
+          "C": "एप्पल संगीत",
+          "D": "अमेज़ॅन संगीत"
+        },
+        "explanation": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों को उनके डिजिटल करियर को विकसित करने में समर्थन देने के लिए 3 दिसंबर, 2026 को नई दिल्ली में Spotify India LLP के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। समझौते पर केंद्रीय संस्कृति मंत्री गजेंद्र सिंह शेखावत और स्पॉटिफ़ इंडिया के प्रबंध निदेशक अमरजीत सिंह बत्रा ने हस्ताक्षर किए। इस पहल का उद्देश्य पारंपरिक भारतीय कलाकारों को मार्गदर्शन, सहयोग के अवसर और वैश्विक मान्यता प्रदान करना है। यह कॉपीराइट जागरूकता, बौद्धिक संपदा संरक्षण, डिजिटल वितरण और प्लेटफ़ॉर्म मुद्रीकरण पर भी ध्यान केंद्रित करता है। Spotify ने 2019 में भारतीय बाजार में अपना परिचालन शुरू किया और कलाकारों को डिजिटल दर्शकों से जोड़ने में महत्वपूर्ण भूमिका निभाई।"
+      },
+      "gu": {
+        "question": "ક્યા ડિજિટલ મ્યુઝિક સ્ટ્રીમિંગ પ્લેટફોર્મે શાસ્ત્રીય અને લોક કલાકારોને ડિજિટલ કારકિર્દી બનાવવામાં મદદ કરવા માટે સંસ્કૃતિ મંત્રાલય સાથે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
+        "options": {
+          "A": "Spotify",
+          "B": "YouTube સંગીત",
+          "C": "એપલ સંગીત",
+          "D": "એમેઝોન સંગીત"
+        },
+        "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-5",
+      "date": "2026-12-06",
+      "qno": 5,
+      "answer": "C",
+      "category": "State",
+      "en": {
+        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
+        "options": {
+          "A": "Telangana",
+          "B": "Karnataka",
+          "C": "Andhra Pradesh",
+          "D": "Tamil Nadu"
+        },
+        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
+      },
+      "hi": {
+        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
+        "options": {
+          "A": "तेलंगाना",
+          "B": "कर्नाटक",
+          "C": "आंध्र प्रदेश",
+          "D": "तमिलनाडु"
+        },
+        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
+      },
+      "gu": {
+        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
+        "options": {
+          "A": "તેલંગાણા",
+          "B": "કર્ણાટક",
+          "C": "આંધ્ર પ્રદેશ",
+          "D": "તમિલનાડુ"
+        },
+        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-6",
+      "date": "2026-12-06",
+      "qno": 6,
+      "answer": "B",
+      "category": "Business",
+      "en": {
+        "question": "Which company established the wholly owned subsidiary OIL Overseas IFSC Limited in GIFT City, Gujarat?",
+        "options": {
+          "A": "ONGC",
+          "B": "Oil India",
+          "C": "Indian Oil Corporation",
+          "D": "Bharat Petroleum"
+        },
+        "explanation": "Oil India Limited (OIL), a Maharatna Central Public Sector Enterprise (CPSE), incorporated its wholly owned subsidiary, OIL Overseas IFSC Limited, in GIFT City, Gujarat, on November 30, 2026. The new subsidiary was established to manage global and regional corporate treasury activities, undertake investments, and hold securities in accordance with International Financial Services Centre (IFSC) regulations. Oil India invested ₹5 crore by subscribing to 50 lakh equity shares with a face value of ₹10 each. The company operates under the administrative control of the Ministry of Petroleum and Natural Gas, with its registered office in Duliajan, Assam."
+      },
+      "hi": {
+        "question": "किस कंपनी ने GIFT सिटी, गुजरात में पूर्ण स्वामित्व वाली सहायक कंपनी OIL ओवरसीज IFSC लिमिटेड की स्थापना की?",
+        "options": {
+          "A": "ओएनजीसी",
+          "B": "ऑयल इंडिया",
+          "C": "इंडियन ऑयल कॉर्पोरेशन",
+          "D": "भारत पेट्रोलियम"
+        },
+        "explanation": "ऑयल इंडिया लिमिटेड (OIL), एक महारत्न सेंट्रल पब्लिक सेक्टर एंटरप्राइज (CPSE) ने 30 नवंबर, 2026 को GIFT सिटी, गुजरात में अपनी पूर्ण स्वामित्व वाली सहायक कंपनी, OIL ओवरसीज IFSC लिमिटेड को शामिल किया। नई सहायक कंपनी की स्थापना वैश्विक और क्षेत्रीय कॉर्पोरेट ट्रेजरी गतिविधियों का प्रबंधन करने, निवेश करने और अंतर्राष्ट्रीय वित्तीय सेवा केंद्र (IFSC) नियमों के अनुसार प्रतिभूतियों को रखने के लिए की गई थी। ऑयल इंडिया ने ₹10 अंकित मूल्य वाले 50 लाख इक्विटी शेयरों की सदस्यता लेकर ₹5 करोड़ का निवेश किया। कंपनी पेट्रोलियम और प्राकृतिक गैस मंत्रालय के प्रशासनिक नियंत्रण के तहत काम करती है, जिसका पंजीकृत कार्यालय असम के दुलियाजान में है।"
+      },
+      "gu": {
+        "question": "કઈ કંપનીએ ગિફ્ટ સિટી, ગુજરાતમાં સંપૂર્ણ માલિકીની પેટાકંપની OIL ઓવરસીઝ IFSC લિમિટેડની સ્થાપના કરી?",
+        "options": {
+          "A": "ઓએનજીસી",
+          "B": "ઓઈલ ઈન્ડિયા",
+          "C": "ઈન્ડિયન ઓઈલ કોર્પોરેશન",
+          "D": "ભારત પેટ્રોલિયમ"
+        },
+        "explanation": "ઓઇલ ઇન્ડિયા લિમિટેડ (OIL), એક મહારત્ન સેન્ટ્રલ પબ્લિક સેક્ટર એન્ટરપ્રાઇઝ (CPSE), તેની સંપૂર્ણ માલિકીની પેટાકંપની, OIL ઓવરસીઝ IFSC લિમિટેડ, ગિફ્ટ સિટી, ગુજરાતમાં, 30 નવેમ્બર, 2026 ના રોજ સમાવિષ્ટ કરવામાં આવી હતી. નવી પેટાકંપનીની સ્થાપના વૈશ્વિક અને પ્રાદેશિક કોર્પોરેટ ટ્રેઝરી પ્રવૃત્તિઓનું સંચાલન કરવા માટે કરવામાં આવી હતી. કેન્દ્ર (IFSC) નિયમો. ઓઈલ ઈન્ડિયાએ ₹10ની ફેસ વેલ્યુ સાથે 50 લાખ ઈક્વિટી શેરમાં સબ્સ્ક્રાઇબ કરીને ₹5 કરોડનું રોકાણ કર્યું. કંપની પેટ્રોલિયમ અને કુદરતી ગેસ મંત્રાલયના વહીવટી નિયંત્રણ હેઠળ કામ કરે છે, તેની રજિસ્ટર્ડ ઓફિસ દુલિયાજાન, આસામમાં છે."
+      }
+    },
+    {
       "id": "2026-11-29-1",
       "date": "2026-11-29",
       "qno": 1,
-      "answer": "B",
-      "category": "Important Days",
-      "en": {
-        "question": "When is International Jaguar Day observed annually to promote awareness about jaguar conservation?",
-        "options": {
-          "A": "November 27",
-          "B": "November 29",
-          "C": "December 3",
-          "D": "October 29"
-        },
-        "explanation": "International Jaguar Day is observed every year on November 29 to raise awareness about the conservation of the jaguar (Panthera onca), the largest wild cat in the Americas. The day was established in 2018 as part of an international conservation initiative involving jaguar-range countries and conservation organisations. The date was designated under the Jaguar 2030 Conservation Roadmap for the Americas, launched at the 14th Conference of the Parties to the Convention on Biological Diversity in Egypt. The observance promotes international cooperation, habitat protection, wildlife corridors and efforts to reduce human-jaguar conflict."
-      },
-      "hi": {
-        "question": "जगुआर संरक्षण के बारे में जागरूकता को बढ़ावा देने के लिए प्रतिवर्ष अंतर्राष्ट्रीय जगुआर दिवस कब मनाया जाता है?",
-        "options": {
-          "A": "27 नवंबर",
-          "B": "29 नवंबर",
-          "C": "3 दिसंबर",
-          "D": "29 अक्टूबर"
-        },
-        "explanation": "अमेरिका की सबसे बड़ी जंगली बिल्ली जगुआर (पेंथेरा ओंका) के संरक्षण के बारे में जागरूकता बढ़ाने के लिए हर साल 29 नवंबर को अंतर्राष्ट्रीय जगुआर दिवस मनाया जाता है। इस दिन की स्थापना 2018 में जगुआर-रेंज देशों और संरक्षण संगठनों को शामिल एक अंतरराष्ट्रीय संरक्षण पहल के हिस्से के रूप में की गई थी। यह तारीख अमेरिका के लिए जगुआर 2030 संरक्षण रोडमैप के तहत निर्दिष्ट की गई थी, जिसे मिस्र में जैविक विविधता पर कन्वेंशन के पक्षकारों के 14वें सम्मेलन में लॉन्च किया गया था। यह आयोजन अंतर्राष्ट्रीय सहयोग, आवास संरक्षण, वन्यजीव गलियारों और मानव-जगुआर संघर्ष को कम करने के प्रयासों को बढ़ावा देता है।"
-      },
-      "gu": {
-        "question": "જગુઆર સંરક્ષણ અંગે જાગૃતિ લાવવા માટે દર વર્ષે આંતરરાષ્ટ્રીય જગુઆર દિવસ ક્યારે ઉજવવામાં આવે છે?",
-        "options": {
-          "A": "27 નવેમ્બર",
-          "B": "29 નવેમ્બર",
-          "C": "3 ડિસેમ્બર",
-          "D": "ઓક્ટોબર 29"
-        },
-        "explanation": "અમેરિકાની સૌથી મોટી જંગલી બિલાડી જગુઆર (પેન્થેરા ઓન્કા) ના સંરક્ષણ અંગે જાગૃતિ લાવવા દર વર્ષે 29 નવેમ્બરે આંતરરાષ્ટ્રીય જગુઆર દિવસ મનાવવામાં આવે છે. જગુઆર-શ્રેણીના દેશો અને સંરક્ષણ સંસ્થાઓને સામેલ કરતી આંતરરાષ્ટ્રીય સંરક્ષણ પહેલના ભાગરૂપે 2018માં આ દિવસની સ્થાપના કરવામાં આવી હતી. આ તારીખ અમેરિકા માટે જગુઆર 2030 સંરક્ષણ રોડમેપ હેઠળ નિયુક્ત કરવામાં આવી હતી, જે ઇજિપ્તમાં જૈવિક વિવિધતા પરના સંમેલનમાં પક્ષકારોની 14મી કોન્ફરન્સમાં શરૂ કરવામાં આવી હતી. આ પાલન આંતરરાષ્ટ્રીય સહકાર, વસવાટ સંરક્ષણ, વન્યજીવન કોરિડોર અને માનવ-જગુઆર સંઘર્ષ ઘટાડવાના પ્રયાસોને પ્રોત્સાહન આપે છે."
-      }
-    },
-    {
-      "id": "2026-11-29-2",
-      "date": "2026-11-29",
-      "qno": 2,
-      "answer": "B",
-      "category": "Technology",
-      "en": {
-        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
-        "options": {
-          "A": "Razorpay",
-          "B": "Cashfree Payments",
-          "C": "Paytm",
-          "D": "PhonePe"
-        },
-        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
-      },
-      "hi": {
-        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
-        "options": {
-          "A": "रेज़रपे",
-          "B": "कैशफ्री भुगतान",
-          "C": "पेटीएम",
-          "D": "फोनपे"
-        },
-        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
-      },
-      "gu": {
-        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
-        "options": {
-          "A": "રેઝરપે",
-          "B": "કેશફ્રી ચૂકવણીઓ",
-          "C": "પેટીએમ",
-          "D": "ફોનપે"
-        },
-        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
-      }
-    },
-    {
-      "id": "2026-11-29-3",
-      "date": "2026-11-29",
-      "qno": 3,
-      "answer": "A",
-      "category": "State",
-      "en": {
-        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
-        "options": {
-          "A": "Uttarakhand",
-          "B": "Himachal Pradesh",
-          "C": "Uttar Pradesh",
-          "D": "Haryana"
-        },
-        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
-      },
-      "hi": {
-        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
-        "options": {
-          "A": "उत्तराखंड",
-          "B": "हिमाचल प्रदेश",
-          "C": "उत्तर प्रदेश",
-          "D": "हरियाणा"
-        },
-        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
-      },
-      "gu": {
-        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
-        "options": {
-          "A": "ઉત્તરાખંડ",
-          "B": "હિમાચલ પ્રદેશ",
-          "C": "ઉત્તર પ્રદેશ",
-          "D": "હરિયાણા"
-        },
-        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
-      }
-    },
-    {
-      "id": "2026-11-29-4",
-      "date": "2026-11-29",
-      "qno": 4,
       "answer": "D",
       "category": "Technology",
       "en": {
@@ -77221,9 +77110,9 @@
       }
     },
     {
-      "id": "2026-11-29-5",
+      "id": "2026-11-29-2",
       "date": "2026-11-29",
-      "qno": 5,
+      "qno": 2,
       "answer": "A",
       "category": "Science",
       "en": {
@@ -77258,9 +77147,83 @@
       }
     },
     {
-      "id": "2026-11-29-6",
+      "id": "2026-11-29-3",
       "date": "2026-11-29",
-      "qno": 6,
+      "qno": 3,
+      "answer": "B",
+      "category": "Important Days",
+      "en": {
+        "question": "When is International Jaguar Day observed annually to promote awareness about jaguar conservation?",
+        "options": {
+          "A": "November 27",
+          "B": "November 29",
+          "C": "December 3",
+          "D": "October 29"
+        },
+        "explanation": "International Jaguar Day is observed every year on November 29 to raise awareness about the conservation of the jaguar (Panthera onca), the largest wild cat in the Americas. The day was established in 2018 as part of an international conservation initiative involving jaguar-range countries and conservation organisations. The date was designated under the Jaguar 2030 Conservation Roadmap for the Americas, launched at the 14th Conference of the Parties to the Convention on Biological Diversity in Egypt. The observance promotes international cooperation, habitat protection, wildlife corridors and efforts to reduce human-jaguar conflict."
+      },
+      "hi": {
+        "question": "जगुआर संरक्षण के बारे में जागरूकता को बढ़ावा देने के लिए प्रतिवर्ष अंतर्राष्ट्रीय जगुआर दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "27 नवंबर",
+          "B": "29 नवंबर",
+          "C": "3 दिसंबर",
+          "D": "29 अक्टूबर"
+        },
+        "explanation": "अमेरिका की सबसे बड़ी जंगली बिल्ली जगुआर (पेंथेरा ओंका) के संरक्षण के बारे में जागरूकता बढ़ाने के लिए हर साल 29 नवंबर को अंतर्राष्ट्रीय जगुआर दिवस मनाया जाता है। इस दिन की स्थापना 2018 में जगुआर-रेंज देशों और संरक्षण संगठनों को शामिल एक अंतरराष्ट्रीय संरक्षण पहल के हिस्से के रूप में की गई थी। यह तारीख अमेरिका के लिए जगुआर 2030 संरक्षण रोडमैप के तहत निर्दिष्ट की गई थी, जिसे मिस्र में जैविक विविधता पर कन्वेंशन के पक्षकारों के 14वें सम्मेलन में लॉन्च किया गया था। यह आयोजन अंतर्राष्ट्रीय सहयोग, आवास संरक्षण, वन्यजीव गलियारों और मानव-जगुआर संघर्ष को कम करने के प्रयासों को बढ़ावा देता है।"
+      },
+      "gu": {
+        "question": "જગુઆર સંરક્ષણ અંગે જાગૃતિ લાવવા માટે દર વર્ષે આંતરરાષ્ટ્રીય જગુઆર દિવસ ક્યારે ઉજવવામાં આવે છે?",
+        "options": {
+          "A": "27 નવેમ્બર",
+          "B": "29 નવેમ્બર",
+          "C": "3 ડિસેમ્બર",
+          "D": "ઓક્ટોબર 29"
+        },
+        "explanation": "અમેરિકાની સૌથી મોટી જંગલી બિલાડી જગુઆર (પેન્થેરા ઓન્કા) ના સંરક્ષણ અંગે જાગૃતિ લાવવા દર વર્ષે 29 નવેમ્બરે આંતરરાષ્ટ્રીય જગુઆર દિવસ મનાવવામાં આવે છે. જગુઆર-શ્રેણીના દેશો અને સંરક્ષણ સંસ્થાઓને સામેલ કરતી આંતરરાષ્ટ્રીય સંરક્ષણ પહેલના ભાગરૂપે 2018માં આ દિવસની સ્થાપના કરવામાં આવી હતી. આ તારીખ અમેરિકા માટે જગુઆર 2030 સંરક્ષણ રોડમેપ હેઠળ નિયુક્ત કરવામાં આવી હતી, જે ઇજિપ્તમાં જૈવિક વિવિધતા પરના સંમેલનમાં પક્ષકારોની 14મી કોન્ફરન્સમાં શરૂ કરવામાં આવી હતી. આ પાલન આંતરરાષ્ટ્રીય સહકાર, વસવાટ સંરક્ષણ, વન્યજીવન કોરિડોર અને માનવ-જગુઆર સંઘર્ષ ઘટાડવાના પ્રયાસોને પ્રોત્સાહન આપે છે."
+      }
+    },
+    {
+      "id": "2026-11-29-4",
+      "date": "2026-11-29",
+      "qno": 4,
+      "answer": "B",
+      "category": "Technology",
+      "en": {
+        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
+        "options": {
+          "A": "Razorpay",
+          "B": "Cashfree Payments",
+          "C": "Paytm",
+          "D": "PhonePe"
+        },
+        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
+      },
+      "hi": {
+        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
+        "options": {
+          "A": "रेज़रपे",
+          "B": "कैशफ्री भुगतान",
+          "C": "पेटीएम",
+          "D": "फोनपे"
+        },
+        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
+      },
+      "gu": {
+        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
+        "options": {
+          "A": "રેઝરપે",
+          "B": "કેશફ્રી ચૂકવણીઓ",
+          "C": "પેટીએમ",
+          "D": "ફોનપે"
+        },
+        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
+      }
+    },
+    {
+      "id": "2026-11-29-5",
+      "date": "2026-11-29",
+      "qno": 5,
       "answer": "C",
       "category": "National",
       "en": {
@@ -77292,6 +77255,43 @@
           "D": "IIT દિલ્હી"
         },
         "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
+      }
+    },
+    {
+      "id": "2026-11-29-6",
+      "date": "2026-11-29",
+      "qno": 6,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
+        "options": {
+          "A": "Uttarakhand",
+          "B": "Himachal Pradesh",
+          "C": "Uttar Pradesh",
+          "D": "Haryana"
+        },
+        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
+      },
+      "hi": {
+        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
+        "options": {
+          "A": "उत्तराखंड",
+          "B": "हिमाचल प्रदेश",
+          "C": "उत्तर प्रदेश",
+          "D": "हरियाणा"
+        },
+        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
+      },
+      "gu": {
+        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
+        "options": {
+          "A": "ઉત્તરાખંડ",
+          "B": "હિમાચલ પ્રદેશ",
+          "C": "ઉત્તર પ્રદેશ",
+          "D": "હરિયાણા"
+        },
+        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
       }
     }
   ]
