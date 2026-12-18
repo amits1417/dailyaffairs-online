@@ -1,5 +1,7 @@
 {
   "dates": [
+    "2026-12-17",
+    "2026-12-16",
     "2026-12-15",
     "2026-12-14",
     "2026-12-13",
@@ -76851,83 +76853,749 @@
       }
     },
     {
+      "id": "2026-12-17-1",
+      "date": "2026-12-17",
+      "qno": 1,
+      "answer": "C",
+      "category": "Obituary",
+      "en": {
+        "question": "Who was the 21st Prime Minister of Canada, widely recognised as the \"Father of the G20\" for his pivotal role in establishing the international forum?",
+        "options": {
+          "A": "Jean Chrétien",
+          "B": "Justin Trudeau",
+          "C": "Paul Edgar Philippe Martin",
+          "D": "Stephen Harper"
+        },
+        "explanation": "Paul Edgar Philippe Martin, popularly known as Paul Martin, was the 21st Prime Minister of Canada and is widely recognised as the \"Father of the G20\" for his significant contribution to its establishment in 1999. He served as Canada's Prime Minister from 2003 to 2006 and previously held the position of Finance Minister from 1993 to 2002. During his tenure as Finance Minister, he eliminated the federal budget deficit and achieved five consecutive budget surpluses. He also strengthened the Canada Pension Plan and reduced national debt. In recognition of his public service, he received the Companion of the Order of Canada in 2012."
+      },
+      "hi": {
+        "question": "कनाडा के 21वें प्रधान मंत्री कौन थे, जिन्हें अंतर्राष्ट्रीय मंच की स्थापना में उनकी महत्वपूर्ण भूमिका के लिए व्यापक रूप से \"Father का  G20\" के रूप में मान्यता मिली?",
+        "options": {
+          "A": "जीन चेरेतिन",
+          "B": "जस्टिन ट्रूडो",
+          "C": "पॉल एडगर फिलिप मार्टिन",
+          "D": "स्टीफन हार्पर"
+        },
+        "explanation": "पॉल एडगर फिलिप मार्टिन, जिन्हें पॉल मार्टिन के नाम से जाना जाता है, कनाडा के 21वें प्रधान मंत्री थे और 1999 में इसकी स्थापना में उनके महत्वपूर्ण योगदान के लिए उन्हें \"Father का  G20\" के रूप में व्यापक रूप से मान्यता प्राप्त है। उन्होंने 2003 से 2006 तक कनाडा के प्रधान मंत्री के रूप में कार्य किया और पहले 1993 से 2002 तक वित्त मंत्री का पद संभाला था। वित्त मंत्री के रूप में अपने कार्यकाल के दौरान, उन्होंने संघीय बजट घाटे को समाप्त किया और लगातार पांच उपलब्धियां हासिल कीं। बजट अधिशेष. उन्होंने कनाडा पेंशन योजना को भी मजबूत किया और राष्ट्रीय ऋण कम किया। उनकी सार्वजनिक सेवा के सम्मान में, उन्हें 2012 में कंपेनियन ऑफ़ द ऑर्डर ऑफ़ कनाडा प्राप्त हुआ।"
+      },
+      "gu": {
+        "question": "કેનેડાના 21મા વડાપ્રધાન કોણ હતા, જેને આંતરરાષ્ટ્રીય મંચની સ્થાપનામાં મહત્ત્વપૂર્ણ ભૂમિકા બદલ \"Father નું  G20\" તરીકે વ્યાપકપણે ઓળખવામાં આવે છે?",
+        "options": {
+          "A": "જીન ક્રેટિયન",
+          "B": "જસ્ટિન ટ્રુડો",
+          "C": "પોલ એડગર ફિલિપ માર્ટિન",
+          "D": "સ્ટીફન હાર્પર"
+        },
+        "explanation": "પોલ એડગર ફિલિપ માર્ટિન, પોલ માર્ટિન તરીકે જાણીતા, કેનેડાના 21માં વડા પ્રધાન હતા અને 1999માં તેની સ્થાપનામાં નોંધપાત્ર યોગદાન બદલ \"Father નું  G20\" તરીકે વ્યાપકપણે ઓળખાય છે. તેમણે 2003 થી 2006 સુધી કેનેડાના વડા પ્રધાન તરીકે સેવા આપી હતી અને અગાઉ તેઓ તેમના 1920 થી 920 નાણા પ્રધાનના પદ પર હતા. મંત્રી, તેમણે ફેડરલ બજેટ ખાધને દૂર કરી અને સળંગ પાંચ બજેટ સરપ્લસ હાંસલ કર્યા. તેણે કેનેડા પેન્શન પ્લાનને પણ મજબૂત બનાવ્યો અને રાષ્ટ્રીય દેવું ઘટાડ્યું. તેમની જાહેર સેવાની માન્યતામાં, તેમને 2012 માં કમ્પેનિયન ઓફ ધ ઓર્ડર ઓફ કેનેડા મળ્યો હતો."
+      }
+    },
+    {
+      "id": "2026-12-17-2",
+      "date": "2026-12-17",
+      "qno": 2,
+      "answer": "A",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "In which city did Union Home Minister Amit Shah present the President’s Colour to the Bihar Police in December 2026?",
+        "options": {
+          "A": "Patna",
+          "B": "Ranchi",
+          "C": "Lucknow",
+          "D": "Bhopal"
+        },
+        "explanation": "Patna, the capital city of Bihar, hosted the ceremony in which Union Home Minister Amit Shah presented the prestigious President’s Colour to the Bihar Police on December 12, 2026. The President’s Colour, also known as 'Nishaan', is the highest honour bestowed upon a police or military unit in India. It symbolises justice, peace and valour. With this recognition, Bihar Police became the 21st police force in the country to receive this distinction. The Indian Navy was the first service to receive the President’s Colour in 1951. The honour recognises the exceptional service, professionalism and achievements of a force."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में केंद्रीय गृह मंत्री अमित शाह ने किस शहर में बिहार पुलिस को राष्ट्रपति का रंग प्रदान किया?",
+        "options": {
+          "A": "पटना",
+          "B": "रांची",
+          "C": "लखनऊ",
+          "D": "भोपाल"
+        },
+        "explanation": "बिहार की राजधानी पटना ने उस समारोह की मेजबानी की जिसमें केंद्रीय गृह मंत्री अमित शाह ने 12 दिसंबर, 2026 को बिहार पुलिस को प्रतिष्ठित राष्ट्रपति रंग प्रदान किया। राष्ट्रपति रंग, जिसे 'Nishaan' के रूप में भी जाना जाता है, भारत में पुलिस या सैन्य इकाई को दिया जाने वाला सर्वोच्च सम्मान है। यह न्याय, शांति और वीरता का प्रतीक है। इस मान्यता के साथ, बिहार पुलिस यह गौरव प्राप्त करने वाली देश की 21वीं पुलिस बल बन गई। भारतीय नौसेना 1951 में राष्ट्रपति सम्मान प्राप्त करने वाली पहली सेवा थी। यह सम्मान किसी बल की असाधारण सेवा, व्यावसायिकता और उपलब्धियों को मान्यता देता है।"
+      },
+      "gu": {
+        "question": "ડિસેમ્બર 2026 માં કેન્દ્રીય ગૃહ પ્રધાન અમિત શાહે બિહાર પોલીસને કયા શહેરમાં રાષ્ટ્રપતિનો રંગ રજૂ કર્યો હતો?",
+        "options": {
+          "A": "પટના",
+          "B": "રાંચી",
+          "C": "લખનૌ",
+          "D": "ભોપાલ"
+        },
+        "explanation": "બિહારની રાજધાની પટનાએ સમારોહનું આયોજન કર્યું હતું જેમાં કેન્દ્રીય ગૃહ પ્રધાન અમિત શાહે 12 ડિસેમ્બર, 2026ના રોજ બિહાર પોલીસને પ્રતિષ્ઠિત રાષ્ટ્રપતિનો રંગ અર્પણ કર્યો હતો. રાષ્ટ્રપતિનો રંગ, જેને 'Nishaan' તરીકે પણ ઓળખવામાં આવે છે, તે ભારતમાં પોલીસ અથવા લશ્કરી એકમને આપવામાં આવતો સર્વોચ્ચ સન્માન છે. તે ન્યાય, શાંતિ અને બહાદુરીનું પ્રતીક છે. આ માન્યતા સાથે, બિહાર પોલીસ આ ગૌરવ પ્રાપ્ત કરનાર દેશનું 21મું પોલીસ દળ બની ગયું છે. 1951માં પ્રેસિડેન્ટ કલર મેળવનારી ભારતીય નૌકાદળ પ્રથમ સેવા હતી. આ સન્માન એક દળની અસાધારણ સેવા, વ્યાવસાયિકતા અને સિદ્ધિઓને માન્યતા આપે છે."
+      }
+    },
+    {
+      "id": "2026-12-17-3",
+      "date": "2026-12-17",
+      "qno": 3,
+      "answer": "C",
+      "category": "State",
+      "en": {
+        "question": "Which state has accepted the proposed alignment of the Godavari–Cauvery river-link project in principle but demanded a higher allocation of diverted water?",
+        "options": {
+          "A": "Andhra Pradesh",
+          "B": "Karnataka",
+          "C": "Telangana",
+          "D": "Maharashtra"
+        },
+        "explanation": "Telangana has accepted the proposed alignment of the Godavari–Cauvery river-link project in principle but has demanded a higher share of the diverted water. The project proposes transferring 148 TMC of Godavari water from Inchampalli towards the Cauvery basin. Telangana has sought 50% of this quantity, amounting to 74 TMC, instead of the initially proposed 43.65 TMC. The state has also insisted that its existing entitlement to 968 TMC of Godavari water and the requirements of its major irrigation projects must be protected before any inter-basin water transfer takes place."
+      },
+      "hi": {
+        "question": "किस राज्य ने सैद्धांतिक रूप से गोदावरी-कावेरी नदी-लिंक परियोजना के प्रस्तावित संरेखण को स्वीकार कर लिया है, लेकिन परिवर्तित जल के अधिक आवंटन की मांग की है?",
+        "options": {
+          "A": "आंध्र प्रदेश",
+          "B": "कर्नाटक",
+          "C": "तेलंगाना",
+          "D": "महाराष्ट्र"
+        },
+        "explanation": "तेलंगाना ने सैद्धांतिक रूप से गोदावरी-कावेरी नदी-लिंक परियोजना के प्रस्तावित संरेखण को स्वीकार कर लिया है, लेकिन परिवर्तित जल में अधिक हिस्सेदारी की मांग की है। परियोजना में इंचमपल्ली से 148 टीएमसी गोदावरी जल को कावेरी बेसिन की ओर स्थानांतरित करने का प्रस्ताव है। तेलंगाना ने शुरू में प्रस्तावित 43.65 टीएमसी के बजाय इस मात्रा का 50% यानी 74 टीएमसी की मांग की है। राज्य ने इस बात पर भी जोर दिया है कि किसी भी अंतर-बेसिन जल हस्तांतरण से पहले 968 टीएमसी गोदावरी जल पर उसकी मौजूदा पात्रता और उसकी प्रमुख सिंचाई परियोजनाओं की आवश्यकताओं को संरक्षित किया जाना चाहिए।"
+      },
+      "gu": {
+        "question": "કયા રાજ્યે ગોદાવરી-કાવેરી નદી-લિંક પ્રોજેક્ટના પ્રસ્તાવિત સંરેખણને સૈદ્ધાંતિક રીતે સ્વીકાર્યું છે પરંતુ વાળેલા પાણીની વધુ ફાળવણીની માંગ કરી છે?",
+        "options": {
+          "A": "આંધ્ર પ્રદેશ",
+          "B": "કર્ણાટક",
+          "C": "તેલંગાણા",
+          "D": "મહારાષ્ટ્ર"
+        },
+        "explanation": "તેલંગાણાએ ગોદાવરી-કાવેરી નદી-લિંક પ્રોજેક્ટના પ્રસ્તાવિત સંરેખણને સૈદ્ધાંતિક રીતે સ્વીકાર્યું છે પરંતુ વાળેલા પાણીના ઊંચા હિસ્સાની માંગણી કરી છે. આ પ્રોજેક્ટમાં ગોદાવરીનું 148 TMC પાણી ઇંચમપલ્લીથી કાવેરી બેસિન તરફ ટ્રાન્સફર કરવાની દરખાસ્ત છે. તેલંગાણાએ આ જથ્થાના 50%ની માંગણી કરી છે, જે શરૂઆતમાં સૂચિત 43.65 TMCને બદલે 74 TMC છે. રાજ્યએ એવો પણ આગ્રહ કર્યો છે કે ગોદાવરી પાણીના 968 TMC માટે તેની હાલની હક અને તેની મુખ્ય સિંચાઈ યોજનાઓની જરૂરિયાતો કોઈપણ આંતર-બેઝિન જળ સ્થાનાંતરણ થાય તે પહેલાં સુરક્ષિત હોવી જોઈએ."
+      }
+    },
+    {
+      "id": "2026-12-17-4",
+      "date": "2026-12-17",
+      "qno": 4,
+      "answer": "B",
+      "category": "Sports",
+      "en": {
+        "question": "From which city in Gujarat did the students of Team GREENBOTICS represent India and win gold in the Future Engineers category at the World Robot Olympiad 2026?",
+        "options": {
+          "A": "Surat",
+          "B": "Ahmedabad",
+          "C": "Vadodara",
+          "D": "Rajkot"
+        },
+        "explanation": "Ahmedabad, Gujarat, was the home city of the three students who represented Team GREENBOTICS at the World Robot Olympiad 2026. The team won India's first-ever gold medal in the Future Engineers category at the international competition held in San Juan, Puerto Rico. The students developed an autonomous vehicle capable of identifying obstacles, navigating a track and parking without human intervention. Their achievement marked a significant milestone for Indian school students in robotics and autonomous technology."
+      },
+      "hi": {
+        "question": "गुजरात के किस शहर से टीम ग्रीनबोटिक्स के छात्रों ने भारत का प्रतिनिधित्व किया और विश्व रोबोट ओलंपियाड 2026 में फ्यूचर इंजीनियर्स श्रेणी में स्वर्ण पदक जीता?",
+        "options": {
+          "A": "सूरत",
+          "B": "अहमदाबाद",
+          "C": "वडोदरा",
+          "D": "राजकोट"
+        },
+        "explanation": "अहमदाबाद, गुजरात, विश्व रोबोट ओलंपियाड 2026 में टीम ग्रीनबोटिक्स का प्रतिनिधित्व करने वाले तीन छात्रों का गृह शहर था। टीम ने सैन जुआन, प्यूर्टो रिको में आयोजित अंतरराष्ट्रीय प्रतियोगिता में फ्यूचर इंजीनियर्स श्रेणी में भारत का पहला स्वर्ण पदक जीता। छात्रों ने एक स्वायत्त वाहन विकसित किया जो बाधाओं की पहचान करने, ट्रैक पर चलने और मानवीय हस्तक्षेप के बिना पार्किंग करने में सक्षम है। उनकी उपलब्धि रोबोटिक्स और स्वायत्त प्रौद्योगिकी में भारतीय स्कूली छात्रों के लिए एक महत्वपूर्ण मील का पत्थर साबित हुई।"
+      },
+      "gu": {
+        "question": "ગુજરાતના કયા શહેરમાંથી ટીમ ગ્રીનબોટિક્સના વિદ્યાર્થીઓએ ભારતનું પ્રતિનિધિત્વ કર્યું અને વર્લ્ડ રોબોટ ઓલિમ્પિયાડ 2026માં ફ્યુચર એન્જિનિયર્સ કેટેગરીમાં ગોલ્ડ જીત્યો?",
+        "options": {
+          "A": "સુરત",
+          "B": "અમદાવાદ",
+          "C": "વડોદરા",
+          "D": "રાજકોટ"
+        },
+        "explanation": "વર્લ્ડ રોબોટ ઓલિમ્પિયાડ 2026માં ટીમ ગ્રીનબોટિક્સનું પ્રતિનિધિત્વ કરનાર ત્રણ વિદ્યાર્થીઓનું અમદાવાદ, ગુજરાત શહેર હતું. ટીમે સાન જુઆન, પ્યુર્ટો રિકોમાં આયોજિત આંતરરાષ્ટ્રીય સ્પર્ધામાં ફ્યુચર એન્જિનિયર્સ કેટેગરીમાં ભારતનો પ્રથમ વખત સુવર્ણ ચંદ્રક જીત્યો હતો. વિદ્યાર્થીઓએ માનવ હસ્તક્ષેપ વિના અવરોધો ઓળખવા, ટ્રેક નેવિગેટ કરવા અને પાર્કિંગ કરવા સક્ષમ સ્વાયત્ત વાહન વિકસાવ્યું. તેમની સિદ્ધિ ભારતીય શાળાના વિદ્યાર્થીઓ માટે રોબોટિક્સ અને ઓટોનોમસ ટેક્નોલોજીમાં નોંધપાત્ર સીમાચિહ્નરૂપ છે."
+      }
+    },
+    {
+      "id": "2026-12-17-5",
+      "date": "2026-12-17",
+      "qno": 5,
+      "answer": "A",
+      "category": "International",
+      "en": {
+        "question": "In which city was the world's largest Guggenheim Museum officially opened to the public in December 2026?",
+        "options": {
+          "A": "Abu Dhabi",
+          "B": "Dubai",
+          "C": "New York City",
+          "D": "Doha"
+        },
+        "explanation": "Abu Dhabi, the capital of the United Arab Emirates (UAE), is home to the world's largest Guggenheim Museum, which opened to the public on December 11, 2026, on Saadiyat Island. Designed by renowned architect Frank Gehry, the museum covers an area of approximately 84,000 square metres and contains 28 galleries across 12 thematic sections. Its collection features artists from West Asia, North Africa and South Asia, alongside international artists. Indian artists, including Atul Dodiya, Anish Kapoor, Sheela Gowda and V. S. Gaitonde, are also represented in its galleries."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में दुनिया का सबसे बड़ा गुगेनहाइम संग्रहालय किस शहर में आधिकारिक तौर पर जनता के लिए खोला गया?",
+        "options": {
+          "A": "अबू धाबी",
+          "B": "दुबई",
+          "C": "न्यूयॉर्क शहर",
+          "D": "दोहा"
+        },
+        "explanation": "संयुक्त अरब अमीरात (यूएई) की राजधानी अबू धाबी, दुनिया के सबसे बड़े गुगेनहेम संग्रहालय का घर है, जो 11 दिसंबर, 2026 को सादियात द्वीप पर जनता के लिए खोला गया। प्रसिद्ध वास्तुकार फ्रैंक गेहरी द्वारा डिज़ाइन किया गया, संग्रहालय लगभग 84,000 वर्ग मीटर के क्षेत्र को कवर करता है और इसमें 12 विषयगत खंडों में 28 गैलरी हैं। इसके संग्रह में अंतर्राष्ट्रीय कलाकारों के साथ-साथ पश्चिम एशिया, उत्तरी अफ्रीका और दक्षिण एशिया के कलाकार भी शामिल हैं। इसकी दीर्घाओं में अतुल डोडिया, अनीश कपूर, शीला गौड़ा और वी.एस. गायतोंडे सहित भारतीय कलाकारों का भी प्रतिनिधित्व किया जाता है।"
+      },
+      "gu": {
+        "question": "ડિસેમ્બર 2026 માં વિશ્વનું સૌથી મોટું ગુગેનહેમ મ્યુઝિયમ કયા શહેરમાં સત્તાવાર રીતે જાહેર જનતા માટે ખોલવામાં આવ્યું હતું?",
+        "options": {
+          "A": "અબુ ધાબી",
+          "B": "દુબઈ",
+          "C": "ન્યુ યોર્ક સિટી",
+          "D": "દોહા"
+        },
+        "explanation": "અબુ ધાબી, સંયુક્ત આરબ અમીરાત (UAE) ની રાજધાની, વિશ્વના સૌથી મોટા ગુગેનહેમ મ્યુઝિયમનું ઘર છે, જે સાદિયત ટાપુ પર 11 ડિસેમ્બર, 2026 ના રોજ જાહેર જનતા માટે ખુલ્લું મૂકવામાં આવ્યું હતું. પ્રખ્યાત આર્કિટેક્ટ ફ્રેન્ક ગેહરી દ્વારા ડિઝાઇન કરાયેલ, મ્યુઝિયમ આશરે 84,000 ચોરસ મીટરના વિસ્તારને આવરે છે અને તેમાં 12 વિષયોના વિભાગોમાં 28 ગેલેરીઓ છે. તેના સંગ્રહમાં આંતરરાષ્ટ્રીય કલાકારોની સાથે પશ્ચિમ એશિયા, ઉત્તર આફ્રિકા અને દક્ષિણ એશિયાના કલાકારો છે. અતુલ ડોડિયા, અનીશ કપૂર, શીલા ગૌડા અને વી.એસ. ગાયતોંડે સહિતના ભારતીય કલાકારો પણ તેની ગેલેરીઓમાં રજૂ થાય છે."
+      }
+    },
+    {
+      "id": "2026-12-17-6",
+      "date": "2026-12-17",
+      "qno": 6,
+      "answer": "A",
+      "category": "International",
+      "en": {
+        "question": "In which city was the India-European Union Free Trade Agreement (FTA) 2026 officially signed on 16 December 2026?",
+        "options": {
+          "A": "Brussels",
+          "B": "New Delhi",
+          "C": "Paris",
+          "D": "Geneva"
+        },
+        "explanation": "Brussels, the capital of Belgium, was the venue for the signing of the historic India-European Union Free Trade Agreement (FTA) on 16 December 2026. The agreement was signed between India and the European Union after negotiations were concluded on 27 January 2026. Indian Prime Minister Narendra Modi, European Commission President Ursula von der Leyen and European Council President António Costa were associated with the landmark development. The agreement covers a combined market of nearly 2 billion people and aims to reduce or eliminate tariffs on most bilateral trade. It is expected to create significant opportunities for Indian exporters and European businesses in goods and services."
+      },
+      "hi": {
+        "question": "16 दिसंबर 2026 को भारत-यूरोपीय संघ मुक्त व्यापार समझौता (एफटीए) 2026 पर आधिकारिक तौर पर किस शहर में हस्ताक्षर किए गए?",
+        "options": {
+          "A": "ब्रुसेल्स",
+          "B": "नई दिल्ली",
+          "C": "पेरिस",
+          "D": "जिनेवा"
+        },
+        "explanation": "बेल्जियम की राजधानी ब्रुसेल्स, 16 दिसंबर 2026 को ऐतिहासिक भारत-यूरोपीय संघ मुक्त व्यापार समझौते (एफटीए) पर हस्ताक्षर करने का स्थान था। 27 जनवरी 2026 को वार्ता समाप्त होने के बाद भारत और यूरोपीय संघ के बीच समझौते पर हस्ताक्षर किए गए थे। भारतीय प्रधान मंत्री नरेंद्र मोदी, यूरोपीय आयोग के अध्यक्ष उर्सुला वॉन डेर लेयेन और यूरोपीय परिषद के अध्यक्ष एंटोनियो कोस्टा इस ऐतिहासिक विकास से जुड़े थे। यह समझौता लगभग 2 बिलियन लोगों के संयुक्त बाजार को कवर करता है और इसका उद्देश्य अधिकांश द्विपक्षीय व्यापार पर टैरिफ को कम करना या समाप्त करना है। इससे भारतीय निर्यातकों और यूरोपीय व्यवसायों के लिए वस्तुओं और सेवाओं में महत्वपूर्ण अवसर पैदा होने की उम्मीद है।"
+      },
+      "gu": {
+        "question": "16 ડિસેમ્બર 2026ના રોજ કયા શહેરમાં ભારત-યુરોપિયન યુનિયન ફ્રી ટ્રેડ એગ્રીમેન્ટ (FTA) 2026 પર સત્તાવાર રીતે હસ્તાક્ષર કરવામાં આવ્યા હતા?",
+        "options": {
+          "A": "બ્રસેલ્સ",
+          "B": "નવી દિલ્હી",
+          "C": "પેરિસ",
+          "D": "જીનીવા"
+        },
+        "explanation": "બેલ્જિયમની રાજધાની બ્રસેલ્સ, 16 ડિસેમ્બર 2026ના રોજ ઐતિહાસિક ભારત-યુરોપિયન યુનિયન ફ્રી ટ્રેડ એગ્રીમેન્ટ (FTA) પર હસ્તાક્ષર કરવા માટેનું સ્થળ હતું. 27 જાન્યુઆરી 2026ના રોજ વાટાઘાટો પૂર્ણ થયા બાદ ભારત અને યુરોપિયન યુનિયન વચ્ચે કરાર પર હસ્તાક્ષર કરવામાં આવ્યા હતા. ભારતીય વડાપ્રધાન નરેન્દ્ર મોદી, યુરોપિયન કાઉન્સિલના પ્રમુખ ઉર્સુલા અને યુરોપિયન કાઉન્સિલના પ્રેસિડેન્ટ એન યુનિયન સાથે સંકળાયેલા હતા. સીમાચિહ્ન વિકાસ. કરાર લગભગ 2 અબજ લોકોના સંયુક્ત બજારને આવરી લે છે અને મોટા ભાગના દ્વિપક્ષીય વેપાર પર ટેરિફ ઘટાડવા અથવા દૂર કરવાનો હેતુ ધરાવે છે. તે ભારતીય નિકાસકારો અને યુરોપિયન વ્યવસાયો માટે માલ અને સેવાઓમાં નોંધપાત્ર તકો ઊભી કરશે તેવી અપેક્ષા છે."
+      }
+    },
+    {
+      "id": "2026-12-17-7",
+      "date": "2026-12-17",
+      "qno": 7,
+      "answer": "D",
+      "category": "State",
+      "en": {
+        "question": "Which state is preparing to host the 2030 Commonwealth Games in Ahmedabad, marking the centenary edition of the event?",
+        "options": {
+          "A": "Maharashtra",
+          "B": "Rajasthan",
+          "C": "Madhya Pradesh",
+          "D": "Gujarat"
+        },
+        "explanation": "Gujarat is preparing to host the 2030 Commonwealth Games, which will be held in Ahmedabad (Amdavad). The event will mark the centenary edition of the Commonwealth Games, which began in 1930 in Hamilton, Canada. The official website for the Games was launched by Gujarat Deputy Chief Minister Harsh Sanghavi on December 16, 2026, in Gandhinagar. The Gujarat government has also established Amdavad 2030 Commonwealth Games Organisation under Section 8 of the Companies Act, 2013, to oversee the planning and management of the event."
+      },
+      "hi": {
+        "question": "कौन सा राज्य इस आयोजन के शताब्दी संस्करण को चिह्नित करते हुए, अहमदाबाद में 2030 राष्ट्रमंडल खेलों की मेजबानी करने की तैयारी कर रहा है?",
+        "options": {
+          "A": "महाराष्ट्र",
+          "B": "राजस्थान",
+          "C": "मध्य प्रदेश",
+          "D": "गुजरात"
+        },
+        "explanation": "गुजरात 2030 राष्ट्रमंडल खेलों की मेजबानी की तैयारी कर रहा है, जो अहमदाबाद (अमदावाद) में आयोजित किया जाएगा। यह आयोजन राष्ट्रमंडल खेलों के शताब्दी संस्करण को चिह्नित करेगा, जो 1930 में कनाडा के हैमिल्टन में शुरू हुआ था। खेलों के लिए आधिकारिक वेबसाइट 16 दिसंबर, 2026 को गांधीनगर में गुजरात के उपमुख्यमंत्री हर्ष संघवी द्वारा लॉन्च की गई थी। गुजरात सरकार ने आयोजन की योजना और प्रबंधन की देखरेख के लिए कंपनी अधिनियम, 2013 की धारा 8 के तहत अमदावाद 2030 राष्ट्रमंडल खेल संगठन की भी स्थापना की है।"
+      },
+      "gu": {
+        "question": "કયું રાજ્ય અમદાવાદમાં 2030 કોમનવેલ્થ ગેમ્સનું આયોજન કરવાની તૈયારી કરી રહ્યું છે, જે ઇવેન્ટની શતાબ્દી આવૃત્તિને ચિહ્નિત કરે છે?",
+        "options": {
+          "A": "મહારાષ્ટ્ર",
+          "B": "રાજસ્થાન",
+          "C": "મધ્યપ્રદેશ",
+          "D": "ગુજરાત"
+        },
+        "explanation": "ગુજરાત 2030 કોમનવેલ્થ ગેમ્સની યજમાનીની તૈયારી કરી રહ્યું છે, જે અમદાવાદ (અમદાવાદ)માં યોજાશે. આ ઇવેન્ટ કોમનવેલ્થ ગેમ્સની શતાબ્દી આવૃત્તિને ચિહ્નિત કરશે, જે કેનેડાના હેમિલ્ટનમાં 1930 માં શરૂ થઈ હતી. આ ગેમ્સ માટેની સત્તાવાર વેબસાઇટ ગુજરાતના નાયબ મુખ્યમંત્રી હર્ષ સંઘવી દ્વારા 16 ડિસેમ્બર, 2026ના રોજ ગાંધીનગરમાં લોન્ચ કરવામાં આવી હતી. ગુજરાત સરકારે ઈવેન્ટના આયોજન અને સંચાલનની દેખરેખ રાખવા માટે કંપની એક્ટ, 2013ની કલમ 8 હેઠળ Amdavad 2030 કોમનવેલ્થ ગેમ્સ ઓર્ગેનાઈઝેશનની પણ સ્થાપના કરી છે."
+      }
+    },
+    {
+      "id": "2026-12-17-8",
+      "date": "2026-12-17",
+      "qno": 8,
+      "answer": "B",
+      "category": "Technology",
+      "en": {
+        "question": "Which technology company signed its first commercial on-premises quantum computing agreement with the Massachusetts Institute of Technology (MIT) in December 2026?",
+        "options": {
+          "A": "Microsoft",
+          "B": "Google",
+          "C": "IBM",
+          "D": "Intel"
+        },
+        "explanation": "Google, through its Google Quantum AI division, signed its first commercial on-premises quantum computing agreement with the Massachusetts Institute of Technology (MIT) on December 10, 2026. Under this agreement, Google will build, deploy, operate and maintain a quantum computer at MIT's new Quantum Systems Laboratory in Cambridge, Massachusetts. The system will use Google's latest superconducting processor, including the Willow quantum chip, which supports quantum error correction. The collaboration will advance research in life sciences, advanced batteries and fusion reactors. Google was founded in September 1998 by Larry Page and Sergey Brin and is headquartered in Mountain View, California."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में किस प्रौद्योगिकी कंपनी ने मैसाचुसेट्स इंस्टीट्यूट ऑफ टेक्नोलॉजी (एमआईटी) के साथ अपने पहले वाणिज्यिक ऑन-प्रिमाइसेस क्वांटम कंप्यूटिंग समझौते पर हस्ताक्षर किए?",
+        "options": {
+          "A": "माइक्रोसॉफ्ट",
+          "B": "गूगल",
+          "C": "आईबीएम",
+          "D": "इंटेल"
+        },
+        "explanation": "Google ने अपने Google क्वांटम AI डिवीजन के माध्यम से, 10 दिसंबर, 2026 को मैसाचुसेट्स इंस्टीट्यूट ऑफ टेक्नोलॉजी (MIT) के साथ अपने पहले वाणिज्यिक ऑन-प्रिमाइसेस क्वांटम कंप्यूटिंग समझौते पर हस्ताक्षर किए। इस समझौते के तहत, Google MIT's नया Quantum Systems Laboratory में Cambridge, Massachusetts.  system होगा use Google's के नवीनतम सुपरकंडक्टिंग प्रोसेसर पर एक क्वांटम कंप्यूटर का निर्माण, तैनाती, संचालन और रखरखाव करेगा, जिसमें विलो क्वांटम चिप भी शामिल है, जो क्वांटम त्रुटि सुधार का समर्थन करता है। यह सहयोग जीवन विज्ञान, उन्नत बैटरी और फ्यूजन रिएक्टरों में अनुसंधान को आगे बढ़ाएगा। Google की स्थापना सितंबर 1998 में लैरी पेज और सर्गेई ब्रिन द्वारा की गई थी और इसका मुख्यालय माउंटेन व्यू, कैलिफ़ोर्निया में है।"
+      },
+      "gu": {
+        "question": "કઈ ટેક્નોલોજી કંપનીએ ડિસેમ્બર 2026માં મેસેચ્યુસેટ્સ ઈન્સ્ટિટ્યૂટ ઓફ ટેક્નોલોજી (MIT) સાથે તેના પ્રથમ કોમર્શિયલ ઓન-પ્રિમાઈસ ક્વોન્ટમ કમ્પ્યુટિંગ કરાર પર હસ્તાક્ષર કર્યા હતા?",
+        "options": {
+          "A": "માઈક્રોસોફ્ટ",
+          "B": "Google",
+          "C": "IBM",
+          "D": "ઇન્ટેલ"
+        },
+        "explanation": "Google, તેના Google Quantum AI ડિવિઝન દ્વારા, 10 ડિસેમ્બર, 2026 ના રોજ મેસેચ્યુસેટ્સ ઇન્સ્ટિટ્યૂટ ઑફ ટેક્નોલોજી (MIT) સાથે તેના પ્રથમ વ્યાવસાયિક ઓન-પ્રિમિસીસ ક્વોન્ટમ કમ્પ્યુટિંગ કરાર પર હસ્તાક્ષર કર્યા હતા. આ કરાર હેઠળ, Google MIT's નવું Quantum Systems Laboratory માં Cambridge, Massachusetts.  system થશે use Google'ની પ્રક્રિયા સહિત ક્વોન્ટમ કમ્પ્યુટરનું નિર્માણ, ઉપયોગ, સંચાલન અને જાળવણી કરશે. જે ક્વોન્ટમ એરર કરેક્શનને સપોર્ટ કરે છે. આ સહયોગ જીવન વિજ્ઞાન, અદ્યતન બેટરી અને ફ્યુઝન રિએક્ટરમાં સંશોધનને આગળ વધારશે. Google ની સ્થાપના સપ્ટેમ્બર 1998 માં લેરી પેજ અને સર્ગેઈ બ્રિન દ્વારા કરવામાં આવી હતી અને તેનું મુખ્ય મથક માઉન્ટેન વ્યૂ, કેલિફોર્નિયામાં છે."
+      }
+    },
+    {
+      "id": "2026-12-17-9",
+      "date": "2026-12-17",
+      "qno": 9,
+      "answer": "D",
+      "category": "Business",
+      "en": {
+        "question": "What is the maximum percentage of paid-up equity share capital in HDFC Life Insurance that ICICI Prudential Mutual Fund is permitted to acquire following IRDAI approval?",
+        "options": {
+          "A": "7.50%",
+          "B": "8.25%",
+          "C": "9.50%",
+          "D": "9.95%"
+        },
+        "explanation": "The Insurance Regulatory and Development Authority of India (IRDAI) approved ICICI Prudential Mutual Fund's acquisition of up to a 9.95% stake in HDFC Life Insurance on December 11, 2026. The approval allows the mutual fund to purchase shares through its various schemes and remains valid for six months. Separately, HDFC Life received approval to raise up to ₹500 crore through subordinated Non-Convertible Debentures (NCDs). The proposed issue comprises a base size of ₹475 crore and a green shoe option of ₹25 crore. IRDAI is a statutory regulatory body established in 1999 under the IRDA Act, 1999."
+      },
+      "hi": {
+        "question": "एचडीएफसी लाइफ इंश्योरेंस में पेड-अप इक्विटी शेयर पूंजी का अधिकतम प्रतिशत कितना है जिसे आईसीआईसीआई प्रूडेंशियल म्यूचुअल फंड को आईआरडीएआई अनुमोदन के बाद हासिल करने की अनुमति है?",
+        "options": {
+          "A": "7.50%",
+          "B": "8.25%",
+          "C": "9.50%",
+          "D": "9.95%"
+        },
+        "explanation": "भारतीय बीमा नियामक और विकास प्राधिकरण (आईआरडीएआई) ने 11 दिसंबर, 2026 को आईसीआईसीआई प्रूडेंशियल म्यूचुअल फंड को एचडीएफसी लाइफ इंश्योरेंस में 9.95% हिस्सेदारी के अधिग्रहण को मंजूरी दे दी। यह मंजूरी म्यूचुअल फंड को अपनी विभिन्न योजनाओं के माध्यम से शेयर खरीदने की अनुमति देती है और छह महीने के लिए वैध रहती है। अलग से, एचडीएफसी लाइफ को अधीनस्थ गैर-परिवर्तनीय डिबेंचर (एनसीडी) के माध्यम से ₹500 करोड़ तक जुटाने की मंजूरी मिली। प्रस्तावित इश्यू में ₹475 करोड़ का आधार आकार और ₹25 करोड़ का ग्रीन शू विकल्प शामिल है। IRDAI एक वैधानिक नियामक संस्था है जिसकी स्थापना 1999 में IRDA अधिनियम, 1999 के तहत की गई थी।"
+      },
+      "gu": {
+        "question": "એચડીએફસી લાઇફ ઇન્શ્યોરન્સમાં પેઇડ-અપ ઇક્વિટી શેર મૂડીની મહત્તમ ટકાવારી કેટલી છે જે ICICI પ્રુડેન્શિયલ મ્યુચ્યુઅલ ફંડને IRDAI મંજૂરી પછી હસ્તગત કરવાની મંજૂરી છે?",
+        "options": {
+          "A": "7.50%",
+          "B": "8.25%",
+          "C": "9.50%",
+          "D": "9.95%"
+        },
+        "explanation": "ઈન્સ્યોરન્સ રેગ્યુલેટરી એન્ડ ડેવલપમેન્ટ ઓથોરિટી ઓફ ઈન્ડિયા (IRDAI) એ 11 ડિસેમ્બર, 2026 ના રોજ ICICI પ્રુડેન્શિયલ મ્યુચ્યુઅલ ફંડના HDFC લાઈફ ઈન્સ્યોરન્સમાં 9.95% હિસ્સો ખરીદવાની મંજૂરી આપી હતી. આ મંજૂરી મ્યુચ્યુઅલ ફંડને તેની વિવિધ યોજનાઓ દ્વારા શેર ખરીદવાની મંજૂરી આપે છે અને તે છ મહિના માટે માન્ય રહે છે. અલગથી, HDFC લાઇફને સબઓર્ડિનેટેડ નોન-કન્વર્ટિબલ ડિબેન્ચર્સ (NCDs) દ્વારા ₹500 કરોડ સુધી એકત્ર કરવાની મંજૂરી મળી હતી. સૂચિત ઈસ્યુમાં ₹475 કરોડના બેઝ સાઈઝ અને ₹25 કરોડના ગ્રીન શૂ વિકલ્પનો સમાવેશ થાય છે. IRDAI એ IRDA એક્ટ, 1999 હેઠળ 1999 માં સ્થપાયેલ વૈધાનિક નિયમનકારી સંસ્થા છે."
+      }
+    },
+    {
+      "id": "2026-12-17-10",
+      "date": "2026-12-17",
+      "qno": 10,
+      "answer": "B",
+      "category": "Banking",
+      "en": {
+        "question": "Which Indian financial institution signed a $200 million loan agreement with the Asian Infrastructure Investment Bank (AIIB) to support climate mitigation investments in India?",
+        "options": {
+          "A": "Reserve Bank of India (RBI)",
+          "B": "NABARD",
+          "C": "Small Industries Development Bank of India (SIDBI)",
+          "D": "National Housing Bank (NHB)"
+        },
+        "explanation": "NABARD (National Bank for Agriculture and Rural Development) signed a $200 million loan agreement with the Asian Infrastructure Investment Bank (AIIB) on December 14, 2026, to support climate mitigation investments and India's transition towards a low-carbon economy. The agreement was signed under the AIIB India Climate Mitigation On-Lending Programme. The funding will support eligible projects in renewable energy, energy storage, power transmission, smart metering, electric mobility and hydrogen-based mobility solutions. Established on July 12, 1982, following the recommendations of the B. Sivaraman Committee, NABARD is headquartered in Mumbai, Maharashtra, and plays a major role in promoting rural and agricultural development."
+      },
+      "hi": {
+        "question": "किस भारतीय वित्तीय संस्थान ने भारत में जलवायु शमन निवेश का समर्थन करने के लिए एशियन इंफ्रास्ट्रक्चर इन्वेस्टमेंट बैंक (AIIB) के साथ 200 मिलियन डॉलर के ऋण समझौते पर हस्ताक्षर किए?",
+        "options": {
+          "A": "भारतीय रिजर्व बैंक (आरबीआई)",
+          "B": "नाबार्ड",
+          "C": "भारतीय लघु उद्योग विकास बैंक (सिडबी)",
+          "D": "राष्ट्रीय आवास बैंक (एनएचबी)"
+        },
+        "explanation": "नाबार्ड (नेशनल बैंक फॉर एग्रीकल्चर एंड रूरल डेवलपमेंट) ने जलवायु शमन निवेश और कम कार्बन अर्थव्यवस्था की ओर भारत के संक्रमण का समर्थन करने के लिए 14 दिसंबर, 2026 को एशियन इंफ्रास्ट्रक्चर इन्वेस्टमेंट बैंक (एआईआईबी) के साथ 200 मिलियन डॉलर के ऋण समझौते पर हस्ताक्षर किए। इस समझौते पर एआईआईबी इंडिया क्लाइमेट मिटिगेशन ऑन-लेंडिंग प्रोग्राम के तहत हस्ताक्षर किए गए। यह फंडिंग नवीकरणीय ऊर्जा, ऊर्जा भंडारण, बिजली पारेषण, स्मार्ट मीटरिंग, इलेक्ट्रिक मोबिलिटी और हाइड्रोजन-आधारित मोबिलिटी समाधानों में योग्य परियोजनाओं का समर्थन करेगी। बी शिवरामन समिति की सिफारिशों के बाद 12 जुलाई 1982 को स्थापित, नाबार्ड का मुख्यालय मुंबई, महाराष्ट्र में है, और यह ग्रामीण और कृषि विकास को बढ़ावा देने में प्रमुख भूमिका निभाता है।"
+      },
+      "gu": {
+        "question": "કઇ ભારતીય નાણાકીય સંસ્થાએ એશિયન ઇન્ફ્રાસ્ટ્રક્ચર ઇન્વેસ્ટમેન્ટ બેંક (AIIB) સાથે ભારતમાં આબોહવા શમન રોકાણોને ટેકો આપવા માટે $200 મિલિયન લોન કરાર પર હસ્તાક્ષર કર્યા?",
+        "options": {
+          "A": "ભારતીય રિઝર્વ બેંક (RBI)",
+          "B": "નાબાર્ડ",
+          "C": "સ્મોલ ઈન્ડસ્ટ્રીઝ ડેવલપમેન્ટ બેંક ઓફ ઈન્ડિયા (SIDBI)",
+          "D": "નેશનલ હાઉસિંગ બેંક (NHB)"
+        },
+        "explanation": "નાબાર્ડ (નેશનલ બેંક ફોર એગ્રીકલ્ચર એન્ડ રૂરલ ડેવલપમેન્ટ) એ એશિયન ઇન્ફ્રાસ્ટ્રક્ચર ઇન્વેસ્ટમેન્ટ બેંક (AIIB) સાથે 14 ડિસેમ્બર, 2026 ના રોજ $200 મિલિયન લોન કરાર પર હસ્તાક્ષર કર્યા હતા, જે આબોહવા શમન રોકાણોને સમર્થન આપવા અને ઓછા કાર્બન અર્થતંત્ર તરફ ભારતના સંક્રમણને સમર્થન આપે છે. AIIB ઈન્ડિયા ક્લાઈમેટ મિટિગેશન ઓન-લેન્ડિંગ પ્રોગ્રામ હેઠળ આ કરાર પર હસ્તાક્ષર કરવામાં આવ્યા હતા. ભંડોળ રિન્યુએબલ એનર્જી, એનર્જી સ્ટોરેજ, પાવર ટ્રાન્સમિશન, સ્માર્ટ મીટરિંગ, ઇલેક્ટ્રિક મોબિલિટી અને હાઇડ્રોજન-આધારિત મોબિલિટી સોલ્યુશન્સમાં પાત્ર પ્રોજેક્ટ્સને સમર્થન આપશે. બી. શિવરામન સમિતિની ભલામણોને પગલે 12 જુલાઈ, 1982ના રોજ સ્થપાયેલ, નાબાર્ડનું મુખ્ય મથક મુંબઈ, મહારાષ્ટ્રમાં છે અને ગ્રામીણ અને કૃષિ વિકાસને પ્રોત્સાહન આપવામાં મુખ્ય ભૂમિકા ભજવે છે."
+      }
+    },
+    {
+      "id": "2026-12-16-1",
+      "date": "2026-12-16",
+      "qno": 1,
+      "answer": "A",
+      "category": "International",
+      "en": {
+        "question": "Where was the first Leaders’ Summit of the Australia-Canada-India Technology and Innovation Partnership (ACITI) hosted?",
+        "options": {
+          "A": "Miami",
+          "B": "Johannesburg",
+          "C": "New Delhi",
+          "D": "Toronto"
+        },
+        "explanation": "Miami, United States, hosted the first Leaders’ Summit of the Australia-Canada-India Technology and Innovation Partnership (ACITI) on 15 December 2026, on the sidelines of the G20 Leaders’ Summit. The meeting brought together Indian Prime Minister Narendra Modi, Australian Prime Minister Anthony Albanese and Canadian Prime Minister Mark Carney. The summit focused on strengthening cooperation in critical and emerging technologies, particularly artificial intelligence, semiconductor supply chains and innovation. The leaders also welcomed proposed initiatives under the ACITI Action Plan 2027-28 to promote technological development, talent exchange and collaboration among start-ups, researchers and academic institutions."
+      },
+      "hi": {
+        "question": "ऑस्ट्रेलिया-कनाडा-भारत प्रौद्योगिकी और नवाचार साझेदारी (ACITI) का पहला नेताओं का शिखर सम्मेलन कहाँ आयोजित किया गया था?",
+        "options": {
+          "A": "मियामी",
+          "B": "जोहांसबर्ग",
+          "C": "नई दिल्ली",
+          "D": "टोरंटो"
+        },
+        "explanation": "मियामी, संयुक्त राज्य अमेरिका ने 15 दिसंबर 2026 को G20 लीडर्स समिट के मौके पर ऑस्ट्रेलिया-कनाडा-भारत टेक्नोलॉजी एंड इनोवेशन पार्टनरशिप (ACITI) के पहले लीडर्स समिट की मेजबानी की। बैठक में भारतीय प्रधान मंत्री नरेंद्र मोदी, ऑस्ट्रेलियाई प्रधान मंत्री एंथनी अल्बानीज़ और कनाडाई प्रधान मंत्री मार्क कार्नी एक साथ आए। शिखर सम्मेलन महत्वपूर्ण और उभरती प्रौद्योगिकियों, विशेष रूप से कृत्रिम बुद्धिमत्ता, अर्धचालक आपूर्ति श्रृंखला और नवाचार में सहयोग को मजबूत करने पर केंद्रित था। नेताओं ने स्टार्ट-अप, शोधकर्ताओं और शैक्षणिक संस्थानों के बीच तकनीकी विकास, प्रतिभा विनिमय और सहयोग को बढ़ावा देने के लिए ACITI एक्शन प्लान 2027-28 के तहत प्रस्तावित पहल का भी स्वागत किया।"
+      },
+      "gu": {
+        "question": "ઓસ્ટ્રેલિયા-કેનેડા-ઈન્ડિયા ટેક્નોલોજી એન્ડ ઈનોવેશન પાર્ટનરશિપ (ACITI)ની પ્રથમ લીડર્સ સમિટ ક્યાં યોજાઈ હતી?",
+        "options": {
+          "A": "મિયામી",
+          "B": "જોહાનિસબર્ગ",
+          "C": "નવી દિલ્હી",
+          "D": "ટોરોન્ટો"
+        },
+        "explanation": "મિયામી, યુનાઇટેડ સ્ટેટ્સે G20 લીડર્સ સમિટની બાજુમાં 15 ડિસેમ્બર 2026ના રોજ ઓસ્ટ્રેલિયા-કેનેડા-ઇન્ડિયા ટેક્નોલોજી અને ઇનોવેશન પાર્ટનરશિપ (ACITI)ના પ્રથમ લીડર્સ સમિટનું આયોજન કર્યું હતું. આ બેઠકમાં ભારતના વડાપ્રધાન નરેન્દ્ર મોદી, ઓસ્ટ્રેલિયાના વડાપ્રધાન એન્થોની અલ્બેનીઝ અને કેનેડાના વડાપ્રધાન માર્ક કાર્ને એક સાથે આવ્યા હતા. સમિટમાં નિર્ણાયક અને ઉભરતી તકનીકીઓ, ખાસ કરીને આર્ટિફિશિયલ ઇન્ટેલિજન્સ, સેમિકન્ડક્ટર સપ્લાય ચેઇન્સ અને ઇનોવેશનમાં સહકારને મજબૂત કરવા પર ધ્યાન કેન્દ્રિત કરવામાં આવ્યું હતું. નેતાઓએ સ્ટાર્ટ-અપ્સ, સંશોધકો અને શૈક્ષણિક સંસ્થાઓ વચ્ચે તકનીકી વિકાસ, પ્રતિભા વિનિમય અને સહયોગને પ્રોત્સાહન આપવા માટે ACITI એક્શન પ્લાન 2027-28 હેઠળ સૂચિત પહેલોનું પણ સ્વાગત કર્યું."
+      }
+    },
+    {
+      "id": "2026-12-16-2",
+      "date": "2026-12-16",
+      "qno": 2,
+      "answer": "C",
+      "category": "International",
+      "en": {
+        "question": "How many countries signed the declaration to expand the Trump Route for International Peace and Prosperity (TRIPP) initiative?",
+        "options": {
+          "A": "Four",
+          "B": "Five",
+          "C": "Six",
+          "D": "Seven"
+        },
+        "explanation": "Six countries signed the declaration to expand the Trump Route for International Peace and Prosperity (TRIPP) initiative on 15 December 2026, on the sidelines of the 21st G20 Leaders’ Summit in Miami, Florida, United States. The participating countries are the United States, Armenia, Azerbaijan, Türkiye, Kazakhstan and Uzbekistan. Initially, the project was designed to connect mainland Azerbaijan with its Nakhchivan exclave through southern Armenia. Its expanded objective is to strengthen regional connectivity between Central Asia and Europe through transport, trade, energy and digital infrastructure. The initiative also aims to promote economic cooperation and lasting regional peace."
+      },
+      "hi": {
+        "question": "कितने देशों ने ट्रम्प रूट फॉर इंटरनेशनल पीस एंड प्रॉस्पेरिटी (TRIPP) पहल का विस्तार करने की घोषणा पर हस्ताक्षर किए?",
+        "options": {
+          "A": "चार",
+          "B": "पांच",
+          "C": "छह",
+          "D": "सात"
+        },
+        "explanation": "छह देशों ने 15 दिसंबर 2026 को मियामी, फ्लोरिडा, संयुक्त राज्य अमेरिका में 21वें G20 नेताओं के शिखर सम्मेलन के मौके पर ट्रम्प रूट फॉर इंटरनेशनल पीस एंड प्रॉस्पेरिटी (TRIPP) पहल का विस्तार करने की घोषणा पर हस्ताक्षर किए। भाग लेने वाले देश संयुक्त राज्य अमेरिका, आर्मेनिया, अजरबैजान, तुर्किये, कजाकिस्तान और उज्बेकिस्तान हैं। प्रारंभ में, इस परियोजना को दक्षिणी आर्मेनिया के माध्यम से मुख्य भूमि अज़रबैजान को उसके नखचिवन एक्सक्लेव से जोड़ने के लिए डिज़ाइन किया गया था। इसका विस्तारित उद्देश्य परिवहन, व्यापार, ऊर्जा और डिजिटल बुनियादी ढांचे के माध्यम से मध्य एशिया और यूरोप के बीच क्षेत्रीय कनेक्टिविटी को मजबूत करना है। इस पहल का उद्देश्य आर्थिक सहयोग और स्थायी क्षेत्रीय शांति को बढ़ावा देना भी है।"
+      },
+      "gu": {
+        "question": "ટ્રમ્પ રૂટ ફોર ઇન્ટરનેશનલ પીસ એન્ડ પ્રોસ્પેરિટી (TRIPP) પહેલને વિસ્તૃત કરવા માટે કેટલા દેશોએ ઘોષણા પર હસ્તાક્ષર કર્યા?",
+        "options": {
+          "A": "ચાર",
+          "B": "પાંચ",
+          "C": "છ",
+          "D": "સાત"
+        },
+        "explanation": "છ દેશોએ 15 ડિસેમ્બર 2026 ના રોજ, યુનાઇટેડ સ્ટેટ્સના ફ્લોરિડાના મિયામીમાં 21મી G20 લીડર્સ સમિટની બાજુમાં ટ્રમ્પ રૂટ ફોર ઇન્ટરનેશનલ પીસ એન્ડ પ્રોસ્પેરિટી (TRIPP) પહેલને વિસ્તારવા માટેની ઘોષણા પર હસ્તાક્ષર કર્યા. ભાગ લેનારા દેશોમાં યુનાઇટેડ સ્ટેટ્સ, આર્મેનિયા, અઝરબૈજાન, તુર્કી, કઝાકિસ્તાન અને ઉઝબેકિસ્તાન છે. શરૂઆતમાં, પ્રોજેક્ટ દક્ષિણ આર્મેનિયા દ્વારા તેના નાખ્ચિવાન એક્સક્લેવ સાથે મેઇનલેન્ડ અઝરબૈજાનને જોડવા માટે ડિઝાઇન કરવામાં આવ્યો હતો. તેનો વિસ્તૃત ઉદ્દેશ્ય પરિવહન, વેપાર, ઉર્જા અને ડિજિટલ ઈન્ફ્રાસ્ટ્રક્ચર દ્વારા મધ્ય એશિયા અને યુરોપ વચ્ચે પ્રાદેશિક જોડાણને મજબૂત કરવાનો છે. આ પહેલનો હેતુ આર્થિક સહયોગ અને સ્થાયી પ્રાદેશિક શાંતિને પ્રોત્સાહન આપવાનો પણ છે."
+      }
+    },
+    {
+      "id": "2026-12-16-3",
+      "date": "2026-12-16",
+      "qno": 3,
+      "answer": "D",
+      "category": "Awards and Honours",
+      "en": {
+        "question": "Which organisation received the 'Legacy of Excellence in Sports Patronage' award at the CII ScoreCard 2026 conference?",
+        "options": {
+          "A": "Tata Trusts",
+          "B": "JSW Foundation",
+          "C": "Olympic Gold Quest",
+          "D": "Reliance Foundation"
+        },
+        "explanation": "Reliance Foundation received the 'Legacy of Excellence in Sports Patronage' award at the Confederation of Indian Industry (CII) ScoreCard 2026 conference held on 10 December 2026 at the Jio Institute campus in Navi Mumbai, Maharashtra. James Hillier, Athletics Director of Reliance Foundation, accepted the award on behalf of the organisation. The recognition highlights its long-term contribution to Indian sports development through grassroots participation and high-performance excellence. Reliance Foundation is the philanthropic arm of Reliance Industries Limited, established in 2010, and is chaired by Nita M. Ambani. Its initiatives aim to strengthen India's sporting ecosystem and develop future sporting talent."
+      },
+      "hi": {
+        "question": "CII स्कोरकार्ड 2026 सम्मेलन में किस संगठन को 'Legacy का Excellence में Sports Patronage' पुरस्कार प्राप्त हुआ?",
+        "options": {
+          "A": "टाटा ट्रस्ट",
+          "B": "जेएसडब्ल्यू फाउंडेशन",
+          "C": "ओलंपिक गोल्ड क्वेस्ट",
+          "D": "रिलायंस फाउंडेशन"
+        },
+        "explanation": "रिलायंस फाउंडेशन को 10 दिसंबर 2026 को नवी मुंबई, महाराष्ट्र में Jio इंस्टीट्यूट परिसर में आयोजित भारतीय उद्योग परिसंघ (CII) स्कोरकार्ड 2026 सम्मेलन में 'Legacy का Excellence में Sports Patronage' पुरस्कार मिला। रिलायंस फाउंडेशन के एथलेटिक्स निदेशक जेम्स हिलियर ने संगठन की ओर से पुरस्कार स्वीकार किया। यह सम्मान जमीनी स्तर पर भागीदारी और उच्च प्रदर्शन उत्कृष्टता के माध्यम से भारतीय खेल विकास में इसके दीर्घकालिक योगदान को उजागर करता है। रिलायंस फाउंडेशन, रिलायंस इंडस्ट्रीज लिमिटेड की परोपकारी शाखा है, जिसकी स्थापना 2010 में हुई थी और इसकी अध्यक्ष नीता एम. अंबानी हैं। इसकी पहल का उद्देश्य भारत के खेल पारिस्थितिकी तंत्र को मजबूत करना और भविष्य की खेल प्रतिभाओं को विकसित करना है।"
+      },
+      "gu": {
+        "question": "કઈ સંસ્થાને CII સ્કોરકાર્ડ 2026 કોન્ફરન્સમાં 'Legacy નું Excellence માં Sports Patronage' એવોર્ડ મળ્યો?",
+        "options": {
+          "A": "ટાટા ટ્રસ્ટ્સ",
+          "B": "JSW ફાઉન્ડેશન",
+          "C": "ઓલિમ્પિક ગોલ્ડ ક્વેસ્ટ",
+          "D": "રિલાયન્સ ફાઉન્ડેશન"
+        },
+        "explanation": "રિલાયન્સ ફાઉન્ડેશને 10 ડિસેમ્બર 2026ના રોજ નવી મુંબઈ, મહારાષ્ટ્રમાં Jio ઈન્સ્ટિટ્યૂટ કેમ્પસમાં આયોજિત કોન્ફેડરેશન ઓફ ઈન્ડિયન ઈન્ડસ્ટ્રી (CII) સ્કોરકાર્ડ 2026 કોન્ફરન્સમાં 'Legacy નું Excellence માં Sports Patronage' એવોર્ડ પ્રાપ્ત કર્યો હતો. રિલાયન્સ ફાઉન્ડેશનના એથ્લેટિક્સ ડિરેક્ટર જેમ્સ હિલિયરે સંસ્થા વતી એવોર્ડ સ્વીકાર્યો હતો. આ માન્યતા ગ્રાસરૂટ સહભાગિતા અને ઉચ્ચ-પ્રદર્શન શ્રેષ્ઠતા દ્વારા ભારતીય રમતગમતના વિકાસમાં તેના લાંબા ગાળાના યોગદાનને પ્રકાશિત કરે છે. રિલાયન્સ ફાઉન્ડેશન એ રિલાયન્સ ઇન્ડસ્ટ્રીઝ લિમિટેડની પરોપકારી શાખા છે, જેની સ્થાપના 2010 માં થઈ હતી, અને નીતા એમ. અંબાણીની અધ્યક્ષતા છે. તેની પહેલનો હેતુ ભારતની રમતગમતની ઇકોસિસ્ટમને મજબૂત કરવાનો અને ભાવિ રમત પ્રતિભાને વિકસાવવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-16-4",
+      "date": "2026-12-16",
+      "qno": 4,
+      "answer": "B",
+      "category": "Banking",
+      "en": {
+        "question": "What is the revised maximum individual housing loan limit announced by the RBI for eligible Rural Co-operative Banks (RCBs) with deposits exceeding ₹10,000 crore?",
+        "options": {
+          "A": "₹2 Crore",
+          "B": "₹3 Crore",
+          "C": "₹1.4 Crore",
+          "D": "₹60 Lakh"
+        },
+        "explanation": "The Reserve Bank of India (RBI) increased the maximum individual housing loan limit for eligible Rural Co-operative Banks (RCBs) to ₹3 crore for banks with deposits exceeding ₹10,000 crore. This represents a fourfold increase from the earlier limit. The revised framework was announced on 10 December 2026 under the Concentration Risk Management Directions 2026 and will come into effect from 1 April 2027. The RBI also revised housing loan tenure and moratorium provisions. The maximum loan tenure has been extended to 20 years for banks with deposits up to ₹1,000 crore, while the moratorium for under-construction houses has increased to 24 months."
+      },
+      "hi": {
+        "question": "₹10,000 करोड़ से अधिक जमा वाले पात्र ग्रामीण सहकारी बैंकों (आरसीबी) के लिए आरबीआई द्वारा घोषित संशोधित अधिकतम व्यक्तिगत आवास ऋण सीमा क्या है?",
+        "options": {
+          "A": "₹2 करोड़",
+          "B": "₹3 करोड़",
+          "C": "₹1.4 करोड़",
+          "D": "₹60 लाख"
+        },
+        "explanation": "भारतीय रिजर्व बैंक (आरबीआई) ने पात्र ग्रामीण सहकारी बैंकों (आरसीबी) के लिए अधिकतम व्यक्तिगत आवास ऋण सीमा बढ़ाकर ₹10,000 करोड़ से अधिक जमा वाले बैंकों के लिए ₹3 करोड़ कर दी है। यह पिछली सीमा से चार गुना वृद्धि दर्शाता है। संशोधित रूपरेखा की घोषणा 10 दिसंबर 2026 को एकाग्रता जोखिम प्रबंधन दिशानिर्देश 2026 के तहत की गई थी और यह 1 अप्रैल 2027 से लागू होगी। आरबीआई ने आवास ऋण अवधि और अधिस्थगन प्रावधानों को भी संशोधित किया। ₹1,000 करोड़ तक की जमा राशि वाले बैंकों के लिए अधिकतम ऋण अवधि को 20 वर्ष तक बढ़ा दिया गया है, जबकि निर्माणाधीन घरों के लिए ऋण स्थगन को बढ़ाकर 24 महीने कर दिया गया है।"
+      },
+      "gu": {
+        "question": "RBI દ્વારા ₹10,000 કરોડથી વધુની થાપણો સાથે પાત્ર ગ્રામીણ સહકારી બેંકો (RCBs) માટે જાહેર કરાયેલ સુધારેલી મહત્તમ વ્યક્તિગત હાઉસિંગ લોન મર્યાદા કેટલી છે?",
+        "options": {
+          "A": "₹2 કરોડ",
+          "B": "₹3 કરોડ",
+          "C": "₹1.4 કરોડ",
+          "D": "₹60 લાખ"
+        },
+        "explanation": "ભારતીય રિઝર્વ બેંક (RBI) એ પાત્ર ગ્રામીણ સહકારી બેંકો (RCBs) માટે ₹10,000 કરોડથી વધુની થાપણો ધરાવતી બેંકો માટે મહત્તમ વ્યક્તિગત હાઉસિંગ લોન મર્યાદા વધારીને ₹3 કરોડ કરી છે. આ અગાઉની મર્યાદા કરતાં ચાર ગણો વધારો દર્શાવે છે. સંશોધિત માળખું 10 ડિસેમ્બર 2026 ના રોજ કોન્સન્ટ્રેશન રિસ્ક મેનેજમેન્ટ ડાયરેક્શન્સ 2026 હેઠળ જાહેર કરવામાં આવ્યું હતું અને તે 1 એપ્રિલ 2027 થી અમલમાં આવશે. આરબીઆઈએ હાઉસિંગ લોનની મુદત અને મોરેટોરિયમ જોગવાઈઓમાં પણ સુધારો કર્યો હતો. ₹1,000 કરોડ સુધીની થાપણો ધરાવતી બેંકો માટે મહત્તમ લોનની મુદત 20 વર્ષ સુધી લંબાવવામાં આવી છે, જ્યારે બાંધકામ હેઠળના મકાનો માટે મોરેટોરિયમ વધીને 24 મહિના થઈ ગયું છે."
+      }
+    },
+    {
+      "id": "2026-12-16-5",
+      "date": "2026-12-16",
+      "qno": 5,
+      "answer": "C",
+      "category": "National",
+      "en": {
+        "question": "In which city is Dharohar, India’s first National Museum of Customs and GST, located?",
+        "options": {
+          "A": "Mumbai",
+          "B": "New Delhi",
+          "C": "Panaji",
+          "D": "Ahmedabad"
+        },
+        "explanation": "Dharohar, India’s first National Museum of Customs and GST, is located in Panaji, Goa. It is housed in the 400-year-old Blue Building, constructed around 1600 AD, and was established by the Central Board of Indirect Taxes and Customs (CBIC) under the Ministry of Finance. The museum was dedicated to the nation on 11 June 2022 by Union Finance Minister Nirmala Sitharaman during the Azadi Ka Amrit Mahotsav Iconic Week. It features eight specialized galleries showcasing India's taxation history, customs heritage, anti-smuggling efforts and the evolution of indirect taxation from the historical period to the introduction of GST."
+      },
+      "hi": {
+        "question": "भारत का पहला राष्ट्रीय सीमा शुल्क और जीएसटी संग्रहालय धरोहर किस शहर में स्थित है?",
+        "options": {
+          "A": "मुंबई",
+          "B": "नई दिल्ली",
+          "C": "पणजी",
+          "D": "अहमदाबाद"
+        },
+        "explanation": "धरोहर, भारत का पहला राष्ट्रीय सीमा शुल्क और जीएसटी संग्रहालय, पणजी, गोवा में स्थित है। यह 400 साल पुरानी ब्लू बिल्डिंग में स्थित है, जिसका निर्माण 1600 ईस्वी के आसपास हुआ था, और इसे वित्त मंत्रालय के तहत केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड (सीबीआईसी) द्वारा स्थापित किया गया था। यह संग्रहालय 11 जून 2022 को आजादी का अमृत महोत्सव प्रतिष्ठित सप्ताह के दौरान केंद्रीय वित्त मंत्री निर्मला सीतारमण द्वारा राष्ट्र को समर्पित किया गया था। इसमें भारत के कराधान इतिहास, सीमा शुल्क विरासत, तस्करी विरोधी प्रयासों और ऐतिहासिक काल से जीएसटी की शुरूआत तक अप्रत्यक्ष कराधान के विकास को प्रदर्शित करने वाली आठ विशेष दीर्घाएँ हैं।"
+      },
+      "gu": {
+        "question": "ભારતનું પ્રથમ નેશનલ મ્યુઝિયમ ઓફ કસ્ટમ્સ અને GST ધરોહર કયા શહેરમાં આવેલું છે?",
+        "options": {
+          "A": "મુંબઈ",
+          "B": "નવી દિલ્હી",
+          "C": "પણજી",
+          "D": "અમદાવાદ"
+        },
+        "explanation": "ધરોહર, ભારતનું પ્રથમ નેશનલ મ્યુઝિયમ ઑફ કસ્ટમ્સ અને GST, પણજી, ગોવામાં આવેલું છે. તે 1600 એડી આસપાસ બાંધવામાં આવેલી 400 વર્ષ જૂની બ્લુ બિલ્ડીંગમાં સ્થિત છે અને તેની સ્થાપના નાણા મંત્રાલય હેઠળના સેન્ટ્રલ બોર્ડ ઓફ ઇનડાયરેક્ટ ટેક્સીસ એન્ડ કસ્ટમ્સ (CBIC) દ્વારા કરવામાં આવી હતી. આઝાદી કા અમૃત મહોત્સવ આઇકોનિક વીક દરમિયાન કેન્દ્રીય નાણાં પ્રધાન નિર્મલા સીતારમણ દ્વારા 11 જૂન 2022ના રોજ આ સંગ્રહાલય રાષ્ટ્રને સમર્પિત કરવામાં આવ્યું હતું. તેમાં ભારતના કરવેરા ઇતિહાસ, કસ્ટમ્સ હેરિટેજ, દાણચોરી વિરોધી પ્રયાસો અને ઐતિહાસિક સમયગાળાથી GSTની રજૂઆત સુધીના પરોક્ષ કરવેરાનો વિકાસ દર્શાવતી આઠ વિશિષ્ટ ગેલેરીઓ દર્શાવવામાં આવી છે."
+      }
+    },
+    {
+      "id": "2026-12-16-6",
+      "date": "2026-12-16",
+      "qno": 6,
+      "answer": "D",
+      "category": "National",
+      "en": {
+        "question": "What was Delhi’s sex ratio at birth in 2025, according to the Annual Report on Registration of Births and Deaths?",
+        "options": {
+          "A": "920",
+          "B": "933",
+          "C": "932",
+          "D": "929"
+        },
+        "explanation": "Delhi recorded a sex ratio at birth of 929 females per 1,000 males in 2025, according to the Annual Report on Registration of Births and Deaths in Delhi, 2025. This represented an improvement of nine points compared with 920 recorded in 2024. The report was published by the Directorate of Economics and Statistics and the Office of the Chief Registrar (Births and Deaths). However, the 2025 figure remained below the levels recorded in 2020 and 2021, when the sex ratio stood at 933 and 932, respectively. Government initiatives such as the Ladli Scheme and Beti Bachao Beti Padhao aim to promote the welfare and empowerment of girls."
+      },
+      "hi": {
+        "question": "जन्म और मृत्यु के पंजीकरण पर वार्षिक रिपोर्ट के अनुसार, 2025 में जन्म के समय दिल्ली का लिंग अनुपात क्या था?",
+        "options": {
+          "A": "920",
+          "B": "933",
+          "C": "932",
+          "D": "929"
+        },
+        "explanation": "दिल्ली में जन्म और मृत्यु के पंजीकरण पर वार्षिक रिपोर्ट, 2025 के अनुसार, दिल्ली में 2025 में प्रति 1,000 पुरुषों पर 929 महिलाओं का जन्म लिंग अनुपात दर्ज किया गया। यह 2024 में दर्ज 920 की तुलना में नौ अंकों का सुधार दर्शाता है। रिपोर्ट अर्थशास्त्र और सांख्यिकी निदेशालय और मुख्य रजिस्ट्रार (जन्म और मृत्यु) के कार्यालय द्वारा प्रकाशित की गई थी। हालाँकि, 2025 का आंकड़ा 2020 और 2021 में दर्ज किए गए स्तरों से नीचे रहा, जब लिंगानुपात क्रमशः 933 और 932 था। लाडली योजना और बेटी बचाओ बेटी पढ़ाओ जैसी सरकारी पहल का उद्देश्य लड़कियों के कल्याण और सशक्तिकरण को बढ़ावा देना है।"
+      },
+      "gu": {
+        "question": "જન્મ અને મૃત્યુની નોંધણી પરના વાર્ષિક અહેવાલ મુજબ, 2025 માં જન્મ સમયે દિલ્હીનો જાતિ ગુણોત્તર કેટલો હતો?",
+        "options": {
+          "A": "920",
+          "B": "933",
+          "C": "932",
+          "D": "929"
+        },
+        "explanation": "દિલ્હી, 2025માં જન્મ અને મૃત્યુની નોંધણી અંગેના વાર્ષિક અહેવાલ મુજબ, 2025માં 1,000 પુરૂષો પર 929 સ્ત્રીઓનો જન્મ સમયે લિંગ ગુણોત્તર નોંધવામાં આવ્યો હતો. આ 2024માં નોંધાયેલા 920 ની સરખામણીમાં નવ પોઈન્ટનો સુધારો દર્શાવે છે. આ અહેવાલ રીકોન નિયામકની કચેરી અને મુખ્ય નિયામક કચેરી દ્વારા પ્રકાશિત કરવામાં આવ્યો હતો. (જન્મ અને મૃત્યુ). જો કે, 2025નો આંકડો 2020 અને 2021માં નોંધાયેલા સ્તર કરતાં નીચે રહ્યો, જ્યારે લિંગ ગુણોત્તર અનુક્રમે 933 અને 932 હતો. લાડલી યોજના અને બેટી બચાવો બેટી પઢાવો જેવી સરકારી પહેલનો હેતુ કન્યાઓના કલ્યાણ અને સશક્તિકરણને પ્રોત્સાહન આપવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-16-7",
+      "date": "2026-12-16",
+      "qno": 7,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "Which state launched the CM Kamal Yojana Portal to promote women-led entrepreneurship and self-employment?",
+        "options": {
+          "A": "Uttar Pradesh",
+          "B": "Madhya Pradesh",
+          "C": "Rajasthan",
+          "D": "Bihar"
+        },
+        "explanation": "Uttar Pradesh Chief Minister Yogi Adityanath launched the CM Kamal Yojana Portal on 14 December 2026 to promote self-employment and women-led entrepreneurship across the state. The scheme aims to empower nearly 3 crore women by providing financial assistance to establish new enterprises. Under the scheme, each eligible beneficiary will receive ₹10,000 in each of two stages, amounting to a total financial support of ₹20,000. Applications through the official portal are scheduled to begin on 15 December 2026. The initiative aims to transform women from job seekers into job creators and strengthen their economic independence."
+      },
+      "hi": {
+        "question": "किस राज्य ने महिला नेतृत्व वाली उद्यमिता और स्वरोजगार को बढ़ावा देने के लिए मुख्यमंत्री कमल योजना पोर्टल लॉन्च किया?",
+        "options": {
+          "A": "उत्तर प्रदेश",
+          "B": "मध्य प्रदेश",
+          "C": "राजस्थान",
+          "D": "बिहार"
+        },
+        "explanation": "उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ ने राज्य भर में स्वरोजगार और महिला नेतृत्व वाली उद्यमिता को बढ़ावा देने के लिए 14 दिसंबर 2026 को सीएम कमल योजना पोर्टल लॉन्च किया। इस योजना का लक्ष्य लगभग 3 करोड़ महिलाओं को नए उद्यम स्थापित करने के लिए वित्तीय सहायता प्रदान करके सशक्त बनाना है। योजना के तहत, प्रत्येक पात्र लाभार्थी को प्रत्येक दो चरणों में ₹10,000 प्राप्त होंगे, जो कुल ₹20,000 की वित्तीय सहायता होगी। आधिकारिक पोर्टल के माध्यम से आवेदन 15 दिसंबर 2026 से शुरू होने वाले हैं। इस पहल का उद्देश्य महिलाओं को नौकरी चाहने वालों से नौकरी निर्माता में बदलना और उनकी आर्थिक स्वतंत्रता को मजबूत करना है।"
+      },
+      "gu": {
+        "question": "મહિલાઓની આગેવાની હેઠળની સાહસિકતા અને સ્વ-રોજગારને પ્રોત્સાહન આપવા માટે કયા રાજ્યે મુખ્યમંત્રી કમલ યોજના પોર્ટલ શરૂ કર્યું?",
+        "options": {
+          "A": "ઉત્તર પ્રદેશ",
+          "B": "મધ્યપ્રદેશ",
+          "C": "રાજસ્થાન",
+          "D": "બિહાર"
+        },
+        "explanation": "ઉત્તર પ્રદેશના મુખ્ય પ્રધાન યોગી આદિત્યનાથે રાજ્યભરમાં સ્વ-રોજગાર અને મહિલા-આગળિત ઉદ્યોગસાહસિકતાને પ્રોત્સાહન આપવા માટે 14 ડિસેમ્બર 2026ના રોજ CM કમલ યોજના પોર્ટલ શરૂ કર્યું. આ યોજનાનો હેતુ લગભગ 3 કરોડ મહિલાઓને નવા સાહસો સ્થાપવા માટે નાણાકીય સહાય પૂરી પાડીને સશક્ત કરવાનો છે. યોજના હેઠળ, દરેક પાત્ર લાભાર્થીને બે તબક્કામાંના દરેકમાં ₹10,000 પ્રાપ્ત થશે, જે કુલ ₹20,000 ની નાણાકીય સહાયની રકમ છે. અધિકૃત પોર્ટલ દ્વારા અરજીઓ 15 ડિસેમ્બર 2026 થી શરૂ થવાની છે. આ પહેલનો હેતુ નોકરી શોધનારાઓમાંથી મહિલાઓને નોકરીના સર્જકોમાં પરિવર્તિત કરવાનો અને તેમની આર્થિક સ્વતંત્રતાને મજબૂત કરવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-16-8",
+      "date": "2026-12-16",
+      "qno": 8,
+      "answer": "B",
+      "category": "International",
+      "en": {
+        "question": "Which country assumed the G20 presidency for 2027 after the conclusion of the 21st G20 Leaders’ Summit in Miami?",
+        "options": {
+          "A": "United States",
+          "B": "United Kingdom",
+          "C": "Canada",
+          "D": "Australia"
+        },
+        "explanation": "The United Kingdom assumed the G20 presidency for 2027 following the conclusion of the 21st G20 Leaders’ Summit held in Miami, United States, on 15 December 2026. US President Donald Trump formally handed over the presidency to British Prime Minister Andy Burnham. The United Kingdom announced that Manchester would host the 22nd G20 Leaders’ Summit in November 2027. The UK's presidency will focus on three major priorities: trusted artificial intelligence, universal healthcare and inclusive economic growth. These priorities aim to strengthen international cooperation, promote responsible technological development and ensure that economic progress benefits all sections of society."
+      },
+      "hi": {
+        "question": "मियामी में 21वें G20 नेताओं के शिखर सम्मेलन के समापन के बाद किस देश ने 2027 के लिए G20 की अध्यक्षता ग्रहण की?",
+        "options": {
+          "A": "संयुक्त राज्य अमेरिका",
+          "B": "यूनाइटेड किंगडम",
+          "C": "कनाडा",
+          "D": "ऑस्ट्रेलिया"
+        },
+        "explanation": "15 दिसंबर 2026 को मियामी, संयुक्त राज्य अमेरिका में आयोजित 21वें G20 नेताओं के शिखर सम्मेलन के समापन के बाद यूनाइटेड किंगडम ने 2027 के लिए G20 की अध्यक्षता ग्रहण की। अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प ने औपचारिक रूप से ब्रिटिश प्रधान मंत्री एंडी बर्नहैम को राष्ट्रपति पद सौंप दिया। यूनाइटेड किंगडम ने घोषणा की कि मैनचेस्टर नवंबर 2027 में 22वें जी20 नेताओं के शिखर सम्मेलन की मेजबानी करेगा। यूके की अध्यक्षता तीन प्रमुख प्राथमिकताओं पर ध्यान केंद्रित करेगी: विश्वसनीय कृत्रिम बुद्धिमत्ता, सार्वभौमिक स्वास्थ्य देखभाल और समावेशी आर्थिक विकास। इन प्राथमिकताओं का उद्देश्य अंतर्राष्ट्रीय सहयोग को मजबूत करना, जिम्मेदार तकनीकी विकास को बढ़ावा देना और यह सुनिश्चित करना है कि आर्थिक प्रगति से समाज के सभी वर्गों को लाभ हो।"
+      },
+      "gu": {
+        "question": "મિયામીમાં 21મી G20 લીડર્સ સમિટના સમાપન પછી કયા દેશે 2027 માટે G20 નું પ્રમુખપદ સંભાળ્યું?",
+        "options": {
+          "A": "યુનાઇટેડ સ્ટેટ્સ",
+          "B": "યુનાઇટેડ કિંગડમ",
+          "C": "કેનેડા",
+          "D": "ઓસ્ટ્રેલિયા"
+        },
+        "explanation": "યુનાઇટેડ કિંગડમે 15 ડિસેમ્બર 2026ના રોજ યુનાઇટેડ સ્ટેટ્સના મિયામીમાં યોજાયેલી 21મી G20 લીડર્સ સમિટના સમાપન બાદ 2027 માટે G20 નું પ્રમુખપદ સંભાળ્યું હતું. યુએસ પ્રમુખ ડોનાલ્ડ ટ્રમ્પે ઔપચારિક રીતે બ્રિટિશ વડા પ્રધાન એન્ડી બર્નહામને પ્રમુખપદ સોંપ્યું હતું. યુનાઇટેડ કિંગડમે જાહેરાત કરી કે માન્ચેસ્ટર નવેમ્બર 2027માં 22મી G20 લીડર્સ સમિટનું આયોજન કરશે. યુકેનું પ્રમુખપદ ત્રણ મુખ્ય પ્રાથમિકતાઓ પર ધ્યાન કેન્દ્રિત કરશે: વિશ્વસનીય આર્ટિફિશિયલ ઇન્ટેલિજન્સ, સાર્વત્રિક આરોગ્યસંભાળ અને સમાવેશી આર્થિક વૃદ્ધિ. આ પ્રાથમિકતાઓનો ઉદ્દેશ્ય આંતરરાષ્ટ્રીય સહયોગને મજબૂત કરવાનો, જવાબદાર ટેકનોલોજીકલ વિકાસને પ્રોત્સાહન આપવાનો અને આર્થિક પ્રગતિથી સમાજના તમામ વર્ગોને લાભ થાય તે સુનિશ્ચિત કરવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-16-9",
+      "date": "2026-12-16",
+      "qno": 9,
+      "answer": "A",
+      "category": "Economy",
+      "en": {
+        "question": "What was India's overall unemployment rate in November 2026, according to the Periodic Labour Force Survey (PLFS)?",
+        "options": {
+          "A": "4.7%",
+          "B": "4.9%",
+          "C": "5.0%",
+          "D": "5.3%"
+        },
+        "explanation": "India's overall unemployment rate declined to 4.7% in November 2026 from 4.9% in October 2026, according to the Periodic Labour Force Survey (PLFS) Monthly Bulletin released by the Ministry of Statistics and Programme Implementation (MoSPI). The improvement was observed in both rural and urban areas. Rural unemployment decreased from 4.2% to 3.9%, while urban unemployment fell from 6.7% to 6.3%. The bulletin also reported that the overall Labour Force Participation Rate increased to 56.3% and female LFPR reached 36.1%, its highest level in the preceding one-year period. The survey is conducted by the National Statistical Office (NSO)."
+      },
+      "hi": {
+        "question": "आवधिक श्रम बल सर्वेक्षण (पीएलएफएस) के अनुसार, नवंबर 2026 में भारत की कुल बेरोजगारी दर क्या थी?",
+        "options": {
+          "A": "4.7%",
+          "B": "4.9%",
+          "C": "5.0%",
+          "D": "5.3%"
+        },
+        "explanation": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) द्वारा जारी आवधिक श्रम बल सर्वेक्षण (PLFS) मासिक बुलेटिन के अनुसार, भारत की समग्र बेरोजगारी दर अक्टूबर 2026 में 4.9% से घटकर नवंबर 2026 में 4.7% हो गई। यह सुधार ग्रामीण और शहरी दोनों क्षेत्रों में देखा गया। ग्रामीण बेरोजगारी 4.2% से घटकर 3.9% हो गई, जबकि शहरी बेरोजगारी 6.7% से गिरकर 6.3% हो गई। बुलेटिन ने यह भी बताया कि समग्र श्रम बल भागीदारी दर बढ़कर 56.3% हो गई और महिला एलएफपीआर 36.1% तक पहुंच गई, जो पिछले एक साल की अवधि में इसका उच्चतम स्तर है। यह सर्वेक्षण राष्ट्रीय सांख्यिकी कार्यालय (एनएसओ) द्वारा आयोजित किया जाता है।"
+      },
+      "gu": {
+        "question": "પીરિયોડિક લેબર ફોર્સ સર્વે (PLFS) અનુસાર નવેમ્બર 2026માં ભારતનો એકંદર બેરોજગારી દર કેટલો હતો?",
+        "options": {
+          "A": "4.7%",
+          "B": "4.9%",
+          "C": "5.0%",
+          "D": "5.3%"
+        },
+        "explanation": "આંકડા અને કાર્યક્રમ અમલીકરણ મંત્રાલય (MoSPI) દ્વારા જાહેર કરાયેલ સામયિક શ્રમ દળ સર્વે (PLFS) માસિક બુલેટિન અનુસાર, ભારતનો એકંદર બેરોજગારી દર નવેમ્બર 2026 માં ઘટીને 4.7% થયો હતો જે ઓક્ટોબર 2026 માં 4.9% હતો. ગ્રામીણ અને શહેરી બંને વિસ્તારોમાં સુધારો જોવા મળ્યો હતો. ગ્રામીણ બેરોજગારી 4.2% થી ઘટીને 3.9% થઈ, જ્યારે શહેરી બેરોજગારી 6.7% થી ઘટીને 6.3% થઈ. બુલેટિન એ પણ અહેવાલ આપ્યો છે કે એકંદરે શ્રમ દળની ભાગીદારી દર વધીને 56.3% અને સ્ત્રી LFPR 36.1% પર પહોંચી ગયો છે, જે અગાઉના એક વર્ષના સમયગાળામાં તેનું સર્વોચ્ચ સ્તર છે. આ સર્વે નેશનલ સ્ટેટિસ્ટિકલ ઓફિસ (NSO) દ્વારા હાથ ધરવામાં આવે છે."
+      }
+    },
+    {
       "id": "2026-12-06-1",
       "date": "2026-12-06",
       "qno": 1,
-      "answer": "A",
-      "category": "National",
+      "answer": "B",
+      "category": "Business",
       "en": {
-        "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
+        "question": "Which company established the wholly owned subsidiary OIL Overseas IFSC Limited in GIFT City, Gujarat?",
         "options": {
-          "A": "Spotify",
-          "B": "YouTube Music",
-          "C": "Apple Music",
-          "D": "Amazon Music"
+          "A": "ONGC",
+          "B": "Oil India",
+          "C": "Indian Oil Corporation",
+          "D": "Bharat Petroleum"
         },
-        "explanation": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify India LLP on December 3, 2026, in New Delhi to support classical and folk artists in developing their digital careers. The agreement was signed by Union Minister of Culture Gajendra Singh Shekhawat and Spotify India Managing Director Amarjit Singh Batra. The initiative aims to provide mentorship, collaboration opportunities, and global recognition for traditional Indian artists. It also focuses on copyright awareness, intellectual property protection, digital distribution, and platform monetisation. Spotify launched its operations in the Indian market in 2019 and plays an important role in connecting artists with digital audiences."
+        "explanation": "Oil India Limited (OIL), a Maharatna Central Public Sector Enterprise (CPSE), incorporated its wholly owned subsidiary, OIL Overseas IFSC Limited, in GIFT City, Gujarat, on November 30, 2026. The new subsidiary was established to manage global and regional corporate treasury activities, undertake investments, and hold securities in accordance with International Financial Services Centre (IFSC) regulations. Oil India invested ₹5 crore by subscribing to 50 lakh equity shares with a face value of ₹10 each. The company operates under the administrative control of the Ministry of Petroleum and Natural Gas, with its registered office in Duliajan, Assam."
       },
       "hi": {
-        "question": "डिजिटल करियर बनाने में शास्त्रीय और लोक कलाकारों का समर्थन करने के लिए किस डिजिटल संगीत स्ट्रीमिंग प्लेटफॉर्म ने संस्कृति मंत्रालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "question": "किस कंपनी ने GIFT सिटी, गुजरात में पूर्ण स्वामित्व वाली सहायक कंपनी OIL ओवरसीज IFSC लिमिटेड की स्थापना की?",
         "options": {
-          "A": "स्पॉटिफाई करें",
-          "B": "यूट्यूब संगीत",
-          "C": "एप्पल संगीत",
-          "D": "अमेज़ॅन संगीत"
+          "A": "ओएनजीसी",
+          "B": "ऑयल इंडिया",
+          "C": "इंडियन ऑयल कॉर्पोरेशन",
+          "D": "भारत पेट्रोलियम"
         },
-        "explanation": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों को उनके डिजिटल करियर को विकसित करने में समर्थन देने के लिए 3 दिसंबर, 2026 को नई दिल्ली में Spotify India LLP के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। समझौते पर केंद्रीय संस्कृति मंत्री गजेंद्र सिंह शेखावत और स्पॉटिफ़ इंडिया के प्रबंध निदेशक अमरजीत सिंह बत्रा ने हस्ताक्षर किए। इस पहल का उद्देश्य पारंपरिक भारतीय कलाकारों को मार्गदर्शन, सहयोग के अवसर और वैश्विक मान्यता प्रदान करना है। यह कॉपीराइट जागरूकता, बौद्धिक संपदा संरक्षण, डिजिटल वितरण और प्लेटफ़ॉर्म मुद्रीकरण पर भी ध्यान केंद्रित करता है। Spotify ने 2019 में भारतीय बाजार में अपना परिचालन शुरू किया और कलाकारों को डिजिटल दर्शकों से जोड़ने में महत्वपूर्ण भूमिका निभाई।"
+        "explanation": "ऑयल इंडिया लिमिटेड (OIL), एक महारत्न सेंट्रल पब्लिक सेक्टर एंटरप्राइज (CPSE) ने 30 नवंबर, 2026 को GIFT सिटी, गुजरात में अपनी पूर्ण स्वामित्व वाली सहायक कंपनी, OIL ओवरसीज IFSC लिमिटेड को शामिल किया। नई सहायक कंपनी की स्थापना वैश्विक और क्षेत्रीय कॉर्पोरेट ट्रेजरी गतिविधियों का प्रबंधन करने, निवेश करने और अंतर्राष्ट्रीय वित्तीय सेवा केंद्र (IFSC) नियमों के अनुसार प्रतिभूतियों को रखने के लिए की गई थी। ऑयल इंडिया ने ₹10 अंकित मूल्य वाले 50 लाख इक्विटी शेयरों की सदस्यता लेकर ₹5 करोड़ का निवेश किया। कंपनी पेट्रोलियम और प्राकृतिक गैस मंत्रालय के प्रशासनिक नियंत्रण के तहत काम करती है, जिसका पंजीकृत कार्यालय असम के दुलियाजान में है।"
       },
       "gu": {
-        "question": "ક્યા ડિજિટલ મ્યુઝિક સ્ટ્રીમિંગ પ્લેટફોર્મે શાસ્ત્રીય અને લોક કલાકારોને ડિજિટલ કારકિર્દી બનાવવામાં મદદ કરવા માટે સંસ્કૃતિ મંત્રાલય સાથે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
+        "question": "કઈ કંપનીએ ગિફ્ટ સિટી, ગુજરાતમાં સંપૂર્ણ માલિકીની પેટાકંપની OIL ઓવરસીઝ IFSC લિમિટેડની સ્થાપના કરી?",
         "options": {
-          "A": "Spotify",
-          "B": "YouTube સંગીત",
-          "C": "એપલ સંગીત",
-          "D": "એમેઝોન સંગીત"
+          "A": "ઓએનજીસી",
+          "B": "ઓઈલ ઈન્ડિયા",
+          "C": "ઈન્ડિયન ઓઈલ કોર્પોરેશન",
+          "D": "ભારત પેટ્રોલિયમ"
         },
-        "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
+        "explanation": "ઓઇલ ઇન્ડિયા લિમિટેડ (OIL), એક મહારત્ન સેન્ટ્રલ પબ્લિક સેક્ટર એન્ટરપ્રાઇઝ (CPSE), તેની સંપૂર્ણ માલિકીની પેટાકંપની, OIL ઓવરસીઝ IFSC લિમિટેડ, ગિફ્ટ સિટી, ગુજરાતમાં, 30 નવેમ્બર, 2026 ના રોજ સમાવિષ્ટ કરવામાં આવી હતી. નવી પેટાકંપનીની સ્થાપના વૈશ્વિક અને પ્રાદેશિક કોર્પોરેટ ટ્રેઝરી પ્રવૃત્તિઓનું સંચાલન કરવા માટે કરવામાં આવી હતી. કેન્દ્ર (IFSC) નિયમો. ઓઈલ ઈન્ડિયાએ ₹10ની ફેસ વેલ્યુ સાથે 50 લાખ ઈક્વિટી શેરમાં સબ્સ્ક્રાઇબ કરીને ₹5 કરોડનું રોકાણ કર્યું. કંપની પેટ્રોલિયમ અને કુદરતી ગેસ મંત્રાલયના વહીવટી નિયંત્રણ હેઠળ કામ કરે છે, તેની રજિસ્ટર્ડ ઓફિસ દુલિયાજાન, આસામમાં છે."
       }
     },
     {
       "id": "2026-12-06-2",
       "date": "2026-12-06",
       "qno": 2,
-      "answer": "B",
-      "category": "Defence",
-      "en": {
-        "question": "In which city was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
-        "options": {
-          "A": "New Delhi",
-          "B": "Jaipur",
-          "C": "Mumbai",
-          "D": "Hyderabad"
-        },
-        "explanation": "The 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting concluded in Jaipur, Rajasthan, on December 3, 2026. The meeting was co-chaired by Shri Amitabh Prasad, Joint Secretary in the Ministry of Defence, and Major General Fadhil Omary Nondo, Land Force Commander of Tanzania. Both countries discussed strengthening defence cooperation in areas such as Unmanned Aerial Systems (UAS), counter-drone technology, military medicine, and counter-terrorism operations. They also explored opportunities for joint production of drone and counter-drone systems. India and Tanzania's defence partnership is based on a Memorandum of Understanding signed in 2003."
-      },
-      "hi": {
-        "question": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (JDCC) की बैठक किस शहर में आयोजित की गई?",
-        "options": {
-          "A": "नई दिल्ली",
-          "B": "जयपुर",
-          "C": "मुंबई",
-          "D": "हैदराबाद"
-        },
-        "explanation": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (जेडीसीसी) की बैठक 3 दिसंबर, 2026 को जयपुर, राजस्थान में संपन्न हुई। बैठक की सह-अध्यक्षता रक्षा मंत्रालय में संयुक्त सचिव श्री अमिताभ प्रसाद और तंजानिया के भूमि बल कमांडर मेजर जनरल फादिल ओमारी नॉनडो ने की। दोनों देशों ने मानव रहित हवाई प्रणाली (यूएएस), ड्रोन-विरोधी तकनीक, सैन्य चिकित्सा और आतंकवाद-रोधी अभियानों जैसे क्षेत्रों में रक्षा सहयोग को मजबूत करने पर चर्चा की। उन्होंने ड्रोन और काउंटर-ड्रोन सिस्टम के संयुक्त उत्पादन के अवसर भी तलाशे। भारत और तंजानिया की रक्षा साझेदारी 2003 में हस्ताक्षरित एक समझौता ज्ञापन पर आधारित है।"
-      },
-      "gu": {
-        "question": "5મી ભારત-તાંઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક કયા શહેરમાં યોજાઈ હતી?",
-        "options": {
-          "A": "નવી દિલ્હી",
-          "B": "જયપુર",
-          "C": "મુંબઈ",
-          "D": "હૈદરાબાદ"
-        },
-        "explanation": "5મી ભારત-તાન્ઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક 3 ડિસેમ્બર, 2026ના રોજ રાજસ્થાનના જયપુરમાં પૂર્ણ થઈ. આ બેઠકની સહ-અધ્યક્ષતા શ્રી અમિતાભ પ્રસાદ, સંરક્ષણ મંત્રાલયના સંયુક્ત સચિવ અને તાંઝાનિયાના લેન્ડ ફોર્સ કમાન્ડર મેજર જનરલ ફાદિલ ઓમરી નોન્ડોએ કરી હતી. બંને દેશોએ માનવરહિત એરિયલ સિસ્ટમ્સ (UAS), કાઉન્ટર-ડ્રોન ટેક્નોલોજી, મિલિટરી મેડિસિન અને આતંકવાદ વિરોધી કામગીરી જેવા ક્ષેત્રોમાં સંરક્ષણ સહયોગને મજબૂત કરવા ચર્ચા કરી હતી. તેઓએ ડ્રોન અને કાઉન્ટર-ડ્રોન સિસ્ટમના સંયુક્ત ઉત્પાદન માટેની તકોની પણ શોધ કરી. ભારત અને તાંઝાનિયાની સંરક્ષણ ભાગીદારી 2003માં હસ્તાક્ષર કરાયેલા સમજૂતી કરાર પર આધારિત છે."
-      }
-    },
-    {
-      "id": "2026-12-06-3",
-      "date": "2026-12-06",
-      "qno": 3,
       "answer": "A",
       "category": "State",
       "en": {
@@ -76959,6 +77627,43 @@
           "D": "સાલેમ"
         },
         "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
+      }
+    },
+    {
+      "id": "2026-12-06-3",
+      "date": "2026-12-06",
+      "qno": 3,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "In which city was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
+        "options": {
+          "A": "New Delhi",
+          "B": "Jaipur",
+          "C": "Mumbai",
+          "D": "Hyderabad"
+        },
+        "explanation": "The 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting concluded in Jaipur, Rajasthan, on December 3, 2026. The meeting was co-chaired by Shri Amitabh Prasad, Joint Secretary in the Ministry of Defence, and Major General Fadhil Omary Nondo, Land Force Commander of Tanzania. Both countries discussed strengthening defence cooperation in areas such as Unmanned Aerial Systems (UAS), counter-drone technology, military medicine, and counter-terrorism operations. They also explored opportunities for joint production of drone and counter-drone systems. India and Tanzania's defence partnership is based on a Memorandum of Understanding signed in 2003."
+      },
+      "hi": {
+        "question": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (JDCC) की बैठक किस शहर में आयोजित की गई?",
+        "options": {
+          "A": "नई दिल्ली",
+          "B": "जयपुर",
+          "C": "मुंबई",
+          "D": "हैदराबाद"
+        },
+        "explanation": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (जेडीसीसी) की बैठक 3 दिसंबर, 2026 को जयपुर, राजस्थान में संपन्न हुई। बैठक की सह-अध्यक्षता रक्षा मंत्रालय में संयुक्त सचिव श्री अमिताभ प्रसाद और तंजानिया के भूमि बल कमांडर मेजर जनरल फादिल ओमारी नॉनडो ने की। दोनों देशों ने मानव रहित हवाई प्रणाली (यूएएस), ड्रोन-विरोधी तकनीक, सैन्य चिकित्सा और आतंकवाद-रोधी अभियानों जैसे क्षेत्रों में रक्षा सहयोग को मजबूत करने पर चर्चा की। उन्होंने ड्रोन और काउंटर-ड्रोन सिस्टम के संयुक्त उत्पादन के अवसर भी तलाशे। भारत और तंजानिया की रक्षा साझेदारी 2003 में हस्ताक्षरित एक समझौता ज्ञापन पर आधारित है।"
+      },
+      "gu": {
+        "question": "5મી ભારત-તાંઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક કયા શહેરમાં યોજાઈ હતી?",
+        "options": {
+          "A": "નવી દિલ્હી",
+          "B": "જયપુર",
+          "C": "મુંબઈ",
+          "D": "હૈદરાબાદ"
+        },
+        "explanation": "5મી ભારત-તાન્ઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક 3 ડિસેમ્બર, 2026ના રોજ રાજસ્થાનના જયપુરમાં પૂર્ણ થઈ. આ બેઠકની સહ-અધ્યક્ષતા શ્રી અમિતાભ પ્રસાદ, સંરક્ષણ મંત્રાલયના સંયુક્ત સચિવ અને તાંઝાનિયાના લેન્ડ ફોર્સ કમાન્ડર મેજર જનરલ ફાદિલ ઓમરી નોન્ડોએ કરી હતી. બંને દેશોએ માનવરહિત એરિયલ સિસ્ટમ્સ (UAS), કાઉન્ટર-ડ્રોન ટેક્નોલોજી, મિલિટરી મેડિસિન અને આતંકવાદ વિરોધી કામગીરી જેવા ક્ષેત્રોમાં સંરક્ષણ સહયોગને મજબૂત કરવા ચર્ચા કરી હતી. તેઓએ ડ્રોન અને કાઉન્ટર-ડ્રોન સિસ્ટમના સંયુક્ત ઉત્પાદન માટેની તકોની પણ શોધ કરી. ભારત અને તાંઝાનિયાની સંરક્ષણ ભાગીદારી 2003માં હસ્તાક્ષર કરાયેલા સમજૂતી કરાર પર આધારિત છે."
       }
     },
     {
@@ -77002,6 +77707,43 @@
       "id": "2026-12-06-5",
       "date": "2026-12-06",
       "qno": 5,
+      "answer": "A",
+      "category": "National",
+      "en": {
+        "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
+        "options": {
+          "A": "Spotify",
+          "B": "YouTube Music",
+          "C": "Apple Music",
+          "D": "Amazon Music"
+        },
+        "explanation": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify India LLP on December 3, 2026, in New Delhi to support classical and folk artists in developing their digital careers. The agreement was signed by Union Minister of Culture Gajendra Singh Shekhawat and Spotify India Managing Director Amarjit Singh Batra. The initiative aims to provide mentorship, collaboration opportunities, and global recognition for traditional Indian artists. It also focuses on copyright awareness, intellectual property protection, digital distribution, and platform monetisation. Spotify launched its operations in the Indian market in 2019 and plays an important role in connecting artists with digital audiences."
+      },
+      "hi": {
+        "question": "डिजिटल करियर बनाने में शास्त्रीय और लोक कलाकारों का समर्थन करने के लिए किस डिजिटल संगीत स्ट्रीमिंग प्लेटफॉर्म ने संस्कृति मंत्रालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "options": {
+          "A": "स्पॉटिफाई करें",
+          "B": "यूट्यूब संगीत",
+          "C": "एप्पल संगीत",
+          "D": "अमेज़ॅन संगीत"
+        },
+        "explanation": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों को उनके डिजिटल करियर को विकसित करने में समर्थन देने के लिए 3 दिसंबर, 2026 को नई दिल्ली में Spotify India LLP के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। समझौते पर केंद्रीय संस्कृति मंत्री गजेंद्र सिंह शेखावत और स्पॉटिफ़ इंडिया के प्रबंध निदेशक अमरजीत सिंह बत्रा ने हस्ताक्षर किए। इस पहल का उद्देश्य पारंपरिक भारतीय कलाकारों को मार्गदर्शन, सहयोग के अवसर और वैश्विक मान्यता प्रदान करना है। यह कॉपीराइट जागरूकता, बौद्धिक संपदा संरक्षण, डिजिटल वितरण और प्लेटफ़ॉर्म मुद्रीकरण पर भी ध्यान केंद्रित करता है। Spotify ने 2019 में भारतीय बाजार में अपना परिचालन शुरू किया और कलाकारों को डिजिटल दर्शकों से जोड़ने में महत्वपूर्ण भूमिका निभाई।"
+      },
+      "gu": {
+        "question": "ક્યા ડિજિટલ મ્યુઝિક સ્ટ્રીમિંગ પ્લેટફોર્મે શાસ્ત્રીય અને લોક કલાકારોને ડિજિટલ કારકિર્દી બનાવવામાં મદદ કરવા માટે સંસ્કૃતિ મંત્રાલય સાથે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
+        "options": {
+          "A": "Spotify",
+          "B": "YouTube સંગીત",
+          "C": "એપલ સંગીત",
+          "D": "એમેઝોન સંગીત"
+        },
+        "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-6",
+      "date": "2026-12-06",
+      "qno": 6,
       "answer": "C",
       "category": "State",
       "en": {
@@ -77036,120 +77778,9 @@
       }
     },
     {
-      "id": "2026-12-06-6",
-      "date": "2026-12-06",
-      "qno": 6,
-      "answer": "B",
-      "category": "Business",
-      "en": {
-        "question": "Which company established the wholly owned subsidiary OIL Overseas IFSC Limited in GIFT City, Gujarat?",
-        "options": {
-          "A": "ONGC",
-          "B": "Oil India",
-          "C": "Indian Oil Corporation",
-          "D": "Bharat Petroleum"
-        },
-        "explanation": "Oil India Limited (OIL), a Maharatna Central Public Sector Enterprise (CPSE), incorporated its wholly owned subsidiary, OIL Overseas IFSC Limited, in GIFT City, Gujarat, on November 30, 2026. The new subsidiary was established to manage global and regional corporate treasury activities, undertake investments, and hold securities in accordance with International Financial Services Centre (IFSC) regulations. Oil India invested ₹5 crore by subscribing to 50 lakh equity shares with a face value of ₹10 each. The company operates under the administrative control of the Ministry of Petroleum and Natural Gas, with its registered office in Duliajan, Assam."
-      },
-      "hi": {
-        "question": "किस कंपनी ने GIFT सिटी, गुजरात में पूर्ण स्वामित्व वाली सहायक कंपनी OIL ओवरसीज IFSC लिमिटेड की स्थापना की?",
-        "options": {
-          "A": "ओएनजीसी",
-          "B": "ऑयल इंडिया",
-          "C": "इंडियन ऑयल कॉर्पोरेशन",
-          "D": "भारत पेट्रोलियम"
-        },
-        "explanation": "ऑयल इंडिया लिमिटेड (OIL), एक महारत्न सेंट्रल पब्लिक सेक्टर एंटरप्राइज (CPSE) ने 30 नवंबर, 2026 को GIFT सिटी, गुजरात में अपनी पूर्ण स्वामित्व वाली सहायक कंपनी, OIL ओवरसीज IFSC लिमिटेड को शामिल किया। नई सहायक कंपनी की स्थापना वैश्विक और क्षेत्रीय कॉर्पोरेट ट्रेजरी गतिविधियों का प्रबंधन करने, निवेश करने और अंतर्राष्ट्रीय वित्तीय सेवा केंद्र (IFSC) नियमों के अनुसार प्रतिभूतियों को रखने के लिए की गई थी। ऑयल इंडिया ने ₹10 अंकित मूल्य वाले 50 लाख इक्विटी शेयरों की सदस्यता लेकर ₹5 करोड़ का निवेश किया। कंपनी पेट्रोलियम और प्राकृतिक गैस मंत्रालय के प्रशासनिक नियंत्रण के तहत काम करती है, जिसका पंजीकृत कार्यालय असम के दुलियाजान में है।"
-      },
-      "gu": {
-        "question": "કઈ કંપનીએ ગિફ્ટ સિટી, ગુજરાતમાં સંપૂર્ણ માલિકીની પેટાકંપની OIL ઓવરસીઝ IFSC લિમિટેડની સ્થાપના કરી?",
-        "options": {
-          "A": "ઓએનજીસી",
-          "B": "ઓઈલ ઈન્ડિયા",
-          "C": "ઈન્ડિયન ઓઈલ કોર્પોરેશન",
-          "D": "ભારત પેટ્રોલિયમ"
-        },
-        "explanation": "ઓઇલ ઇન્ડિયા લિમિટેડ (OIL), એક મહારત્ન સેન્ટ્રલ પબ્લિક સેક્ટર એન્ટરપ્રાઇઝ (CPSE), તેની સંપૂર્ણ માલિકીની પેટાકંપની, OIL ઓવરસીઝ IFSC લિમિટેડ, ગિફ્ટ સિટી, ગુજરાતમાં, 30 નવેમ્બર, 2026 ના રોજ સમાવિષ્ટ કરવામાં આવી હતી. નવી પેટાકંપનીની સ્થાપના વૈશ્વિક અને પ્રાદેશિક કોર્પોરેટ ટ્રેઝરી પ્રવૃત્તિઓનું સંચાલન કરવા માટે કરવામાં આવી હતી. કેન્દ્ર (IFSC) નિયમો. ઓઈલ ઈન્ડિયાએ ₹10ની ફેસ વેલ્યુ સાથે 50 લાખ ઈક્વિટી શેરમાં સબ્સ્ક્રાઇબ કરીને ₹5 કરોડનું રોકાણ કર્યું. કંપની પેટ્રોલિયમ અને કુદરતી ગેસ મંત્રાલયના વહીવટી નિયંત્રણ હેઠળ કામ કરે છે, તેની રજિસ્ટર્ડ ઓફિસ દુલિયાજાન, આસામમાં છે."
-      }
-    },
-    {
       "id": "2026-11-29-1",
       "date": "2026-11-29",
       "qno": 1,
-      "answer": "A",
-      "category": "State",
-      "en": {
-        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
-        "options": {
-          "A": "Uttarakhand",
-          "B": "Himachal Pradesh",
-          "C": "Uttar Pradesh",
-          "D": "Haryana"
-        },
-        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
-      },
-      "hi": {
-        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
-        "options": {
-          "A": "उत्तराखंड",
-          "B": "हिमाचल प्रदेश",
-          "C": "उत्तर प्रदेश",
-          "D": "हरियाणा"
-        },
-        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
-      },
-      "gu": {
-        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
-        "options": {
-          "A": "ઉત્તરાખંડ",
-          "B": "હિમાચલ પ્રદેશ",
-          "C": "ઉત્તર પ્રદેશ",
-          "D": "હરિયાણા"
-        },
-        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
-      }
-    },
-    {
-      "id": "2026-11-29-2",
-      "date": "2026-11-29",
-      "qno": 2,
-      "answer": "A",
-      "category": "Science",
-      "en": {
-        "question": "At which institution was India's first dedicated Human Metabolic Chamber Facility inaugurated?",
-        "options": {
-          "A": "CMC Vellore",
-          "B": "AIIMS New Delhi",
-          "C": "Tata Memorial Hospital",
-          "D": "JIPMER Puducherry"
-        },
-        "explanation": "India's first dedicated Human Metabolic Chamber Facility was inaugurated at Christian Medical College (CMC), Vellore, on November 23, 2026, by Union Health Secretary Punya Salila Srivastava. The facility was jointly established by the Tata Institute of Fundamental Research (TIFR) and CMC Vellore to advance research on metabolic disorders. It functions as a room-sized calorimeter that measures oxygen consumption and carbon dioxide production to calculate an individual's total energy expenditure over 24 hours or longer. It also helps researchers understand how the human body uses fats and carbohydrates during meals, physical activity and sleep. The facility is expected to support research into obesity, diabetes and other metabolic conditions."
-      },
-      "hi": {
-        "question": "भारत की पहली समर्पित मानव मेटाबोलिक चैंबर सुविधा का उद्घाटन किस संस्थान में किया गया?",
-        "options": {
-          "A": "सीएमसी वेल्लोर",
-          "B": "एम्स नई दिल्ली",
-          "C": "टाटा मेमोरियल हॉस्पिटल",
-          "D": "JIPMER पुडुचेरी"
-        },
-        "explanation": "भारत's पहला dedicated Human Metabolic Chamber Facility था inaugurated पर Christian Medical College (CMC), Vellore, पर November 23, 2026, द्वारा Union Health Secretary Punya Salila Srivastava.  facility था jointly established द्वारा  Tata Institute का Fundamental Research (TIFR) और CMC Vellore को advance research पर metabolic disorders. It functions as एक room-sized calorimeter वह measures oxygen consumption और carbon dioxide production को calculate एक individual' का कुल ऊर्जा व्यय 24 घंटे या उससे अधिक। यह शोधकर्ताओं को यह समझने में भी मदद करता है कि मानव शरीर भोजन, शारीरिक गतिविधि और नींद के दौरान वसा और कार्बोहाइड्रेट का उपयोग कैसे करता है। इस सुविधा से मोटापा, मधुमेह और अन्य चयापचय स्थितियों पर अनुसंधान में सहायता मिलने की उम्मीद है।"
-      },
-      "gu": {
-        "question": "ભારતની પ્રથમ સમર્પિત હ્યુમન મેટાબોલિક ચેમ્બર ફેસિલિટીનું ઉદ્ઘાટન કઈ સંસ્થામાં કરવામાં આવ્યું હતું?",
-        "options": {
-          "A": "સીએમસી વેલ્લોર",
-          "B": "એઈમ્સ નવી દિલ્હી",
-          "C": "ટાટા મેમોરિયલ હોસ્પિટલ",
-          "D": "JIPMER પુડુચેરી"
-        },
-        "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
-      }
-    },
-    {
-      "id": "2026-11-29-3",
-      "date": "2026-11-29",
-      "qno": 3,
       "answer": "C",
       "category": "National",
       "en": {
@@ -77184,46 +77815,46 @@
       }
     },
     {
-      "id": "2026-11-29-4",
+      "id": "2026-11-29-2",
       "date": "2026-11-29",
-      "qno": 4,
-      "answer": "B",
-      "category": "Important Days",
+      "qno": 2,
+      "answer": "A",
+      "category": "State",
       "en": {
-        "question": "When is International Jaguar Day observed annually to promote awareness about jaguar conservation?",
+        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
         "options": {
-          "A": "November 27",
-          "B": "November 29",
-          "C": "December 3",
-          "D": "October 29"
+          "A": "Uttarakhand",
+          "B": "Himachal Pradesh",
+          "C": "Uttar Pradesh",
+          "D": "Haryana"
         },
-        "explanation": "International Jaguar Day is observed every year on November 29 to raise awareness about the conservation of the jaguar (Panthera onca), the largest wild cat in the Americas. The day was established in 2018 as part of an international conservation initiative involving jaguar-range countries and conservation organisations. The date was designated under the Jaguar 2030 Conservation Roadmap for the Americas, launched at the 14th Conference of the Parties to the Convention on Biological Diversity in Egypt. The observance promotes international cooperation, habitat protection, wildlife corridors and efforts to reduce human-jaguar conflict."
+        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
       },
       "hi": {
-        "question": "जगुआर संरक्षण के बारे में जागरूकता को बढ़ावा देने के लिए प्रतिवर्ष अंतर्राष्ट्रीय जगुआर दिवस कब मनाया जाता है?",
+        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
         "options": {
-          "A": "27 नवंबर",
-          "B": "29 नवंबर",
-          "C": "3 दिसंबर",
-          "D": "29 अक्टूबर"
+          "A": "उत्तराखंड",
+          "B": "हिमाचल प्रदेश",
+          "C": "उत्तर प्रदेश",
+          "D": "हरियाणा"
         },
-        "explanation": "अमेरिका की सबसे बड़ी जंगली बिल्ली जगुआर (पेंथेरा ओंका) के संरक्षण के बारे में जागरूकता बढ़ाने के लिए हर साल 29 नवंबर को अंतर्राष्ट्रीय जगुआर दिवस मनाया जाता है। इस दिन की स्थापना 2018 में जगुआर-रेंज देशों और संरक्षण संगठनों को शामिल एक अंतरराष्ट्रीय संरक्षण पहल के हिस्से के रूप में की गई थी। यह तारीख अमेरिका के लिए जगुआर 2030 संरक्षण रोडमैप के तहत निर्दिष्ट की गई थी, जिसे मिस्र में जैविक विविधता पर कन्वेंशन के पक्षकारों के 14वें सम्मेलन में लॉन्च किया गया था। यह आयोजन अंतर्राष्ट्रीय सहयोग, आवास संरक्षण, वन्यजीव गलियारों और मानव-जगुआर संघर्ष को कम करने के प्रयासों को बढ़ावा देता है।"
+        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
       },
       "gu": {
-        "question": "જગુઆર સંરક્ષણ અંગે જાગૃતિ લાવવા માટે દર વર્ષે આંતરરાષ્ટ્રીય જગુઆર દિવસ ક્યારે ઉજવવામાં આવે છે?",
+        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
         "options": {
-          "A": "27 નવેમ્બર",
-          "B": "29 નવેમ્બર",
-          "C": "3 ડિસેમ્બર",
-          "D": "ઓક્ટોબર 29"
+          "A": "ઉત્તરાખંડ",
+          "B": "હિમાચલ પ્રદેશ",
+          "C": "ઉત્તર પ્રદેશ",
+          "D": "હરિયાણા"
         },
-        "explanation": "અમેરિકાની સૌથી મોટી જંગલી બિલાડી જગુઆર (પેન્થેરા ઓન્કા) ના સંરક્ષણ અંગે જાગૃતિ લાવવા દર વર્ષે 29 નવેમ્બરે આંતરરાષ્ટ્રીય જગુઆર દિવસ મનાવવામાં આવે છે. જગુઆર-શ્રેણીના દેશો અને સંરક્ષણ સંસ્થાઓને સામેલ કરતી આંતરરાષ્ટ્રીય સંરક્ષણ પહેલના ભાગરૂપે 2018માં આ દિવસની સ્થાપના કરવામાં આવી હતી. આ તારીખ અમેરિકા માટે જગુઆર 2030 સંરક્ષણ રોડમેપ હેઠળ નિયુક્ત કરવામાં આવી હતી, જે ઇજિપ્તમાં જૈવિક વિવિધતા પરના સંમેલનમાં પક્ષકારોની 14મી કોન્ફરન્સમાં શરૂ કરવામાં આવી હતી. આ પાલન આંતરરાષ્ટ્રીય સહકાર, વસવાટ સંરક્ષણ, વન્યજીવન કોરિડોર અને માનવ-જગુઆર સંઘર્ષ ઘટાડવાના પ્રયાસોને પ્રોત્સાહન આપે છે."
+        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
       }
     },
     {
-      "id": "2026-11-29-5",
+      "id": "2026-11-29-3",
       "date": "2026-11-29",
-      "qno": 5,
+      "qno": 3,
       "answer": "B",
       "category": "Technology",
       "en": {
@@ -77258,9 +77889,46 @@
       }
     },
     {
-      "id": "2026-11-29-6",
+      "id": "2026-11-29-4",
       "date": "2026-11-29",
-      "qno": 6,
+      "qno": 4,
+      "answer": "A",
+      "category": "Science",
+      "en": {
+        "question": "At which institution was India's first dedicated Human Metabolic Chamber Facility inaugurated?",
+        "options": {
+          "A": "CMC Vellore",
+          "B": "AIIMS New Delhi",
+          "C": "Tata Memorial Hospital",
+          "D": "JIPMER Puducherry"
+        },
+        "explanation": "India's first dedicated Human Metabolic Chamber Facility was inaugurated at Christian Medical College (CMC), Vellore, on November 23, 2026, by Union Health Secretary Punya Salila Srivastava. The facility was jointly established by the Tata Institute of Fundamental Research (TIFR) and CMC Vellore to advance research on metabolic disorders. It functions as a room-sized calorimeter that measures oxygen consumption and carbon dioxide production to calculate an individual's total energy expenditure over 24 hours or longer. It also helps researchers understand how the human body uses fats and carbohydrates during meals, physical activity and sleep. The facility is expected to support research into obesity, diabetes and other metabolic conditions."
+      },
+      "hi": {
+        "question": "भारत की पहली समर्पित मानव मेटाबोलिक चैंबर सुविधा का उद्घाटन किस संस्थान में किया गया?",
+        "options": {
+          "A": "सीएमसी वेल्लोर",
+          "B": "एम्स नई दिल्ली",
+          "C": "टाटा मेमोरियल हॉस्पिटल",
+          "D": "JIPMER पुडुचेरी"
+        },
+        "explanation": "भारत's पहला dedicated Human Metabolic Chamber Facility था inaugurated पर Christian Medical College (CMC), Vellore, पर November 23, 2026, द्वारा Union Health Secretary Punya Salila Srivastava.  facility था jointly established द्वारा  Tata Institute का Fundamental Research (TIFR) और CMC Vellore को advance research पर metabolic disorders. It functions as एक room-sized calorimeter वह measures oxygen consumption और carbon dioxide production को calculate एक individual' का कुल ऊर्जा व्यय 24 घंटे या उससे अधिक। यह शोधकर्ताओं को यह समझने में भी मदद करता है कि मानव शरीर भोजन, शारीरिक गतिविधि और नींद के दौरान वसा और कार्बोहाइड्रेट का उपयोग कैसे करता है। इस सुविधा से मोटापा, मधुमेह और अन्य चयापचय स्थितियों पर अनुसंधान में सहायता मिलने की उम्मीद है।"
+      },
+      "gu": {
+        "question": "ભારતની પ્રથમ સમર્પિત હ્યુમન મેટાબોલિક ચેમ્બર ફેસિલિટીનું ઉદ્ઘાટન કઈ સંસ્થામાં કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "સીએમસી વેલ્લોર",
+          "B": "એઈમ્સ નવી દિલ્હી",
+          "C": "ટાટા મેમોરિયલ હોસ્પિટલ",
+          "D": "JIPMER પુડુચેરી"
+        },
+        "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
+      }
+    },
+    {
+      "id": "2026-11-29-5",
+      "date": "2026-11-29",
+      "qno": 5,
       "answer": "D",
       "category": "Technology",
       "en": {
@@ -77292,6 +77960,43 @@
           "D": "ભારતજન"
         },
         "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
+      }
+    },
+    {
+      "id": "2026-11-29-6",
+      "date": "2026-11-29",
+      "qno": 6,
+      "answer": "B",
+      "category": "Important Days",
+      "en": {
+        "question": "When is International Jaguar Day observed annually to promote awareness about jaguar conservation?",
+        "options": {
+          "A": "November 27",
+          "B": "November 29",
+          "C": "December 3",
+          "D": "October 29"
+        },
+        "explanation": "International Jaguar Day is observed every year on November 29 to raise awareness about the conservation of the jaguar (Panthera onca), the largest wild cat in the Americas. The day was established in 2018 as part of an international conservation initiative involving jaguar-range countries and conservation organisations. The date was designated under the Jaguar 2030 Conservation Roadmap for the Americas, launched at the 14th Conference of the Parties to the Convention on Biological Diversity in Egypt. The observance promotes international cooperation, habitat protection, wildlife corridors and efforts to reduce human-jaguar conflict."
+      },
+      "hi": {
+        "question": "जगुआर संरक्षण के बारे में जागरूकता को बढ़ावा देने के लिए प्रतिवर्ष अंतर्राष्ट्रीय जगुआर दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "27 नवंबर",
+          "B": "29 नवंबर",
+          "C": "3 दिसंबर",
+          "D": "29 अक्टूबर"
+        },
+        "explanation": "अमेरिका की सबसे बड़ी जंगली बिल्ली जगुआर (पेंथेरा ओंका) के संरक्षण के बारे में जागरूकता बढ़ाने के लिए हर साल 29 नवंबर को अंतर्राष्ट्रीय जगुआर दिवस मनाया जाता है। इस दिन की स्थापना 2018 में जगुआर-रेंज देशों और संरक्षण संगठनों को शामिल एक अंतरराष्ट्रीय संरक्षण पहल के हिस्से के रूप में की गई थी। यह तारीख अमेरिका के लिए जगुआर 2030 संरक्षण रोडमैप के तहत निर्दिष्ट की गई थी, जिसे मिस्र में जैविक विविधता पर कन्वेंशन के पक्षकारों के 14वें सम्मेलन में लॉन्च किया गया था। यह आयोजन अंतर्राष्ट्रीय सहयोग, आवास संरक्षण, वन्यजीव गलियारों और मानव-जगुआर संघर्ष को कम करने के प्रयासों को बढ़ावा देता है।"
+      },
+      "gu": {
+        "question": "જગુઆર સંરક્ષણ અંગે જાગૃતિ લાવવા માટે દર વર્ષે આંતરરાષ્ટ્રીય જગુઆર દિવસ ક્યારે ઉજવવામાં આવે છે?",
+        "options": {
+          "A": "27 નવેમ્બર",
+          "B": "29 નવેમ્બર",
+          "C": "3 ડિસેમ્બર",
+          "D": "ઓક્ટોબર 29"
+        },
+        "explanation": "અમેરિકાની સૌથી મોટી જંગલી બિલાડી જગુઆર (પેન્થેરા ઓન્કા) ના સંરક્ષણ અંગે જાગૃતિ લાવવા દર વર્ષે 29 નવેમ્બરે આંતરરાષ્ટ્રીય જગુઆર દિવસ મનાવવામાં આવે છે. જગુઆર-શ્રેણીના દેશો અને સંરક્ષણ સંસ્થાઓને સામેલ કરતી આંતરરાષ્ટ્રીય સંરક્ષણ પહેલના ભાગરૂપે 2018માં આ દિવસની સ્થાપના કરવામાં આવી હતી. આ તારીખ અમેરિકા માટે જગુઆર 2030 સંરક્ષણ રોડમેપ હેઠળ નિયુક્ત કરવામાં આવી હતી, જે ઇજિપ્તમાં જૈવિક વિવિધતા પરના સંમેલનમાં પક્ષકારોની 14મી કોન્ફરન્સમાં શરૂ કરવામાં આવી હતી. આ પાલન આંતરરાષ્ટ્રીય સહકાર, વસવાટ સંરક્ષણ, વન્યજીવન કોરિડોર અને માનવ-જગુઆર સંઘર્ષ ઘટાડવાના પ્રયાસોને પ્રોત્સાહન આપે છે."
       }
     }
   ]
