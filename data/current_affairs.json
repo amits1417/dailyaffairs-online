@@ -77560,43 +77560,6 @@
       "date": "2026-12-06",
       "qno": 1,
       "answer": "A",
-      "category": "State",
-      "en": {
-        "question": "In which district of Tamil Nadu was the first Toda Embroidery Cluster inaugurated to preserve traditional tribal handicrafts?",
-        "options": {
-          "A": "Nilgiris",
-          "B": "Coimbatore",
-          "C": "Erode",
-          "D": "Salem"
-        },
-        "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu on December 2, 2026, by the Ministry of Tribal Affairs. The initiative aims to preserve and promote the traditional embroidery skills of the Toda tribal community, which is classified as a Particularly Vulnerable Tribal Group (PVTG). The project has received a financial allocation of ₹1.12 crore and is being implemented through the National Design Centre (NDC). It includes training and production facilities, business development support, and a dedicated brand named \"Puhoor – Threads of Toda\" to improve the market reach of traditional tribal products."
-      },
-      "hi": {
-        "question": "पारंपरिक आदिवासी हस्तशिल्प को संरक्षित करने के लिए तमिलनाडु के किस जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था?",
-        "options": {
-          "A": "नीलगिरी",
-          "B": "कोयंबटूर",
-          "C": "इरोड",
-          "D": "सेलम"
-        },
-        "explanation": "जनजातीय मामलों के मंत्रालय द्वारा 2 दिसंबर, 2026 को तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था। इस पहल का उद्देश्य टोडा आदिवासी समुदाय के पारंपरिक कढ़ाई कौशल को संरक्षित और बढ़ावा देना है, जिसे विशेष रूप से कमजोर जनजातीय समूह (पीवीटीजी) के रूप में वर्गीकृत किया गया है। परियोजना को ₹1.12 करोड़ का वित्तीय आवंटन प्राप्त हुआ है और इसे राष्ट्रीय डिजाइन केंद्र (एनडीसी) के माध्यम से कार्यान्वित किया जा रहा है। इसमें पारंपरिक जनजातीय उत्पादों की बाजार पहुंच में सुधार के लिए प्रशिक्षण और उत्पादन सुविधाएं, व्यवसाय विकास सहायता और \"Puhoor – Threads का Toda\" नामक एक समर्पित ब्रांड शामिल है।"
-      },
-      "gu": {
-        "question": "તમિલનાડુના કયા જિલ્લામાં પરંપરાગત આદિવાસી હસ્તકલાને સાચવવા માટે પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
-        "options": {
-          "A": "નીલગીરી",
-          "B": "કોઈમ્બતુર",
-          "C": "ઇરોડ",
-          "D": "સાલેમ"
-        },
-        "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
-      }
-    },
-    {
-      "id": "2026-12-06-2",
-      "date": "2026-12-06",
-      "qno": 2,
-      "answer": "A",
       "category": "National",
       "en": {
         "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
@@ -77627,6 +77590,43 @@
           "D": "એમેઝોન સંગીત"
         },
         "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-2",
+      "date": "2026-12-06",
+      "qno": 2,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "In which district of Tamil Nadu was the first Toda Embroidery Cluster inaugurated to preserve traditional tribal handicrafts?",
+        "options": {
+          "A": "Nilgiris",
+          "B": "Coimbatore",
+          "C": "Erode",
+          "D": "Salem"
+        },
+        "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu on December 2, 2026, by the Ministry of Tribal Affairs. The initiative aims to preserve and promote the traditional embroidery skills of the Toda tribal community, which is classified as a Particularly Vulnerable Tribal Group (PVTG). The project has received a financial allocation of ₹1.12 crore and is being implemented through the National Design Centre (NDC). It includes training and production facilities, business development support, and a dedicated brand named \"Puhoor – Threads of Toda\" to improve the market reach of traditional tribal products."
+      },
+      "hi": {
+        "question": "पारंपरिक आदिवासी हस्तशिल्प को संरक्षित करने के लिए तमिलनाडु के किस जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था?",
+        "options": {
+          "A": "नीलगिरी",
+          "B": "कोयंबटूर",
+          "C": "इरोड",
+          "D": "सेलम"
+        },
+        "explanation": "जनजातीय मामलों के मंत्रालय द्वारा 2 दिसंबर, 2026 को तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था। इस पहल का उद्देश्य टोडा आदिवासी समुदाय के पारंपरिक कढ़ाई कौशल को संरक्षित और बढ़ावा देना है, जिसे विशेष रूप से कमजोर जनजातीय समूह (पीवीटीजी) के रूप में वर्गीकृत किया गया है। परियोजना को ₹1.12 करोड़ का वित्तीय आवंटन प्राप्त हुआ है और इसे राष्ट्रीय डिजाइन केंद्र (एनडीसी) के माध्यम से कार्यान्वित किया जा रहा है। इसमें पारंपरिक जनजातीय उत्पादों की बाजार पहुंच में सुधार के लिए प्रशिक्षण और उत्पादन सुविधाएं, व्यवसाय विकास सहायता और \"Puhoor – Threads का Toda\" नामक एक समर्पित ब्रांड शामिल है।"
+      },
+      "gu": {
+        "question": "તમિલનાડુના કયા જિલ્લામાં પરંપરાગત આદિવાસી હસ્તકલાને સાચવવા માટે પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "નીલગીરી",
+          "B": "કોઈમ્બતુર",
+          "C": "ઇરોડ",
+          "D": "સાલેમ"
+        },
+        "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
       }
     },
     {
@@ -77670,6 +77670,43 @@
       "id": "2026-12-06-4",
       "date": "2026-12-06",
       "qno": 4,
+      "answer": "C",
+      "category": "State",
+      "en": {
+        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
+        "options": {
+          "A": "Telangana",
+          "B": "Karnataka",
+          "C": "Andhra Pradesh",
+          "D": "Tamil Nadu"
+        },
+        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
+      },
+      "hi": {
+        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
+        "options": {
+          "A": "तेलंगाना",
+          "B": "कर्नाटक",
+          "C": "आंध्र प्रदेश",
+          "D": "तमिलनाडु"
+        },
+        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
+      },
+      "gu": {
+        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
+        "options": {
+          "A": "તેલંગાણા",
+          "B": "કર્ણાટક",
+          "C": "આંધ્ર પ્રદેશ",
+          "D": "તમિલનાડુ"
+        },
+        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-5",
+      "date": "2026-12-06",
+      "qno": 5,
       "answer": "B",
       "category": "Business",
       "en": {
@@ -77704,9 +77741,9 @@
       }
     },
     {
-      "id": "2026-12-06-5",
+      "id": "2026-12-06-6",
       "date": "2026-12-06",
-      "qno": 5,
+      "qno": 6,
       "answer": "D",
       "category": "Finance",
       "en": {
@@ -77738,43 +77775,6 @@
           "D": "એશિયન ડેવલપમેન્ટ બેંક"
         },
         "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
-      }
-    },
-    {
-      "id": "2026-12-06-6",
-      "date": "2026-12-06",
-      "qno": 6,
-      "answer": "C",
-      "category": "State",
-      "en": {
-        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
-        "options": {
-          "A": "Telangana",
-          "B": "Karnataka",
-          "C": "Andhra Pradesh",
-          "D": "Tamil Nadu"
-        },
-        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
-      },
-      "hi": {
-        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
-        "options": {
-          "A": "तेलंगाना",
-          "B": "कर्नाटक",
-          "C": "आंध्र प्रदेश",
-          "D": "तमिलनाडु"
-        },
-        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
-      },
-      "gu": {
-        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
-        "options": {
-          "A": "તેલંગાણા",
-          "B": "કર્ણાટક",
-          "C": "આંધ્ર પ્રદેશ",
-          "D": "તમિલનાડુ"
-        },
-        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
       }
     },
     {
@@ -77818,6 +77818,43 @@
       "id": "2026-11-29-2",
       "date": "2026-11-29",
       "qno": 2,
+      "answer": "D",
+      "category": "Technology",
+      "en": {
+        "question": "Which Indian organisation launched Patram 1.5, an indigenous vision-language AI model designed to process handwritten documents and blurry scans?",
+        "options": {
+          "A": "Sarvam AI",
+          "B": "Digital India Corporation",
+          "C": "NITI Aayog",
+          "D": "BharatGen"
+        },
+        "explanation": "BharatGen launched Patram 1.5 on November 26, 2026, as an indigenous vision-language Artificial Intelligence (AI) model designed to read messy handwritten documents and blurry scanned images. It features a 7-billion-parameter open-weight architecture and supports a context window of up to 32K tokens. Its advanced OCR 3.0 technology combines image reading and reasoning to process stamps, signatures, handwritten notes, tables and forms. The model can extract information into structured formats such as JSON, Markdown, HTML and plain text. BharatGen is an Indian not-for-profit AI company established in October 2024 and supported by the Department of Science and Technology (DST) and the IndiaAI Mission."
+      },
+      "hi": {
+        "question": "किस भारतीय संगठन ने हस्तलिखित दस्तावेज़ों और धुंधले स्कैन को संसाधित करने के लिए डिज़ाइन किया गया एक स्वदेशी दृष्टि-भाषा AI मॉडल पैट्रम 1.5 लॉन्च किया?",
+        "options": {
+          "A": "सर्वम ए.आई",
+          "B": "डिजिटल इंडिया कॉर्पोरेशन",
+          "C": "नीति आयोग",
+          "D": "भारतजेन"
+        },
+        "explanation": "भारतजेन ने 26 नवंबर, 2026 को पैट्रम 1.5 को एक स्वदेशी दृष्टि-भाषा आर्टिफिशियल इंटेलिजेंस (एआई) मॉडल के रूप में लॉन्च किया, जिसे गंदे हस्तलिखित दस्तावेजों और धुंधली स्कैन की गई छवियों को पढ़ने के लिए डिज़ाइन किया गया है। इसमें 7-बिलियन-पैरामीटर ओपन-वेट आर्किटेक्चर है और 32K टोकन तक की संदर्भ विंडो का समर्थन करता है। इसकी उन्नत OCR 3.0 तकनीक टिकटों, हस्ताक्षरों, हस्तलिखित नोट्स, तालिकाओं और प्रपत्रों को संसाधित करने के लिए छवि पढ़ने और तर्क को जोड़ती है। मॉडल JSON, मार्कडाउन, HTML और सादे पाठ जैसे संरचित प्रारूपों में जानकारी निकाल सकता है। भारतजेन अक्टूबर 2024 में स्थापित एक भारतीय गैर-लाभकारी एआई कंपनी है और विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) और इंडियाएआई मिशन द्वारा समर्थित है।"
+      },
+      "gu": {
+        "question": "કઈ ભારતીય સંસ્થાએ હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન પર પ્રક્રિયા કરવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા AI મોડેલ, Patram 1.5 લોન્ચ કર્યું?",
+        "options": {
+          "A": "સર્વમ એ.આઈ",
+          "B": "ડિજિટલ ઈન્ડિયા કોર્પોરેશન",
+          "C": "નીતિ આયોગ",
+          "D": "ભારતજન"
+        },
+        "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
+      }
+    },
+    {
+      "id": "2026-11-29-3",
+      "date": "2026-11-29",
+      "qno": 3,
       "answer": "A",
       "category": "Science",
       "en": {
@@ -77849,43 +77886,6 @@
           "D": "JIPMER પુડુચેરી"
         },
         "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
-      }
-    },
-    {
-      "id": "2026-11-29-3",
-      "date": "2026-11-29",
-      "qno": 3,
-      "answer": "A",
-      "category": "State",
-      "en": {
-        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
-        "options": {
-          "A": "Uttarakhand",
-          "B": "Himachal Pradesh",
-          "C": "Uttar Pradesh",
-          "D": "Haryana"
-        },
-        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
-      },
-      "hi": {
-        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
-        "options": {
-          "A": "उत्तराखंड",
-          "B": "हिमाचल प्रदेश",
-          "C": "उत्तर प्रदेश",
-          "D": "हरियाणा"
-        },
-        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
-      },
-      "gu": {
-        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
-        "options": {
-          "A": "ઉત્તરાખંડ",
-          "B": "હિમાચલ પ્રદેશ",
-          "C": "ઉત્તર પ્રદેશ",
-          "D": "હરિયાણા"
-        },
-        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
       }
     },
     {
@@ -77929,37 +77929,37 @@
       "id": "2026-11-29-5",
       "date": "2026-11-29",
       "qno": 5,
-      "answer": "D",
-      "category": "Technology",
+      "answer": "A",
+      "category": "State",
       "en": {
-        "question": "Which Indian organisation launched Patram 1.5, an indigenous vision-language AI model designed to process handwritten documents and blurry scans?",
+        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
         "options": {
-          "A": "Sarvam AI",
-          "B": "Digital India Corporation",
-          "C": "NITI Aayog",
-          "D": "BharatGen"
+          "A": "Uttarakhand",
+          "B": "Himachal Pradesh",
+          "C": "Uttar Pradesh",
+          "D": "Haryana"
         },
-        "explanation": "BharatGen launched Patram 1.5 on November 26, 2026, as an indigenous vision-language Artificial Intelligence (AI) model designed to read messy handwritten documents and blurry scanned images. It features a 7-billion-parameter open-weight architecture and supports a context window of up to 32K tokens. Its advanced OCR 3.0 technology combines image reading and reasoning to process stamps, signatures, handwritten notes, tables and forms. The model can extract information into structured formats such as JSON, Markdown, HTML and plain text. BharatGen is an Indian not-for-profit AI company established in October 2024 and supported by the Department of Science and Technology (DST) and the IndiaAI Mission."
+        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
       },
       "hi": {
-        "question": "किस भारतीय संगठन ने हस्तलिखित दस्तावेज़ों और धुंधले स्कैन को संसाधित करने के लिए डिज़ाइन किया गया एक स्वदेशी दृष्टि-भाषा AI मॉडल पैट्रम 1.5 लॉन्च किया?",
+        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
         "options": {
-          "A": "सर्वम ए.आई",
-          "B": "डिजिटल इंडिया कॉर्पोरेशन",
-          "C": "नीति आयोग",
-          "D": "भारतजेन"
+          "A": "उत्तराखंड",
+          "B": "हिमाचल प्रदेश",
+          "C": "उत्तर प्रदेश",
+          "D": "हरियाणा"
         },
-        "explanation": "भारतजेन ने 26 नवंबर, 2026 को पैट्रम 1.5 को एक स्वदेशी दृष्टि-भाषा आर्टिफिशियल इंटेलिजेंस (एआई) मॉडल के रूप में लॉन्च किया, जिसे गंदे हस्तलिखित दस्तावेजों और धुंधली स्कैन की गई छवियों को पढ़ने के लिए डिज़ाइन किया गया है। इसमें 7-बिलियन-पैरामीटर ओपन-वेट आर्किटेक्चर है और 32K टोकन तक की संदर्भ विंडो का समर्थन करता है। इसकी उन्नत OCR 3.0 तकनीक टिकटों, हस्ताक्षरों, हस्तलिखित नोट्स, तालिकाओं और प्रपत्रों को संसाधित करने के लिए छवि पढ़ने और तर्क को जोड़ती है। मॉडल JSON, मार्कडाउन, HTML और सादे पाठ जैसे संरचित प्रारूपों में जानकारी निकाल सकता है। भारतजेन अक्टूबर 2024 में स्थापित एक भारतीय गैर-लाभकारी एआई कंपनी है और विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) और इंडियाएआई मिशन द्वारा समर्थित है।"
+        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
       },
       "gu": {
-        "question": "કઈ ભારતીય સંસ્થાએ હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન પર પ્રક્રિયા કરવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા AI મોડેલ, Patram 1.5 લોન્ચ કર્યું?",
+        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
         "options": {
-          "A": "સર્વમ એ.આઈ",
-          "B": "ડિજિટલ ઈન્ડિયા કોર્પોરેશન",
-          "C": "નીતિ આયોગ",
-          "D": "ભારતજન"
+          "A": "ઉત્તરાખંડ",
+          "B": "હિમાચલ પ્રદેશ",
+          "C": "ઉત્તર પ્રદેશ",
+          "D": "હરિયાણા"
         },
-        "explanation": "અવ્યવસ્થિત હસ્તલિખિત દસ્તાવેજો અને અસ્પષ્ટ સ્કેન કરેલી છબીઓ વાંચવા માટે રચાયેલ સ્વદેશી દ્રષ્ટિ-ભાષા આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) મોડેલ તરીકે, BharatGenએ 26 નવેમ્બર, 2026 ના રોજ Patram 1.5 લોન્ચ કર્યું. તે 7-બિલિયન-પેરામીટર ઓપન-વેઇટ આર્કિટેક્ચર દર્શાવે છે અને 32K ટોકન્સ સુધીની સંદર્ભ વિંડોને સપોર્ટ કરે છે. તેની અદ્યતન OCR 3.0 ટેક્નોલોજી સ્ટેમ્પ, હસ્તાક્ષર, હસ્તલિખિત નોંધો, કોષ્ટકો અને ફોર્મ પર પ્રક્રિયા કરવા માટે છબી વાંચન અને તર્કને જોડે છે. આ મોડેલ JSON, માર્કડાઉન, HTML અને સાદા ટેક્સ્ટ જેવા માળખાગત ફોર્મેટમાં માહિતી મેળવી શકે છે. BharatGen એ ઓક્ટોબર 2024 માં સ્થપાયેલી અને ડિપાર્ટમેન્ટ ઓફ સાયન્સ એન્ડ ટેક્નોલોજી (DST) અને IndiaAI મિશન દ્વારા સમર્થિત ભારતીય બિન-લાભકારી AI કંપની છે."
+        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
       }
     },
     {
