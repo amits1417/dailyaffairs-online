@@ -77560,6 +77560,43 @@
       "date": "2026-12-06",
       "qno": 1,
       "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "In which city was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
+        "options": {
+          "A": "New Delhi",
+          "B": "Jaipur",
+          "C": "Mumbai",
+          "D": "Hyderabad"
+        },
+        "explanation": "The 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting concluded in Jaipur, Rajasthan, on December 3, 2026. The meeting was co-chaired by Shri Amitabh Prasad, Joint Secretary in the Ministry of Defence, and Major General Fadhil Omary Nondo, Land Force Commander of Tanzania. Both countries discussed strengthening defence cooperation in areas such as Unmanned Aerial Systems (UAS), counter-drone technology, military medicine, and counter-terrorism operations. They also explored opportunities for joint production of drone and counter-drone systems. India and Tanzania's defence partnership is based on a Memorandum of Understanding signed in 2003."
+      },
+      "hi": {
+        "question": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (JDCC) की बैठक किस शहर में आयोजित की गई?",
+        "options": {
+          "A": "नई दिल्ली",
+          "B": "जयपुर",
+          "C": "मुंबई",
+          "D": "हैदराबाद"
+        },
+        "explanation": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (जेडीसीसी) की बैठक 3 दिसंबर, 2026 को जयपुर, राजस्थान में संपन्न हुई। बैठक की सह-अध्यक्षता रक्षा मंत्रालय में संयुक्त सचिव श्री अमिताभ प्रसाद और तंजानिया के भूमि बल कमांडर मेजर जनरल फादिल ओमारी नॉनडो ने की। दोनों देशों ने मानव रहित हवाई प्रणाली (यूएएस), ड्रोन-विरोधी तकनीक, सैन्य चिकित्सा और आतंकवाद-रोधी अभियानों जैसे क्षेत्रों में रक्षा सहयोग को मजबूत करने पर चर्चा की। उन्होंने ड्रोन और काउंटर-ड्रोन सिस्टम के संयुक्त उत्पादन के अवसर भी तलाशे। भारत और तंजानिया की रक्षा साझेदारी 2003 में हस्ताक्षरित एक समझौता ज्ञापन पर आधारित है।"
+      },
+      "gu": {
+        "question": "5મી ભારત-તાંઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક કયા શહેરમાં યોજાઈ હતી?",
+        "options": {
+          "A": "નવી દિલ્હી",
+          "B": "જયપુર",
+          "C": "મુંબઈ",
+          "D": "હૈદરાબાદ"
+        },
+        "explanation": "5મી ભારત-તાન્ઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક 3 ડિસેમ્બર, 2026ના રોજ રાજસ્થાનના જયપુરમાં પૂર્ણ થઈ. આ બેઠકની સહ-અધ્યક્ષતા શ્રી અમિતાભ પ્રસાદ, સંરક્ષણ મંત્રાલયના સંયુક્ત સચિવ અને તાંઝાનિયાના લેન્ડ ફોર્સ કમાન્ડર મેજર જનરલ ફાદિલ ઓમરી નોન્ડોએ કરી હતી. બંને દેશોએ માનવરહિત એરિયલ સિસ્ટમ્સ (UAS), કાઉન્ટર-ડ્રોન ટેક્નોલોજી, મિલિટરી મેડિસિન અને આતંકવાદ વિરોધી કામગીરી જેવા ક્ષેત્રોમાં સંરક્ષણ સહયોગને મજબૂત કરવા ચર્ચા કરી હતી. તેઓએ ડ્રોન અને કાઉન્ટર-ડ્રોન સિસ્ટમના સંયુક્ત ઉત્પાદન માટેની તકોની પણ શોધ કરી. ભારત અને તાંઝાનિયાની સંરક્ષણ ભાગીદારી 2003માં હસ્તાક્ષર કરાયેલા સમજૂતી કરાર પર આધારિત છે."
+      }
+    },
+    {
+      "id": "2026-12-06-2",
+      "date": "2026-12-06",
+      "qno": 2,
+      "answer": "B",
       "category": "Business",
       "en": {
         "question": "Which company established the wholly owned subsidiary OIL Overseas IFSC Limited in GIFT City, Gujarat?",
@@ -77593,9 +77630,46 @@
       }
     },
     {
-      "id": "2026-12-06-2",
+      "id": "2026-12-06-3",
       "date": "2026-12-06",
-      "qno": 2,
+      "qno": 3,
+      "answer": "D",
+      "category": "Finance",
+      "en": {
+        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
+        "options": {
+          "A": "World Bank",
+          "B": "International Monetary Fund",
+          "C": "New Development Bank",
+          "D": "Asian Development Bank"
+        },
+        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
+      },
+      "hi": {
+        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
+        "options": {
+          "A": "विश्व बैंक",
+          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
+          "C": "नया विकास बैंक",
+          "D": "एशियाई विकास बैंक"
+        },
+        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
+      },
+      "gu": {
+        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
+        "options": {
+          "A": "વિશ્વ બેંક",
+          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
+          "C": "નવી વિકાસ બેંક",
+          "D": "એશિયન ડેવલપમેન્ટ બેંક"
+        },
+        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
+      }
+    },
+    {
+      "id": "2026-12-06-4",
+      "date": "2026-12-06",
+      "qno": 4,
       "answer": "A",
       "category": "State",
       "en": {
@@ -77630,46 +77704,9 @@
       }
     },
     {
-      "id": "2026-12-06-3",
+      "id": "2026-12-06-5",
       "date": "2026-12-06",
-      "qno": 3,
-      "answer": "B",
-      "category": "Defence",
-      "en": {
-        "question": "In which city was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
-        "options": {
-          "A": "New Delhi",
-          "B": "Jaipur",
-          "C": "Mumbai",
-          "D": "Hyderabad"
-        },
-        "explanation": "The 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting concluded in Jaipur, Rajasthan, on December 3, 2026. The meeting was co-chaired by Shri Amitabh Prasad, Joint Secretary in the Ministry of Defence, and Major General Fadhil Omary Nondo, Land Force Commander of Tanzania. Both countries discussed strengthening defence cooperation in areas such as Unmanned Aerial Systems (UAS), counter-drone technology, military medicine, and counter-terrorism operations. They also explored opportunities for joint production of drone and counter-drone systems. India and Tanzania's defence partnership is based on a Memorandum of Understanding signed in 2003."
-      },
-      "hi": {
-        "question": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (JDCC) की बैठक किस शहर में आयोजित की गई?",
-        "options": {
-          "A": "नई दिल्ली",
-          "B": "जयपुर",
-          "C": "मुंबई",
-          "D": "हैदराबाद"
-        },
-        "explanation": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (जेडीसीसी) की बैठक 3 दिसंबर, 2026 को जयपुर, राजस्थान में संपन्न हुई। बैठक की सह-अध्यक्षता रक्षा मंत्रालय में संयुक्त सचिव श्री अमिताभ प्रसाद और तंजानिया के भूमि बल कमांडर मेजर जनरल फादिल ओमारी नॉनडो ने की। दोनों देशों ने मानव रहित हवाई प्रणाली (यूएएस), ड्रोन-विरोधी तकनीक, सैन्य चिकित्सा और आतंकवाद-रोधी अभियानों जैसे क्षेत्रों में रक्षा सहयोग को मजबूत करने पर चर्चा की। उन्होंने ड्रोन और काउंटर-ड्रोन सिस्टम के संयुक्त उत्पादन के अवसर भी तलाशे। भारत और तंजानिया की रक्षा साझेदारी 2003 में हस्ताक्षरित एक समझौता ज्ञापन पर आधारित है।"
-      },
-      "gu": {
-        "question": "5મી ભારત-તાંઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક કયા શહેરમાં યોજાઈ હતી?",
-        "options": {
-          "A": "નવી દિલ્હી",
-          "B": "જયપુર",
-          "C": "મુંબઈ",
-          "D": "હૈદરાબાદ"
-        },
-        "explanation": "5મી ભારત-તાન્ઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક 3 ડિસેમ્બર, 2026ના રોજ રાજસ્થાનના જયપુરમાં પૂર્ણ થઈ. આ બેઠકની સહ-અધ્યક્ષતા શ્રી અમિતાભ પ્રસાદ, સંરક્ષણ મંત્રાલયના સંયુક્ત સચિવ અને તાંઝાનિયાના લેન્ડ ફોર્સ કમાન્ડર મેજર જનરલ ફાદિલ ઓમરી નોન્ડોએ કરી હતી. બંને દેશોએ માનવરહિત એરિયલ સિસ્ટમ્સ (UAS), કાઉન્ટર-ડ્રોન ટેક્નોલોજી, મિલિટરી મેડિસિન અને આતંકવાદ વિરોધી કામગીરી જેવા ક્ષેત્રોમાં સંરક્ષણ સહયોગને મજબૂત કરવા ચર્ચા કરી હતી. તેઓએ ડ્રોન અને કાઉન્ટર-ડ્રોન સિસ્ટમના સંયુક્ત ઉત્પાદન માટેની તકોની પણ શોધ કરી. ભારત અને તાંઝાનિયાની સંરક્ષણ ભાગીદારી 2003માં હસ્તાક્ષર કરાયેલા સમજૂતી કરાર પર આધારિત છે."
-      }
-    },
-    {
-      "id": "2026-12-06-4",
-      "date": "2026-12-06",
-      "qno": 4,
+      "qno": 5,
       "answer": "C",
       "category": "State",
       "en": {
@@ -77701,43 +77738,6 @@
           "D": "તમિલનાડુ"
         },
         "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
-      }
-    },
-    {
-      "id": "2026-12-06-5",
-      "date": "2026-12-06",
-      "qno": 5,
-      "answer": "D",
-      "category": "Finance",
-      "en": {
-        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
-        "options": {
-          "A": "World Bank",
-          "B": "International Monetary Fund",
-          "C": "New Development Bank",
-          "D": "Asian Development Bank"
-        },
-        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
-      },
-      "hi": {
-        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
-        "options": {
-          "A": "विश्व बैंक",
-          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
-          "C": "नया विकास बैंक",
-          "D": "एशियाई विकास बैंक"
-        },
-        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
-      },
-      "gu": {
-        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
-        "options": {
-          "A": "વિશ્વ બેંક",
-          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
-          "C": "નવી વિકાસ બેંક",
-          "D": "એશિયન ડેવલપમેન્ટ બેંક"
-        },
-        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
       }
     },
     {
@@ -77782,43 +77782,6 @@
       "date": "2026-11-29",
       "qno": 1,
       "answer": "B",
-      "category": "Technology",
-      "en": {
-        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
-        "options": {
-          "A": "Razorpay",
-          "B": "Cashfree Payments",
-          "C": "Paytm",
-          "D": "PhonePe"
-        },
-        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
-      },
-      "hi": {
-        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
-        "options": {
-          "A": "रेज़रपे",
-          "B": "कैशफ्री भुगतान",
-          "C": "पेटीएम",
-          "D": "फोनपे"
-        },
-        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
-      },
-      "gu": {
-        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
-        "options": {
-          "A": "રેઝરપે",
-          "B": "કેશફ્રી ચૂકવણીઓ",
-          "C": "પેટીએમ",
-          "D": "ફોનપે"
-        },
-        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
-      }
-    },
-    {
-      "id": "2026-11-29-2",
-      "date": "2026-11-29",
-      "qno": 2,
-      "answer": "B",
       "category": "Important Days",
       "en": {
         "question": "When is International Jaguar Day observed annually to promote awareness about jaguar conservation?",
@@ -77849,6 +77812,43 @@
           "D": "ઓક્ટોબર 29"
         },
         "explanation": "અમેરિકાની સૌથી મોટી જંગલી બિલાડી જગુઆર (પેન્થેરા ઓન્કા) ના સંરક્ષણ અંગે જાગૃતિ લાવવા દર વર્ષે 29 નવેમ્બરે આંતરરાષ્ટ્રીય જગુઆર દિવસ મનાવવામાં આવે છે. જગુઆર-શ્રેણીના દેશો અને સંરક્ષણ સંસ્થાઓને સામેલ કરતી આંતરરાષ્ટ્રીય સંરક્ષણ પહેલના ભાગરૂપે 2018માં આ દિવસની સ્થાપના કરવામાં આવી હતી. આ તારીખ અમેરિકા માટે જગુઆર 2030 સંરક્ષણ રોડમેપ હેઠળ નિયુક્ત કરવામાં આવી હતી, જે ઇજિપ્તમાં જૈવિક વિવિધતા પરના સંમેલનમાં પક્ષકારોની 14મી કોન્ફરન્સમાં શરૂ કરવામાં આવી હતી. આ પાલન આંતરરાષ્ટ્રીય સહકાર, વસવાટ સંરક્ષણ, વન્યજીવન કોરિડોર અને માનવ-જગુઆર સંઘર્ષ ઘટાડવાના પ્રયાસોને પ્રોત્સાહન આપે છે."
+      }
+    },
+    {
+      "id": "2026-11-29-2",
+      "date": "2026-11-29",
+      "qno": 2,
+      "answer": "C",
+      "category": "National",
+      "en": {
+        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
+        "options": {
+          "A": "IIT Madras",
+          "B": "IIT Bombay",
+          "C": "IIT Kanpur",
+          "D": "IIT Delhi"
+        },
+        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
+      },
+      "hi": {
+        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
+        "options": {
+          "A": "आईआईटी मद्रास",
+          "B": "आईआईटी बॉम्बे",
+          "C": "आईआईटी कानपुर",
+          "D": "आईआईटी दिल्ली"
+        },
+        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
+      },
+      "gu": {
+        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
+        "options": {
+          "A": "IIT મદ્રાસ",
+          "B": "IIT બોમ્બે",
+          "C": "IIT કાનપુર",
+          "D": "IIT દિલ્હી"
+        },
+        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
       }
     },
     {
@@ -77893,43 +77893,6 @@
       "date": "2026-11-29",
       "qno": 4,
       "answer": "A",
-      "category": "State",
-      "en": {
-        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
-        "options": {
-          "A": "Uttarakhand",
-          "B": "Himachal Pradesh",
-          "C": "Uttar Pradesh",
-          "D": "Haryana"
-        },
-        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
-      },
-      "hi": {
-        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
-        "options": {
-          "A": "उत्तराखंड",
-          "B": "हिमाचल प्रदेश",
-          "C": "उत्तर प्रदेश",
-          "D": "हरियाणा"
-        },
-        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
-      },
-      "gu": {
-        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
-        "options": {
-          "A": "ઉત્તરાખંડ",
-          "B": "હિમાચલ પ્રદેશ",
-          "C": "ઉત્તર પ્રદેશ",
-          "D": "હરિયાણા"
-        },
-        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
-      }
-    },
-    {
-      "id": "2026-11-29-5",
-      "date": "2026-11-29",
-      "qno": 5,
-      "answer": "A",
       "category": "Science",
       "en": {
         "question": "At which institution was India's first dedicated Human Metabolic Chamber Facility inaugurated?",
@@ -77963,40 +77926,77 @@
       }
     },
     {
+      "id": "2026-11-29-5",
+      "date": "2026-11-29",
+      "qno": 5,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
+        "options": {
+          "A": "Uttarakhand",
+          "B": "Himachal Pradesh",
+          "C": "Uttar Pradesh",
+          "D": "Haryana"
+        },
+        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
+      },
+      "hi": {
+        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
+        "options": {
+          "A": "उत्तराखंड",
+          "B": "हिमाचल प्रदेश",
+          "C": "उत्तर प्रदेश",
+          "D": "हरियाणा"
+        },
+        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
+      },
+      "gu": {
+        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
+        "options": {
+          "A": "ઉત્તરાખંડ",
+          "B": "હિમાચલ પ્રદેશ",
+          "C": "ઉત્તર પ્રદેશ",
+          "D": "હરિયાણા"
+        },
+        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
+      }
+    },
+    {
       "id": "2026-11-29-6",
       "date": "2026-11-29",
       "qno": 6,
-      "answer": "C",
-      "category": "National",
+      "answer": "B",
+      "category": "Technology",
       "en": {
-        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
+        "question": "Which company launched a prepaid digital wallet for personal Artificial Intelligence (AI) agents to execute payments on behalf of users?",
         "options": {
-          "A": "IIT Madras",
-          "B": "IIT Bombay",
-          "C": "IIT Kanpur",
-          "D": "IIT Delhi"
+          "A": "Razorpay",
+          "B": "Cashfree Payments",
+          "C": "Paytm",
+          "D": "PhonePe"
         },
-        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
+        "explanation": "Cashfree Payments launched the Cashfree Wallet for personal Artificial Intelligence (AI) agents on November 27, 2026. It is a prepaid digital wallet that enables AI agents to make payments on behalf of users within predefined spending limits and authorizations. The platform uses the AgentPay Model Context Protocol (MCP) server to integrate with more than 100 personal AI agents and bot builders. Initially, the service is available through an invite-only beta programme, with OTP verification required to link existing AI agents. Supported payments include electricity, broadband, gas, FASTag and postpaid mobile bills. Cashfree Payments was established in 2015 and is headquartered in Bengaluru, Karnataka."
       },
       "hi": {
-        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
+        "question": "किस कंपनी ने उपयोगकर्ताओं की ओर से भुगतान निष्पादित करने के लिए व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए प्रीपेड डिजिटल वॉलेट लॉन्च किया?",
         "options": {
-          "A": "आईआईटी मद्रास",
-          "B": "आईआईटी बॉम्बे",
-          "C": "आईआईटी कानपुर",
-          "D": "आईआईटी दिल्ली"
+          "A": "रेज़रपे",
+          "B": "कैशफ्री भुगतान",
+          "C": "पेटीएम",
+          "D": "फोनपे"
         },
-        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
+        "explanation": "कैशफ्री पेमेंट्स ने 27 नवंबर, 2026 को व्यक्तिगत आर्टिफिशियल इंटेलिजेंस (एआई) एजेंटों के लिए कैशफ्री वॉलेट लॉन्च किया। यह एक प्रीपेड डिजिटल वॉलेट है जो एआई एजेंटों को पूर्वनिर्धारित खर्च सीमा और प्राधिकरण के भीतर उपयोगकर्ताओं की ओर से भुगतान करने में सक्षम बनाता है। प्लेटफ़ॉर्म 100 से अधिक व्यक्तिगत एआई एजेंटों और बॉट बिल्डरों के साथ एकीकृत करने के लिए एजेंटपे मॉडल कॉन्टेक्स्ट प्रोटोकॉल (एमसीपी) सर्वर का उपयोग करता है। प्रारंभ में, सेवा केवल आमंत्रण बीटा प्रोग्राम के माध्यम से उपलब्ध है, जिसमें मौजूदा एआई एजेंटों को लिंक करने के लिए ओटीपी सत्यापन आवश्यक है। समर्थित भुगतान में बिजली, ब्रॉडबैंड, गैस, फास्टैग और पोस्टपेड मोबाइल बिल शामिल हैं। कैशफ्री पेमेंट्स की स्थापना 2015 में हुई थी और इसका मुख्यालय बेंगलुरु, कर्नाटक में है।"
       },
       "gu": {
-        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
+        "question": "કઈ કંપનીએ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે વપરાશકર્તાઓ વતી ચૂકવણી કરવા માટે પ્રીપેડ ડિજિટલ વોલેટ લોન્ચ કર્યું?",
         "options": {
-          "A": "IIT મદ્રાસ",
-          "B": "IIT બોમ્બે",
-          "C": "IIT કાનપુર",
-          "D": "IIT દિલ્હી"
+          "A": "રેઝરપે",
+          "B": "કેશફ્રી ચૂકવણીઓ",
+          "C": "પેટીએમ",
+          "D": "ફોનપે"
         },
-        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
+        "explanation": "કેશફ્રી પેમેન્ટ્સે 27 નવેમ્બર, 2026ના રોજ પર્સનલ આર્ટિફિશિયલ ઈન્ટેલિજન્સ (AI) એજન્ટો માટે કેશફ્રી વૉલેટ લૉન્ચ કર્યું. તે એક પ્રીપેડ ડિજિટલ વૉલેટ છે જે AI એજન્ટોને પૂર્વનિર્ધારિત ખર્ચ મર્યાદાઓ અને અધિકૃતતાઓની અંદર વપરાશકર્તાઓ વતી ચુકવણી કરવા સક્ષમ બનાવે છે. પ્લેટફોર્મ 100 થી વધુ વ્યક્તિગત AI એજન્ટો અને બોટ બિલ્ડરો સાથે એકીકૃત થવા માટે AgentPay મોડલ કોન્ટેક્સ્ટ પ્રોટોકોલ (MCP) સર્વરનો ઉપયોગ કરે છે. શરૂઆતમાં, સેવા ફક્ત-આમંત્રિત બીટા પ્રોગ્રામ દ્વારા ઉપલબ્ધ છે, જેમાં હાલના AI એજન્ટોને લિંક કરવા માટે OTP ચકાસણી જરૂરી છે. સપોર્ટેડ પેમેન્ટ્સમાં વીજળી, બ્રોડબેન્ડ, ગેસ, ફાસ્ટેગ અને પોસ્ટપેડ મોબાઈલ બિલનો સમાવેશ થાય છે. કેશફ્રી પેમેન્ટ્સની સ્થાપના 2015 માં કરવામાં આવી હતી અને તેનું મુખ્ય મથક બેંગલુરુ, કર્ણાટકમાં છે."
       }
     }
   ]
