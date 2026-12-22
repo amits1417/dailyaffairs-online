@@ -77559,80 +77559,43 @@
       "id": "2026-12-06-1",
       "date": "2026-12-06",
       "qno": 1,
-      "answer": "A",
-      "category": "State",
+      "answer": "D",
+      "category": "Finance",
       "en": {
-        "question": "In which district of Tamil Nadu was the first Toda Embroidery Cluster inaugurated to preserve traditional tribal handicrafts?",
+        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
         "options": {
-          "A": "Nilgiris",
-          "B": "Coimbatore",
-          "C": "Erode",
-          "D": "Salem"
+          "A": "World Bank",
+          "B": "International Monetary Fund",
+          "C": "New Development Bank",
+          "D": "Asian Development Bank"
         },
-        "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu on December 2, 2026, by the Ministry of Tribal Affairs. The initiative aims to preserve and promote the traditional embroidery skills of the Toda tribal community, which is classified as a Particularly Vulnerable Tribal Group (PVTG). The project has received a financial allocation of ₹1.12 crore and is being implemented through the National Design Centre (NDC). It includes training and production facilities, business development support, and a dedicated brand named \"Puhoor – Threads of Toda\" to improve the market reach of traditional tribal products."
+        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
       },
       "hi": {
-        "question": "पारंपरिक आदिवासी हस्तशिल्प को संरक्षित करने के लिए तमिलनाडु के किस जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था?",
+        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
         "options": {
-          "A": "नीलगिरी",
-          "B": "कोयंबटूर",
-          "C": "इरोड",
-          "D": "सेलम"
+          "A": "विश्व बैंक",
+          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
+          "C": "नया विकास बैंक",
+          "D": "एशियाई विकास बैंक"
         },
-        "explanation": "जनजातीय मामलों के मंत्रालय द्वारा 2 दिसंबर, 2026 को तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था। इस पहल का उद्देश्य टोडा आदिवासी समुदाय के पारंपरिक कढ़ाई कौशल को संरक्षित और बढ़ावा देना है, जिसे विशेष रूप से कमजोर जनजातीय समूह (पीवीटीजी) के रूप में वर्गीकृत किया गया है। परियोजना को ₹1.12 करोड़ का वित्तीय आवंटन प्राप्त हुआ है और इसे राष्ट्रीय डिजाइन केंद्र (एनडीसी) के माध्यम से कार्यान्वित किया जा रहा है। इसमें पारंपरिक जनजातीय उत्पादों की बाजार पहुंच में सुधार के लिए प्रशिक्षण और उत्पादन सुविधाएं, व्यवसाय विकास सहायता और \"Puhoor – Threads का Toda\" नामक एक समर्पित ब्रांड शामिल है।"
+        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
       },
       "gu": {
-        "question": "તમિલનાડુના કયા જિલ્લામાં પરંપરાગત આદિવાસી હસ્તકલાને સાચવવા માટે પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
+        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
         "options": {
-          "A": "નીલગીરી",
-          "B": "કોઈમ્બતુર",
-          "C": "ઇરોડ",
-          "D": "સાલેમ"
+          "A": "વિશ્વ બેંક",
+          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
+          "C": "નવી વિકાસ બેંક",
+          "D": "એશિયન ડેવલપમેન્ટ બેંક"
         },
-        "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
+        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
       }
     },
     {
       "id": "2026-12-06-2",
       "date": "2026-12-06",
       "qno": 2,
-      "answer": "B",
-      "category": "Business",
-      "en": {
-        "question": "Which company established the wholly owned subsidiary OIL Overseas IFSC Limited in GIFT City, Gujarat?",
-        "options": {
-          "A": "ONGC",
-          "B": "Oil India",
-          "C": "Indian Oil Corporation",
-          "D": "Bharat Petroleum"
-        },
-        "explanation": "Oil India Limited (OIL), a Maharatna Central Public Sector Enterprise (CPSE), incorporated its wholly owned subsidiary, OIL Overseas IFSC Limited, in GIFT City, Gujarat, on November 30, 2026. The new subsidiary was established to manage global and regional corporate treasury activities, undertake investments, and hold securities in accordance with International Financial Services Centre (IFSC) regulations. Oil India invested ₹5 crore by subscribing to 50 lakh equity shares with a face value of ₹10 each. The company operates under the administrative control of the Ministry of Petroleum and Natural Gas, with its registered office in Duliajan, Assam."
-      },
-      "hi": {
-        "question": "किस कंपनी ने GIFT सिटी, गुजरात में पूर्ण स्वामित्व वाली सहायक कंपनी OIL ओवरसीज IFSC लिमिटेड की स्थापना की?",
-        "options": {
-          "A": "ओएनजीसी",
-          "B": "ऑयल इंडिया",
-          "C": "इंडियन ऑयल कॉर्पोरेशन",
-          "D": "भारत पेट्रोलियम"
-        },
-        "explanation": "ऑयल इंडिया लिमिटेड (OIL), एक महारत्न सेंट्रल पब्लिक सेक्टर एंटरप्राइज (CPSE) ने 30 नवंबर, 2026 को GIFT सिटी, गुजरात में अपनी पूर्ण स्वामित्व वाली सहायक कंपनी, OIL ओवरसीज IFSC लिमिटेड को शामिल किया। नई सहायक कंपनी की स्थापना वैश्विक और क्षेत्रीय कॉर्पोरेट ट्रेजरी गतिविधियों का प्रबंधन करने, निवेश करने और अंतर्राष्ट्रीय वित्तीय सेवा केंद्र (IFSC) नियमों के अनुसार प्रतिभूतियों को रखने के लिए की गई थी। ऑयल इंडिया ने ₹10 अंकित मूल्य वाले 50 लाख इक्विटी शेयरों की सदस्यता लेकर ₹5 करोड़ का निवेश किया। कंपनी पेट्रोलियम और प्राकृतिक गैस मंत्रालय के प्रशासनिक नियंत्रण के तहत काम करती है, जिसका पंजीकृत कार्यालय असम के दुलियाजान में है।"
-      },
-      "gu": {
-        "question": "કઈ કંપનીએ ગિફ્ટ સિટી, ગુજરાતમાં સંપૂર્ણ માલિકીની પેટાકંપની OIL ઓવરસીઝ IFSC લિમિટેડની સ્થાપના કરી?",
-        "options": {
-          "A": "ઓએનજીસી",
-          "B": "ઓઈલ ઈન્ડિયા",
-          "C": "ઈન્ડિયન ઓઈલ કોર્પોરેશન",
-          "D": "ભારત પેટ્રોલિયમ"
-        },
-        "explanation": "ઓઇલ ઇન્ડિયા લિમિટેડ (OIL), એક મહારત્ન સેન્ટ્રલ પબ્લિક સેક્ટર એન્ટરપ્રાઇઝ (CPSE), તેની સંપૂર્ણ માલિકીની પેટાકંપની, OIL ઓવરસીઝ IFSC લિમિટેડ, ગિફ્ટ સિટી, ગુજરાતમાં, 30 નવેમ્બર, 2026 ના રોજ સમાવિષ્ટ કરવામાં આવી હતી. નવી પેટાકંપનીની સ્થાપના વૈશ્વિક અને પ્રાદેશિક કોર્પોરેટ ટ્રેઝરી પ્રવૃત્તિઓનું સંચાલન કરવા માટે કરવામાં આવી હતી. કેન્દ્ર (IFSC) નિયમો. ઓઈલ ઈન્ડિયાએ ₹10ની ફેસ વેલ્યુ સાથે 50 લાખ ઈક્વિટી શેરમાં સબ્સ્ક્રાઇબ કરીને ₹5 કરોડનું રોકાણ કર્યું. કંપની પેટ્રોલિયમ અને કુદરતી ગેસ મંત્રાલયના વહીવટી નિયંત્રણ હેઠળ કામ કરે છે, તેની રજિસ્ટર્ડ ઓફિસ દુલિયાજાન, આસામમાં છે."
-      }
-    },
-    {
-      "id": "2026-12-06-3",
-      "date": "2026-12-06",
-      "qno": 3,
       "answer": "C",
       "category": "State",
       "en": {
@@ -77664,6 +77627,43 @@
           "D": "તમિલનાડુ"
         },
         "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-3",
+      "date": "2026-12-06",
+      "qno": 3,
+      "answer": "A",
+      "category": "National",
+      "en": {
+        "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
+        "options": {
+          "A": "Spotify",
+          "B": "YouTube Music",
+          "C": "Apple Music",
+          "D": "Amazon Music"
+        },
+        "explanation": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify India LLP on December 3, 2026, in New Delhi to support classical and folk artists in developing their digital careers. The agreement was signed by Union Minister of Culture Gajendra Singh Shekhawat and Spotify India Managing Director Amarjit Singh Batra. The initiative aims to provide mentorship, collaboration opportunities, and global recognition for traditional Indian artists. It also focuses on copyright awareness, intellectual property protection, digital distribution, and platform monetisation. Spotify launched its operations in the Indian market in 2019 and plays an important role in connecting artists with digital audiences."
+      },
+      "hi": {
+        "question": "डिजिटल करियर बनाने में शास्त्रीय और लोक कलाकारों का समर्थन करने के लिए किस डिजिटल संगीत स्ट्रीमिंग प्लेटफॉर्म ने संस्कृति मंत्रालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "options": {
+          "A": "स्पॉटिफाई करें",
+          "B": "यूट्यूब संगीत",
+          "C": "एप्पल संगीत",
+          "D": "अमेज़ॅन संगीत"
+        },
+        "explanation": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों को उनके डिजिटल करियर को विकसित करने में समर्थन देने के लिए 3 दिसंबर, 2026 को नई दिल्ली में Spotify India LLP के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। समझौते पर केंद्रीय संस्कृति मंत्री गजेंद्र सिंह शेखावत और स्पॉटिफ़ इंडिया के प्रबंध निदेशक अमरजीत सिंह बत्रा ने हस्ताक्षर किए। इस पहल का उद्देश्य पारंपरिक भारतीय कलाकारों को मार्गदर्शन, सहयोग के अवसर और वैश्विक मान्यता प्रदान करना है। यह कॉपीराइट जागरूकता, बौद्धिक संपदा संरक्षण, डिजिटल वितरण और प्लेटफ़ॉर्म मुद्रीकरण पर भी ध्यान केंद्रित करता है। Spotify ने 2019 में भारतीय बाजार में अपना परिचालन शुरू किया और कलाकारों को डिजिटल दर्शकों से जोड़ने में महत्वपूर्ण भूमिका निभाई।"
+      },
+      "gu": {
+        "question": "ક્યા ડિજિટલ મ્યુઝિક સ્ટ્રીમિંગ પ્લેટફોર્મે શાસ્ત્રીય અને લોક કલાકારોને ડિજિટલ કારકિર્દી બનાવવામાં મદદ કરવા માટે સંસ્કૃતિ મંત્રાલય સાથે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
+        "options": {
+          "A": "Spotify",
+          "B": "YouTube સંગીત",
+          "C": "એપલ સંગીત",
+          "D": "એમેઝોન સંગીત"
+        },
+        "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
       }
     },
     {
@@ -77707,148 +77707,148 @@
       "id": "2026-12-06-5",
       "date": "2026-12-06",
       "qno": 5,
-      "answer": "D",
-      "category": "Finance",
+      "answer": "A",
+      "category": "State",
       "en": {
-        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
+        "question": "In which district of Tamil Nadu was the first Toda Embroidery Cluster inaugurated to preserve traditional tribal handicrafts?",
         "options": {
-          "A": "World Bank",
-          "B": "International Monetary Fund",
-          "C": "New Development Bank",
-          "D": "Asian Development Bank"
+          "A": "Nilgiris",
+          "B": "Coimbatore",
+          "C": "Erode",
+          "D": "Salem"
         },
-        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
+        "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu on December 2, 2026, by the Ministry of Tribal Affairs. The initiative aims to preserve and promote the traditional embroidery skills of the Toda tribal community, which is classified as a Particularly Vulnerable Tribal Group (PVTG). The project has received a financial allocation of ₹1.12 crore and is being implemented through the National Design Centre (NDC). It includes training and production facilities, business development support, and a dedicated brand named \"Puhoor – Threads of Toda\" to improve the market reach of traditional tribal products."
       },
       "hi": {
-        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
+        "question": "पारंपरिक आदिवासी हस्तशिल्प को संरक्षित करने के लिए तमिलनाडु के किस जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था?",
         "options": {
-          "A": "विश्व बैंक",
-          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
-          "C": "नया विकास बैंक",
-          "D": "एशियाई विकास बैंक"
+          "A": "नीलगिरी",
+          "B": "कोयंबटूर",
+          "C": "इरोड",
+          "D": "सेलम"
         },
-        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
+        "explanation": "जनजातीय मामलों के मंत्रालय द्वारा 2 दिसंबर, 2026 को तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था। इस पहल का उद्देश्य टोडा आदिवासी समुदाय के पारंपरिक कढ़ाई कौशल को संरक्षित और बढ़ावा देना है, जिसे विशेष रूप से कमजोर जनजातीय समूह (पीवीटीजी) के रूप में वर्गीकृत किया गया है। परियोजना को ₹1.12 करोड़ का वित्तीय आवंटन प्राप्त हुआ है और इसे राष्ट्रीय डिजाइन केंद्र (एनडीसी) के माध्यम से कार्यान्वित किया जा रहा है। इसमें पारंपरिक जनजातीय उत्पादों की बाजार पहुंच में सुधार के लिए प्रशिक्षण और उत्पादन सुविधाएं, व्यवसाय विकास सहायता और \"Puhoor – Threads का Toda\" नामक एक समर्पित ब्रांड शामिल है।"
       },
       "gu": {
-        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
+        "question": "તમિલનાડુના કયા જિલ્લામાં પરંપરાગત આદિવાસી હસ્તકલાને સાચવવા માટે પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
         "options": {
-          "A": "વિશ્વ બેંક",
-          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
-          "C": "નવી વિકાસ બેંક",
-          "D": "એશિયન ડેવલપમેન્ટ બેંક"
+          "A": "નીલગીરી",
+          "B": "કોઈમ્બતુર",
+          "C": "ઇરોડ",
+          "D": "સાલેમ"
         },
-        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
+        "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
       }
     },
     {
       "id": "2026-12-06-6",
       "date": "2026-12-06",
       "qno": 6,
-      "answer": "A",
-      "category": "National",
+      "answer": "B",
+      "category": "Business",
       "en": {
-        "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
+        "question": "Which company established the wholly owned subsidiary OIL Overseas IFSC Limited in GIFT City, Gujarat?",
         "options": {
-          "A": "Spotify",
-          "B": "YouTube Music",
-          "C": "Apple Music",
-          "D": "Amazon Music"
+          "A": "ONGC",
+          "B": "Oil India",
+          "C": "Indian Oil Corporation",
+          "D": "Bharat Petroleum"
         },
-        "explanation": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify India LLP on December 3, 2026, in New Delhi to support classical and folk artists in developing their digital careers. The agreement was signed by Union Minister of Culture Gajendra Singh Shekhawat and Spotify India Managing Director Amarjit Singh Batra. The initiative aims to provide mentorship, collaboration opportunities, and global recognition for traditional Indian artists. It also focuses on copyright awareness, intellectual property protection, digital distribution, and platform monetisation. Spotify launched its operations in the Indian market in 2019 and plays an important role in connecting artists with digital audiences."
+        "explanation": "Oil India Limited (OIL), a Maharatna Central Public Sector Enterprise (CPSE), incorporated its wholly owned subsidiary, OIL Overseas IFSC Limited, in GIFT City, Gujarat, on November 30, 2026. The new subsidiary was established to manage global and regional corporate treasury activities, undertake investments, and hold securities in accordance with International Financial Services Centre (IFSC) regulations. Oil India invested ₹5 crore by subscribing to 50 lakh equity shares with a face value of ₹10 each. The company operates under the administrative control of the Ministry of Petroleum and Natural Gas, with its registered office in Duliajan, Assam."
       },
       "hi": {
-        "question": "डिजिटल करियर बनाने में शास्त्रीय और लोक कलाकारों का समर्थन करने के लिए किस डिजिटल संगीत स्ट्रीमिंग प्लेटफॉर्म ने संस्कृति मंत्रालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "question": "किस कंपनी ने GIFT सिटी, गुजरात में पूर्ण स्वामित्व वाली सहायक कंपनी OIL ओवरसीज IFSC लिमिटेड की स्थापना की?",
         "options": {
-          "A": "स्पॉटिफाई करें",
-          "B": "यूट्यूब संगीत",
-          "C": "एप्पल संगीत",
-          "D": "अमेज़ॅन संगीत"
+          "A": "ओएनजीसी",
+          "B": "ऑयल इंडिया",
+          "C": "इंडियन ऑयल कॉर्पोरेशन",
+          "D": "भारत पेट्रोलियम"
         },
-        "explanation": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों को उनके डिजिटल करियर को विकसित करने में समर्थन देने के लिए 3 दिसंबर, 2026 को नई दिल्ली में Spotify India LLP के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। समझौते पर केंद्रीय संस्कृति मंत्री गजेंद्र सिंह शेखावत और स्पॉटिफ़ इंडिया के प्रबंध निदेशक अमरजीत सिंह बत्रा ने हस्ताक्षर किए। इस पहल का उद्देश्य पारंपरिक भारतीय कलाकारों को मार्गदर्शन, सहयोग के अवसर और वैश्विक मान्यता प्रदान करना है। यह कॉपीराइट जागरूकता, बौद्धिक संपदा संरक्षण, डिजिटल वितरण और प्लेटफ़ॉर्म मुद्रीकरण पर भी ध्यान केंद्रित करता है। Spotify ने 2019 में भारतीय बाजार में अपना परिचालन शुरू किया और कलाकारों को डिजिटल दर्शकों से जोड़ने में महत्वपूर्ण भूमिका निभाई।"
+        "explanation": "ऑयल इंडिया लिमिटेड (OIL), एक महारत्न सेंट्रल पब्लिक सेक्टर एंटरप्राइज (CPSE) ने 30 नवंबर, 2026 को GIFT सिटी, गुजरात में अपनी पूर्ण स्वामित्व वाली सहायक कंपनी, OIL ओवरसीज IFSC लिमिटेड को शामिल किया। नई सहायक कंपनी की स्थापना वैश्विक और क्षेत्रीय कॉर्पोरेट ट्रेजरी गतिविधियों का प्रबंधन करने, निवेश करने और अंतर्राष्ट्रीय वित्तीय सेवा केंद्र (IFSC) नियमों के अनुसार प्रतिभूतियों को रखने के लिए की गई थी। ऑयल इंडिया ने ₹10 अंकित मूल्य वाले 50 लाख इक्विटी शेयरों की सदस्यता लेकर ₹5 करोड़ का निवेश किया। कंपनी पेट्रोलियम और प्राकृतिक गैस मंत्रालय के प्रशासनिक नियंत्रण के तहत काम करती है, जिसका पंजीकृत कार्यालय असम के दुलियाजान में है।"
       },
       "gu": {
-        "question": "ક્યા ડિજિટલ મ્યુઝિક સ્ટ્રીમિંગ પ્લેટફોર્મે શાસ્ત્રીય અને લોક કલાકારોને ડિજિટલ કારકિર્દી બનાવવામાં મદદ કરવા માટે સંસ્કૃતિ મંત્રાલય સાથે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
+        "question": "કઈ કંપનીએ ગિફ્ટ સિટી, ગુજરાતમાં સંપૂર્ણ માલિકીની પેટાકંપની OIL ઓવરસીઝ IFSC લિમિટેડની સ્થાપના કરી?",
         "options": {
-          "A": "Spotify",
-          "B": "YouTube સંગીત",
-          "C": "એપલ સંગીત",
-          "D": "એમેઝોન સંગીત"
+          "A": "ઓએનજીસી",
+          "B": "ઓઈલ ઈન્ડિયા",
+          "C": "ઈન્ડિયન ઓઈલ કોર્પોરેશન",
+          "D": "ભારત પેટ્રોલિયમ"
         },
-        "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
+        "explanation": "ઓઇલ ઇન્ડિયા લિમિટેડ (OIL), એક મહારત્ન સેન્ટ્રલ પબ્લિક સેક્ટર એન્ટરપ્રાઇઝ (CPSE), તેની સંપૂર્ણ માલિકીની પેટાકંપની, OIL ઓવરસીઝ IFSC લિમિટેડ, ગિફ્ટ સિટી, ગુજરાતમાં, 30 નવેમ્બર, 2026 ના રોજ સમાવિષ્ટ કરવામાં આવી હતી. નવી પેટાકંપનીની સ્થાપના વૈશ્વિક અને પ્રાદેશિક કોર્પોરેટ ટ્રેઝરી પ્રવૃત્તિઓનું સંચાલન કરવા માટે કરવામાં આવી હતી. કેન્દ્ર (IFSC) નિયમો. ઓઈલ ઈન્ડિયાએ ₹10ની ફેસ વેલ્યુ સાથે 50 લાખ ઈક્વિટી શેરમાં સબ્સ્ક્રાઇબ કરીને ₹5 કરોડનું રોકાણ કર્યું. કંપની પેટ્રોલિયમ અને કુદરતી ગેસ મંત્રાલયના વહીવટી નિયંત્રણ હેઠળ કામ કરે છે, તેની રજિસ્ટર્ડ ઓફિસ દુલિયાજાન, આસામમાં છે."
       }
     },
     {
       "id": "2026-11-29-1",
       "date": "2026-11-29",
       "qno": 1,
-      "answer": "A",
-      "category": "State",
+      "answer": "C",
+      "category": "National",
       "en": {
-        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
+        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
         "options": {
-          "A": "Uttarakhand",
-          "B": "Himachal Pradesh",
-          "C": "Uttar Pradesh",
-          "D": "Haryana"
+          "A": "IIT Madras",
+          "B": "IIT Bombay",
+          "C": "IIT Kanpur",
+          "D": "IIT Delhi"
         },
-        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
+        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
       },
       "hi": {
-        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
+        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
         "options": {
-          "A": "उत्तराखंड",
-          "B": "हिमाचल प्रदेश",
-          "C": "उत्तर प्रदेश",
-          "D": "हरियाणा"
+          "A": "आईआईटी मद्रास",
+          "B": "आईआईटी बॉम्बे",
+          "C": "आईआईटी कानपुर",
+          "D": "आईआईटी दिल्ली"
         },
-        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
+        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
       },
       "gu": {
-        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
+        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
         "options": {
-          "A": "ઉત્તરાખંડ",
-          "B": "હિમાચલ પ્રદેશ",
-          "C": "ઉત્તર પ્રદેશ",
-          "D": "હરિયાણા"
+          "A": "IIT મદ્રાસ",
+          "B": "IIT બોમ્બે",
+          "C": "IIT કાનપુર",
+          "D": "IIT દિલ્હી"
         },
-        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
+        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
       }
     },
     {
       "id": "2026-11-29-2",
       "date": "2026-11-29",
       "qno": 2,
-      "answer": "B",
-      "category": "Important Days",
+      "answer": "A",
+      "category": "Science",
       "en": {
-        "question": "When is International Jaguar Day observed annually to promote awareness about jaguar conservation?",
+        "question": "At which institution was India's first dedicated Human Metabolic Chamber Facility inaugurated?",
         "options": {
-          "A": "November 27",
-          "B": "November 29",
-          "C": "December 3",
-          "D": "October 29"
+          "A": "CMC Vellore",
+          "B": "AIIMS New Delhi",
+          "C": "Tata Memorial Hospital",
+          "D": "JIPMER Puducherry"
         },
-        "explanation": "International Jaguar Day is observed every year on November 29 to raise awareness about the conservation of the jaguar (Panthera onca), the largest wild cat in the Americas. The day was established in 2018 as part of an international conservation initiative involving jaguar-range countries and conservation organisations. The date was designated under the Jaguar 2030 Conservation Roadmap for the Americas, launched at the 14th Conference of the Parties to the Convention on Biological Diversity in Egypt. The observance promotes international cooperation, habitat protection, wildlife corridors and efforts to reduce human-jaguar conflict."
+        "explanation": "India's first dedicated Human Metabolic Chamber Facility was inaugurated at Christian Medical College (CMC), Vellore, on November 23, 2026, by Union Health Secretary Punya Salila Srivastava. The facility was jointly established by the Tata Institute of Fundamental Research (TIFR) and CMC Vellore to advance research on metabolic disorders. It functions as a room-sized calorimeter that measures oxygen consumption and carbon dioxide production to calculate an individual's total energy expenditure over 24 hours or longer. It also helps researchers understand how the human body uses fats and carbohydrates during meals, physical activity and sleep. The facility is expected to support research into obesity, diabetes and other metabolic conditions."
       },
       "hi": {
-        "question": "जगुआर संरक्षण के बारे में जागरूकता को बढ़ावा देने के लिए प्रतिवर्ष अंतर्राष्ट्रीय जगुआर दिवस कब मनाया जाता है?",
+        "question": "भारत की पहली समर्पित मानव मेटाबोलिक चैंबर सुविधा का उद्घाटन किस संस्थान में किया गया?",
         "options": {
-          "A": "27 नवंबर",
-          "B": "29 नवंबर",
-          "C": "3 दिसंबर",
-          "D": "29 अक्टूबर"
+          "A": "सीएमसी वेल्लोर",
+          "B": "एम्स नई दिल्ली",
+          "C": "टाटा मेमोरियल हॉस्पिटल",
+          "D": "JIPMER पुडुचेरी"
         },
-        "explanation": "अमेरिका की सबसे बड़ी जंगली बिल्ली जगुआर (पेंथेरा ओंका) के संरक्षण के बारे में जागरूकता बढ़ाने के लिए हर साल 29 नवंबर को अंतर्राष्ट्रीय जगुआर दिवस मनाया जाता है। इस दिन की स्थापना 2018 में जगुआर-रेंज देशों और संरक्षण संगठनों को शामिल एक अंतरराष्ट्रीय संरक्षण पहल के हिस्से के रूप में की गई थी। यह तारीख अमेरिका के लिए जगुआर 2030 संरक्षण रोडमैप के तहत निर्दिष्ट की गई थी, जिसे मिस्र में जैविक विविधता पर कन्वेंशन के पक्षकारों के 14वें सम्मेलन में लॉन्च किया गया था। यह आयोजन अंतर्राष्ट्रीय सहयोग, आवास संरक्षण, वन्यजीव गलियारों और मानव-जगुआर संघर्ष को कम करने के प्रयासों को बढ़ावा देता है।"
+        "explanation": "भारत's पहला dedicated Human Metabolic Chamber Facility था inaugurated पर Christian Medical College (CMC), Vellore, पर November 23, 2026, द्वारा Union Health Secretary Punya Salila Srivastava.  facility था jointly established द्वारा  Tata Institute का Fundamental Research (TIFR) और CMC Vellore को advance research पर metabolic disorders. It functions as एक room-sized calorimeter वह measures oxygen consumption और carbon dioxide production को calculate एक individual' का कुल ऊर्जा व्यय 24 घंटे या उससे अधिक। यह शोधकर्ताओं को यह समझने में भी मदद करता है कि मानव शरीर भोजन, शारीरिक गतिविधि और नींद के दौरान वसा और कार्बोहाइड्रेट का उपयोग कैसे करता है। इस सुविधा से मोटापा, मधुमेह और अन्य चयापचय स्थितियों पर अनुसंधान में सहायता मिलने की उम्मीद है।"
       },
       "gu": {
-        "question": "જગુઆર સંરક્ષણ અંગે જાગૃતિ લાવવા માટે દર વર્ષે આંતરરાષ્ટ્રીય જગુઆર દિવસ ક્યારે ઉજવવામાં આવે છે?",
+        "question": "ભારતની પ્રથમ સમર્પિત હ્યુમન મેટાબોલિક ચેમ્બર ફેસિલિટીનું ઉદ્ઘાટન કઈ સંસ્થામાં કરવામાં આવ્યું હતું?",
         "options": {
-          "A": "27 નવેમ્બર",
-          "B": "29 નવેમ્બર",
-          "C": "3 ડિસેમ્બર",
-          "D": "ઓક્ટોબર 29"
+          "A": "સીએમસી વેલ્લોર",
+          "B": "એઈમ્સ નવી દિલ્હી",
+          "C": "ટાટા મેમોરિયલ હોસ્પિટલ",
+          "D": "JIPMER પુડુચેરી"
         },
-        "explanation": "અમેરિકાની સૌથી મોટી જંગલી બિલાડી જગુઆર (પેન્થેરા ઓન્કા) ના સંરક્ષણ અંગે જાગૃતિ લાવવા દર વર્ષે 29 નવેમ્બરે આંતરરાષ્ટ્રીય જગુઆર દિવસ મનાવવામાં આવે છે. જગુઆર-શ્રેણીના દેશો અને સંરક્ષણ સંસ્થાઓને સામેલ કરતી આંતરરાષ્ટ્રીય સંરક્ષણ પહેલના ભાગરૂપે 2018માં આ દિવસની સ્થાપના કરવામાં આવી હતી. આ તારીખ અમેરિકા માટે જગુઆર 2030 સંરક્ષણ રોડમેપ હેઠળ નિયુક્ત કરવામાં આવી હતી, જે ઇજિપ્તમાં જૈવિક વિવિધતા પરના સંમેલનમાં પક્ષકારોની 14મી કોન્ફરન્સમાં શરૂ કરવામાં આવી હતી. આ પાલન આંતરરાષ્ટ્રીય સહકાર, વસવાટ સંરક્ષણ, વન્યજીવન કોરિડોર અને માનવ-જગુઆર સંઘર્ષ ઘટાડવાના પ્રયાસોને પ્રોત્સાહન આપે છે."
+        "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
       }
     },
     {
@@ -77892,74 +77892,74 @@
       "id": "2026-11-29-4",
       "date": "2026-11-29",
       "qno": 4,
-      "answer": "C",
-      "category": "National",
+      "answer": "A",
+      "category": "State",
       "en": {
-        "question": "Which educational institution partnered with Pixxel to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications?",
+        "question": "Which state government launched the Baini Bhuli Yojana to provide financial assistance of ₹20,000 to women members of Self-Help Groups (SHGs)?",
         "options": {
-          "A": "IIT Madras",
-          "B": "IIT Bombay",
-          "C": "IIT Kanpur",
-          "D": "IIT Delhi"
+          "A": "Uttarakhand",
+          "B": "Himachal Pradesh",
+          "C": "Uttar Pradesh",
+          "D": "Haryana"
         },
-        "explanation": "IIT Kanpur signed a Memorandum of Understanding (MoU) with Bengaluru-based space technology company Pixxel on November 23, 2026, to advance research in hyperspectral satellite imaging, Artificial Intelligence (AI) and geospatial applications. The partnership was announced at the India International Space Conference (IISC) 2026 in New Delhi. Under this collaboration, Pixxel will provide access to its proprietary datasets and software tools, while IIT Kanpur will lead algorithm development and scientific validation. The research will focus on Earth surface dynamics, river basin health, water resource monitoring and multi-sensor data integration. The partnership also includes student internships, technical workshops and joint academic projects."
+        "explanation": "The Uttarakhand government launched the Baini Bhuli Yojana on November 27, 2026, to provide financial assistance to women who are active members of Self-Help Groups (SHGs). The scheme targets more than 5.23 lakh women across the state, offering a total financial incentive of ₹20,000 to each eligible beneficiary in two equal instalments of ₹10,000. The scheme is linked with the National Rural Livelihoods Mission (NRLM) framework and is implemented by the Department of Rural Development, Uttarakhand. Eligible beneficiaries must be permanent residents of Uttarakhand and registered under the Lakhpati Didi initiative or NRLM Self-Help Groups."
       },
       "hi": {
-        "question": "हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए किस शैक्षणिक संस्थान ने पिक्सेल के साथ साझेदारी की है?",
+        "question": "किस राज्य सरकार ने स्वयं सहायता समूहों (एसएचजी) की महिला सदस्यों को ₹20,000 की वित्तीय सहायता प्रदान करने के लिए बैनी भूली योजना शुरू की?",
         "options": {
-          "A": "आईआईटी मद्रास",
-          "B": "आईआईटी बॉम्बे",
-          "C": "आईआईटी कानपुर",
-          "D": "आईआईटी दिल्ली"
+          "A": "उत्तराखंड",
+          "B": "हिमाचल प्रदेश",
+          "C": "उत्तर प्रदेश",
+          "D": "हरियाणा"
         },
-        "explanation": "आईआईटी कानपुर ने हाइपरस्पेक्ट्रल सैटेलाइट इमेजिंग, आर्टिफिशियल इंटेलिजेंस (एआई) और भू-स्थानिक अनुप्रयोगों में अनुसंधान को आगे बढ़ाने के लिए 23 नवंबर, 2026 को बेंगलुरु स्थित अंतरिक्ष प्रौद्योगिकी कंपनी पिक्सेल के साथ एक समझौता ज्ञापन (एमओयू) पर हस्ताक्षर किए। इस साझेदारी की घोषणा नई दिल्ली में भारत अंतर्राष्ट्रीय अंतरिक्ष सम्मेलन (IISC) 2026 में की गई थी। इस सहयोग के तहत, Pixxel अपने मालिकाना डेटासेट और सॉफ़्टवेयर टूल तक पहुंच प्रदान करेगा, जबकि IIT कानपुर एल्गोरिदम विकास और वैज्ञानिक सत्यापन का नेतृत्व करेगा। अनुसंधान पृथ्वी की सतह की गतिशीलता, नदी बेसिन स्वास्थ्य, जल संसाधन निगरानी और मल्टी-सेंसर डेटा एकीकरण पर केंद्रित होगा। साझेदारी में छात्र इंटर्नशिप, तकनीकी कार्यशालाएं और संयुक्त शैक्षणिक परियोजनाएं भी शामिल हैं।"
+        "explanation": "उत्तराखंड सरकार ने स्वयं सहायता समूहों (एसएचजी) की सक्रिय सदस्य महिलाओं को वित्तीय सहायता प्रदान करने के लिए 27 नवंबर, 2026 को बैनी भूली योजना शुरू की। यह योजना राज्य भर में 5.23 लाख से अधिक महिलाओं को लक्षित करती है, प्रत्येक पात्र लाभार्थी को ₹10,000 की दो समान किस्तों में ₹20,000 का कुल वित्तीय प्रोत्साहन प्रदान करती है। यह योजना राष्ट्रीय ग्रामीण आजीविका मिशन (एनआरएलएम) ढांचे से जुड़ी है और ग्रामीण विकास विभाग, उत्तराखंड द्वारा कार्यान्वित की जाती है। पात्र लाभार्थियों को उत्तराखंड का स्थायी निवासी होना चाहिए और लखपति दीदी पहल या एनआरएलएम स्वयं सहायता समूहों के तहत पंजीकृत होना चाहिए।"
       },
       "gu": {
-        "question": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે કઈ શૈક્ષણિક સંસ્થાએ Pixxel સાથે ભાગીદારી કરી?",
+        "question": "સ્વ-સહાય જૂથો (SHGs) ની મહિલા સભ્યોને ₹20,000 ની નાણાકીય સહાય પૂરી પાડવા માટે કઈ રાજ્ય સરકારે બાઇની ભુલી યોજના શરૂ કરી?",
         "options": {
-          "A": "IIT મદ્રાસ",
-          "B": "IIT બોમ્બે",
-          "C": "IIT કાનપુર",
-          "D": "IIT દિલ્હી"
+          "A": "ઉત્તરાખંડ",
+          "B": "હિમાચલ પ્રદેશ",
+          "C": "ઉત્તર પ્રદેશ",
+          "D": "હરિયાણા"
         },
-        "explanation": "હાઇપરસ્પેક્ટ્રલ સેટેલાઇટ ઇમેજિંગ, આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) અને જિયોસ્પેશિયલ એપ્લિકેશન્સમાં સંશોધનને આગળ વધારવા માટે IIT કાનપુરે 23 નવેમ્બર, 2026 ના રોજ બેંગલુરુ સ્થિત સ્પેસ ટેક્નોલોજી કંપની Pixxel સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા. આ ભાગીદારીની જાહેરાત નવી દિલ્હીમાં ઈન્ડિયા ઈન્ટરનેશનલ સ્પેસ કોન્ફરન્સ (IISC) 2026માં કરવામાં આવી હતી. આ સહયોગ હેઠળ, Pixxel તેના માલિકીના ડેટાસેટ્સ અને સોફ્ટવેર ટૂલ્સની ઍક્સેસ પ્રદાન કરશે, જ્યારે IIT કાનપુર અલ્ગોરિધમ વિકાસ અને વૈજ્ઞાનિક માન્યતાનું નેતૃત્વ કરશે. આ સંશોધન પૃથ્વીની સપાટીની ગતિશીલતા, નદીના તટપ્રદેશના સ્વાસ્થ્ય, જળ સંસાધનોની દેખરેખ અને મલ્ટી-સેન્સર ડેટા એકીકરણ પર ધ્યાન કેન્દ્રિત કરશે. ભાગીદારીમાં વિદ્યાર્થીઓની ઇન્ટર્નશીપ, ટેકનિકલ વર્કશોપ અને સંયુક્ત શૈક્ષણિક પ્રોજેક્ટનો પણ સમાવેશ થાય છે."
+        "explanation": "ઉત્તરાખંડ સરકારે 27 નવેમ્બર, 2026 ના રોજ સ્વ-સહાય જૂથો (એસએચજી) ની સક્રિય સભ્ય મહિલાઓને નાણાકીય સહાય પૂરી પાડવા માટે બાઇની ભુલી યોજના શરૂ કરી. આ યોજના રાજ્યભરની 5.23 લાખથી વધુ મહિલાઓને લક્ષ્યાંકિત કરે છે, જેમાં દરેક પાત્ર લાભાર્થીને ₹10,000ના બે સમાન હપ્તામાં કુલ ₹20,000નું નાણાકીય પ્રોત્સાહન આપવામાં આવે છે. આ યોજના રાષ્ટ્રીય ગ્રામીણ આજીવિકા મિશન (NRLM) ફ્રેમવર્ક સાથે જોડાયેલી છે અને તેનો અમલ ગ્રામીણ વિકાસ વિભાગ, ઉત્તરાખંડ દ્વારા કરવામાં આવે છે. પાત્ર લાભાર્થીઓ ઉત્તરાખંડના કાયમી રહેવાસી હોવા જોઈએ અને લખપતિ દીદી પહેલ અથવા NRLM સ્વ-સહાય જૂથો હેઠળ નોંધાયેલા હોવા જોઈએ."
       }
     },
     {
       "id": "2026-11-29-5",
       "date": "2026-11-29",
       "qno": 5,
-      "answer": "A",
-      "category": "Science",
+      "answer": "B",
+      "category": "Important Days",
       "en": {
-        "question": "At which institution was India's first dedicated Human Metabolic Chamber Facility inaugurated?",
+        "question": "When is International Jaguar Day observed annually to promote awareness about jaguar conservation?",
         "options": {
-          "A": "CMC Vellore",
-          "B": "AIIMS New Delhi",
-          "C": "Tata Memorial Hospital",
-          "D": "JIPMER Puducherry"
+          "A": "November 27",
+          "B": "November 29",
+          "C": "December 3",
+          "D": "October 29"
         },
-        "explanation": "India's first dedicated Human Metabolic Chamber Facility was inaugurated at Christian Medical College (CMC), Vellore, on November 23, 2026, by Union Health Secretary Punya Salila Srivastava. The facility was jointly established by the Tata Institute of Fundamental Research (TIFR) and CMC Vellore to advance research on metabolic disorders. It functions as a room-sized calorimeter that measures oxygen consumption and carbon dioxide production to calculate an individual's total energy expenditure over 24 hours or longer. It also helps researchers understand how the human body uses fats and carbohydrates during meals, physical activity and sleep. The facility is expected to support research into obesity, diabetes and other metabolic conditions."
+        "explanation": "International Jaguar Day is observed every year on November 29 to raise awareness about the conservation of the jaguar (Panthera onca), the largest wild cat in the Americas. The day was established in 2018 as part of an international conservation initiative involving jaguar-range countries and conservation organisations. The date was designated under the Jaguar 2030 Conservation Roadmap for the Americas, launched at the 14th Conference of the Parties to the Convention on Biological Diversity in Egypt. The observance promotes international cooperation, habitat protection, wildlife corridors and efforts to reduce human-jaguar conflict."
       },
       "hi": {
-        "question": "भारत की पहली समर्पित मानव मेटाबोलिक चैंबर सुविधा का उद्घाटन किस संस्थान में किया गया?",
+        "question": "जगुआर संरक्षण के बारे में जागरूकता को बढ़ावा देने के लिए प्रतिवर्ष अंतर्राष्ट्रीय जगुआर दिवस कब मनाया जाता है?",
         "options": {
-          "A": "सीएमसी वेल्लोर",
-          "B": "एम्स नई दिल्ली",
-          "C": "टाटा मेमोरियल हॉस्पिटल",
-          "D": "JIPMER पुडुचेरी"
+          "A": "27 नवंबर",
+          "B": "29 नवंबर",
+          "C": "3 दिसंबर",
+          "D": "29 अक्टूबर"
         },
-        "explanation": "भारत's पहला dedicated Human Metabolic Chamber Facility था inaugurated पर Christian Medical College (CMC), Vellore, पर November 23, 2026, द्वारा Union Health Secretary Punya Salila Srivastava.  facility था jointly established द्वारा  Tata Institute का Fundamental Research (TIFR) और CMC Vellore को advance research पर metabolic disorders. It functions as एक room-sized calorimeter वह measures oxygen consumption और carbon dioxide production को calculate एक individual' का कुल ऊर्जा व्यय 24 घंटे या उससे अधिक। यह शोधकर्ताओं को यह समझने में भी मदद करता है कि मानव शरीर भोजन, शारीरिक गतिविधि और नींद के दौरान वसा और कार्बोहाइड्रेट का उपयोग कैसे करता है। इस सुविधा से मोटापा, मधुमेह और अन्य चयापचय स्थितियों पर अनुसंधान में सहायता मिलने की उम्मीद है।"
+        "explanation": "अमेरिका की सबसे बड़ी जंगली बिल्ली जगुआर (पेंथेरा ओंका) के संरक्षण के बारे में जागरूकता बढ़ाने के लिए हर साल 29 नवंबर को अंतर्राष्ट्रीय जगुआर दिवस मनाया जाता है। इस दिन की स्थापना 2018 में जगुआर-रेंज देशों और संरक्षण संगठनों को शामिल एक अंतरराष्ट्रीय संरक्षण पहल के हिस्से के रूप में की गई थी। यह तारीख अमेरिका के लिए जगुआर 2030 संरक्षण रोडमैप के तहत निर्दिष्ट की गई थी, जिसे मिस्र में जैविक विविधता पर कन्वेंशन के पक्षकारों के 14वें सम्मेलन में लॉन्च किया गया था। यह आयोजन अंतर्राष्ट्रीय सहयोग, आवास संरक्षण, वन्यजीव गलियारों और मानव-जगुआर संघर्ष को कम करने के प्रयासों को बढ़ावा देता है।"
       },
       "gu": {
-        "question": "ભારતની પ્રથમ સમર્પિત હ્યુમન મેટાબોલિક ચેમ્બર ફેસિલિટીનું ઉદ્ઘાટન કઈ સંસ્થામાં કરવામાં આવ્યું હતું?",
+        "question": "જગુઆર સંરક્ષણ અંગે જાગૃતિ લાવવા માટે દર વર્ષે આંતરરાષ્ટ્રીય જગુઆર દિવસ ક્યારે ઉજવવામાં આવે છે?",
         "options": {
-          "A": "સીએમસી વેલ્લોર",
-          "B": "એઈમ્સ નવી દિલ્હી",
-          "C": "ટાટા મેમોરિયલ હોસ્પિટલ",
-          "D": "JIPMER પુડુચેરી"
+          "A": "27 નવેમ્બર",
+          "B": "29 નવેમ્બર",
+          "C": "3 ડિસેમ્બર",
+          "D": "ઓક્ટોબર 29"
         },
-        "explanation": "ભારત's પ્રથમ dedicated Human Metabolic Chamber Facility હતું inaugurated પર Christian Medical College (CMC), Vellore, પર November 23, 2026, દ્વારા Union Health Secretary Punya Salila Srivastava.  facility હતું jointly established દ્વારા  Tata Institute નું Fundamental Research (TIFR) અને CMC Vellore ને advance research પર metabolic disorders. It functions as એક room-sized calorimeter તે measures oxygen consumption અને carbon dioxide production ને calculate એક individual'નો 24 કલાક કે તેથી વધુ સમયનો કુલ ઉર્જા ખર્ચ. તે સંશોધકોને એ સમજવામાં પણ મદદ કરે છે કે માનવ શરીર ભોજન, શારીરિક પ્રવૃત્તિ અને ઊંઘ દરમિયાન ચરબી અને કાર્બોહાઇડ્રેટ્સનો ઉપયોગ કેવી રીતે કરે છે. આ સુવિધા સ્થૂળતા, ડાયાબિટીસ અને અન્ય મેટાબોલિક પરિસ્થિતિઓમાં સંશોધનને સમર્થન આપે તેવી અપેક્ષા છે."
+        "explanation": "અમેરિકાની સૌથી મોટી જંગલી બિલાડી જગુઆર (પેન્થેરા ઓન્કા) ના સંરક્ષણ અંગે જાગૃતિ લાવવા દર વર્ષે 29 નવેમ્બરે આંતરરાષ્ટ્રીય જગુઆર દિવસ મનાવવામાં આવે છે. જગુઆર-શ્રેણીના દેશો અને સંરક્ષણ સંસ્થાઓને સામેલ કરતી આંતરરાષ્ટ્રીય સંરક્ષણ પહેલના ભાગરૂપે 2018માં આ દિવસની સ્થાપના કરવામાં આવી હતી. આ તારીખ અમેરિકા માટે જગુઆર 2030 સંરક્ષણ રોડમેપ હેઠળ નિયુક્ત કરવામાં આવી હતી, જે ઇજિપ્તમાં જૈવિક વિવિધતા પરના સંમેલનમાં પક્ષકારોની 14મી કોન્ફરન્સમાં શરૂ કરવામાં આવી હતી. આ પાલન આંતરરાષ્ટ્રીય સહકાર, વસવાટ સંરક્ષણ, વન્યજીવન કોરિડોર અને માનવ-જગુઆર સંઘર્ષ ઘટાડવાના પ્રયાસોને પ્રોત્સાહન આપે છે."
       }
     },
     {
