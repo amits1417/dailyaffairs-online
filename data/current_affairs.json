@@ -1,5 +1,7 @@
 {
   "dates": [
+    "2026-12-22",
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-18",
@@ -78743,157 +78745,712 @@
       }
     },
     {
-      "id": "2026-12-06-1",
-      "date": "2026-12-06",
+      "id": "2026-12-22-1",
+      "date": "2026-12-22",
       "qno": 1,
       "answer": "A",
-      "category": "State",
+      "category": "National",
       "en": {
-        "question": "In which district of Tamil Nadu was the first Toda Embroidery Cluster inaugurated to preserve traditional tribal handicrafts?",
+        "question": "Which ancient rock-cut caves in Bihar were added to India's UNESCO World Heritage Tentative List in December 2026?",
         "options": {
-          "A": "Nilgiris",
-          "B": "Coimbatore",
-          "C": "Erode",
-          "D": "Salem"
+          "A": "Barabar and Nagarjuni Caves",
+          "B": "Ajanta and Ellora Caves",
+          "C": "Udayagiri and Khandagiri Caves",
+          "D": "Bhimbetka Rock Shelters"
         },
-        "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu on December 2, 2026, by the Ministry of Tribal Affairs. The initiative aims to preserve and promote the traditional embroidery skills of the Toda tribal community, which is classified as a Particularly Vulnerable Tribal Group (PVTG). The project has received a financial allocation of ₹1.12 crore and is being implemented through the National Design Centre (NDC). It includes training and production facilities, business development support, and a dedicated brand named \"Puhoor – Threads of Toda\" to improve the market reach of traditional tribal products."
+        "explanation": "The Rock-cut Caves of Barabar and Nagarjuni Hills in Bihar were added to India's UNESCO World Heritage Tentative List on 21 December 2026. Located in Jehanabad district, these seven caves date back to the 3rd century BCE during the Mauryan period. Four caves are situated in Barabar Hills and three in Nagarjuni Hills. They are associated with Emperor Ashoka and his grandson King Dasharatha, who supported the Ajivika community. These caves are particularly famous for their highly polished granite interiors and early examples of Indian rock-cut architecture. Their inclusion increased India's UNESCO Tentative List to 82 sites."
       },
       "hi": {
-        "question": "पारंपरिक आदिवासी हस्तशिल्प को संरक्षित करने के लिए तमिलनाडु के किस जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था?",
+        "question": "दिसंबर 2026 में बिहार में कौन सी प्राचीन चट्टानों को काटकर बनाई गई गुफाओं को भारत की यूनेस्को विश्व धरोहर अस्थायी सूची में जोड़ा गया था?",
         "options": {
-          "A": "नीलगिरी",
-          "B": "कोयंबटूर",
-          "C": "इरोड",
-          "D": "सेलम"
+          "A": "बराबर और नागार्जुनी गुफाएँ",
+          "B": "अजंता और एलोरा की गुफाएँ",
+          "C": "उदयगिरि और खंडगिरि गुफाएँ",
+          "D": "भीमबेटका रॉक शेल्टर"
         },
-        "explanation": "जनजातीय मामलों के मंत्रालय द्वारा 2 दिसंबर, 2026 को तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था। इस पहल का उद्देश्य टोडा आदिवासी समुदाय के पारंपरिक कढ़ाई कौशल को संरक्षित और बढ़ावा देना है, जिसे विशेष रूप से कमजोर जनजातीय समूह (पीवीटीजी) के रूप में वर्गीकृत किया गया है। परियोजना को ₹1.12 करोड़ का वित्तीय आवंटन प्राप्त हुआ है और इसे राष्ट्रीय डिजाइन केंद्र (एनडीसी) के माध्यम से कार्यान्वित किया जा रहा है। इसमें पारंपरिक जनजातीय उत्पादों की बाजार पहुंच में सुधार के लिए प्रशिक्षण और उत्पादन सुविधाएं, व्यवसाय विकास सहायता और \"Puhoor – Threads का Toda\" नामक एक समर्पित ब्रांड शामिल है।"
+        "explanation": "बिहार में बाराबर और नागार्जुनी पहाड़ियों की रॉक-कट गुफाओं को भारत's UNESCO World Heritage Tentative List पर 21 December 2026. Located में Jehanabad district, ये seven caves date back को  3rd century BCE के दौरान  Mauryan period. Four caves हैं situated में Barabar Hills और three में Nagarjuni Hills. They हैं associated के साथ Emperor Ashoka और his grandson King Dasharatha, कौन supported  Ajivika community. ये caves हैं particularly famous के लिए their highly polished granite interiors और early examples का Indian rock-cut architecture. Their inclusion increased India' की यूनेस्को अस्थायी सूची में 82 स्थलों में जोड़ा गया था।"
       },
       "gu": {
-        "question": "તમિલનાડુના કયા જિલ્લામાં પરંપરાગત આદિવાસી હસ્તકલાને સાચવવા માટે પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
+        "question": "ડિસેમ્બર 2026 માં બિહારની કઈ પ્રાચીન ખડકની ગુફાઓને ભારતની યુનેસ્કો વર્લ્ડ હેરિટેજ ટેન્ટેટિવ ​​સૂચિમાં ઉમેરવામાં આવી હતી?",
         "options": {
-          "A": "નીલગીરી",
-          "B": "કોઈમ્બતુર",
-          "C": "ઇરોડ",
-          "D": "સાલેમ"
+          "A": "બારાબાર અને નાગાર્જુની ગુફાઓ",
+          "B": "અજંતા અને ઈલોરા ગુફાઓ",
+          "C": "ઉદયગીરી અને ખંડાગિરી ગુફાઓ",
+          "D": "ભીમબેટકા રોક આશ્રયસ્થાનો"
         },
-        "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
+        "explanation": "બિહારમાં બારાબાર અને નાગાર્જુની હિલ્સની રોક-કટ ગુફાઓને ભારત's UNESCO World Heritage Tentative List પર 21 December 2026. Located માં Jehanabad district, આ seven caves date back ને  3rd century BCE દરમિયાન  Mauryan period. Four caves છે situated માં Barabar Hills અને three માં Nagarjuni Hills. They છે associated સાથે Emperor Ashoka અને his grandson King Dasharatha, કોણ supported  Ajivika community. આ caves છે particularly famous માટે their highly polished granite interiors અને early examples નું Indian rock-cut architecture. Their inclusion increased India' ની યુનેસ્કો ટેન્ટેટિવ ​​લિસ્ટમાં 82 સ્થળોમાં ઉમેરવામાં આવી હતી."
       }
     },
     {
-      "id": "2026-12-06-2",
-      "date": "2026-12-06",
+      "id": "2026-12-22-2",
+      "date": "2026-12-22",
       "qno": 2,
       "answer": "C",
       "category": "State",
       "en": {
-        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
+        "question": "Which Indian state passed the State Symbols (Prevention of Improper Use) Bill, 2026, granting statutory recognition to its state flag, emblem and anthem?",
+        "options": {
+          "A": "Tamil Nadu",
+          "B": "Telangana",
+          "C": "Karnataka",
+          "D": "Kerala"
+        },
+        "explanation": "Karnataka became the first state to grant statutory recognition to its traditional state flag, emblem and anthem through the Karnataka State Symbols (Prevention of Improper Use) Bill, 2026. The Bill was unanimously passed by both the Legislative Assembly and Legislative Council on 21 December 2026. It recognises the traditional yellow-and-red Kannada flag featuring the Gandaberunda, the state's official emblem and the anthem Jaya Bharata Jananiya Tanujate, written by Kuvempu. The legislation also introduces penalties for the improper use or deliberate insult of these symbols. The Bill requires the Governor's assent to become law."
+      },
+      "hi": {
+        "question": "किस भारतीय राज्य ने अपने राज्य ध्वज, प्रतीक और गान को वैधानिक मान्यता प्रदान करते हुए राज्य प्रतीक (अनुचित उपयोग की रोकथाम) विधेयक, 2026 पारित किया?",
+        "options": {
+          "A": "तमिलनाडु",
+          "B": "तेलंगाना",
+          "C": "कर्नाटक",
+          "D": "केरल"
+        },
+        "explanation": "कर्नाटक राज्य प्रतीक (अनुचित उपयोग की रोकथाम) विधेयक, 2026 के माध्यम से कर्नाटक अपने पारंपरिक राज्य ध्वज, प्रतीक और गान को वैधानिक मान्यता देने वाला पहला राज्य बन गया। विधेयक को 21 दिसंबर 2026 को विधान सभा और विधान परिषद दोनों द्वारा सर्वसम्मति से पारित किया गया था। यह गंडाबेरुंडा की विशेषता वाले पारंपरिक पीले और लाल कन्नड़ ध्वज को मान्यता देता है, राज्य_ENG_THEME_TOKEN_0__ ने कानून बनने की सहमति दी है।"
+      },
+      "gu": {
+        "question": "કયા ભારતીય રાજ્યે તેના રાજ્ય ધ્વજ, પ્રતીક અને રાષ્ટ્રગીતને વૈધાનિક માન્યતા આપતા રાજ્ય પ્રતીકો (અયોગ્ય ઉપયોગ નિવારણ) બિલ, 2026 પસાર કર્યું?",
+        "options": {
+          "A": "તમિલનાડુ",
+          "B": "તેલંગાણા",
+          "C": "કર્ણાટક",
+          "D": "કેરળ"
+        },
+        "explanation": "કર્ણાટક રાજ્ય પ્રતીકો (અયોગ્ય ઉપયોગ નિવારણ) બિલ, 2026 દ્વારા તેના પરંપરાગત રાજ્ય ધ્વજ, પ્રતીક અને રાષ્ટ્રગીતને વૈધાનિક માન્યતા આપનારું પ્રથમ રાજ્ય બન્યું. આ બિલ 21 ડિસેમ્બર 2026 ના રોજ વિધાનસભા અને વિધાન પરિષદ બંને દ્વારા સર્વસંમતિથી પસાર કરવામાં આવ્યું હતું. તે પરંપરાગત ધ્વજ અને રાષ્ટ્રગીતને માન્યતા આપે છે. ગાંડાબેરુંડા, રાજ્ય's official emblem અને  anthem Jaya Bharata Jananiya Tanujate, written દ્વારા Kuvempu.  legislation પણ introduces penalties માટે  improper use અથવા deliberate insult નું આ symbols.  Bill requires  Governor' ની કાયદો બનવાની સંમતિ."
+      }
+    },
+    {
+      "id": "2026-12-22-3",
+      "date": "2026-12-22",
+      "qno": 3,
+      "answer": "A",
+      "category": "Persons",
+      "en": {
+        "question": "Who were appointed as the new judges of the Supreme Court of India in December 2026?",
+        "options": {
+          "A": "Ashwani Kumar Mishra and K M Nataraj",
+          "B": "Vikram Nath and B. V. Nagarathna",
+          "C": "P. S. Narasimha and M. M. Sundresh",
+          "D": "Surya Kant and Ashwani Kumar Mishra"
+        },
+        "explanation": "Justice Ashwani Kumar Mishra and senior advocate K M Nataraj were appointed as judges of the Supreme Court of India on 21 December 2026, following recommendations by the Supreme Court Collegium and approval by the President of India. Justice Mishra was serving as the Chief Justice of the Punjab and Haryana High Court before his elevation. K M Nataraj, who served as the Additional Solicitor General of India, was appointed directly from the Bar without previously serving as a High Court judge. Their appointments filled the two vacancies and brought the Supreme Court to its full sanctioned strength of 38 judges, including the Chief Justice of India."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में भारत के सर्वोच्च न्यायालय के नए न्यायाधीश के रूप में किसे नियुक्त किया गया?",
+        "options": {
+          "A": "अश्विनी कुमार मिश्रा और के एम नटराज",
+          "B": "विक्रम नाथ और बी. वी. नागरत्ना",
+          "C": "पी. एस. नरसिम्हा और एम. एम. सुंदरेश",
+          "D": "सूर्यकान्त एवं अश्वनी कुमार मिश्र"
+        },
+        "explanation": "सुप्रीम कोर्ट कॉलेजियम की सिफारिशों और भारत के राष्ट्रपति की मंजूरी के बाद, न्यायमूर्ति अश्विनी कुमार मिश्रा और वरिष्ठ अधिवक्ता के एम नटराज को 21 दिसंबर 2026 को भारत के सर्वोच्च न्यायालय के न्यायाधीश के रूप में नियुक्त किया गया था। न्यायमूर्ति मिश्रा अपनी पदोन्नति से पहले पंजाब और हरियाणा उच्च न्यायालय के मुख्य न्यायाधीश के रूप में कार्यरत थे। के एम नटराज, जिन्होंने भारत के अतिरिक्त सॉलिसिटर जनरल के रूप में कार्य किया था, को पहले उच्च न्यायालय के न्यायाधीश के रूप में कार्य किए बिना सीधे बार से नियुक्त किया गया था। उनकी नियुक्तियों ने दो रिक्तियों को भर दिया और सर्वोच्च न्यायालय में भारत के मुख्य न्यायाधीश सहित 38 न्यायाधीशों की पूर्ण स्वीकृत शक्ति आ गई।"
+      },
+      "gu": {
+        "question": "ડિસેમ્બર 2026 માં ભારતની સર્વોચ્ચ અદાલતના નવા ન્યાયાધીશો તરીકે કોની નિમણૂક કરવામાં આવી હતી?",
+        "options": {
+          "A": "અશ્વની કુમાર મિશ્રા અને કે એમ નટરાજ",
+          "B": "વિક્રમ નાથ અને બી.વી. નાગરથના",
+          "C": "પી.એસ. નરસિમ્હા અને એમ.એમ. સુંદરેશ",
+          "D": "સૂર્યકાન્ત અને અશ્વનીકુમાર મિશ્રા"
+        },
+        "explanation": "જસ્ટિસ અશ્વની કુમાર મિશ્રા અને વરિષ્ઠ એડવોકેટ કે એમ નટરાજને 21 ડિસેમ્બર 2026ના રોજ સુપ્રીમ કોર્ટના કોલેજિયમની ભલામણો અને ભારતના રાષ્ટ્રપતિની મંજૂરીને પગલે સુપ્રીમ કોર્ટના ન્યાયાધીશ તરીકે નિયુક્ત કરવામાં આવ્યા હતા. જસ્ટિસ મિશ્રા તેમની પદોન્નતિ પહેલા પંજાબ અને હરિયાણા હાઈકોર્ટના મુખ્ય ન્યાયાધીશ તરીકે સેવા આપી રહ્યા હતા. કે એમ નટરાજ, જેમણે ભારતના એડિશનલ સોલિસિટર જનરલ તરીકે સેવા આપી હતી, તેઓને અગાઉ હાઈકોર્ટના જજ તરીકે સેવા આપ્યા વિના સીધા જ બારમાંથી નિયુક્ત કરવામાં આવ્યા હતા. તેમની નિમણૂકોએ બે ખાલી જગ્યાઓ ભરી દીધી અને સુપ્રીમ કોર્ટને ભારતના મુખ્ય ન્યાયાધીશ સહિત 38 ન્યાયાધીશોની સંપૂર્ણ મંજૂર સંખ્યા સુધી પહોંચાડી."
+      }
+    },
+    {
+      "id": "2026-12-22-4",
+      "date": "2026-12-22",
+      "qno": 4,
+      "answer": "D",
+      "category": "State",
+      "en": {
+        "question": "In which Indian state is Nagauri Paan Methi, the aromatic leafy spice that recently received a Geographical Indication (GI) tag, primarily cultivated?",
+        "options": {
+          "A": "Gujarat",
+          "B": "Haryana",
+          "C": "Madhya Pradesh",
+          "D": "Rajasthan"
+        },
+        "explanation": "Nagauri Paan Methi is a distinctive aromatic leafy spice primarily cultivated in the Nagaur district of Rajasthan. Its scientific name is Trigonella corniculata L., and it is known for its strong aroma, rich flavour and soft leaves. The crop is traditionally grown across areas such as Mundwa, Merta City, Nagaur, Jayal, Degana and Khinwsar. It received the Geographical Indication (GI) tag in December 2026, recognising its unique geographical identity and traditional cultivation practices. This recognition is expected to improve market opportunities, strengthen the identity of the product and provide better economic benefits to local farmers."
+      },
+      "hi": {
+        "question": "हाल ही में भौगोलिक संकेत (जीआई) टैग प्राप्त सुगंधित पत्तेदार मसाला नागौरी पान मेथी की खेती मुख्य रूप से किस भारतीय राज्य में की जाती है?",
+        "options": {
+          "A": "गुजरात",
+          "B": "हरियाणा",
+          "C": "मध्य प्रदेश",
+          "D": "राजस्थान"
+        },
+        "explanation": "नागौरी पान मेथी एक विशिष्ट सुगंधित पत्तेदार मसाला है जिसकी खेती मुख्य रूप से राजस्थान के नागौर जिले में की जाती है। इसका वैज्ञानिक नाम ट्राइगोनेला कॉर्निकुलाटा एल. है, और यह अपनी तेज़ सुगंध, भरपूर स्वाद और मुलायम पत्तियों के लिए जाना जाता है। यह फसल पारंपरिक रूप से मुंडवा, मेड़ता सिटी, नागौर, जायल, डेगाना और खिंवसर जैसे क्षेत्रों में उगाई जाती है। इसकी विशिष्ट भौगोलिक पहचान और पारंपरिक खेती प्रथाओं को मान्यता देते हुए, इसे दिसंबर 2026 में भौगोलिक संकेत (जीआई) टैग प्राप्त हुआ। इस मान्यता से बाजार के अवसरों में सुधार, उत्पाद की पहचान मजबूत होने और स्थानीय किसानों को बेहतर आर्थिक लाभ मिलने की उम्मीद है।"
+      },
+      "gu": {
+        "question": "નાગૌરી પાન મેથી, સુગંધિત પાંદડાવાળા મસાલા કે જેને તાજેતરમાં જિયોગ્રાફિકલ ઇન્ડિકેશન (GI) ટેગ મળ્યો છે, તે કયા ભારતીય રાજ્યમાં મુખ્યત્વે ઉગાડવામાં આવે છે?",
+        "options": {
+          "A": "ગુજરાત",
+          "B": "હરિયાણા",
+          "C": "મધ્યપ્રદેશ",
+          "D": "રાજસ્થાન"
+        },
+        "explanation": "નાગૌરી પાન મેથી એ એક વિશિષ્ટ સુગંધિત પાંદડાવાળા મસાલા છે જે મુખ્યત્વે રાજસ્થાનના નાગૌર જિલ્લામાં ઉગાડવામાં આવે છે. તેનું વૈજ્ઞાનિક નામ Trigonella corniculata L. છે, અને તે તેની મજબૂત સુગંધ, સમૃદ્ધ સ્વાદ અને નરમ પાંદડા માટે જાણીતું છે. આ પાક પરંપરાગત રીતે મુંડવા, મેર્ટા સિટી, નાગૌર, જયલ, દેગાના અને ખિંવસર જેવા વિસ્તારોમાં ઉગાડવામાં આવે છે. ડિસેમ્બર 2026માં તેને ભૌગોલિક સંકેત (GI) ટેગ મળ્યો, તેની અનન્ય ભૌગોલિક ઓળખ અને પરંપરાગત ખેતી પદ્ધતિઓને માન્યતા આપી. આ માન્યતાથી બજારની તકોમાં સુધારો થશે, ઉત્પાદનની ઓળખ મજબૂત થશે અને સ્થાનિક ખેડૂતોને વધુ સારો આર્થિક લાભ મળશે તેવી અપેક્ષા છે."
+      }
+    },
+    {
+      "id": "2026-12-22-5",
+      "date": "2026-12-22",
+      "qno": 5,
+      "answer": "A",
+      "category": "Economy",
+      "en": {
+        "question": "To which country did APEDA facilitate the first-ever export of GI-tagged Tulaipanji and Gobindabhog rice from India?",
+        "options": {
+          "A": "United States",
+          "B": "United Kingdom",
+          "C": "Australia",
+          "D": "Singapore"
+        },
+        "explanation": "The United States was the destination for the first-ever export of GI-tagged Tulaipanji and Gobindabhog rice facilitated by the Agricultural and Processed Food Products Export Development Authority (APEDA) on December 17, 2026. A total of 13 metric tonnes of rice were exported, comprising 5 MT of Tulaipanji rice and 8 MT of Gobindabhog rice. Both varieties originate from West Bengal and are known for their distinctive aroma and traditional significance. The consignment was shipped through Tacoma Port in Washington, USA. APEDA functions under the Ministry of Commerce and Industry and promotes India's agricultural and processed food exports in international markets."
+      },
+      "hi": {
+        "question": "APEDA ने किस देश को भारत से GI-टैग तुलाईपंजी और गोबिंदभोग चावल के पहली बार निर्यात की सुविधा प्रदान की?",
+        "options": {
+          "A": "संयुक्त राज्य अमेरिका",
+          "B": "यूनाइटेड किंगडम",
+          "C": "ऑस्ट्रेलिया",
+          "D": "सिंगापुर"
+        },
+        "explanation": "संयुक्त राज्य अमेरिका 17 दिसंबर, 2026 को कृषि और प्रसंस्कृत खाद्य उत्पाद निर्यात विकास प्राधिकरण (एपीडा) द्वारा सहायता प्राप्त जीआई-टैग तुलाईपंजी और गोबिंदभोग चावल के पहले निर्यात के लिए गंतव्य था। कुल 13 मीट्रिक टन चावल का निर्यात किया गया, जिसमें 5 मीट्रिक टन तुलाईपंजी चावल और 8 मीट्रिक टन गोबिंदभोग चावल शामिल थे। दोनों किस्में पश्चिम बंगाल से उत्पन्न हुई हैं और अपनी विशिष्ट सुगंध और पारंपरिक महत्व के लिए जानी जाती हैं। यह खेप अमेरिका के वाशिंगटन में टैकोमा बंदरगाह के माध्यम से भेजी गई थी। एपीडा वाणिज्य और उद्योग मंत्रालय के तहत कार्य करता है और अंतरराष्ट्रीय बाजारों में भारत के कृषि और प्रसंस्कृत खाद्य निर्यात को बढ़ावा देता है।"
+      },
+      "gu": {
+        "question": "APEDA એ ભારતમાંથી GI-ટેગવાળા તુલાઈપંજી અને ગોવિંદભોગ ચોખાની પ્રથમવાર નિકાસની સુવિધા કયા દેશમાં આપી હતી?",
+        "options": {
+          "A": "યુનાઇટેડ સ્ટેટ્સ",
+          "B": "યુનાઇટેડ કિંગડમ",
+          "C": "ઓસ્ટ્રેલિયા",
+          "D": "સિંગાપોર"
+        },
+        "explanation": "17 ડિસેમ્બર, 2026ના રોજ એગ્રીકલ્ચરલ એન્ડ પ્રોસેસ્ડ ફૂડ પ્રોડક્ટ્સ એક્સપોર્ટ ડેવલપમેન્ટ ઓથોરિટી (APEDA) દ્વારા સુવિધા આપવામાં આવેલ જીઆઈ-ટેગવાળા તુલાઈપંજી અને ગોવિંદભોગ ચોખાની પ્રથમવાર નિકાસ માટે યુનાઈટેડ સ્ટેટ્સ ગંતવ્ય હતું. કુલ 13 મેટ્રિક ટન ચોખાની નિકાસ કરવામાં આવી હતી, જેમાં 8 મેટ્રિક ટન તુલઈપંજી અને 8 મેટ્રિક ટન ચોખાનો સમાવેશ થાય છે. ગોવિંદભોગ ચોખા. બંને જાતો પશ્ચિમ બંગાળમાંથી ઉદ્દભવે છે અને તેમની વિશિષ્ટ સુગંધ અને પરંપરાગત મહત્વ માટે જાણીતી છે. આ માલ અમેરિકાના વોશિંગ્ટનમાં ટાકોમા પોર્ટ દ્વારા મોકલવામાં આવ્યો હતો. APEDA વાણિજ્ય અને ઉદ્યોગ મંત્રાલય હેઠળ કાર્ય કરે છે અને આંતરરાષ્ટ્રીય બજારોમાં ભારતના કૃષિ અને પ્રોસેસ્ડ ફૂડની નિકાસને પ્રોત્સાહન આપે છે."
+      }
+    },
+    {
+      "id": "2026-12-22-6",
+      "date": "2026-12-22",
+      "qno": 6,
+      "answer": "D",
+      "category": "International",
+      "en": {
+        "question": "Which country reported three laboratory-confirmed cases of Middle East Respiratory Syndrome (MERS), including one fatality, in December 2026?",
+        "options": {
+          "A": "Saudi Arabia",
+          "B": "South Korea",
+          "C": "United Arab Emirates",
+          "D": "China"
+        },
+        "explanation": "China reported three laboratory-confirmed cases of Middle East Respiratory Syndrome (MERS), including one death, in December 2026. The cases were identified in Urumqi, the capital of Xinjiang, and were notified to the World Health Organisation (WHO) on 18 December 2026. All three patients were above 50 years of age and had underlying medical conditions. Chinese authorities identified 367 contacts associated with the confirmed cases, and no secondary infections were detected among those who completed follow-up. MERS is caused by the MERS-CoV virus and was first identified in Saudi Arabia in 2012. The disease is primarily associated with dromedary camels."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में किस देश ने मध्य पूर्व श्वसन सिंड्रोम (एमईआरएस) के तीन प्रयोगशाला-पुष्टि मामलों की सूचना दी, जिसमें एक मौत भी शामिल थी?",
+        "options": {
+          "A": "सऊदी अरब",
+          "B": "दक्षिण कोरिया",
+          "C": "संयुक्त अरब अमीरात",
+          "D": "चीन"
+        },
+        "explanation": "चीन ने दिसंबर 2026 में मध्य पूर्व श्वसन सिंड्रोम (एमईआरएस) के तीन प्रयोगशाला-पुष्टि किए गए मामलों की सूचना दी, जिसमें एक मौत भी शामिल थी। मामलों की पहचान शिनजियांग की राजधानी उरुमकी में की गई थी, और 18 दिसंबर 2026 को विश्व स्वास्थ्य संगठन (डब्ल्यूएचओ) को सूचित किया गया था। सभी तीन मरीज़ 50 वर्ष से अधिक उम्र के थे और उनमें अंतर्निहित चिकित्सीय स्थितियां थीं। चीनी अधिकारियों ने पुष्टि किए गए मामलों से जुड़े 367 संपर्कों की पहचान की, और अनुवर्ती कार्रवाई पूरी करने वालों में कोई माध्यमिक संक्रमण नहीं पाया गया। MERS MERS-CoV वायरस के कारण होता है और पहली बार 2012 में सऊदी अरब में पहचाना गया था। यह बीमारी मुख्य रूप से ड्रोमेडरी ऊंटों से जुड़ी है।"
+      },
+      "gu": {
+        "question": "કયા દેશમાં ડિસેમ્બર 2026 માં એક મૃત્યુ સહિત મિડલ ઇસ્ટ રેસ્પિરેટરી સિન્ડ્રોમ (MERS) ના ત્રણ પ્રયોગશાળા-પુષ્ટિવાળા કેસ નોંધાયા હતા?",
+        "options": {
+          "A": "સાઉદી અરેબિયા",
+          "B": "દક્ષિણ કોરિયા",
+          "C": "સંયુક્ત આરબ અમીરાત",
+          "D": "ચીન"
+        },
+        "explanation": "ચીને ડિસેમ્બર 2026 માં મિડલ ઇસ્ટ રેસ્પિરેટરી સિન્ડ્રોમ (MERS) ના ત્રણ લેબોરેટરી-પુષ્ટિવાળા કેસ નોંધ્યા હતા, જેમાં એક મૃત્યુનો સમાવેશ થાય છે. આ કેસો શિનજિયાંગની રાજધાની ઉરુમકીમાં ઓળખવામાં આવ્યા હતા અને 18 ડિસેમ્બર 2026 ના રોજ વિશ્વ આરોગ્ય સંસ્થા (કોણ) ને સૂચિત કરવામાં આવ્યા હતા. ત્રણેય દર્દીઓ 50 વર્ષથી વધુ ઉંમરના હતા અને તેમની અંતર્ગત તબીબી સ્થિતિ હતી. ચીની સત્તાવાળાઓએ પુષ્ટિ થયેલા કેસો સાથે સંકળાયેલા 367 સંપર્કોની ઓળખ કરી, અને ફોલો-અપ પૂર્ણ કરનારાઓમાં કોઈ ગૌણ ચેપ જોવા મળ્યો નથી. MERS MERS-CoV વાયરસને કારણે થાય છે અને સૌપ્રથમવાર 2012 માં સાઉદી અરેબિયામાં તેની ઓળખ કરવામાં આવી હતી. આ રોગ મુખ્યત્વે ડ્રૉમેડરી ઊંટ સાથે સંકળાયેલ છે."
+      }
+    },
+    {
+      "id": "2026-12-22-7",
+      "date": "2026-12-22",
+      "qno": 7,
+      "answer": "B",
+      "category": "Economy",
+      "en": {
+        "question": "What was the year-on-year growth rate recorded by India's Index of Core Industries in November 2026?",
+        "options": {
+          "A": "5.9%",
+          "B": "4.5%",
+          "C": "11.6%",
+          "D": "3.5%"
+        },
+        "explanation": "India's Index of Core Industries (ICI) recorded an overall year-on-year growth of 4.5% in November 2026, compared with 11.6% in October 2026 and 3.5% in November 2025. The data was released by the Ministry of Commerce and Industry on December 21, 2026. Among the nine core industries, electricity recorded the highest growth at 12.1%, while fertiliser production witnessed the sharpest contraction of 20.5%. The revised index uses 2022–23 as its base year and includes iron ore as the ninth core industry."
+      },
+      "hi": {
+        "question": "नवंबर 2026 में भारत के कोर इंडस्ट्रीज सूचकांक द्वारा वर्ष-दर-वर्ष वृद्धि दर क्या दर्ज की गई?",
+        "options": {
+          "A": "5.9%",
+          "B": "4.5%",
+          "C": "11.6%",
+          "D": "3.5%"
+        },
+        "explanation": "भारत के कोर इंडस्ट्रीज इंडेक्स (ICI) ने नवंबर 2026 में 4.5% की कुल वृद्धि दर्ज की, जबकि अक्टूबर 2026 में 11.6% और नवंबर 2025 में 3.5% की वृद्धि दर्ज की गई। डेटा 21 दिसंबर, 2026 को वाणिज्य और उद्योग मंत्रालय द्वारा जारी किया गया था। नौ प्रमुख उद्योगों में, बिजली ने 12.1% की सबसे अधिक वृद्धि दर्ज की, जबकि उर्वरक उत्पादन में सबसे तेज संकुचन देखा गया। 20.5%. संशोधित सूचकांक 2022-23 को अपने आधार वर्ष के रूप में उपयोग करता है और लौह अयस्क को नौवें मुख्य उद्योग के रूप में शामिल करता है।"
+      },
+      "gu": {
+        "question": "નવેમ્બર 2026 માં ભારતના મુખ્ય ઉદ્યોગોના સૂચકાંક દ્વારા વર્ષ-દર-વર્ષનો વિકાસ દર કેટલો હતો?",
+        "options": {
+          "A": "5.9%",
+          "B": "4.5%",
+          "C": "11.6%",
+          "D": "3.5%"
+        },
+        "explanation": "ભારતના ઇન્ડેક્સ ઓફ કોર ઇન્ડસ્ટ્રીઝ (ICI) એ નવેમ્બર 2026 માં એકંદરે વાર્ષિક ધોરણે 4.5% વૃદ્ધિ નોંધાવી હતી, જેની સરખામણીએ ઓક્ટોબર 2026 માં 11.6% અને નવેમ્બર 2025 માં 3.5% હતી. વાણિજ્ય અને ઉદ્યોગ મંત્રાલય દ્વારા 21 ડિસેમ્બરના રોજ ડેટા જાહેર કરવામાં આવ્યો હતો, 2026 માં સૌથી વધુ વિક્રમી 2026 કંપનીઓમાં વીજળીનો વિકાસ થયો હતો. 12.1%, જ્યારે ખાતર ઉત્પાદનમાં 20.5% ના તીવ્ર સંકોચન જોવા મળ્યું. સુધારેલ સૂચકાંક તેના આધાર વર્ષ તરીકે 2022-23નો ઉપયોગ કરે છે અને તેમાં નવમા મુખ્ય ઉદ્યોગ તરીકે આયર્ન ઓરનો સમાવેશ થાય છે."
+      }
+    },
+    {
+      "id": "2026-12-22-8",
+      "date": "2026-12-22",
+      "qno": 8,
+      "answer": "C",
+      "category": "Important Days",
+      "en": {
+        "question": "When is National Mathematics Day celebrated in India every year to commemorate the birth anniversary of Srinivasa Ramanujan?",
+        "options": {
+          "A": "December 14",
+          "B": "December 20",
+          "C": "December 22",
+          "D": "December 28"
+        },
+        "explanation": "National Mathematics Day is celebrated in India every year on December 22 to mark the birth anniversary of renowned Indian mathematician Srinivasa Ramanujan, who was born on December 22, 1887, in Erode, Tamil Nadu. The Government of India officially declared December 22 as National Mathematics Day in 2012 to recognise his remarkable contributions to mathematics and encourage interest in mathematical research. Ramanujan made significant contributions to number theory, infinite series, continued fractions and mathematical analysis. The day is observed across educational institutions through mathematics competitions, quizzes, lectures and workshops to promote logical reasoning and problem-solving skills among students."
+      },
+      "hi": {
+        "question": "श्रीनिवास रामानुजन की जयंती के उपलक्ष्य में भारत में हर साल राष्ट्रीय गणित दिवस कब मनाया जाता है?",
+        "options": {
+          "A": "14 दिसंबर",
+          "B": "20 दिसंबर",
+          "C": "22 दिसंबर",
+          "D": "28 दिसंबर"
+        },
+        "explanation": "भारत में हर साल 22 दिसंबर को प्रसिद्ध भारतीय गणितज्ञ श्रीनिवास रामानुजन की जयंती के अवसर पर राष्ट्रीय गणित दिवस मनाया जाता है, जिनका जन्म 22 दिसंबर, 1887 को इरोड, तमिलनाडु में हुआ था। भारत सरकार ने गणित में उनके उल्लेखनीय योगदान को पहचानने और गणितीय अनुसंधान में रुचि को प्रोत्साहित करने के लिए 2012 में आधिकारिक तौर पर 22 दिसंबर को राष्ट्रीय गणित दिवस के रूप में घोषित किया। रामानुजन ने संख्या सिद्धांत, अनंत श्रृंखला, निरंतर भिन्न और गणितीय विश्लेषण में महत्वपूर्ण योगदान दिया। छात्रों के बीच तार्किक तर्क और समस्या-समाधान कौशल को बढ़ावा देने के लिए गणित प्रतियोगिताओं, क्विज़, व्याख्यान और कार्यशालाओं के माध्यम से शैक्षणिक संस्थानों में यह दिन मनाया जाता है।"
+      },
+      "gu": {
+        "question": "શ્રીનિવાસ રામાનુજનની જન્મજયંતિની યાદમાં દર વર્ષે ભારતમાં રાષ્ટ્રીય ગણિત દિવસ ક્યારે ઉજવવામાં આવે છે?",
+        "options": {
+          "A": "14 ડિસેમ્બર",
+          "B": "20 ડિસેમ્બર",
+          "C": "22 ડિસેમ્બર",
+          "D": "28 ડિસેમ્બર"
+        },
+        "explanation": "પ્રખ્યાત ભારતીય ગણિતશાસ્ત્રી શ્રીનિવાસ રામાનુજનની જન્મજયંતિ નિમિત્તે દર વર્ષે ભારતમાં 22 ડિસેમ્બરે રાષ્ટ્રીય ગણિત દિવસ ઉજવવામાં આવે છે, જેનો જન્મ 22 ડિસેમ્બર, 1887ના રોજ તમિલનાડુના ઈરોડમાં થયો હતો. ગણિતમાં તેમના નોંધપાત્ર યોગદાનને માન્યતા આપવા અને ગાણિતિક સંશોધનમાં રસને પ્રોત્સાહિત કરવા માટે ભારત સરકારે 2012માં 22 ડિસેમ્બરને રાષ્ટ્રીય ગણિત દિવસ તરીકે સત્તાવાર રીતે જાહેર કર્યો. રામાનુજને સંખ્યા સિદ્ધાંત, અનંત શ્રેણી, સતત અપૂર્ણાંક અને ગાણિતિક વિશ્લેષણમાં નોંધપાત્ર યોગદાન આપ્યું હતું. વિદ્યાર્થીઓમાં તાર્કિક તર્ક અને સમસ્યાનું નિરાકરણ કરવાની કુશળતાને પ્રોત્સાહન આપવા માટે ગણિતની સ્પર્ધાઓ, પ્રશ્નોત્તરી, પ્રવચનો અને વર્કશોપ દ્વારા સમગ્ર શૈક્ષણિક સંસ્થાઓમાં દિવસની ઉજવણી કરવામાં આવે છે."
+      }
+    },
+    {
+      "id": "2026-12-22-9",
+      "date": "2026-12-22",
+      "qno": 9,
+      "answer": "B",
+      "category": "Science",
+      "en": {
+        "question": "In which city was India’s first indigenously developed 10-qubit superconducting quantum processor unveiled in December 2026?",
+        "options": {
+          "A": "Hyderabad",
+          "B": "Amaravati",
+          "C": "Bengaluru",
+          "D": "Vijayawada"
+        },
+        "explanation": "India’s first indigenously developed 10-qubit Superconducting Quantum Processor was unveiled in Amaravati, Andhra Pradesh, during Quantum Leap Day 2026 on 21 December 2026. The processor was developed by Andhra Pradesh-based Srsti Quantum with co-design support from SRM Institute of Science and Technology (SRMIST). The chip uses superconducting technology and transmon architecture, with 10 quantum bits integrated into a single chip. It was designed, fabricated, packaged and tested in India. This achievement marks an important step towards strengthening India's domestic quantum hardware capabilities and reducing dependence on imported quantum processors."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में भारत के पहले स्वदेशी रूप से विकसित 10-क्यूबिट सुपरकंडक्टिंग क्वांटम प्रोसेसर का अनावरण किस शहर में किया गया था?",
+        "options": {
+          "A": "हैदराबाद",
+          "B": "अमरावती",
+          "C": "बेंगलुरु",
+          "D": "विजयवाड़ा"
+        },
+        "explanation": "भारत के पहले स्वदेशी रूप से विकसित 10-क्यूबिट सुपरकंडक्टिंग क्वांटम प्रोसेसर का अनावरण 21 दिसंबर 2026 को क्वांटम लीप डे 2026 के दौरान अमरावती, आंध्र प्रदेश में किया गया था। प्रोसेसर को आंध्र प्रदेश स्थित एसआरएसटीआई क्वांटम द्वारा एसआरएम इंस्टीट्यूट ऑफ साइंस एंड टेक्नोलॉजी (एसआरएमआईएसटी) के सह-डिज़ाइन समर्थन के साथ विकसित किया गया था। चिप सुपरकंडक्टिंग तकनीक और ट्रांसमॉन आर्किटेक्चर का उपयोग करती है, जिसमें 10 क्वांटम बिट्स एक चिप में एकीकृत होते हैं। इसे भारत में डिजाइन, निर्मित, पैक और परीक्षण किया गया था। यह उपलब्धि भारत की घरेलू क्वांटम हार्डवेयर क्षमताओं को मजबूत करने और आयातित क्वांटम प्रोसेसर पर निर्भरता कम करने की दिशा में एक महत्वपूर्ण कदम है।"
+      },
+      "gu": {
+        "question": "ડિસેમ્બર 2026માં ભારતનું સૌપ્રથમ સ્વદેશી રીતે વિકસિત 10-ક્વિબિટ સુપરકન્ડક્ટિંગ ક્વોન્ટમ પ્રોસેસરનું અનાવરણ કયા શહેરમાં કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "હૈદરાબાદ",
+          "B": "અમરાવતી",
+          "C": "બેંગલુરુ",
+          "D": "વિજયવાડા"
+        },
+        "explanation": "21 ડિસેમ્બર 2026 ના રોજ ક્વોન્ટમ લીપ ડે 2026 દરમિયાન અમરાવતી, આંધ્રપ્રદેશમાં ભારતનું પ્રથમ સ્વદેશી રીતે વિકસિત 10-ક્વિટ સુપરકન્ડક્ટિંગ ક્વોન્ટમ પ્રોસેસરનું અનાવરણ કરવામાં આવ્યું હતું. આ પ્રોસેસર આંધ્રપ્રદેશ સ્થિત સૃષ્ટિ ક્વોન્ટમ દ્વારા SRM ઇન્સ્ટિટ્યૂટ ઑફ સાયન્સ એન્ડ સાયન્સ (SRMIST) ના સહ-ડિઝાઇન સપોર્ટ સાથે વિકસાવવામાં આવ્યું હતું. ચિપ સુપરકન્ડક્ટીંગ ટેક્નોલોજી અને ટ્રાન્સમોન આર્કિટેક્ચરનો ઉપયોગ કરે છે, જેમાં એક જ ચિપમાં 10 ક્વોન્ટમ બિટ્સ સંકલિત છે. તે ભારતમાં ડિઝાઇન, બનાવટ, પેકેજ અને પરીક્ષણ કરવામાં આવ્યું હતું. આ સિદ્ધિ ભારતની સ્થાનિક ક્વોન્ટમ હાર્ડવેર ક્ષમતાઓને મજબૂત કરવા અને આયાતી ક્વોન્ટમ પ્રોસેસર્સ પર નિર્ભરતા ઘટાડવા તરફ એક મહત્વપૂર્ણ પગલું દર્શાવે છે."
+      }
+    },
+    {
+      "id": "2026-12-21-1",
+      "date": "2026-12-21",
+      "qno": 1,
+      "answer": "D",
+      "category": "Technology",
+      "en": {
+        "question": "Which organisation constructed India’s largest single-site, government-owned commercial data centre inaugurated in Manesar, Haryana?",
+        "options": {
+          "A": "Bharat Electronics Limited (BEL)",
+          "B": "RailTel Corporation of India",
+          "C": "National Informatics Centre (NIC)",
+          "D": "POWERGRID"
+        },
+        "explanation": "POWERGRID (Power Grid Corporation of India Limited) constructed India’s largest single-site, government-owned commercial data centre in Manesar, Haryana. The facility was inaugurated by Union Minister Manohar Lal on December 18, 2026. It was developed through POWERGRID’s telecom arm, PowerTel, with an investment of approximately ₹440 crore. The data centre has a total power capacity of 14 MW and initially accommodates 250 racks, with scalability up to 1,000 racks. It is a Tier III-certified facility designed to support artificial intelligence (AI) workloads, GPU computing and sovereign cloud services. POWERGRID is a Maharatna Central Public Sector Enterprise under the Ministry of Power."
+      },
+      "hi": {
+        "question": "किस संगठन ने हरियाणा के मानेसर में भारत के सबसे बड़े एकल-साइट, सरकारी स्वामित्व वाले वाणिज्यिक डेटा सेंटर का उद्घाटन किया?",
+        "options": {
+          "A": "भारत इलेक्ट्रॉनिक्स लिमिटेड (बीईएल)",
+          "B": "रेलटेल कॉर्पोरेशन ऑफ इंडिया",
+          "C": "राष्ट्रीय सूचना विज्ञान केंद्र (एनआईसी)",
+          "D": "पावरग्रिड"
+        },
+        "explanation": "पावरग्रिड (पावर ग्रिड कॉर्पोरेशन ऑफ इंडिया लिमिटेड) ने मानेसर, हरियाणा में भारत के सबसे बड़े एकल-साइट, सरकारी स्वामित्व वाले वाणिज्यिक डेटा सेंटर का निर्माण किया। इस सुविधा का उद्घाटन केंद्रीय मंत्री मनोहर लाल ने 18 दिसंबर, 2026 को किया था। इसे पावरग्रिड की दूरसंचार शाखा, पावरटेल के माध्यम से लगभग ₹440 करोड़ के निवेश के साथ विकसित किया गया था। डेटा सेंटर की कुल बिजली क्षमता 14 मेगावाट है और शुरुआत में 250 रैक को समायोजित किया जा सकता है, जिसकी स्केलेबिलिटी 1,000 रैक तक है। यह एक टियर III-प्रमाणित सुविधा है जिसे कृत्रिम बुद्धिमत्ता (एआई) वर्कलोड, जीपीयू कंप्यूटिंग और सॉवरेन क्लाउड सेवाओं का समर्थन करने के लिए डिज़ाइन किया गया है। पावरग्रिड विद्युत मंत्रालय के अधीन एक महारत्न केंद्रीय सार्वजनिक क्षेत्र उद्यम है।"
+      },
+      "gu": {
+        "question": "હરિયાણાના માનેસરમાં કઇ સંસ્થાએ ભારતનું સૌથી મોટું સિંગલ-સાઇટ, સરકારી માલિકીના કોમર્શિયલ ડેટા સેન્ટરનું નિર્માણ કર્યું?",
+        "options": {
+          "A": "ભારત ઈલેક્ટ્રોનિક્સ લિમિટેડ (BEL)",
+          "B": "રેલટેલ કોર્પોરેશન ઓફ ઈન્ડિયા",
+          "C": "નેશનલ ઇન્ફોર્મેટિક્સ સેન્ટર (NIC)",
+          "D": "પાવરગ્રીડ"
+        },
+        "explanation": "POWERGRID (પાવર ગ્રીડ કોર્પોરેશન ઓફ ઈન્ડિયા લિમિટેડ) એ હરિયાણાના માનેસરમાં ભારતનું સૌથી મોટું સિંગલ-સાઈટ, સરકારી માલિકીનું કોમર્શિયલ ડેટા સેન્ટર બનાવ્યું છે. આ સુવિધાનું ઉદ્ઘાટન કેન્દ્રીય મંત્રી મનોહર લાલ દ્વારા ડિસેમ્બર 18, 2026 ના રોજ કરવામાં આવ્યું હતું. તે લગભગ ₹440 કરોડના રોકાણ સાથે POWERGRIDની ટેલિકોમ આર્મ, PowerTel દ્વારા વિકસાવવામાં આવી હતી. ડેટા સેન્ટરની કુલ પાવર ક્ષમતા 14 મેગાવોટ છે અને શરૂઆતમાં 1,000 રેક્સ સુધીની માપનીયતા સાથે 250 રેક્સ સમાવે છે. તે ટાયર III-પ્રમાણિત સુવિધા છે જે આર્ટિફિશિયલ ઇન્ટેલિજન્સ (AI) વર્કલોડ, GPU કમ્પ્યુટિંગ અને સાર્વભૌમ ક્લાઉડ સેવાઓને સમર્થન આપવા માટે રચાયેલ છે. પાવરગ્રિડ એ પાવર મંત્રાલય હેઠળનું મહારત્ન કેન્દ્રીય જાહેર ક્ષેત્રનું સાહસ છે."
+      }
+    },
+    {
+      "id": "2026-12-21-2",
+      "date": "2026-12-21",
+      "qno": 2,
+      "answer": "B",
+      "category": "Persons",
+      "en": {
+        "question": "Who is expected to become India’s first woman Chief Justice of India (CJI) in September 2027?",
+        "options": {
+          "A": "Justice Hima Kohli",
+          "B": "Justice B.V. Nagarathna",
+          "C": "Justice Bela M. Trivedi",
+          "D": "Justice Indu Malhotra"
+        },
+        "explanation": "Justice B.V. Nagarathna is expected to become India’s first woman Chief Justice of India (CJI) in September 2027. Her appointment will mark a historic milestone in the Indian judiciary, as the Supreme Court has been headed only by men since its establishment in 1950. She is expected to become the 55th Chief Justice of India and serve from 24 September to 29 October 2027. Justice Nagarathna was elevated to the Supreme Court on 31 August 2021 after serving as a judge of the Karnataka High Court. She is the daughter of former Chief Justice of India E.S. Venkataramiah."
+      },
+      "hi": {
+        "question": "सितंबर 2027 में भारत की पहली महिला मुख्य न्यायाधीश (CJI) बनने की उम्मीद कौन है?",
+        "options": {
+          "A": "जस्टिस हिमा कोहली",
+          "B": "न्यायमूर्ति बी.वी. नागरत्ना",
+          "C": "न्यायमूर्ति बेला एम. त्रिवेदी",
+          "D": "जस्टिस इंदु मल्होत्रा"
+        },
+        "explanation": "सितंबर 2027 में न्यायमूर्ति बी.वी. नागरत्ना के भारत की पहली महिला मुख्य न्यायाधीश (सीजेआई) बनने की उम्मीद है। उनकी नियुक्ति भारतीय न्यायपालिका में एक ऐतिहासिक मील का पत्थर साबित होगी, क्योंकि 1950 में इसकी स्थापना के बाद से सुप्रीम कोर्ट का नेतृत्व केवल पुरुषों द्वारा किया गया है। उनके भारत की 55वीं मुख्य न्यायाधीश बनने और 24 सितंबर से 29 अक्टूबर 2027 तक सेवा करने की उम्मीद है। न्यायमूर्ति नागरत्ना को 31 अगस्त 2021 को सुप्रीम कोर्ट में पदोन्नत किया गया था। कर्नाटक उच्च न्यायालय के न्यायाधीश के रूप में कार्य करने के बाद। वह भारत के पूर्व मुख्य न्यायाधीश ई.एस. की बेटी हैं। वेंकटरमैया."
+      },
+      "gu": {
+        "question": "સપ્ટેમ્બર 2027 માં ભારતના પ્રથમ મહિલા મુખ્ય ન્યાયાધીશ (CJI) કોણ બનવાની અપેક્ષા છે?",
+        "options": {
+          "A": "જસ્ટિસ હિમા કોહલી",
+          "B": "જસ્ટિસ બી.વી. નાગરથના",
+          "C": "જસ્ટિસ બેલા એમ. ત્રિવેદી",
+          "D": "જસ્ટિસ ઈન્દુ મલ્હોત્રા"
+        },
+        "explanation": "જસ્ટિસ બી.વી. નાગરથ્ના સપ્ટેમ્બર 2027માં ભારતના પ્રથમ મહિલા મુખ્ય ન્યાયાધીશ (CJI) બનવાની ધારણા છે. તેમની નિમણૂક ભારતીય ન્યાયતંત્રમાં એક ઐતિહાસિક સીમાચિહ્નરૂપ હશે, કારણ કે 1950માં તેની સ્થાપના થઈ ત્યારથી સુપ્રીમ કોર્ટનું નેતૃત્વ માત્ર પુરુષો જ કરે છે. તેઓ ભારતના 55મા મુખ્ય ન્યાયાધીશ બનવાની ધારણા છે અને 22027ના ઑક્ટોબરના રોજ જસ્ટિસ તરીકે સેવા આપશે. કર્ણાટક હાઈકોર્ટના ન્યાયાધીશ તરીકે સેવા આપ્યા પછી 31 ઓગસ્ટ 2021ના રોજ સુપ્રીમ કોર્ટમાં બઢતી થઈ. તે ભારતના ભૂતપૂર્વ મુખ્ય ન્યાયાધીશ ઇ.એસ.ની પુત્રી છે. વેંકટરામૈયા."
+      }
+    },
+    {
+      "id": "2026-12-21-3",
+      "date": "2026-12-21",
+      "qno": 3,
+      "answer": "C",
+      "category": "State",
+      "en": {
+        "question": "In which state is the ₹320 crore Kurukshetra ITI Cluster being established under the PM-SETU scheme?",
+        "options": {
+          "A": "Punjab",
+          "B": "Rajasthan",
+          "C": "Haryana",
+          "D": "Odisha"
+        },
+        "explanation": "Haryana is the state where the ₹320 crore Kurukshetra ITI Cluster is being established under the Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) scheme. On 18 December 2026, the Ministry of Skill Development and Entrepreneurship (MSDE), the Government of Haryana and Jindal Naveen Avsar Limited signed a Shareholders’ Agreement for the project. Government ITI, Kurukshetra, will serve as the Hub ITI, supported by six Spoke ITIs. The project aims to modernise seven Government ITIs through improved infrastructure, upgraded laboratories and industry-aligned vocational courses to strengthen skill development and employability."
+      },
+      "hi": {
+        "question": "PM-SETU योजना के तहत ₹320 करोड़ का कुरुक्षेत्र ITI क्लस्टर किस राज्य में स्थापित किया जा रहा है?",
+        "options": {
+          "A": "पंजाब",
+          "B": "राजस्थान",
+          "C": "हरियाणा",
+          "D": "ओडिशा"
+        },
+        "explanation": "हरियाणा वह राज्य है जहां अपग्रेडेड आईटीआई (पीएम-एसईटीयू) योजना के माध्यम से प्रधान मंत्री कौशल और रोजगार परिवर्तन के तहत ₹320 करोड़ का कुरुक्षेत्र आईटीआई क्लस्टर स्थापित किया जा रहा है। 18 दिसंबर 2026 को, कौशल विकास और उद्यमिता मंत्रालय (MSDE), हरियाणा सरकार और जिंदल नवीन अवसर लिमिटेड ने परियोजना के लिए एक शेयरधारक समझौते पर हस्ताक्षर किए। सरकारी आईटीआई, कुरूक्षेत्र छह स्पोक आईटीआई द्वारा समर्थित हब आईटीआई के रूप में काम करेगा। परियोजना का लक्ष्य कौशल विकास और रोजगार क्षमता को मजबूत करने के लिए बेहतर बुनियादी ढांचे, उन्नत प्रयोगशालाओं और उद्योग-संरेखित व्यावसायिक पाठ्यक्रमों के माध्यम से सात सरकारी आईटीआई का आधुनिकीकरण करना है।"
+      },
+      "gu": {
+        "question": "કયા રાજ્યમાં PM-SETU યોજના હેઠળ ₹320 કરોડના કુરુક્ષેત્ર ITI ક્લસ્ટરની સ્થાપના કરવામાં આવી રહી છે?",
+        "options": {
+          "A": "પંજાબ",
+          "B": "રાજસ્થાન",
+          "C": "હરિયાણા",
+          "D": "ઓડિશા"
+        },
+        "explanation": "હરિયાણા એ રાજ્ય છે જ્યાં અપગ્રેડેડ ITIs (PM-SETU) યોજના દ્વારા પ્રધાનમંત્રી કૌશલ્ય અને રોજગારી પરિવર્તન હેઠળ ₹320 કરોડના કુરુક્ષેત્ર ITI ક્લસ્ટરની સ્થાપના કરવામાં આવી રહી છે. 18 ડિસેમ્બર 2026 ના રોજ, કૌશલ્ય વિકાસ અને ઉદ્યોગ સાહસિકતા મંત્રાલય (MSDE), હરિયાણા સરકાર અને જિંદાલ નવીન અવસાર લિમિટેડે પ્રોજેક્ટ માટે શેરધારકોના કરાર પર હસ્તાક્ષર કર્યા. સરકારી ITI, કુરુક્ષેત્ર, હબ ITI તરીકે સેવા આપશે, જેને છ સ્પોક ITIs દ્વારા સમર્થન મળશે. આ પ્રોજેક્ટનો ઉદ્દેશ્ય કૌશલ્ય વિકાસ અને રોજગાર ક્ષમતાને મજબૂત કરવા માટે સુધારેલ ઈન્ફ્રાસ્ટ્રક્ચર, અપગ્રેડેડ લેબોરેટરીઓ અને ઉદ્યોગ-સંબંધિત વ્યાવસાયિક અભ્યાસક્રમો દ્વારા સાત સરકારી ITIsનું આધુનિકીકરણ કરવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-21-4",
+      "date": "2026-12-21",
+      "qno": 4,
+      "answer": "C",
+      "category": "State",
+      "en": {
+        "question": "In which state will India’s first indigenous 10-qubit superconducting quantum processor be unveiled during the Quantum Leap Day 2026 event?",
         "options": {
           "A": "Telangana",
           "B": "Karnataka",
           "C": "Andhra Pradesh",
           "D": "Tamil Nadu"
         },
-        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
+        "explanation": "Andhra Pradesh will host the unveiling of India's first indigenous 10-qubit superconducting quantum processor during the Quantum Leap Day 2026 event on December 21, 2026. The event is being organised under the Amaravati Quantum Valley Initiative to establish India as a major centre for quantum technology research, manufacturing and innovation. The 10-qubit processor has been developed through a collaboration between Srsti Quantum and SRM Institute of Science and Technology. The initiative aims to strengthen India's domestic quantum technology capabilities, reduce dependence on imported hardware and encourage research partnerships between universities, startups and industries."
       },
       "hi": {
-        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
+        "question": "क्वांटम लीप डे 2026 कार्यक्रम के दौरान भारत के पहले स्वदेशी 10-क्विबिट सुपरकंडक्टिंग क्वांटम प्रोसेसर का अनावरण किस राज्य में किया जाएगा?",
         "options": {
           "A": "तेलंगाना",
           "B": "कर्नाटक",
           "C": "आंध्र प्रदेश",
           "D": "तमिलनाडु"
         },
-        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
+        "explanation": "आंध्र प्रदेश भारत_ENG_THEME_TOKEN_0__ की घरेलू क्वांटम प्रौद्योगिकी क्षमताओं के अनावरण की मेजबानी करेगा, आयातित हार्डवेयर पर निर्भरता कम करेगा और विश्वविद्यालयों, स्टार्टअप और उद्योगों के बीच अनुसंधान साझेदारी को प्रोत्साहित करेगा।"
       },
       "gu": {
-        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
+        "question": "ક્વોન્ટમ લીપ ડે 2026 ઇવેન્ટ દરમિયાન કયા રાજ્યમાં ભારતના પ્રથમ સ્વદેશી 10-ક્યુબિટ સુપરકન્ડક્ટિંગ ક્વોન્ટમ પ્રોસેસરનું અનાવરણ કરવામાં આવશે?",
         "options": {
           "A": "તેલંગાણા",
           "B": "કર્ણાટક",
           "C": "આંધ્ર પ્રદેશ",
           "D": "તમિલનાડુ"
         },
-        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+        "explanation": "આંધ્ર પ્રદેશ ભારત's પ્રથમ indigenous 10-qubit superconducting quantum processor દરમિયાન  Quantum Leap દિવસ 2026 event પર December 21, 2026.  event છે being organised હેઠળ  Amaravati Quantum Valley Initiative ને establish India as એક major centre માટે quantum technology research, manufacturing અને innovation.  10-qubit processor છે been વિકસાવ્યું દ્વારા એક collaboration વચ્ચે Srsti Quantum અને SRM Institute નું Science અને Technology.  initiative aims ને strengthen India'ની સ્થાનિક ક્વોન્ટમ ટેક્નોલોજી ક્ષમતાઓના અનાવરણનું આયોજન કરશે, આયાતી હાર્ડવેર પર નિર્ભરતા ઘટાડશે અને યુનિવર્સિટીઓ, સ્ટાર્ટઅપ્સ અને ઉદ્યોગો વચ્ચે સંશોધન ભાગીદારીને પ્રોત્સાહિત કરશે."
       }
     },
     {
-      "id": "2026-12-06-3",
-      "date": "2026-12-06",
-      "qno": 3,
-      "answer": "B",
-      "category": "Defence",
+      "id": "2026-12-21-5",
+      "date": "2026-12-21",
+      "qno": 5,
+      "answer": "D",
+      "category": "Persons",
       "en": {
-        "question": "In which city was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
+        "question": "Who was re-elected for the fourth consecutive term as the President of the All India Football Federation (AIFF) at its AGM held in Gurugram?",
         "options": {
-          "A": "New Delhi",
-          "B": "Jaipur",
-          "C": "Mumbai",
-          "D": "Hyderabad"
+          "A": "Kalyan Chaubey",
+          "B": "Amit Ranjan Deb",
+          "C": "Valanka Alemao",
+          "D": "Praful Patel"
         },
-        "explanation": "The 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting concluded in Jaipur, Rajasthan, on December 3, 2026. The meeting was co-chaired by Shri Amitabh Prasad, Joint Secretary in the Ministry of Defence, and Major General Fadhil Omary Nondo, Land Force Commander of Tanzania. Both countries discussed strengthening defence cooperation in areas such as Unmanned Aerial Systems (UAS), counter-drone technology, military medicine, and counter-terrorism operations. They also explored opportunities for joint production of drone and counter-drone systems. India and Tanzania's defence partnership is based on a Memorandum of Understanding signed in 2003."
+        "explanation": "Praful Patel was unanimously re-elected as the President of the All India Football Federation (AIFF) for the fourth consecutive term at its Annual General Meeting held in Gurugram on December 20, 2026. He will serve as President for another four-year term from 2026 to 2030. Patel previously led the AIFF from 2009 to 2022 and also served as a member of the FIFA Council from 2019 to 2023. He has also held important positions in the Asian Football Confederation (AFC). His re-election comes at a challenging time for Indian football, as the federation is facing significant financial liabilities."
       },
       "hi": {
-        "question": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (JDCC) की बैठक किस शहर में आयोजित की गई?",
+        "question": "गुरुग्राम में आयोजित एजीएम में अखिल भारतीय फुटबॉल महासंघ (एआईएफएफ) के अध्यक्ष के रूप में लगातार चौथी बार किसे फिर से चुना गया?",
         "options": {
-          "A": "नई दिल्ली",
-          "B": "जयपुर",
-          "C": "मुंबई",
-          "D": "हैदराबाद"
+          "A": "कल्याण चौबे",
+          "B": "अमित रंजन देब",
+          "C": "वलंका अलेमाओ",
+          "D": "प्रफुल्ल पटेल"
         },
-        "explanation": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (जेडीसीसी) की बैठक 3 दिसंबर, 2026 को जयपुर, राजस्थान में संपन्न हुई। बैठक की सह-अध्यक्षता रक्षा मंत्रालय में संयुक्त सचिव श्री अमिताभ प्रसाद और तंजानिया के भूमि बल कमांडर मेजर जनरल फादिल ओमारी नॉनडो ने की। दोनों देशों ने मानव रहित हवाई प्रणाली (यूएएस), ड्रोन-विरोधी तकनीक, सैन्य चिकित्सा और आतंकवाद-रोधी अभियानों जैसे क्षेत्रों में रक्षा सहयोग को मजबूत करने पर चर्चा की। उन्होंने ड्रोन और काउंटर-ड्रोन सिस्टम के संयुक्त उत्पादन के अवसर भी तलाशे। भारत और तंजानिया की रक्षा साझेदारी 2003 में हस्ताक्षरित एक समझौता ज्ञापन पर आधारित है।"
+        "explanation": "प्रफुल्ल पटेल को 20 दिसंबर, 2026 को गुरुग्राम में आयोजित वार्षिक आम बैठक में लगातार चौथी बार अखिल भारतीय फुटबॉल महासंघ (एआईएफएफ) के अध्यक्ष के रूप में सर्वसम्मति से फिर से चुना गया। वह 2026 से 2030 तक चार साल के कार्यकाल के लिए अध्यक्ष के रूप में काम करेंगे। पटेल ने पहले 2009 से 2022 तक एआईएफएफ का नेतृत्व किया था और 2019 से 2023 तक फीफा परिषद के सदस्य के रूप में भी कार्य किया था। एशियाई फुटबॉल परिसंघ (एएफसी) में महत्वपूर्ण पद। उनका पुनः चुनाव भारतीय फुटबॉल के लिए एक चुनौतीपूर्ण समय पर हुआ है, क्योंकि महासंघ महत्वपूर्ण वित्तीय देनदारियों का सामना कर रहा है।"
       },
       "gu": {
-        "question": "5મી ભારત-તાંઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક કયા શહેરમાં યોજાઈ હતી?",
+        "question": "ગુરુગ્રામમાં યોજાયેલી તેની AGMમાં ઓલ ઈન્ડિયા ફૂટબોલ ફેડરેશન (AIFF) ના પ્રમુખ તરીકે સતત ચોથી ટર્મ માટે કોણ ફરીથી ચૂંટાયા?",
         "options": {
-          "A": "નવી દિલ્હી",
-          "B": "જયપુર",
-          "C": "મુંબઈ",
-          "D": "હૈદરાબાદ"
+          "A": "કલ્યાણ ચૌબે",
+          "B": "અમિત રંજન દેબ",
+          "C": "વલંકા અલેમાઓ",
+          "D": "પ્રફુલ પટેલ"
         },
-        "explanation": "5મી ભારત-તાન્ઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક 3 ડિસેમ્બર, 2026ના રોજ રાજસ્થાનના જયપુરમાં પૂર્ણ થઈ. આ બેઠકની સહ-અધ્યક્ષતા શ્રી અમિતાભ પ્રસાદ, સંરક્ષણ મંત્રાલયના સંયુક્ત સચિવ અને તાંઝાનિયાના લેન્ડ ફોર્સ કમાન્ડર મેજર જનરલ ફાદિલ ઓમરી નોન્ડોએ કરી હતી. બંને દેશોએ માનવરહિત એરિયલ સિસ્ટમ્સ (UAS), કાઉન્ટર-ડ્રોન ટેક્નોલોજી, મિલિટરી મેડિસિન અને આતંકવાદ વિરોધી કામગીરી જેવા ક્ષેત્રોમાં સંરક્ષણ સહયોગને મજબૂત કરવા ચર્ચા કરી હતી. તેઓએ ડ્રોન અને કાઉન્ટર-ડ્રોન સિસ્ટમના સંયુક્ત ઉત્પાદન માટેની તકોની પણ શોધ કરી. ભારત અને તાંઝાનિયાની સંરક્ષણ ભાગીદારી 2003માં હસ્તાક્ષર કરાયેલા સમજૂતી કરાર પર આધારિત છે."
+        "explanation": "20 ડિસેમ્બર, 2026 ના રોજ ગુરુગ્રામમાં યોજાયેલી વાર્ષિક સામાન્ય સભામાં પ્રફુલ પટેલને અખિલ ભારતીય ફૂટબોલ ફેડરેશન (AIFF) ના પ્રમુખ તરીકે સર્વસંમતિથી ફરીથી ચૂંટવામાં આવ્યા હતા. તેઓ 2026 થી 2030 સુધી અન્ય ચાર વર્ષની મુદત માટે પ્રમુખ તરીકે સેવા આપશે. પટેલ અગાઉ AIFF 2020 2020 2020 ના સભ્ય તરીકે પણ સેવા આપી ચૂક્યા છે. 2019 થી 2023 સુધી FIFA કાઉન્સિલના. તેમણે એશિયન ફૂટબોલ કોન્ફેડરેશન (AFC)માં પણ મહત્વપૂર્ણ હોદ્દા સંભાળ્યા છે. તેમની પુનઃ ચૂંટણી ભારતીય ફૂટબોલ માટે પડકારજનક સમયે આવે છે, કારણ કે ફેડરેશન નોંધપાત્ર નાણાકીય જવાબદારીઓનો સામનો કરી રહ્યું છે."
       }
     },
     {
-      "id": "2026-12-06-4",
-      "date": "2026-12-06",
-      "qno": 4,
+      "id": "2026-12-21-6",
+      "date": "2026-12-21",
+      "qno": 6,
+      "answer": "B",
+      "category": "International",
+      "en": {
+        "question": "Which country has committed an Official Development Assistance (ODA) loan of ₹6,624.22 crore for the Delhi Metro Phase 5A project?",
+        "options": {
+          "A": "Germany",
+          "B": "Japan",
+          "C": "France",
+          "D": "South Korea"
+        },
+        "explanation": "Japan has committed an Official Development Assistance (ODA) loan of ₹6,624.22 crore (JPY 111,949 million) to India for the Delhi Metro Phase 5A project on December 19, 2026. The financial agreement was signed between India's Department of Economic Affairs and the Japan International Cooperation Agency (JICA), which is Japan's primary agency responsible for providing Official Development Assistance. The project has an estimated total cost of ₹12,014.91 crore and will cover 16.076 kilometres with 13 stations, including 10 underground and three elevated stations. This funding further strengthens the strategic and economic partnership between India and Japan."
+      },
+      "hi": {
+        "question": "किस देश ने दिल्ली मेट्रो चरण 5A परियोजना के लिए ₹6,624.22 करोड़ का आधिकारिक विकास सहायता (ODA) ऋण देने की प्रतिबद्धता जताई है?",
+        "options": {
+          "A": "जर्मनी",
+          "B": "जापान",
+          "C": "फ़्रांस",
+          "D": "दक्षिण कोरिया"
+        },
+        "explanation": "जापान ने 19 दिसंबर, 2026 को दिल्ली मेट्रो चरण 5A परियोजना के लिए भारत को ₹6,624.22 करोड़ (JPY 111,949 मिलियन) का आधिकारिक विकास सहायता (ODA) ऋण देने का वादा किया है। आधिकारिक विकास सहायता प्रदान करने के लिए जिम्मेदार India's Department का Economic Affairs और  Japan अंतर्राष्ट्रीय Cooperation Agency (JICA), कौन सा है Japan' की प्राथमिक एजेंसी के बीच वित्तीय समझौते पर हस्ताक्षर किए गए थे। इस परियोजना की अनुमानित कुल लागत ₹12,014.91 करोड़ है और यह 13 स्टेशनों के साथ 16.076 किलोमीटर की दूरी तय करेगी, जिसमें 10 भूमिगत और तीन ऊंचे स्टेशन शामिल हैं। यह फंडिंग भारत और जापान के बीच रणनीतिक और आर्थिक साझेदारी को और मजबूत करती है।"
+      },
+      "gu": {
+        "question": "કયા દેશે દિલ્હી મેટ્રો ફેઝ 5A પ્રોજેક્ટ માટે ₹6,624.22 કરોડની અધિકૃત વિકાસ સહાય (ODA) લોન પ્રતિબદ્ધ કરી છે?",
+        "options": {
+          "A": "જર્મની",
+          "B": "જાપાન",
+          "C": "ફ્રાન્સ",
+          "D": "દક્ષિણ કોરિયા"
+        },
+        "explanation": "જાપાને 19 ડિસેમ્બર, 2026 ના રોજ દિલ્હી મેટ્રો ફેઝ 5A પ્રોજેક્ટ માટે ભારતને ₹6,624.22 કરોડ (JPY 111,949 મિલિયન) ની અધિકૃત વિકાસ સહાય (ODA) લોન આપવાનું વચન આપ્યું છે. નાણાકીય કરાર પર ભારત's Department નું Economic Affairs અને  Japan આંતરરાષ્ટ્રીય Cooperation Agency (JICA), કયું છે Japan'ની પ્રાથમિક વિકાસ એજન્સી તરીકે જવાબદારી પૂરી પાડવા માટે જવાબદાર છે. આ પ્રોજેક્ટનો અંદાજિત કુલ ખર્ચ ₹12,014.91 કરોડ છે અને તે 13 સ્ટેશનો સાથે 16.076 કિલોમીટરને આવરી લેશે, જેમાં 10 ભૂગર્ભ અને ત્રણ એલિવેટેડ સ્ટેશનનો સમાવેશ થાય છે. આ ભંડોળ ભારત અને જાપાન વચ્ચે વ્યૂહાત્મક અને આર્થિક ભાગીદારીને વધુ મજબૂત બનાવે છે."
+      }
+    },
+    {
+      "id": "2026-12-21-7",
+      "date": "2026-12-21",
+      "qno": 7,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "In which city was the 2nd National Training Programme for tribal healers organised under the JANHIT initiative in December 2026?",
+        "options": {
+          "A": "Bhubaneswar",
+          "B": "Ranchi",
+          "C": "Raipur",
+          "D": "Bhopal"
+        },
+        "explanation": "Bhubaneswar, the capital of Odisha, hosted the 2nd National Training Programme for tribal healers under the JANHIT initiative on 17–18 December 2026. The programme was organised by the Ministry of Tribal Affairs in collaboration with the Indian Council of Medical Research–National Institute for Health Research (ICMR-NIHR), Bhubaneswar. More than 300 tribal healers and nodal officers participated in the two-day training programme. It covered communicable diseases, vector-borne diseases, mental health, emergency care, snake bites and newborn health. The initiative aims to connect traditional community knowledge with the formal healthcare system through capacity building and early disease identification."
+      },
+      "hi": {
+        "question": "दिसंबर 2026 में जनहित पहल के तहत आदिवासी चिकित्सकों के लिए दूसरा राष्ट्रीय प्रशिक्षण कार्यक्रम किस शहर में आयोजित किया गया था?",
+        "options": {
+          "A": "भुवनेश्वर",
+          "B": "रांची",
+          "C": "रायपुर",
+          "D": "भोपाल"
+        },
+        "explanation": "ओडिशा की राजधानी भुवनेश्वर ने 17-18 दिसंबर 2026 को जनहित पहल के तहत आदिवासी चिकित्सकों के लिए दूसरे राष्ट्रीय प्रशिक्षण कार्यक्रम की मेजबानी की। कार्यक्रम का आयोजन जनजातीय मामलों के मंत्रालय द्वारा भारतीय चिकित्सा अनुसंधान परिषद-राष्ट्रीय स्वास्थ्य अनुसंधान संस्थान (आईसीएमआर-एनआईएचआर), भुवनेश्वर के सहयोग से किया गया था। दो दिवसीय प्रशिक्षण कार्यक्रम में 300 से अधिक आदिवासी चिकित्सकों और नोडल अधिकारियों ने भाग लिया। इसमें संचारी रोग, वेक्टर जनित रोग, मानसिक स्वास्थ्य, आपातकालीन देखभाल, साँप के काटने और नवजात स्वास्थ्य को शामिल किया गया। इस पहल का उद्देश्य क्षमता निर्माण और प्रारंभिक बीमारी की पहचान के माध्यम से पारंपरिक सामुदायिक ज्ञान को औपचारिक स्वास्थ्य देखभाल प्रणाली से जोड़ना है।"
+      },
+      "gu": {
+        "question": "ડિસેમ્બર 2026 માં જનહિત પહેલ હેઠળ આદિવાસી ઉપચારકો માટે 2જી રાષ્ટ્રીય તાલીમ કાર્યક્રમનું આયોજન કયા શહેરમાં કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "ભુવનેશ્વર",
+          "B": "રાંચી",
+          "C": "રાયપુર",
+          "D": "ભોપાલ"
+        },
+        "explanation": "ઓડિશાની રાજધાની ભુવનેશ્વરે 17-18 ડિસેમ્બર 2026ના રોજ JANHIT પહેલ હેઠળ આદિવાસી ઉપચારકો માટે 2જી રાષ્ટ્રીય તાલીમ કાર્યક્રમનું આયોજન કર્યું હતું. આ કાર્યક્રમનું આયોજન આદિજાતિ બાબતોના મંત્રાલય દ્વારા ઈન્ડિયન કાઉન્સિલ ઑફ મેડિકલ રિસર્ચ-નેશનલ ઈન્સ્ટિટ્યૂટ ફોર હેલ્થ રિસર્ચ (ICMR-NIHR), ભુવનના સહયોગથી કરવામાં આવ્યું હતું. બે દિવસીય તાલીમ કાર્યક્રમમાં 300 થી વધુ આદિવાસી ઉપચારકો અને નોડલ અધિકારીઓએ ભાગ લીધો હતો. તેમાં ચેપી રોગો, વેક્ટર-જન્ય રોગો, માનસિક સ્વાસ્થ્ય, કટોકટીની સંભાળ, સાપ કરડવાથી અને નવજાત શિશુના સ્વાસ્થ્યને આવરી લેવામાં આવ્યા હતા. આ પહેલનો હેતુ ક્ષમતા નિર્માણ અને રોગની પ્રારંભિક ઓળખ દ્વારા પરંપરાગત સમુદાય જ્ઞાનને ઔપચારિક આરોગ્યસંભાળ પ્રણાલી સાથે જોડવાનો છે."
+      }
+    },
+    {
+      "id": "2026-12-21-8",
+      "date": "2026-12-21",
+      "qno": 8,
       "answer": "A",
       "category": "National",
       "en": {
-        "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
+        "question": "In which city has the traditional Kumartuli clay idol-making craft received the Geographical Indication (GI) tag?",
         "options": {
-          "A": "Spotify",
-          "B": "YouTube Music",
-          "C": "Apple Music",
-          "D": "Amazon Music"
+          "A": "Kolkata",
+          "B": "Chennai",
+          "C": "Jaipur",
+          "D": "Varanasi"
         },
-        "explanation": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify India LLP on December 3, 2026, in New Delhi to support classical and folk artists in developing their digital careers. The agreement was signed by Union Minister of Culture Gajendra Singh Shekhawat and Spotify India Managing Director Amarjit Singh Batra. The initiative aims to provide mentorship, collaboration opportunities, and global recognition for traditional Indian artists. It also focuses on copyright awareness, intellectual property protection, digital distribution, and platform monetisation. Spotify launched its operations in the Indian market in 2019 and plays an important role in connecting artists with digital audiences."
+        "explanation": "Kolkata is the city associated with the traditional Kumartuli clay idol-making craft, which has received the Geographical Indication (GI) tag. Kumartuli is a famous traditional potters’ locality in North Kolkata, West Bengal, where generations of artisans have been creating idols of Goddess Durga, Kali, Saraswati and other deities. The craft is known for its distinctive Bengali iconography, Ekchala style and traditional materials such as river clay, straw, bamboo and jute. The GI recognition provides legal protection, helps establish the authenticity of the idols and may improve market opportunities for local artisans in domestic and international markets."
       },
       "hi": {
-        "question": "डिजिटल करियर बनाने में शास्त्रीय और लोक कलाकारों का समर्थन करने के लिए किस डिजिटल संगीत स्ट्रीमिंग प्लेटफॉर्म ने संस्कृति मंत्रालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "question": "किस शहर में पारंपरिक कुमारटुली मिट्टी की मूर्ति बनाने की कला को भौगोलिक संकेत (जीआई) टैग प्राप्त हुआ है?",
         "options": {
-          "A": "स्पॉटिफाई करें",
-          "B": "यूट्यूब संगीत",
-          "C": "एप्पल संगीत",
-          "D": "अमेज़ॅन संगीत"
+          "A": "कोलकाता",
+          "B": "चेन्नई",
+          "C": "जयपुर",
+          "D": "वाराणसी"
         },
-        "explanation": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों को उनके डिजिटल करियर को विकसित करने में समर्थन देने के लिए 3 दिसंबर, 2026 को नई दिल्ली में Spotify India LLP के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। समझौते पर केंद्रीय संस्कृति मंत्री गजेंद्र सिंह शेखावत और स्पॉटिफ़ इंडिया के प्रबंध निदेशक अमरजीत सिंह बत्रा ने हस्ताक्षर किए। इस पहल का उद्देश्य पारंपरिक भारतीय कलाकारों को मार्गदर्शन, सहयोग के अवसर और वैश्विक मान्यता प्रदान करना है। यह कॉपीराइट जागरूकता, बौद्धिक संपदा संरक्षण, डिजिटल वितरण और प्लेटफ़ॉर्म मुद्रीकरण पर भी ध्यान केंद्रित करता है। Spotify ने 2019 में भारतीय बाजार में अपना परिचालन शुरू किया और कलाकारों को डिजिटल दर्शकों से जोड़ने में महत्वपूर्ण भूमिका निभाई।"
+        "explanation": "कोलकाता पारंपरिक कुमारटुली मिट्टी की मूर्ति बनाने की कला से जुड़ा शहर है, जिसे भौगोलिक संकेत (जीआई) टैग प्राप्त हुआ है। कुमारटुली उत्तरी कोलकाता, पश्चिम बंगाल में एक प्रसिद्ध पारंपरिक कुम्हारों का इलाका है, जहाँ कारीगरों की पीढ़ियाँ देवी दुर्गा, काली, सरस्वती और अन्य देवताओं की मूर्तियाँ बना रही हैं। यह शिल्प अपनी विशिष्ट बंगाली प्रतिमा, एकचला शैली और नदी की मिट्टी, पुआल, बांस और जूट जैसी पारंपरिक सामग्रियों के लिए जाना जाता है। जीआई मान्यता कानूनी सुरक्षा प्रदान करती है, मूर्तियों की प्रामाणिकता स्थापित करने में मदद करती है और घरेलू और अंतरराष्ट्रीय बाजारों में स्थानीय कारीगरों के लिए बाजार के अवसरों में सुधार कर सकती है।"
       },
       "gu": {
-        "question": "ક્યા ડિજિટલ મ્યુઝિક સ્ટ્રીમિંગ પ્લેટફોર્મે શાસ્ત્રીય અને લોક કલાકારોને ડિજિટલ કારકિર્દી બનાવવામાં મદદ કરવા માટે સંસ્કૃતિ મંત્રાલય સાથે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
+        "question": "કયા શહેરમાં પરંપરાગત કુમારતુલી માટીની મૂર્તિ બનાવવાની હસ્તકલાને ભૌગોલિક સંકેત (GI) ટેગ મળ્યો છે?",
         "options": {
-          "A": "Spotify",
-          "B": "YouTube સંગીત",
-          "C": "એપલ સંગીત",
-          "D": "એમેઝોન સંગીત"
+          "A": "કોલકાતા",
+          "B": "ચેન્નાઈ",
+          "C": "જયપુર",
+          "D": "વારાણસી"
         },
-        "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
+        "explanation": "કોલકાતા એ પરંપરાગત કુમારતુલી માટીની મૂર્તિ બનાવવાની હસ્તકલા સાથે સંકળાયેલું શહેર છે, જેને ભૌગોલિક સંકેત (GI) ટેગ મળ્યો છે. કુમારતુલી એ ઉત્તર કોલકાતા, પશ્ચિમ બંગાળમાં એક પ્રખ્યાત પરંપરાગત કુંભારોનો વિસ્તાર છે, જ્યાં કારીગરોની પેઢીઓ દેવી દુર્ગા, કાલી, સરસ્વતી અને અન્ય દેવતાઓની મૂર્તિઓ બનાવે છે. આ હસ્તકલા તેની વિશિષ્ટ બંગાળી પ્રતિમાઓ, એકચલા શૈલી અને નદીની માટી, સ્ટ્રો, વાંસ અને શણ જેવી પરંપરાગત સામગ્રી માટે જાણીતી છે. GI માન્યતા કાનૂની રક્ષણ પૂરું પાડે છે, મૂર્તિઓની અધિકૃતતા સ્થાપિત કરવામાં મદદ કરે છે અને સ્થાનિક અને આંતરરાષ્ટ્રીય બજારોમાં સ્થાનિક કારીગરો માટે બજારની તકોમાં સુધારો કરી શકે છે."
       }
     },
     {
-      "id": "2026-12-06-5",
+      "id": "2026-12-21-9",
+      "date": "2026-12-21",
+      "qno": 9,
+      "answer": "A",
+      "category": "Important Days",
+      "en": {
+        "question": "On which date is World Meditation Day observed annually to promote awareness of meditation and its benefits for physical and mental well-being?",
+        "options": {
+          "A": "December 21",
+          "B": "June 21",
+          "C": "October 10",
+          "D": "September 21"
+        },
+        "explanation": "World Meditation Day is observed annually on December 21 to raise awareness about meditation and its contribution to physical and mental well-being. The United Nations General Assembly (UNGA) officially proclaimed this day in 2024 through Resolution A/RES/79/137, adopted on December 6, 2024. The first observance took place on December 21, 2024. Meditation promotes mindfulness, emotional balance, stress management and inner peace. The observance also highlights the importance of meditation in building healthier individuals and peaceful societies. The 2026 edition marks the third annual celebration of World Meditation Day."
+      },
+      "hi": {
+        "question": "ध्यान के बारे में जागरूकता और शारीरिक और मानसिक कल्याण के लिए इसके लाभों को बढ़ावा देने के लिए विश्व ध्यान दिवस प्रतिवर्ष किस तारीख को मनाया जाता है?",
+        "options": {
+          "A": "21 दिसंबर",
+          "B": "21 जून",
+          "C": "10 अक्टूबर",
+          "D": "21 सितंबर"
+        },
+        "explanation": "ध्यान और शारीरिक और मानसिक कल्याण में इसके योगदान के बारे में जागरूकता बढ़ाने के लिए प्रतिवर्ष 21 दिसंबर को विश्व ध्यान दिवस मनाया जाता है। संयुक्त राष्ट्र महासभा (यूएनजीए) ने 6 दिसंबर, 2024 को अपनाए गए संकल्प ए/आरईएस/79/137 के माध्यम से 2024 में आधिकारिक तौर पर इस दिन की घोषणा की। पहला पालन 21 दिसंबर, 2024 को हुआ। ध्यान दिमागीपन, भावनात्मक संतुलन, तनाव प्रबंधन और आंतरिक शांति को बढ़ावा देता है। यह उत्सव स्वस्थ व्यक्तियों और शांतिपूर्ण समाजों के निर्माण में ध्यान के महत्व पर भी प्रकाश डालता है। 2026 संस्करण विश्व ध्यान दिवस के तीसरे वार्षिक उत्सव का प्रतीक है।"
+      },
+      "gu": {
+        "question": "ધ્યાનની જાગૃતિ અને શારીરિક અને માનસિક સુખાકારી માટે તેના ફાયદાઓને પ્રોત્સાહન આપવા માટે દર વર્ષે કઈ તારીખે વિશ્વ ધ્યાન દિવસ મનાવવામાં આવે છે?",
+        "options": {
+          "A": "21 ડિસેમ્બર",
+          "B": "21 જૂન",
+          "C": "ઓક્ટોબર 10",
+          "D": "સપ્ટેમ્બર 21"
+        },
+        "explanation": "ધ્યાન અને શારીરિક અને માનસિક સુખાકારીમાં તેના યોગદાન વિશે જાગૃતિ લાવવા માટે દર વર્ષે 21 ડિસેમ્બરે વિશ્વ ધ્યાન દિવસ મનાવવામાં આવે છે. યુનાઇટેડ નેશન્સ જનરલ એસેમ્બલી (UNGA) એ 2024 માં 6 ડિસેમ્બર, 2024 ના રોજ અપનાવવામાં આવેલા ઠરાવ એક/RES/79/137 દ્વારા સત્તાવાર રીતે આ દિવસની ઘોષણા કરી હતી. પ્રથમ અવલોકન 21 ડિસેમ્બર, 2024 ના રોજ થયું હતું. ધ્યાન માઇન્ડફુલનેસ, ભાવનાત્મક સંતુલન, તણાવ વ્યવસ્થાપન અને આંતરિક શાંતિને પ્રોત્સાહન આપે છે. આ અવલોકન તંદુરસ્ત વ્યક્તિઓ અને શાંતિપૂર્ણ સમાજના નિર્માણમાં ધ્યાનના મહત્વને પણ દર્શાવે છે. 2026ની આવૃત્તિ વિશ્વ ધ્યાન દિવસની ત્રીજી વાર્ષિક ઉજવણીને ચિહ્નિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-21-10",
+      "date": "2026-12-21",
+      "qno": 10,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "Which organisation has indigenously designed and developed the HTT-40 ‘Ankur’ basic trainer aircraft for the Indian Air Force?",
+        "options": {
+          "A": "Bharat Electronics Limited (BEL)",
+          "B": "HAL",
+          "C": "Defence Research and Development Organisation (DRDO)",
+          "D": "Bharat Dynamics Limited (BDL)"
+        },
+        "explanation": "Hindustan Aeronautics Limited (HAL) has indigenously designed and developed the HTT-40 (Hindustan Turbo Trainer-40) basic trainer aircraft for the Indian Air Force (IAF). The aircraft, named ‘Ankur’, is intended for the initial training of newly inducted military pilots. It helps trainee pilots develop essential flying skills, including aerobatics, instrument flying, navigation, night flying and close-formation flying. The HTT-40 features a single-engine turboprop configuration, a modern glass cockpit and zero-zero ejection seats. Its induction strengthens India's domestic aerospace manufacturing capabilities and supports the Atmanirbhar Bharat initiative by reducing dependence on imported trainer aircraft."
+      },
+      "hi": {
+        "question": "किस संगठन ने भारतीय वायु सेना के लिए HTT-40 'अंकुर' बुनियादी प्रशिक्षण विमान को स्वदेशी रूप से डिजाइन और विकसित किया है?",
+        "options": {
+          "A": "भारत इलेक्ट्रॉनिक्स लिमिटेड (बीईएल)",
+          "B": "एचएएल",
+          "C": "रक्षा अनुसंधान एवं विकास संगठन (डीआरडीओ)",
+          "D": "भारत डायनेमिक्स लिमिटेड (बीडीएल)"
+        },
+        "explanation": "हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL) ने भारतीय वायु सेना (IAF) के लिए स्वदेशी रूप से HTT-40 (हिंदुस्तान टर्बो ट्रेनर -40) बेसिक ट्रेनर विमान डिजाइन और विकसित किया है। 'अंकुर' नाम का यह विमान नए शामिल सैन्य पायलटों के प्रारंभिक प्रशिक्षण के लिए है। यह प्रशिक्षु पायलटों को एरोबेटिक्स, उपकरण उड़ान, नेविगेशन, रात्रि उड़ान और क्लोज-फॉर्मेशन उड़ान सहित आवश्यक उड़ान कौशल विकसित करने में मदद करता है। HTT-40 में सिंगल-इंजन टर्बोप्रॉप कॉन्फ़िगरेशन, एक आधुनिक ग्लास कॉकपिट और शून्य-शून्य इजेक्शन सीटें हैं। इसका शामिल होना भारत की घरेलू एयरोस्पेस विनिर्माण क्षमताओं को मजबूत करता है और आयातित ट्रेनर विमानों पर निर्भरता को कम करके आत्मनिर्भर भारत पहल का समर्थन करता है।"
+      },
+      "gu": {
+        "question": "કઈ સંસ્થાએ ભારતીય વાયુસેના માટે HTT-40 'અંકુર' બેઝિક ટ્રેનર એરક્રાફ્ટને સ્વદેશી રીતે ડિઝાઇન અને વિકસાવ્યું છે?",
+        "options": {
+          "A": "ભારત ઈલેક્ટ્રોનિક્સ લિમિટેડ (BEL)",
+          "B": "HAL",
+          "C": "સંરક્ષણ સંશોધન અને વિકાસ સંગઠન (DRDO)",
+          "D": "ભારત ડાયનેમિક્સ લિમિટેડ (BDL)"
+        },
+        "explanation": "હિન્દુસ્તાન એરોનોટિક્સ લિમિટેડ (HAL) એ ભારતીય વાયુસેના (IAF) માટે HTT-40 (હિન્દુસ્તાન ટર્બો ટ્રેનર-40) બેઝિક ટ્રેનર એરક્રાફ્ટ સ્વદેશી રીતે ડિઝાઇન અને વિકસાવ્યું છે. 'અંકુર' નામનું આ એરક્રાફ્ટ નવા સામેલ કરાયેલા સૈન્ય પાઇલટ્સની પ્રારંભિક તાલીમ માટે બનાવાયેલ છે. તે તાલીમાર્થી પાઇલોટ્સને એરોબેટિક્સ, ઇન્સ્ટ્રુમેન્ટ ફ્લાઇંગ, નેવિગેશન, નાઇટ ફ્લાઇંગ અને ક્લોઝ-ફોર્મેશન ફ્લાઇંગ સહિત આવશ્યક ઉડ્ડયન કુશળતા વિકસાવવામાં મદદ કરે છે. HTT-40માં સિંગલ-એન્જિન ટર્બોપ્રોપ કન્ફિગરેશન, આધુનિક ગ્લાસ કોકપિટ અને ઝીરો-ઝીરો ઇજેક્શન સીટો છે. તેનું ઇન્ડક્શન ભારતની સ્થાનિક એરોસ્પેસ ઉત્પાદન ક્ષમતાઓને મજબૂત બનાવે છે અને આયાતી ટ્રેનર એરક્રાફ્ટ પર નિર્ભરતા ઘટાડીને આત્મનિર્ભર ભારત પહેલને સમર્થન આપે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-1",
       "date": "2026-12-06",
-      "qno": 5,
+      "qno": 1,
       "answer": "B",
       "category": "Business",
       "en": {
@@ -78928,9 +79485,46 @@
       }
     },
     {
-      "id": "2026-12-06-6",
+      "id": "2026-12-06-2",
       "date": "2026-12-06",
-      "qno": 6,
+      "qno": 2,
+      "answer": "A",
+      "category": "National",
+      "en": {
+        "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
+        "options": {
+          "A": "Spotify",
+          "B": "YouTube Music",
+          "C": "Apple Music",
+          "D": "Amazon Music"
+        },
+        "explanation": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify India LLP on December 3, 2026, in New Delhi to support classical and folk artists in developing their digital careers. The agreement was signed by Union Minister of Culture Gajendra Singh Shekhawat and Spotify India Managing Director Amarjit Singh Batra. The initiative aims to provide mentorship, collaboration opportunities, and global recognition for traditional Indian artists. It also focuses on copyright awareness, intellectual property protection, digital distribution, and platform monetisation. Spotify launched its operations in the Indian market in 2019 and plays an important role in connecting artists with digital audiences."
+      },
+      "hi": {
+        "question": "डिजिटल करियर बनाने में शास्त्रीय और लोक कलाकारों का समर्थन करने के लिए किस डिजिटल संगीत स्ट्रीमिंग प्लेटफॉर्म ने संस्कृति मंत्रालय के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए?",
+        "options": {
+          "A": "स्पॉटिफाई करें",
+          "B": "यूट्यूब संगीत",
+          "C": "एप्पल संगीत",
+          "D": "अमेज़ॅन संगीत"
+        },
+        "explanation": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों को उनके डिजिटल करियर को विकसित करने में समर्थन देने के लिए 3 दिसंबर, 2026 को नई दिल्ली में Spotify India LLP के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। समझौते पर केंद्रीय संस्कृति मंत्री गजेंद्र सिंह शेखावत और स्पॉटिफ़ इंडिया के प्रबंध निदेशक अमरजीत सिंह बत्रा ने हस्ताक्षर किए। इस पहल का उद्देश्य पारंपरिक भारतीय कलाकारों को मार्गदर्शन, सहयोग के अवसर और वैश्विक मान्यता प्रदान करना है। यह कॉपीराइट जागरूकता, बौद्धिक संपदा संरक्षण, डिजिटल वितरण और प्लेटफ़ॉर्म मुद्रीकरण पर भी ध्यान केंद्रित करता है। Spotify ने 2019 में भारतीय बाजार में अपना परिचालन शुरू किया और कलाकारों को डिजिटल दर्शकों से जोड़ने में महत्वपूर्ण भूमिका निभाई।"
+      },
+      "gu": {
+        "question": "ક્યા ડિજિટલ મ્યુઝિક સ્ટ્રીમિંગ પ્લેટફોર્મે શાસ્ત્રીય અને લોક કલાકારોને ડિજિટલ કારકિર્દી બનાવવામાં મદદ કરવા માટે સંસ્કૃતિ મંત્રાલય સાથે એમઓયુ પર હસ્તાક્ષર કર્યા છે?",
+        "options": {
+          "A": "Spotify",
+          "B": "YouTube સંગીત",
+          "C": "એપલ સંગીત",
+          "D": "એમેઝોન સંગીત"
+        },
+        "explanation": "સંસ્કૃતિ મંત્રાલયે શાસ્ત્રીય અને લોક કલાકારોને તેમની ડિજિટલ કારકિર્દીના વિકાસમાં ટેકો આપવા માટે 3 ડિસેમ્બર, 2026ના રોજ નવી દિલ્હીમાં Spotify India LLP સાથે સમજૂતી કરાર (MoU) પર હસ્તાક્ષર કર્યા હતા. આ કરાર પર કેન્દ્રીય સંસ્કૃતિ મંત્રી ગજેન્દ્ર સિંહ શેખાવત અને Spotify ઈન્ડિયાના મેનેજિંગ ડિરેક્ટર અમરજીત સિંહ બત્રાએ હસ્તાક્ષર કર્યા હતા. આ પહેલનો ઉદ્દેશ્ય પરંપરાગત ભારતીય કલાકારો માટે માર્ગદર્શન, સહયોગની તકો અને વૈશ્વિક માન્યતા પ્રદાન કરવાનો છે. તે કોપીરાઈટ જાગૃતિ, બૌદ્ધિક સંપદા સંરક્ષણ, ડિજિટલ વિતરણ અને પ્લેટફોર્મ મુદ્રીકરણ પર પણ ધ્યાન કેન્દ્રિત કરે છે. Spotify એ 2019 માં ભારતીય બજારમાં તેની કામગીરી શરૂ કરી અને કલાકારોને ડિજિટલ પ્રેક્ષકો સાથે જોડવામાં મહત્વપૂર્ણ ભૂમિકા ભજવે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-3",
+      "date": "2026-12-06",
+      "qno": 3,
       "answer": "D",
       "category": "Finance",
       "en": {
@@ -78962,6 +79556,117 @@
           "D": "એશિયન ડેવલપમેન્ટ બેંક"
         },
         "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
+      }
+    },
+    {
+      "id": "2026-12-06-4",
+      "date": "2026-12-06",
+      "qno": 4,
+      "answer": "B",
+      "category": "Defence",
+      "en": {
+        "question": "In which city was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
+        "options": {
+          "A": "New Delhi",
+          "B": "Jaipur",
+          "C": "Mumbai",
+          "D": "Hyderabad"
+        },
+        "explanation": "The 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting concluded in Jaipur, Rajasthan, on December 3, 2026. The meeting was co-chaired by Shri Amitabh Prasad, Joint Secretary in the Ministry of Defence, and Major General Fadhil Omary Nondo, Land Force Commander of Tanzania. Both countries discussed strengthening defence cooperation in areas such as Unmanned Aerial Systems (UAS), counter-drone technology, military medicine, and counter-terrorism operations. They also explored opportunities for joint production of drone and counter-drone systems. India and Tanzania's defence partnership is based on a Memorandum of Understanding signed in 2003."
+      },
+      "hi": {
+        "question": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (JDCC) की बैठक किस शहर में आयोजित की गई?",
+        "options": {
+          "A": "नई दिल्ली",
+          "B": "जयपुर",
+          "C": "मुंबई",
+          "D": "हैदराबाद"
+        },
+        "explanation": "5वीं भारत-तंजानिया संयुक्त रक्षा सहयोग समिति (जेडीसीसी) की बैठक 3 दिसंबर, 2026 को जयपुर, राजस्थान में संपन्न हुई। बैठक की सह-अध्यक्षता रक्षा मंत्रालय में संयुक्त सचिव श्री अमिताभ प्रसाद और तंजानिया के भूमि बल कमांडर मेजर जनरल फादिल ओमारी नॉनडो ने की। दोनों देशों ने मानव रहित हवाई प्रणाली (यूएएस), ड्रोन-विरोधी तकनीक, सैन्य चिकित्सा और आतंकवाद-रोधी अभियानों जैसे क्षेत्रों में रक्षा सहयोग को मजबूत करने पर चर्चा की। उन्होंने ड्रोन और काउंटर-ड्रोन सिस्टम के संयुक्त उत्पादन के अवसर भी तलाशे। भारत और तंजानिया की रक्षा साझेदारी 2003 में हस्ताक्षरित एक समझौता ज्ञापन पर आधारित है।"
+      },
+      "gu": {
+        "question": "5મી ભારત-તાંઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક કયા શહેરમાં યોજાઈ હતી?",
+        "options": {
+          "A": "નવી દિલ્હી",
+          "B": "જયપુર",
+          "C": "મુંબઈ",
+          "D": "હૈદરાબાદ"
+        },
+        "explanation": "5મી ભારત-તાન્ઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક 3 ડિસેમ્બર, 2026ના રોજ રાજસ્થાનના જયપુરમાં પૂર્ણ થઈ. આ બેઠકની સહ-અધ્યક્ષતા શ્રી અમિતાભ પ્રસાદ, સંરક્ષણ મંત્રાલયના સંયુક્ત સચિવ અને તાંઝાનિયાના લેન્ડ ફોર્સ કમાન્ડર મેજર જનરલ ફાદિલ ઓમરી નોન્ડોએ કરી હતી. બંને દેશોએ માનવરહિત એરિયલ સિસ્ટમ્સ (UAS), કાઉન્ટર-ડ્રોન ટેક્નોલોજી, મિલિટરી મેડિસિન અને આતંકવાદ વિરોધી કામગીરી જેવા ક્ષેત્રોમાં સંરક્ષણ સહયોગને મજબૂત કરવા ચર્ચા કરી હતી. તેઓએ ડ્રોન અને કાઉન્ટર-ડ્રોન સિસ્ટમના સંયુક્ત ઉત્પાદન માટેની તકોની પણ શોધ કરી. ભારત અને તાંઝાનિયાની સંરક્ષણ ભાગીદારી 2003માં હસ્તાક્ષર કરાયેલા સમજૂતી કરાર પર આધારિત છે."
+      }
+    },
+    {
+      "id": "2026-12-06-5",
+      "date": "2026-12-06",
+      "qno": 5,
+      "answer": "C",
+      "category": "State",
+      "en": {
+        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
+        "options": {
+          "A": "Telangana",
+          "B": "Karnataka",
+          "C": "Andhra Pradesh",
+          "D": "Tamil Nadu"
+        },
+        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
+      },
+      "hi": {
+        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
+        "options": {
+          "A": "तेलंगाना",
+          "B": "कर्नाटक",
+          "C": "आंध्र प्रदेश",
+          "D": "तमिलनाडु"
+        },
+        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
+      },
+      "gu": {
+        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
+        "options": {
+          "A": "તેલંગાણા",
+          "B": "કર્ણાટક",
+          "C": "આંધ્ર પ્રદેશ",
+          "D": "તમિલનાડુ"
+        },
+        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-6",
+      "date": "2026-12-06",
+      "qno": 6,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "In which district of Tamil Nadu was the first Toda Embroidery Cluster inaugurated to preserve traditional tribal handicrafts?",
+        "options": {
+          "A": "Nilgiris",
+          "B": "Coimbatore",
+          "C": "Erode",
+          "D": "Salem"
+        },
+        "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu on December 2, 2026, by the Ministry of Tribal Affairs. The initiative aims to preserve and promote the traditional embroidery skills of the Toda tribal community, which is classified as a Particularly Vulnerable Tribal Group (PVTG). The project has received a financial allocation of ₹1.12 crore and is being implemented through the National Design Centre (NDC). It includes training and production facilities, business development support, and a dedicated brand named \"Puhoor – Threads of Toda\" to improve the market reach of traditional tribal products."
+      },
+      "hi": {
+        "question": "पारंपरिक आदिवासी हस्तशिल्प को संरक्षित करने के लिए तमिलनाडु के किस जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था?",
+        "options": {
+          "A": "नीलगिरी",
+          "B": "कोयंबटूर",
+          "C": "इरोड",
+          "D": "सेलम"
+        },
+        "explanation": "जनजातीय मामलों के मंत्रालय द्वारा 2 दिसंबर, 2026 को तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था। इस पहल का उद्देश्य टोडा आदिवासी समुदाय के पारंपरिक कढ़ाई कौशल को संरक्षित और बढ़ावा देना है, जिसे विशेष रूप से कमजोर जनजातीय समूह (पीवीटीजी) के रूप में वर्गीकृत किया गया है। परियोजना को ₹1.12 करोड़ का वित्तीय आवंटन प्राप्त हुआ है और इसे राष्ट्रीय डिजाइन केंद्र (एनडीसी) के माध्यम से कार्यान्वित किया जा रहा है। इसमें पारंपरिक जनजातीय उत्पादों की बाजार पहुंच में सुधार के लिए प्रशिक्षण और उत्पादन सुविधाएं, व्यवसाय विकास सहायता और \"Puhoor – Threads का Toda\" नामक एक समर्पित ब्रांड शामिल है।"
+      },
+      "gu": {
+        "question": "તમિલનાડુના કયા જિલ્લામાં પરંપરાગત આદિવાસી હસ્તકલાને સાચવવા માટે પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "નીલગીરી",
+          "B": "કોઈમ્બતુર",
+          "C": "ઇરોડ",
+          "D": "સાલેમ"
+        },
+        "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
       }
     }
   ]
