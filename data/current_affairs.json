@@ -79562,6 +79562,43 @@
       "id": "2026-12-06-4",
       "date": "2026-12-06",
       "qno": 4,
+      "answer": "D",
+      "category": "Finance",
+      "en": {
+        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
+        "options": {
+          "A": "World Bank",
+          "B": "International Monetary Fund",
+          "C": "New Development Bank",
+          "D": "Asian Development Bank"
+        },
+        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
+      },
+      "hi": {
+        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
+        "options": {
+          "A": "विश्व बैंक",
+          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
+          "C": "नया विकास बैंक",
+          "D": "एशियाई विकास बैंक"
+        },
+        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
+      },
+      "gu": {
+        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
+        "options": {
+          "A": "વિશ્વ બેંક",
+          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
+          "C": "નવી વિકાસ બેંક",
+          "D": "એશિયન ડેવલપમેન્ટ બેંક"
+        },
+        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
+      }
+    },
+    {
+      "id": "2026-12-06-5",
+      "date": "2026-12-06",
+      "qno": 5,
       "answer": "A",
       "category": "National",
       "en": {
@@ -79596,9 +79633,9 @@
       }
     },
     {
-      "id": "2026-12-06-5",
+      "id": "2026-12-06-6",
       "date": "2026-12-06",
-      "qno": 5,
+      "qno": 6,
       "answer": "B",
       "category": "Business",
       "en": {
@@ -79630,43 +79667,6 @@
           "D": "ભારત પેટ્રોલિયમ"
         },
         "explanation": "ઓઇલ ઇન્ડિયા લિમિટેડ (OIL), એક મહારત્ન સેન્ટ્રલ પબ્લિક સેક્ટર એન્ટરપ્રાઇઝ (CPSE), તેની સંપૂર્ણ માલિકીની પેટાકંપની, OIL ઓવરસીઝ IFSC લિમિટેડ, ગિફ્ટ સિટી, ગુજરાતમાં, 30 નવેમ્બર, 2026 ના રોજ સમાવિષ્ટ કરવામાં આવી હતી. નવી પેટાકંપનીની સ્થાપના વૈશ્વિક અને પ્રાદેશિક કોર્પોરેટ ટ્રેઝરી પ્રવૃત્તિઓનું સંચાલન કરવા માટે કરવામાં આવી હતી. કેન્દ્ર (IFSC) નિયમો. ઓઈલ ઈન્ડિયાએ ₹10ની ફેસ વેલ્યુ સાથે 50 લાખ ઈક્વિટી શેરમાં સબ્સ્ક્રાઇબ કરીને ₹5 કરોડનું રોકાણ કર્યું. કંપની પેટ્રોલિયમ અને કુદરતી ગેસ મંત્રાલયના વહીવટી નિયંત્રણ હેઠળ કામ કરે છે, તેની રજિસ્ટર્ડ ઓફિસ દુલિયાજાન, આસામમાં છે."
-      }
-    },
-    {
-      "id": "2026-12-06-6",
-      "date": "2026-12-06",
-      "qno": 6,
-      "answer": "D",
-      "category": "Finance",
-      "en": {
-        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
-        "options": {
-          "A": "World Bank",
-          "B": "International Monetary Fund",
-          "C": "New Development Bank",
-          "D": "Asian Development Bank"
-        },
-        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
-      },
-      "hi": {
-        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
-        "options": {
-          "A": "विश्व बैंक",
-          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
-          "C": "नया विकास बैंक",
-          "D": "एशियाई विकास बैंक"
-        },
-        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
-      },
-      "gu": {
-        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
-        "options": {
-          "A": "વિશ્વ બેંક",
-          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
-          "C": "નવી વિકાસ બેંક",
-          "D": "એશિયન ડેવલપમેન્ટ બેંક"
-        },
-        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
       }
     }
   ]
