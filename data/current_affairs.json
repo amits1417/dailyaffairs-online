@@ -80194,43 +80194,6 @@
       "date": "2026-12-06",
       "qno": 1,
       "answer": "B",
-      "category": "Business",
-      "en": {
-        "question": "Which company established the wholly owned subsidiary OIL Overseas IFSC Limited in GIFT City, Gujarat?",
-        "options": {
-          "A": "ONGC",
-          "B": "Oil India",
-          "C": "Indian Oil Corporation",
-          "D": "Bharat Petroleum"
-        },
-        "explanation": "Oil India Limited (OIL), a Maharatna Central Public Sector Enterprise (CPSE), incorporated its wholly owned subsidiary, OIL Overseas IFSC Limited, in GIFT City, Gujarat, on November 30, 2026. The new subsidiary was established to manage global and regional corporate treasury activities, undertake investments, and hold securities in accordance with International Financial Services Centre (IFSC) regulations. Oil India invested ₹5 crore by subscribing to 50 lakh equity shares with a face value of ₹10 each. The company operates under the administrative control of the Ministry of Petroleum and Natural Gas, with its registered office in Duliajan, Assam."
-      },
-      "hi": {
-        "question": "किस कंपनी ने GIFT सिटी, गुजरात में पूर्ण स्वामित्व वाली सहायक कंपनी OIL ओवरसीज IFSC लिमिटेड की स्थापना की?",
-        "options": {
-          "A": "ओएनजीसी",
-          "B": "ऑयल इंडिया",
-          "C": "इंडियन ऑयल कॉर्पोरेशन",
-          "D": "भारत पेट्रोलियम"
-        },
-        "explanation": "ऑयल इंडिया लिमिटेड (OIL), एक महारत्न सेंट्रल पब्लिक सेक्टर एंटरप्राइज (CPSE) ने 30 नवंबर, 2026 को GIFT सिटी, गुजरात में अपनी पूर्ण स्वामित्व वाली सहायक कंपनी, OIL ओवरसीज IFSC लिमिटेड को शामिल किया। नई सहायक कंपनी की स्थापना वैश्विक और क्षेत्रीय कॉर्पोरेट ट्रेजरी गतिविधियों का प्रबंधन करने, निवेश करने और अंतर्राष्ट्रीय वित्तीय सेवा केंद्र (IFSC) नियमों के अनुसार प्रतिभूतियों को रखने के लिए की गई थी। ऑयल इंडिया ने ₹10 अंकित मूल्य वाले 50 लाख इक्विटी शेयरों की सदस्यता लेकर ₹5 करोड़ का निवेश किया। कंपनी पेट्रोलियम और प्राकृतिक गैस मंत्रालय के प्रशासनिक नियंत्रण के तहत काम करती है, जिसका पंजीकृत कार्यालय असम के दुलियाजान में है।"
-      },
-      "gu": {
-        "question": "કઈ કંપનીએ ગિફ્ટ સિટી, ગુજરાતમાં સંપૂર્ણ માલિકીની પેટાકંપની OIL ઓવરસીઝ IFSC લિમિટેડની સ્થાપના કરી?",
-        "options": {
-          "A": "ઓએનજીસી",
-          "B": "ઓઈલ ઈન્ડિયા",
-          "C": "ઈન્ડિયન ઓઈલ કોર્પોરેશન",
-          "D": "ભારત પેટ્રોલિયમ"
-        },
-        "explanation": "ઓઇલ ઇન્ડિયા લિમિટેડ (OIL), એક મહારત્ન સેન્ટ્રલ પબ્લિક સેક્ટર એન્ટરપ્રાઇઝ (CPSE), તેની સંપૂર્ણ માલિકીની પેટાકંપની, OIL ઓવરસીઝ IFSC લિમિટેડ, ગિફ્ટ સિટી, ગુજરાતમાં, 30 નવેમ્બર, 2026 ના રોજ સમાવિષ્ટ કરવામાં આવી હતી. નવી પેટાકંપનીની સ્થાપના વૈશ્વિક અને પ્રાદેશિક કોર્પોરેટ ટ્રેઝરી પ્રવૃત્તિઓનું સંચાલન કરવા માટે કરવામાં આવી હતી. કેન્દ્ર (IFSC) નિયમો. ઓઈલ ઈન્ડિયાએ ₹10ની ફેસ વેલ્યુ સાથે 50 લાખ ઈક્વિટી શેરમાં સબ્સ્ક્રાઇબ કરીને ₹5 કરોડનું રોકાણ કર્યું. કંપની પેટ્રોલિયમ અને કુદરતી ગેસ મંત્રાલયના વહીવટી નિયંત્રણ હેઠળ કામ કરે છે, તેની રજિસ્ટર્ડ ઓફિસ દુલિયાજાન, આસામમાં છે."
-      }
-    },
-    {
-      "id": "2026-12-06-2",
-      "date": "2026-12-06",
-      "qno": 2,
-      "answer": "B",
       "category": "Defence",
       "en": {
         "question": "In which city was the 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting held?",
@@ -80264,83 +80227,9 @@
       }
     },
     {
-      "id": "2026-12-06-3",
+      "id": "2026-12-06-2",
       "date": "2026-12-06",
-      "qno": 3,
-      "answer": "D",
-      "category": "Finance",
-      "en": {
-        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
-        "options": {
-          "A": "World Bank",
-          "B": "International Monetary Fund",
-          "C": "New Development Bank",
-          "D": "Asian Development Bank"
-        },
-        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
-      },
-      "hi": {
-        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
-        "options": {
-          "A": "विश्व बैंक",
-          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
-          "C": "नया विकास बैंक",
-          "D": "एशियाई विकास बैंक"
-        },
-        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
-      },
-      "gu": {
-        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
-        "options": {
-          "A": "વિશ્વ બેંક",
-          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
-          "C": "નવી વિકાસ બેંક",
-          "D": "એશિયન ડેવલપમેન્ટ બેંક"
-        },
-        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
-      }
-    },
-    {
-      "id": "2026-12-06-4",
-      "date": "2026-12-06",
-      "qno": 4,
-      "answer": "C",
-      "category": "State",
-      "en": {
-        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
-        "options": {
-          "A": "Telangana",
-          "B": "Karnataka",
-          "C": "Andhra Pradesh",
-          "D": "Tamil Nadu"
-        },
-        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
-      },
-      "hi": {
-        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
-        "options": {
-          "A": "तेलंगाना",
-          "B": "कर्नाटक",
-          "C": "आंध्र प्रदेश",
-          "D": "तमिलनाडु"
-        },
-        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
-      },
-      "gu": {
-        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
-        "options": {
-          "A": "તેલંગાણા",
-          "B": "કર્ણાટક",
-          "C": "આંધ્ર પ્રદેશ",
-          "D": "તમિલનાડુ"
-        },
-        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
-      }
-    },
-    {
-      "id": "2026-12-06-5",
-      "date": "2026-12-06",
-      "qno": 5,
+      "qno": 2,
       "answer": "A",
       "category": "National",
       "en": {
@@ -80375,9 +80264,46 @@
       }
     },
     {
-      "id": "2026-12-06-6",
+      "id": "2026-12-06-3",
       "date": "2026-12-06",
-      "qno": 6,
+      "qno": 3,
+      "answer": "B",
+      "category": "Business",
+      "en": {
+        "question": "Which company established the wholly owned subsidiary OIL Overseas IFSC Limited in GIFT City, Gujarat?",
+        "options": {
+          "A": "ONGC",
+          "B": "Oil India",
+          "C": "Indian Oil Corporation",
+          "D": "Bharat Petroleum"
+        },
+        "explanation": "Oil India Limited (OIL), a Maharatna Central Public Sector Enterprise (CPSE), incorporated its wholly owned subsidiary, OIL Overseas IFSC Limited, in GIFT City, Gujarat, on November 30, 2026. The new subsidiary was established to manage global and regional corporate treasury activities, undertake investments, and hold securities in accordance with International Financial Services Centre (IFSC) regulations. Oil India invested ₹5 crore by subscribing to 50 lakh equity shares with a face value of ₹10 each. The company operates under the administrative control of the Ministry of Petroleum and Natural Gas, with its registered office in Duliajan, Assam."
+      },
+      "hi": {
+        "question": "किस कंपनी ने GIFT सिटी, गुजरात में पूर्ण स्वामित्व वाली सहायक कंपनी OIL ओवरसीज IFSC लिमिटेड की स्थापना की?",
+        "options": {
+          "A": "ओएनजीसी",
+          "B": "ऑयल इंडिया",
+          "C": "इंडियन ऑयल कॉर्पोरेशन",
+          "D": "भारत पेट्रोलियम"
+        },
+        "explanation": "ऑयल इंडिया लिमिटेड (OIL), एक महारत्न सेंट्रल पब्लिक सेक्टर एंटरप्राइज (CPSE) ने 30 नवंबर, 2026 को GIFT सिटी, गुजरात में अपनी पूर्ण स्वामित्व वाली सहायक कंपनी, OIL ओवरसीज IFSC लिमिटेड को शामिल किया। नई सहायक कंपनी की स्थापना वैश्विक और क्षेत्रीय कॉर्पोरेट ट्रेजरी गतिविधियों का प्रबंधन करने, निवेश करने और अंतर्राष्ट्रीय वित्तीय सेवा केंद्र (IFSC) नियमों के अनुसार प्रतिभूतियों को रखने के लिए की गई थी। ऑयल इंडिया ने ₹10 अंकित मूल्य वाले 50 लाख इक्विटी शेयरों की सदस्यता लेकर ₹5 करोड़ का निवेश किया। कंपनी पेट्रोलियम और प्राकृतिक गैस मंत्रालय के प्रशासनिक नियंत्रण के तहत काम करती है, जिसका पंजीकृत कार्यालय असम के दुलियाजान में है।"
+      },
+      "gu": {
+        "question": "કઈ કંપનીએ ગિફ્ટ સિટી, ગુજરાતમાં સંપૂર્ણ માલિકીની પેટાકંપની OIL ઓવરસીઝ IFSC લિમિટેડની સ્થાપના કરી?",
+        "options": {
+          "A": "ઓએનજીસી",
+          "B": "ઓઈલ ઈન્ડિયા",
+          "C": "ઈન્ડિયન ઓઈલ કોર્પોરેશન",
+          "D": "ભારત પેટ્રોલિયમ"
+        },
+        "explanation": "ઓઇલ ઇન્ડિયા લિમિટેડ (OIL), એક મહારત્ન સેન્ટ્રલ પબ્લિક સેક્ટર એન્ટરપ્રાઇઝ (CPSE), તેની સંપૂર્ણ માલિકીની પેટાકંપની, OIL ઓવરસીઝ IFSC લિમિટેડ, ગિફ્ટ સિટી, ગુજરાતમાં, 30 નવેમ્બર, 2026 ના રોજ સમાવિષ્ટ કરવામાં આવી હતી. નવી પેટાકંપનીની સ્થાપના વૈશ્વિક અને પ્રાદેશિક કોર્પોરેટ ટ્રેઝરી પ્રવૃત્તિઓનું સંચાલન કરવા માટે કરવામાં આવી હતી. કેન્દ્ર (IFSC) નિયમો. ઓઈલ ઈન્ડિયાએ ₹10ની ફેસ વેલ્યુ સાથે 50 લાખ ઈક્વિટી શેરમાં સબ્સ્ક્રાઇબ કરીને ₹5 કરોડનું રોકાણ કર્યું. કંપની પેટ્રોલિયમ અને કુદરતી ગેસ મંત્રાલયના વહીવટી નિયંત્રણ હેઠળ કામ કરે છે, તેની રજિસ્ટર્ડ ઓફિસ દુલિયાજાન, આસામમાં છે."
+      }
+    },
+    {
+      "id": "2026-12-06-4",
+      "date": "2026-12-06",
+      "qno": 4,
       "answer": "A",
       "category": "State",
       "en": {
@@ -80409,6 +80335,80 @@
           "D": "સાલેમ"
         },
         "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
+      }
+    },
+    {
+      "id": "2026-12-06-5",
+      "date": "2026-12-06",
+      "qno": 5,
+      "answer": "C",
+      "category": "State",
+      "en": {
+        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
+        "options": {
+          "A": "Telangana",
+          "B": "Karnataka",
+          "C": "Andhra Pradesh",
+          "D": "Tamil Nadu"
+        },
+        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
+      },
+      "hi": {
+        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
+        "options": {
+          "A": "तेलंगाना",
+          "B": "कर्नाटक",
+          "C": "आंध्र प्रदेश",
+          "D": "तमिलनाडु"
+        },
+        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
+      },
+      "gu": {
+        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
+        "options": {
+          "A": "તેલંગાણા",
+          "B": "કર્ણાટક",
+          "C": "આંધ્ર પ્રદેશ",
+          "D": "તમિલનાડુ"
+        },
+        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-6",
+      "date": "2026-12-06",
+      "qno": 6,
+      "answer": "D",
+      "category": "Finance",
+      "en": {
+        "question": "Which international financial institution approved a USD 92.1 million loan to improve urban infrastructure and municipal services in Nagaland?",
+        "options": {
+          "A": "World Bank",
+          "B": "International Monetary Fund",
+          "C": "New Development Bank",
+          "D": "Asian Development Bank"
+        },
+        "explanation": "The Asian Development Bank (ADB) approved a USD 92.1 million loan on December 2, 2026, to strengthen urban infrastructure and municipal services across eight district headquarters in Nagaland. The project aims to benefit more than 4.5 lakh residents by improving water supply, drainage systems, and urban connectivity. It includes upgrading 200 km of water supply networks, constructing 10 new service reservoirs, improving 73 km of roads, and rehabilitating stormwater drains. Established in 1966, the Asian Development Bank promotes social and economic development across Asia. Its headquarters is located in Mandaluyong, Philippines, and India is one of its founding members."
+      },
+      "hi": {
+        "question": "नागालैंड में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं में सुधार के लिए किस अंतरराष्ट्रीय वित्तीय संस्थान ने 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी?",
+        "options": {
+          "A": "विश्व बैंक",
+          "B": "अंतर्राष्ट्रीय मुद्रा कोष",
+          "C": "नया विकास बैंक",
+          "D": "एशियाई विकास बैंक"
+        },
+        "explanation": "एशियाई विकास बैंक (एडीबी) ने नागालैंड के आठ जिला मुख्यालयों में शहरी बुनियादी ढांचे और नगरपालिका सेवाओं को मजबूत करने के लिए 2 दिसंबर, 2026 को 92.1 मिलियन अमेरिकी डॉलर के ऋण को मंजूरी दी। इस परियोजना का लक्ष्य जल आपूर्ति, जल निकासी प्रणाली और शहरी कनेक्टिविटी में सुधार करके 4.5 लाख से अधिक निवासियों को लाभान्वित करना है। इसमें 200 किमी जल आपूर्ति नेटवर्क को उन्नत करना, 10 नए सेवा जलाशयों का निर्माण, 73 किमी सड़कों में सुधार और तूफानी जल नालियों का पुनर्वास शामिल है। 1966 में स्थापित, एशियाई विकास बैंक पूरे एशिया में सामाजिक और आर्थिक विकास को बढ़ावा देता है। इसका मुख्यालय मांडलुयॉन्ग, फिलीपींस में स्थित है और भारत इसके संस्थापक सदस्यों में से एक है।"
+      },
+      "gu": {
+        "question": "કઈ આંતરરાષ્ટ્રીય નાણાકીય સંસ્થાએ નાગાલેન્ડમાં શહેરી ઈન્ફ્રાસ્ટ્રક્ચર અને મ્યુનિસિપલ સેવાઓ સુધારવા માટે USD 92.1 મિલિયનની લોન મંજૂર કરી?",
+        "options": {
+          "A": "વિશ્વ બેંક",
+          "B": "ઇન્ટરનેશનલ મોનેટરી ફંડ",
+          "C": "નવી વિકાસ બેંક",
+          "D": "એશિયન ડેવલપમેન્ટ બેંક"
+        },
+        "explanation": "એશિયન ડેવલપમેન્ટ બેંક (ADB) એ નાગાલેન્ડના આઠ જિલ્લા મુખ્યાલયોમાં શહેરી માળખાકીય સુવિધાઓ અને મ્યુનિસિપલ સેવાઓને મજબૂત કરવા માટે 2 ડિસેમ્બર, 2026 ના રોજ USD 92.1 મિલિયનની લોન મંજૂર કરી. આ પ્રોજેક્ટનો હેતુ પાણી પુરવઠો, ડ્રેનેજ સિસ્ટમ અને શહેરી જોડાણમાં સુધારો કરીને 4.5 લાખથી વધુ રહેવાસીઓને લાભ આપવાનો છે. તેમાં 200 કિમી પાણી પુરવઠા નેટવર્કને અપગ્રેડ કરવું, 10 નવા સેવા જળાશયો બાંધવા, 73 કિમીના રસ્તાઓ સુધારવા અને વરસાદી પાણીની ગટરોનું પુનર્વસન સામેલ છે. 1966માં સ્થપાયેલી, એશિયન ડેવલપમેન્ટ બેંક સમગ્ર એશિયામાં સામાજિક અને આર્થિક વિકાસને પ્રોત્સાહન આપે છે. તેનું મુખ્ય મથક ફિલિપાઈન્સના માંડલુયોંગમાં આવેલું છે અને ભારત તેના સ્થાપક સભ્યોમાંનું એક છે."
       }
     }
   ]
