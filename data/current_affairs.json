@@ -80194,43 +80194,6 @@
       "date": "2026-12-06",
       "qno": 1,
       "answer": "A",
-      "category": "State",
-      "en": {
-        "question": "In which district of Tamil Nadu was the first Toda Embroidery Cluster inaugurated to preserve traditional tribal handicrafts?",
-        "options": {
-          "A": "Nilgiris",
-          "B": "Coimbatore",
-          "C": "Erode",
-          "D": "Salem"
-        },
-        "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu on December 2, 2026, by the Ministry of Tribal Affairs. The initiative aims to preserve and promote the traditional embroidery skills of the Toda tribal community, which is classified as a Particularly Vulnerable Tribal Group (PVTG). The project has received a financial allocation of ₹1.12 crore and is being implemented through the National Design Centre (NDC). It includes training and production facilities, business development support, and a dedicated brand named \"Puhoor – Threads of Toda\" to improve the market reach of traditional tribal products."
-      },
-      "hi": {
-        "question": "पारंपरिक आदिवासी हस्तशिल्प को संरक्षित करने के लिए तमिलनाडु के किस जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था?",
-        "options": {
-          "A": "नीलगिरी",
-          "B": "कोयंबटूर",
-          "C": "इरोड",
-          "D": "सेलम"
-        },
-        "explanation": "जनजातीय मामलों के मंत्रालय द्वारा 2 दिसंबर, 2026 को तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था। इस पहल का उद्देश्य टोडा आदिवासी समुदाय के पारंपरिक कढ़ाई कौशल को संरक्षित और बढ़ावा देना है, जिसे विशेष रूप से कमजोर जनजातीय समूह (पीवीटीजी) के रूप में वर्गीकृत किया गया है। परियोजना को ₹1.12 करोड़ का वित्तीय आवंटन प्राप्त हुआ है और इसे राष्ट्रीय डिजाइन केंद्र (एनडीसी) के माध्यम से कार्यान्वित किया जा रहा है। इसमें पारंपरिक जनजातीय उत्पादों की बाजार पहुंच में सुधार के लिए प्रशिक्षण और उत्पादन सुविधाएं, व्यवसाय विकास सहायता और \"Puhoor – Threads का Toda\" नामक एक समर्पित ब्रांड शामिल है।"
-      },
-      "gu": {
-        "question": "તમિલનાડુના કયા જિલ્લામાં પરંપરાગત આદિવાસી હસ્તકલાને સાચવવા માટે પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
-        "options": {
-          "A": "નીલગીરી",
-          "B": "કોઈમ્બતુર",
-          "C": "ઇરોડ",
-          "D": "સાલેમ"
-        },
-        "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
-      }
-    },
-    {
-      "id": "2026-12-06-2",
-      "date": "2026-12-06",
-      "qno": 2,
-      "answer": "A",
       "category": "National",
       "en": {
         "question": "Which digital music streaming platform signed an MoU with the Ministry of Culture to support classical and folk artists in building digital careers?",
@@ -80264,9 +80227,83 @@
       }
     },
     {
+      "id": "2026-12-06-2",
+      "date": "2026-12-06",
+      "qno": 2,
+      "answer": "A",
+      "category": "State",
+      "en": {
+        "question": "In which district of Tamil Nadu was the first Toda Embroidery Cluster inaugurated to preserve traditional tribal handicrafts?",
+        "options": {
+          "A": "Nilgiris",
+          "B": "Coimbatore",
+          "C": "Erode",
+          "D": "Salem"
+        },
+        "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu on December 2, 2026, by the Ministry of Tribal Affairs. The initiative aims to preserve and promote the traditional embroidery skills of the Toda tribal community, which is classified as a Particularly Vulnerable Tribal Group (PVTG). The project has received a financial allocation of ₹1.12 crore and is being implemented through the National Design Centre (NDC). It includes training and production facilities, business development support, and a dedicated brand named \"Puhoor – Threads of Toda\" to improve the market reach of traditional tribal products."
+      },
+      "hi": {
+        "question": "पारंपरिक आदिवासी हस्तशिल्प को संरक्षित करने के लिए तमिलनाडु के किस जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था?",
+        "options": {
+          "A": "नीलगिरी",
+          "B": "कोयंबटूर",
+          "C": "इरोड",
+          "D": "सेलम"
+        },
+        "explanation": "जनजातीय मामलों के मंत्रालय द्वारा 2 दिसंबर, 2026 को तमिलनाडु के नीलगिरी जिले में पहले टोडा कढ़ाई क्लस्टर का उद्घाटन किया गया था। इस पहल का उद्देश्य टोडा आदिवासी समुदाय के पारंपरिक कढ़ाई कौशल को संरक्षित और बढ़ावा देना है, जिसे विशेष रूप से कमजोर जनजातीय समूह (पीवीटीजी) के रूप में वर्गीकृत किया गया है। परियोजना को ₹1.12 करोड़ का वित्तीय आवंटन प्राप्त हुआ है और इसे राष्ट्रीय डिजाइन केंद्र (एनडीसी) के माध्यम से कार्यान्वित किया जा रहा है। इसमें पारंपरिक जनजातीय उत्पादों की बाजार पहुंच में सुधार के लिए प्रशिक्षण और उत्पादन सुविधाएं, व्यवसाय विकास सहायता और \"Puhoor – Threads का Toda\" नामक एक समर्पित ब्रांड शामिल है।"
+      },
+      "gu": {
+        "question": "તમિલનાડુના કયા જિલ્લામાં પરંપરાગત આદિવાસી હસ્તકલાને સાચવવા માટે પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું?",
+        "options": {
+          "A": "નીલગીરી",
+          "B": "કોઈમ્બતુર",
+          "C": "ઇરોડ",
+          "D": "સાલેમ"
+        },
+        "explanation": "આદિજાતિ બાબતોના મંત્રાલય દ્વારા 2 ડિસેમ્બર, 2026ના રોજ તમિલનાડુના નીલગીરી જિલ્લામાં પ્રથમ ટોડા એમ્બ્રોઇડરી ક્લસ્ટરનું ઉદ્ઘાટન કરવામાં આવ્યું હતું. આ પહેલનો ઉદ્દેશ ટોડા આદિવાસી સમુદાયની પરંપરાગત ભરતકામ કૌશલ્યોને જાળવી રાખવા અને પ્રોત્સાહન આપવાનો છે, જેને ખાસ કરીને સંવેદનશીલ આદિવાસી જૂથ (PVTG) તરીકે વર્ગીકૃત કરવામાં આવે છે. આ પ્રોજેક્ટને ₹1.12 કરોડની નાણાકીય ફાળવણી મળી છે અને તેનો અમલ નેશનલ ડિઝાઇન સેન્ટર (NDC) દ્વારા કરવામાં આવી રહ્યો છે. તેમાં પરંપરાગત આદિવાસી ઉત્પાદનોની બજાર પહોંચને બહેતર બનાવવા માટે તાલીમ અને ઉત્પાદન સુવિધાઓ, વ્યવસાય વિકાસ સમર્થન અને \"Puhoor – Threads નું Toda\" નામની સમર્પિત બ્રાન્ડનો સમાવેશ થાય છે."
+      }
+    },
+    {
       "id": "2026-12-06-3",
       "date": "2026-12-06",
       "qno": 3,
+      "answer": "C",
+      "category": "State",
+      "en": {
+        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
+        "options": {
+          "A": "Telangana",
+          "B": "Karnataka",
+          "C": "Andhra Pradesh",
+          "D": "Tamil Nadu"
+        },
+        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
+      },
+      "hi": {
+        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
+        "options": {
+          "A": "तेलंगाना",
+          "B": "कर्नाटक",
+          "C": "आंध्र प्रदेश",
+          "D": "तमिलनाडु"
+        },
+        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
+      },
+      "gu": {
+        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
+        "options": {
+          "A": "તેલંગાણા",
+          "B": "કર્ણાટક",
+          "C": "આંધ્ર પ્રદેશ",
+          "D": "તમિલનાડુ"
+        },
+        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
+      }
+    },
+    {
+      "id": "2026-12-06-4",
+      "date": "2026-12-06",
+      "qno": 4,
       "answer": "B",
       "category": "Business",
       "en": {
@@ -80301,9 +80338,9 @@
       }
     },
     {
-      "id": "2026-12-06-4",
+      "id": "2026-12-06-5",
       "date": "2026-12-06",
-      "qno": 4,
+      "qno": 5,
       "answer": "B",
       "category": "Defence",
       "en": {
@@ -80335,43 +80372,6 @@
           "D": "હૈદરાબાદ"
         },
         "explanation": "5મી ભારત-તાન્ઝાનિયા સંયુક્ત સંરક્ષણ સહકાર સમિતિ (JDCC)ની બેઠક 3 ડિસેમ્બર, 2026ના રોજ રાજસ્થાનના જયપુરમાં પૂર્ણ થઈ. આ બેઠકની સહ-અધ્યક્ષતા શ્રી અમિતાભ પ્રસાદ, સંરક્ષણ મંત્રાલયના સંયુક્ત સચિવ અને તાંઝાનિયાના લેન્ડ ફોર્સ કમાન્ડર મેજર જનરલ ફાદિલ ઓમરી નોન્ડોએ કરી હતી. બંને દેશોએ માનવરહિત એરિયલ સિસ્ટમ્સ (UAS), કાઉન્ટર-ડ્રોન ટેક્નોલોજી, મિલિટરી મેડિસિન અને આતંકવાદ વિરોધી કામગીરી જેવા ક્ષેત્રોમાં સંરક્ષણ સહયોગને મજબૂત કરવા ચર્ચા કરી હતી. તેઓએ ડ્રોન અને કાઉન્ટર-ડ્રોન સિસ્ટમના સંયુક્ત ઉત્પાદન માટેની તકોની પણ શોધ કરી. ભારત અને તાંઝાનિયાની સંરક્ષણ ભાગીદારી 2003માં હસ્તાક્ષર કરાયેલા સમજૂતી કરાર પર આધારિત છે."
-      }
-    },
-    {
-      "id": "2026-12-06-5",
-      "date": "2026-12-06",
-      "qno": 5,
-      "answer": "C",
-      "category": "State",
-      "en": {
-        "question": "In which state did Google announce a partnership to establish an AI hardware assembly unit and the Kananam Logistics Hub?",
-        "options": {
-          "A": "Telangana",
-          "B": "Karnataka",
-          "C": "Andhra Pradesh",
-          "D": "Tamil Nadu"
-        },
-        "explanation": "Google announced a partnership with the Andhra Pradesh government on December 1, 2026, to establish an AI hardware assembly unit and the Kananam Logistics Hub in Visakhapatnam. The initiative aims to strengthen the state's artificial intelligence infrastructure, manufacturing capabilities, and logistics network. The project includes an advanced AI hardware assembly facility, specialised computing systems, cooling technologies, and power infrastructure. The Kananam Logistics Hub is being developed in collaboration with Ecoboxx Industries Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC). The partnership also focuses on energy development, MSME support, education, and healthcare training through artificial intelligence."
-      },
-      "hi": {
-        "question": "Google ने किस राज्य में AI हार्डवेयर असेंबली यूनिट और कननम लॉजिस्टिक्स हब स्थापित करने के लिए साझेदारी की घोषणा की?",
-        "options": {
-          "A": "तेलंगाना",
-          "B": "कर्नाटक",
-          "C": "आंध्र प्रदेश",
-          "D": "तमिलनाडु"
-        },
-        "explanation": "Google ने 1 दिसंबर, 2026 को विशाखापत्तनम में AI हार्डवेयर असेंबली यूनिट और काननम लॉजिस्टिक्स हब स्थापित करने के लिए आंध्र प्रदेश सरकार के साथ साझेदारी की घोषणा की। इस पहल का उद्देश्य राज्य के कृत्रिम बुद्धिमत्ता बुनियादी ढांचे, विनिर्माण क्षमताओं और लॉजिस्टिक्स नेटवर्क को मजबूत करना है। परियोजना में एक उन्नत एआई हार्डवेयर असेंबली सुविधा, विशेष कंप्यूटिंग सिस्टम, कूलिंग तकनीक और बिजली बुनियादी ढांचा शामिल है। काननम लॉजिस्टिक्स हब को इकोबॉक्स इंडस्ट्रीज एसेट IV प्राइवेट लिमिटेड और आंध्र प्रदेश इंडस्ट्रियल इंफ्रास्ट्रक्चर कॉरपोरेशन (एपीआईआईसी) के सहयोग से विकसित किया जा रहा है। साझेदारी कृत्रिम बुद्धिमत्ता के माध्यम से ऊर्जा विकास, एमएसएमई समर्थन, शिक्षा और स्वास्थ्य देखभाल प्रशिक्षण पर भी केंद्रित है।"
-      },
-      "gu": {
-        "question": "ગૂગલે કયા રાજ્યમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના માટે ભાગીદારીની જાહેરાત કરી?",
-        "options": {
-          "A": "તેલંગાણા",
-          "B": "કર્ણાટક",
-          "C": "આંધ્ર પ્રદેશ",
-          "D": "તમિલનાડુ"
-        },
-        "explanation": "Google એ 1 ડિસેમ્બર, 2026ના રોજ વિશાખાપટ્ટનમમાં AI હાર્ડવેર એસેમ્બલી યુનિટ અને કાનનમ લોજિસ્ટિક્સ હબની સ્થાપના કરવા માટે આંધ્ર પ્રદેશ સરકાર સાથે ભાગીદારીની જાહેરાત કરી. આ પહેલનો હેતુ રાજ્યના આર્ટિફિશિયલ ઈન્ટેલિજન્સ ઈન્ફ્રાસ્ટ્રક્ચર, ઉત્પાદન ક્ષમતાઓ અને લોજિસ્ટિક્સ નેટવર્કને મજબૂત કરવાનો છે. આ પ્રોજેક્ટમાં અદ્યતન AI હાર્ડવેર એસેમ્બલી સુવિધા, વિશિષ્ટ કમ્પ્યુટિંગ સિસ્ટમ્સ, કૂલિંગ ટેક્નોલોજી અને પાવર ઈન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. કાનનમ લોજિસ્ટિક્સ હબનો વિકાસ ઇકોબોક્સ ઇન્ડસ્ટ્રીઝ એસેટ IV પ્રાઇવેટ લિમિટેડ અને આંધ્રપ્રદેશ ઇન્ડસ્ટ્રીયલ ઇન્ફ્રાસ્ટ્રક્ચર કોર્પોરેશન (APIIC)ના સહયોગથી કરવામાં આવી રહ્યો છે. આ ભાગીદારી આર્ટિફિશિયલ ઇન્ટેલિજન્સ દ્વારા ઊર્જા વિકાસ, MSME સપોર્ટ, શિક્ષણ અને આરોગ્યસંભાળ તાલીમ પર પણ ધ્યાન કેન્દ્રિત કરે છે."
       }
     },
     {
